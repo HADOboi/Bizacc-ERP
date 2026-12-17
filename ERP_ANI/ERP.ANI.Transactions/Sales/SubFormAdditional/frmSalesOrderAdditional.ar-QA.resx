@@ -1,0 +1,597 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="btnCancel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>4, 2</value>
+  </data>
+  <data name="btnCancel.Text" xml:space="preserve">
+    <value>واضح</value>
+  </data>
+  <data name="btnOK.Location" type="System.Drawing.Point, System.Drawing">
+    <value>100, 2</value>
+  </data>
+  <data name="btnOK.Text" xml:space="preserve">
+    <value>حسنا</value>
+  </data>
+  <data name="txtMode.Location" type="System.Drawing.Point, System.Drawing">
+    <value>25, 30</value>
+  </data>
+  <data name="txtMode.Size" type="System.Drawing.Size, System.Drawing">
+    <value>273, 18</value>
+  </data>
+  <assembly alias="mscorlib" name="mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="lblMode.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblMode.Location" type="System.Drawing.Point, System.Drawing">
+    <value>387, 32</value>
+  </data>
+  <data name="lblMode.Size" type="System.Drawing.Size, System.Drawing">
+    <value>38, 18</value>
+  </data>
+  <data name="lblMode.Text" xml:space="preserve">
+    <value>الوضع</value>
+  </data>
+  <data name="txtTransport.Location" type="System.Drawing.Point, System.Drawing">
+    <value>25, 56</value>
+  </data>
+  <data name="txtTransport.Size" type="System.Drawing.Size, System.Drawing">
+    <value>273, 18</value>
+  </data>
+  <data name="lblTransport.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblTransport.Location" type="System.Drawing.Point, System.Drawing">
+    <value>369, 60</value>
+  </data>
+  <data name="lblTransport.Size" type="System.Drawing.Size, System.Drawing">
+    <value>56, 18</value>
+  </data>
+  <data name="lblTransport.Text" xml:space="preserve">
+    <value>المواصلات</value>
+  </data>
+  <data name="txtRRMRNo.Location" type="System.Drawing.Point, System.Drawing">
+    <value>25, 82</value>
+  </data>
+  <data name="txtRRMRNo.Size" type="System.Drawing.Size, System.Drawing">
+    <value>273, 18</value>
+  </data>
+  <data name="lblRRMRNo.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblRRMRNo.Location" type="System.Drawing.Point, System.Drawing">
+    <value>350, 86</value>
+  </data>
+  <data name="lblRRMRNo.Size" type="System.Drawing.Size, System.Drawing">
+    <value>75, 18</value>
+  </data>
+  <data name="lblRRMRNo.Text" xml:space="preserve">
+    <value>رقم RR / MR</value>
+  </data>
+  <data name="txtcases.Location" type="System.Drawing.Point, System.Drawing">
+    <value>25, 108</value>
+  </data>
+  <data name="txtcases.Size" type="System.Drawing.Size, System.Drawing">
+    <value>273, 18</value>
+  </data>
+  <data name="lblCases.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblCases.Location" type="System.Drawing.Point, System.Drawing">
+    <value>382, 112</value>
+  </data>
+  <data name="lblCases.Size" type="System.Drawing.Size, System.Drawing">
+    <value>43, 18</value>
+  </data>
+  <data name="lblCases.Text" xml:space="preserve">
+    <value>الحالات</value>
+  </data>
+  <data name="txtdocthrough.Location" type="System.Drawing.Point, System.Drawing">
+    <value>25, 134</value>
+  </data>
+  <data name="txtdocthrough.Size" type="System.Drawing.Size, System.Drawing">
+    <value>273, 18</value>
+  </data>
+  <data name="lblDocthrough.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblDocthrough.Location" type="System.Drawing.Point, System.Drawing">
+    <value>351, 138</value>
+  </data>
+  <data name="lblDocthrough.Size" type="System.Drawing.Size, System.Drawing">
+    <value>74, 18</value>
+  </data>
+  <data name="lblDocthrough.Text" xml:space="preserve">
+    <value>وثيقة من خلال</value>
+  </data>
+  <data name="txtNote1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>25, 160</value>
+  </data>
+  <data name="txtNote1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>273, 18</value>
+  </data>
+  <data name="lblNote1.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblNote1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>367, 164</value>
+  </data>
+  <data name="lblNote1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>58, 18</value>
+  </data>
+  <data name="lblNote1.Text" xml:space="preserve">
+    <value>الملاحظة ١</value>
+  </data>
+  <data name="txtNote2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>25, 186</value>
+  </data>
+  <data name="txtNote2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>273, 18</value>
+  </data>
+  <data name="lblNote2.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblNote2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>367, 190</value>
+  </data>
+  <data name="lblNote2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>58, 18</value>
+  </data>
+  <data name="lblNote2.Text" xml:space="preserve">
+    <value>الملاحظة ٢</value>
+  </data>
+  <data name="txtNote3.Location" type="System.Drawing.Point, System.Drawing">
+    <value>25, 212</value>
+  </data>
+  <data name="txtNote3.Size" type="System.Drawing.Size, System.Drawing">
+    <value>273, 18</value>
+  </data>
+  <data name="lblNote3.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblNote3.Location" type="System.Drawing.Point, System.Drawing">
+    <value>367, 215</value>
+  </data>
+  <data name="lblNote3.Size" type="System.Drawing.Size, System.Drawing">
+    <value>58, 18</value>
+  </data>
+  <data name="lblNote3.Text" xml:space="preserve">
+    <value>الملاحظة ٣</value>
+  </data>
+  <data name="txtNote4.Location" type="System.Drawing.Point, System.Drawing">
+    <value>25, 238</value>
+  </data>
+  <data name="txtNote4.Size" type="System.Drawing.Size, System.Drawing">
+    <value>273, 18</value>
+  </data>
+  <data name="lblNote4.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblNote4.Location" type="System.Drawing.Point, System.Drawing">
+    <value>367, 241</value>
+  </data>
+  <data name="lblNote4.Size" type="System.Drawing.Size, System.Drawing">
+    <value>58, 18</value>
+  </data>
+  <data name="lblNote4.Text" xml:space="preserve">
+    <value>الملاحظة ٤</value>
+  </data>
+  <data name="txtNote5.Location" type="System.Drawing.Point, System.Drawing">
+    <value>25, 264</value>
+  </data>
+  <data name="txtNote5.Size" type="System.Drawing.Size, System.Drawing">
+    <value>273, 18</value>
+  </data>
+  <data name="lblNote5.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblNote5.Location" type="System.Drawing.Point, System.Drawing">
+    <value>367, 267</value>
+  </data>
+  <data name="lblNote5.Size" type="System.Drawing.Size, System.Drawing">
+    <value>58, 18</value>
+  </data>
+  <data name="lblNote5.Text" xml:space="preserve">
+    <value>الملاحظة ٥</value>
+  </data>
+  <data name="txtNotes.Location" type="System.Drawing.Point, System.Drawing">
+    <value>25, 290</value>
+  </data>
+  <data name="txtNotes.Size" type="System.Drawing.Size, System.Drawing">
+    <value>273, 58</value>
+  </data>
+  <data name="lblNotes.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblNotes.Location" type="System.Drawing.Point, System.Drawing">
+    <value>374, 313</value>
+  </data>
+  <data name="lblNotes.Size" type="System.Drawing.Size, System.Drawing">
+    <value>51, 18</value>
+  </data>
+  <data name="lblNotes.Text" xml:space="preserve">
+    <value>ملاحظات</value>
+  </data>
+  <data name="txtRemarks.Location" type="System.Drawing.Point, System.Drawing">
+    <value>25, 22</value>
+  </data>
+  <data name="txtRemarks.Size" type="System.Drawing.Size, System.Drawing">
+    <value>273, 18</value>
+  </data>
+  <data name="lblRemarks.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblRemarks.Location" type="System.Drawing.Point, System.Drawing">
+    <value>374, 25</value>
+  </data>
+  <data name="lblRemarks.Size" type="System.Drawing.Size, System.Drawing">
+    <value>51, 18</value>
+  </data>
+  <data name="lblRemarks.Text" xml:space="preserve">
+    <value>ملاحظات</value>
+  </data>
+  <data name="lblDeliveryDate.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblDeliveryDate.Location" type="System.Drawing.Point, System.Drawing">
+    <value>355, 55</value>
+  </data>
+  <data name="lblDeliveryDate.Size" type="System.Drawing.Size, System.Drawing">
+    <value>70, 18</value>
+  </data>
+  <data name="lblDeliveryDate.Text" xml:space="preserve">
+    <value>تاريخ التسليم</value>
+  </data>
+  <data name="dtDeliveryDate.Location" type="System.Drawing.Point, System.Drawing">
+    <value>25, 45</value>
+  </data>
+  <data name="dtDeliveryDate.Size" type="System.Drawing.Size, System.Drawing">
+    <value>273, 25</value>
+  </data>
+  <data name="lblStateCode.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblStateCode.Location" type="System.Drawing.Point, System.Drawing">
+    <value>371, 85</value>
+  </data>
+  <data name="lblStateCode.Size" type="System.Drawing.Size, System.Drawing">
+    <value>54, 18</value>
+  </data>
+  <data name="lblStateCode.Text" xml:space="preserve">
+    <value>رمز الدولة</value>
+  </data>
+  <data name="cmbStateCode.Location" type="System.Drawing.Point, System.Drawing">
+    <value>25, 75</value>
+  </data>
+  <data name="cmbStateCode.Size" type="System.Drawing.Size, System.Drawing">
+    <value>273, 26</value>
+  </data>
+  <data name="txtShippingRemarks.Location" type="System.Drawing.Point, System.Drawing">
+    <value>28, 193</value>
+  </data>
+  <data name="txtShippingRemarks.Size" type="System.Drawing.Size, System.Drawing">
+    <value>246, 18</value>
+  </data>
+  <data name="lblShippingRemarks.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblShippingRemarks.Location" type="System.Drawing.Point, System.Drawing">
+    <value>387, 190</value>
+  </data>
+  <data name="lblShippingRemarks.Size" type="System.Drawing.Size, System.Drawing">
+    <value>51, 18</value>
+  </data>
+  <data name="lblShippingRemarks.Text" xml:space="preserve">
+    <value>ملاحظات</value>
+  </data>
+  <data name="cmbShippingCountry.Location" type="System.Drawing.Point, System.Drawing">
+    <value>28, 160</value>
+  </data>
+  <data name="cmbShippingCountry.Size" type="System.Drawing.Size, System.Drawing">
+    <value>246, 26</value>
+  </data>
+  <data name="lblShippingCountry.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblShippingCountry.Location" type="System.Drawing.Point, System.Drawing">
+    <value>418, 163</value>
+  </data>
+  <data name="lblShippingCountry.Size" type="System.Drawing.Size, System.Drawing">
+    <value>20, 18</value>
+  </data>
+  <data name="lblShippingCountry.Text" xml:space="preserve">
+    <value>بلد</value>
+  </data>
+  <data name="txtShippingPhoneNumber.Location" type="System.Drawing.Point, System.Drawing">
+    <value>28, 137</value>
+  </data>
+  <data name="txtShippingPhoneNumber.Size" type="System.Drawing.Size, System.Drawing">
+    <value>246, 18</value>
+  </data>
+  <data name="lblShippingPhoneNumber.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblShippingPhoneNumber.Location" type="System.Drawing.Point, System.Drawing">
+    <value>379, 137</value>
+  </data>
+  <data name="lblShippingPhoneNumber.Size" type="System.Drawing.Size, System.Drawing">
+    <value>59, 18</value>
+  </data>
+  <data name="lblShippingPhoneNumber.Text" xml:space="preserve">
+    <value>رقم الهاتف</value>
+  </data>
+  <data name="txtShippingAddress3.Location" type="System.Drawing.Point, System.Drawing">
+    <value>28, 111</value>
+  </data>
+  <data name="txtShippingAddress3.Size" type="System.Drawing.Size, System.Drawing">
+    <value>246, 18</value>
+  </data>
+  <data name="lblShippingAddress3.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblShippingAddress3.Location" type="System.Drawing.Point, System.Drawing">
+    <value>388, 111</value>
+  </data>
+  <data name="lblShippingAddress3.Size" type="System.Drawing.Size, System.Drawing">
+    <value>50, 18</value>
+  </data>
+  <data name="lblShippingAddress3.Text" xml:space="preserve">
+    <value>العنوان ٣</value>
+  </data>
+  <data name="txtShippingAddress2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>28, 85</value>
+  </data>
+  <data name="txtShippingAddress2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>246, 18</value>
+  </data>
+  <data name="lblShippingAddress2.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblShippingAddress2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>388, 85</value>
+  </data>
+  <data name="lblShippingAddress2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>50, 18</value>
+  </data>
+  <data name="lblShippingAddress2.Text" xml:space="preserve">
+    <value>العنوان ٢</value>
+  </data>
+  <data name="txtShippingAddress1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>28, 59</value>
+  </data>
+  <data name="txtShippingAddress1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>246, 18</value>
+  </data>
+  <data name="lblShippingAddress1.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblShippingAddress1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>388, 60</value>
+  </data>
+  <data name="lblShippingAddress1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>50, 18</value>
+  </data>
+  <data name="lblShippingAddress1.Text" xml:space="preserve">
+    <value>العنوان ١</value>
+  </data>
+  <data name="txtshippingContactPerson.Location" type="System.Drawing.Point, System.Drawing">
+    <value>28, 33</value>
+  </data>
+  <data name="txtshippingContactPerson.Size" type="System.Drawing.Size, System.Drawing">
+    <value>246, 18</value>
+  </data>
+  <data name="lblShippingContactPerson.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblShippingContactPerson.Location" type="System.Drawing.Point, System.Drawing">
+    <value>289, 34</value>
+  </data>
+  <data name="lblShippingContactPerson.Size" type="System.Drawing.Size, System.Drawing">
+    <value>149, 18</value>
+  </data>
+  <data name="lblShippingContactPerson.Text" xml:space="preserve">
+    <value>الشخص الذي يمكن الاتصال به</value>
+  </data>
+  <data name="grpShippingDetails.Text" xml:space="preserve">
+    <value>تفاصيل الشحن</value>
+  </data>
+  <data name="lblColon11.Visible" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="lblColon10.Visible" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="lblColon9.Visible" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="lblColon8.Visible" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="lblColon7.Visible" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="lblColon6.Visible" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="lblColon5.Visible" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="lblColon4.Visible" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="lblColon3.Visible" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="lblColon2.Visible" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="lblColon1.Visible" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="grpGeneral.Size" type="System.Drawing.Size, System.Drawing">
+    <value>440, 363</value>
+  </data>
+  <data name="grpGeneral.Text" xml:space="preserve">
+    <value>جنرال لواء</value>
+  </data>
+  <data name="lblAttachment1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>500, 308</value>
+  </data>
+  <data name="lblAttachment1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>50, 18</value>
+  </data>
+  <data name="lblAttachment1.Text" xml:space="preserve">
+    <value>المرفق ١</value>
+  </data>
+  <data name="lblAttachment2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>663, 308</value>
+  </data>
+  <data name="lblAttachment2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>50, 18</value>
+  </data>
+  <data name="lblAttachment2.Text" xml:space="preserve">
+    <value>المرفق ٢</value>
+  </data>
+  <data name="lblAttachment3.Location" type="System.Drawing.Point, System.Drawing">
+    <value>824, 308</value>
+  </data>
+  <data name="lblAttachment3.Size" type="System.Drawing.Size, System.Drawing">
+    <value>50, 18</value>
+  </data>
+  <data name="lblAttachment3.Text" xml:space="preserve">
+    <value>المرفق ٣</value>
+  </data>
+  <data name="lblHeading.Size" type="System.Drawing.Size, System.Drawing">
+    <value>47, 26</value>
+  </data>
+  <data name="lblHeading.Text" xml:space="preserve">
+    <value>متنوع</value>
+  </data>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="$this.RightToLeft" type="System.Windows.Forms.RightToLeft, System.Windows.Forms">
+    <value>Yes</value>
+  </data>
+  <data name="$this.RightToLeftLayout" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="$this.Text" xml:space="preserve">
+    <value>طلب مبيعات إضافي</value>
+  </data>
+</root>

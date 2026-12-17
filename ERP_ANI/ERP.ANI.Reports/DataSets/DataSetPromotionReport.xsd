@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="DataSetPromotionReport" targetNamespace="http://tempuri.org/DataSetPromotionReport.xsd" xmlns:mstns="http://tempuri.org/DataSetPromotionReport.xsd" xmlns="http://tempuri.org/DataSetPromotionReport.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections>
+          <Connection ConnectionStringObject="Data Source=NAZ\SQLEXPRESS_2014;Initial Catalog=development;Integrated Security=True" IsAppSettingsProperty="false" Modifier="Assembly" Name="naz\sqlexpress_2014.development.dbo" ParameterPrefix="@" Provider="System.Data.SqlClient" />
+        </Connections>
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="DataSetPromotionReport" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:Generator_UserDSName="DataSetPromotionReport" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="DataSetPromotionReport">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="SpPromotionReport" msprop:Generator_RowClassName="SpPromotionReportRow" msprop:Generator_RowEvHandlerName="SpPromotionReportRowChangeEventHandler" msprop:Generator_RowDeletedName="SpPromotionReportRowDeleted" msprop:Generator_RowDeletingName="SpPromotionReportRowDeleting" msprop:Generator_RowEvArgName="SpPromotionReportRowChangeEvent" msprop:Generator_TablePropName="SpPromotionReport" msprop:Generator_RowChangedName="SpPromotionReportRowChanged" msprop:Generator_UserTableName="SpPromotionReport" msprop:Generator_RowChangingName="SpPromotionReportRowChanging" msprop:Generator_TableClassName="SpPromotionReportDataTable" msprop:Generator_TableVarName="tableSpPromotionReport">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="VoucherDate" msprop:Generator_UserColumnName="VoucherDate" msprop:Generator_ColumnPropNameInTable="VoucherDateColumn" msprop:Generator_ColumnPropNameInRow="VoucherDate" msprop:Generator_ColumnVarNameInTable="columnVoucherDate" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="VoucherNo" msprop:Generator_UserColumnName="VoucherNo" msprop:Generator_ColumnPropNameInTable="VoucherNoColumn" msprop:Generator_ColumnPropNameInRow="VoucherNo" msprop:Generator_ColumnVarNameInTable="columnVoucherNo" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="SlNo" msprop:Generator_UserColumnName="SlNo" msprop:Generator_ColumnPropNameInTable="SlNoColumn" msprop:Generator_ColumnPropNameInRow="SlNo" msprop:Generator_ColumnVarNameInTable="columnSlNo" type="xs:int" minOccurs="0" />
+              <xs:element name="ProductName" msprop:Generator_UserColumnName="ProductName" msprop:Generator_ColumnPropNameInTable="ProductNameColumn" msprop:Generator_ColumnPropNameInRow="ProductName" msprop:Generator_ColumnVarNameInTable="columnProductName" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Qty" msprop:Generator_UserColumnName="Qty" msprop:Generator_ColumnPropNameInTable="QtyColumn" msprop:Generator_ColumnPropNameInRow="Qty" msprop:Generator_ColumnVarNameInTable="columnQty" type="xs:decimal" minOccurs="0" />
+              <xs:element name="FreeQty" msprop:Generator_UserColumnName="FreeQty" msprop:Generator_ColumnPropNameInTable="FreeQtyColumn" msprop:Generator_ColumnPropNameInRow="FreeQty" msprop:Generator_ColumnVarNameInTable="columnFreeQty" type="xs:decimal" minOccurs="0" />
+              <xs:element name="Amount" msprop:Generator_UserColumnName="Amount" msprop:Generator_ColumnPropNameInTable="AmountColumn" msprop:Generator_ColumnPropNameInRow="Amount" msprop:Generator_ColumnVarNameInTable="columnAmount" type="xs:decimal" minOccurs="0" />
+              <xs:element name="DiscountPerc" msprop:Generator_UserColumnName="DiscountPerc" msprop:Generator_ColumnPropNameInTable="DiscountPercColumn" msprop:Generator_ColumnPropNameInRow="DiscountPerc" msprop:Generator_ColumnVarNameInTable="columnDiscountPerc" type="xs:decimal" minOccurs="0" />
+              <xs:element name="DiscountAmount" msprop:Generator_UserColumnName="DiscountAmount" msprop:Generator_ColumnPropNameInTable="DiscountAmountColumn" msprop:Generator_ColumnPropNameInRow="DiscountAmount" msprop:Generator_ColumnVarNameInTable="columnDiscountAmount" type="xs:decimal" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

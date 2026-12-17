@@ -1,0 +1,1209 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="lblNetTotal.Text" xml:space="preserve">
+    <value>Net Total</value>
+  </data>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="$this.StartPosition" type="System.Windows.Forms.FormStartPosition, System.Windows.Forms">
+    <value>CenterParent</value>
+  </data>
+  <assembly alias="mscorlib" name="mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="col_Code.Width" type="System.Int32, mscorlib">
+    <value>80</value>
+  </data>
+  <data name="col_FK_TAX3SlabID.Visible" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="txtNetTotal.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleRight</value>
+  </data>
+  <data name="pnlBottom.Location" type="System.Drawing.Point, System.Drawing">
+    <value>2, 457</value>
+  </data>
+  <data name="&gt;&gt;lblTotal.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;col_SGSTPerc.Name" xml:space="preserve">
+    <value>col_SGSTPerc</value>
+  </data>
+  <data name="txtGross.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Bottom, Right</value>
+  </data>
+  <data name="&gt;&gt;lblTotQty.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="col_Rate.HeaderText" xml:space="preserve">
+    <value>Rate</value>
+  </data>
+  <data name="txtTotalDiscount.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblTotal.TabIndex" type="System.Int32, mscorlib">
+    <value>252</value>
+  </data>
+  <data name="&gt;&gt;txtTotalTax.Name" xml:space="preserve">
+    <value>txtTotalTax</value>
+  </data>
+  <data name="col_slno.Width" type="System.Int32, mscorlib">
+    <value>50</value>
+  </data>
+  <data name="&gt;&gt;pnlBottom.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="pnldgDetails.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="&gt;&gt;col_FK_TAX2SlabID.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="lblTotal.Location" type="System.Drawing.Point, System.Drawing">
+    <value>272, 423</value>
+  </data>
+  <data name="&gt;&gt;lblTotal.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="&gt;&gt;col_TaxableAmount.Name" xml:space="preserve">
+    <value>col_TaxableAmount</value>
+  </data>
+  <data name="col_CGSTPerc.Visible" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="txtGross.Location" type="System.Drawing.Point, System.Drawing">
+    <value>319, 420</value>
+  </data>
+  <data name="&gt;&gt;totqtycap.Name" xml:space="preserve">
+    <value>totqtycap</value>
+  </data>
+  <data name="col_FK_DiscountSlabID.HeaderText" xml:space="preserve">
+    <value>FK_DiscountSlabID</value>
+  </data>
+  <data name="txtNetTotal.Text" xml:space="preserve">
+    <value>0.00</value>
+  </data>
+  <data name="col_Tax1Amount.Visible" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="col_FK_AddnlTaxSlabID.Visible" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="lblTotal.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="&gt;&gt;lblTotalTax.Name" xml:space="preserve">
+    <value>lblTotalTax</value>
+  </data>
+  <data name="&gt;&gt;bindCheckInExtraServiceDTL.Name" xml:space="preserve">
+    <value>bindCheckInExtraServiceDTL</value>
+  </data>
+  <data name="&gt;&gt;col_SGSTAmount.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;col_TotalDiscount.Name" xml:space="preserve">
+    <value>col_TotalDiscount</value>
+  </data>
+  <data name="txtGross.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblNetTotal.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="&gt;&gt;lblTotalDisc.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;col_TotalDiscount.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="txtGross.TabIndex" type="System.Int32, mscorlib">
+    <value>245</value>
+  </data>
+  <data name="&gt;&gt;col_FK_TAX3SlabID.Name" xml:space="preserve">
+    <value>col_FK_TAX3SlabID</value>
+  </data>
+  <data name="&gt;&gt;col_IGSTPerc.Name" xml:space="preserve">
+    <value>col_IGSTPerc</value>
+  </data>
+  <data name="&gt;&gt;col_NetAmount.Name" xml:space="preserve">
+    <value>col_NetAmount</value>
+  </data>
+  <data name="lblNetTotal.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleRight</value>
+  </data>
+  <data name="&gt;&gt;dgDetails.Name" xml:space="preserve">
+    <value>dgDetails</value>
+  </data>
+  <data name="col_FK_ExciseSlabID.HeaderText" xml:space="preserve">
+    <value>FK_ExciseSlabID</value>
+  </data>
+  <data name="&gt;&gt;col_slno.Name" xml:space="preserve">
+    <value>col_slno</value>
+  </data>
+  <data name="&gt;&gt;col_TaxableAmount.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;col_Qty.Name" xml:space="preserve">
+    <value>col_Qty</value>
+  </data>
+  <data name="btnClose.Text" xml:space="preserve">
+    <value>x</value>
+  </data>
+  <data name="totqtycap.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Bottom, Right</value>
+  </data>
+  <data name="col_Service.Width" type="System.Int32, mscorlib">
+    <value>250</value>
+  </data>
+  <data name="&gt;&gt;col_DeductionAmount.Name" xml:space="preserve">
+    <value>col_DeductionAmount</value>
+  </data>
+  <data name="col_Code.HeaderText" xml:space="preserve">
+    <value>Code</value>
+  </data>
+  <data name="col_TotalTax.HeaderText" xml:space="preserve">
+    <value>Total Tax</value>
+  </data>
+  <data name="dgDetails.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="$this.Text" xml:space="preserve">
+    <value>CheckInExtraServicesView</value>
+  </data>
+  <data name="&gt;&gt;txtTotalDiscount.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="pnldgDetails.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblTotQty.TabIndex" type="System.Int32, mscorlib">
+    <value>253</value>
+  </data>
+  <data name="col_FK_AddnlTaxSlabID.HeaderText" xml:space="preserve">
+    <value>FK_AddnlTaxSlabID</value>
+  </data>
+  <data name="totqtycap.Size" type="System.Drawing.Size, System.Drawing">
+    <value>63, 18</value>
+  </data>
+  <data name="lblTotQty.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans SemiBold, 9.75pt</value>
+  </data>
+  <data name="btnOK.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;col_Service.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;col_SlabDiscount.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="lblCaption.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 14.25pt</value>
+  </data>
+  <data name="txtNetTotal.Location" type="System.Drawing.Point, System.Drawing">
+    <value>894, 420</value>
+  </data>
+  <data name="col_TotalDiscount.HeaderText" xml:space="preserve">
+    <value>Total Disount</value>
+  </data>
+  <data name="lblTotalTax.TabIndex" type="System.Int32, mscorlib">
+    <value>250</value>
+  </data>
+  <data name="txtTotalDiscount.Size" type="System.Drawing.Size, System.Drawing">
+    <value>100, 25</value>
+  </data>
+  <data name="dgDetails.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Fill</value>
+  </data>
+  <data name="&gt;&gt;col_NetAmount.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;col_Amount.Name" xml:space="preserve">
+    <value>col_Amount</value>
+  </data>
+  <data name="&gt;&gt;col_ExcisePerc.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="lblTotalDisc.Text" xml:space="preserve">
+    <value>Total Discount </value>
+  </data>
+  <data name="&gt;&gt;pnldgDetails.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atPanel, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="col_Tax1Perc.Visible" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="lblTotQty.Location" type="System.Drawing.Point, System.Drawing">
+    <value>154, 420</value>
+  </data>
+  <data name="&gt;&gt;col_VATAmount.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="col_VATPerc.HeaderText" xml:space="preserve">
+    <value>VAT %</value>
+  </data>
+  <data name="col_FK_TAX2SlabID.Visible" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="lblTotQty.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="&gt;&gt;col_FK_VATSlabID.Name" xml:space="preserve">
+    <value>col_FK_VATSlabID</value>
+  </data>
+  <data name="&gt;&gt;col_InclusiveRate.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="$this.AutoScaleDimensions" type="System.Drawing.SizeF, System.Drawing">
+    <value>6, 13</value>
+  </data>
+  <data name="&gt;&gt;lblTotalTax.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.TaxLabel, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;btnOK.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="lblTotal.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="txtTotalTax.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleRight</value>
+  </data>
+  <data name="&gt;&gt;col_CGSTAmount.Name" xml:space="preserve">
+    <value>col_CGSTAmount</value>
+  </data>
+  <data name="lblTotalTax.Size" type="System.Drawing.Size, System.Drawing">
+    <value>65, 18</value>
+  </data>
+  <data name="&gt;&gt;lblNetTotal.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="col_FK_ExtraServiceID.HeaderText" xml:space="preserve">
+    <value>FK_ExtraServiceID</value>
+  </data>
+  <data name="btnClose.Location" type="System.Drawing.Point, System.Drawing">
+    <value>971, 1</value>
+  </data>
+  <data name="col_InclusiveRate.HeaderText" xml:space="preserve">
+    <value>Inclusive Rate</value>
+  </data>
+  <data name="lblTotalTax.Location" type="System.Drawing.Point, System.Drawing">
+    <value>641, 423</value>
+  </data>
+  <data name="col_Tax3Perc.Visible" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="&gt;&gt;txtNetTotal.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="lblCaption.Text" xml:space="preserve">
+    <value>Check In Extra Services</value>
+  </data>
+  <data name="&gt;&gt;col_DeductionPerc.Name" xml:space="preserve">
+    <value>col_DeductionPerc</value>
+  </data>
+  <data name="&gt;&gt;$this.Type" xml:space="preserve">
+    <value>atACCFramework.BaseClasses.FormBase, atACCFramework, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="col_SGSTPerc.HeaderText" xml:space="preserve">
+    <value>SGST %</value>
+  </data>
+  <data name="lblTotalDisc.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="&gt;&gt;col_Tax2Amount.Name" xml:space="preserve">
+    <value>col_Tax2Amount</value>
+  </data>
+  <data name="col_FK_TAX1SlabID.Visible" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="txtTotalTax.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans SemiBold, 9.75pt</value>
+  </data>
+  <data name="col_Service.HeaderText" xml:space="preserve">
+    <value>Service</value>
+  </data>
+  <data name="col_TaxableAmount.Visible" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="&gt;&gt;col_Tax2Perc.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="lblNetTotal.Location" type="System.Drawing.Point, System.Drawing">
+    <value>825, 423</value>
+  </data>
+  <data name="col_FK_ExciseSlabID.Visible" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="lblTotalDisc.Size" type="System.Drawing.Size, System.Drawing">
+    <value>97, 18</value>
+  </data>
+  <data name="lblTotalDisc.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="col_TaxableAmount.HeaderText" xml:space="preserve">
+    <value>Taxable Amount</value>
+  </data>
+  <data name="lblTotQty.Size" type="System.Drawing.Size, System.Drawing">
+    <value>100, 25</value>
+  </data>
+  <data name="txtTotalTax.Size" type="System.Drawing.Size, System.Drawing">
+    <value>100, 25</value>
+  </data>
+  <data name="lblCaption.TabIndex" type="System.Int32, mscorlib">
+    <value>15</value>
+  </data>
+  <data name="col_VATPerc.Visible" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="&gt;&gt;col_Rate.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="totqtycap.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleRight</value>
+  </data>
+  <data name="btnOK.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="&gt;&gt;col_FK_ExciseSlabID.Name" xml:space="preserve">
+    <value>col_FK_ExciseSlabID</value>
+  </data>
+  <data name="&gt;&gt;lblCaption.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;col_InclusiveRate.Name" xml:space="preserve">
+    <value>col_InclusiveRate</value>
+  </data>
+  <data name="&gt;&gt;col_slno.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;dgDetails.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="txtTotalDiscount.Location" type="System.Drawing.Point, System.Drawing">
+    <value>528, 419</value>
+  </data>
+  <data name="&gt;&gt;col_SGSTPerc.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lblTotalDisc.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="col_IGSTPerc.Visible" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="btnOK.Text" xml:space="preserve">
+    <value>&amp;OK</value>
+  </data>
+  <data name="lblNetTotal.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="&gt;&gt;col_Tax3Amount.Name" xml:space="preserve">
+    <value>col_Tax3Amount</value>
+  </data>
+  <data name="txtTotalDiscount.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleRight</value>
+  </data>
+  <data name="&gt;&gt;lblTotalTax.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="lblTotal.Text" xml:space="preserve">
+    <value>Gross</value>
+  </data>
+  <data name="&gt;&gt;btnOK.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atButton, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;lblCaption.ZOrder" xml:space="preserve">
+    <value>13</value>
+  </data>
+  <data name="&gt;&gt;col_ExciseAmount.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="lblTotal.Size" type="System.Drawing.Size, System.Drawing">
+    <value>42, 18</value>
+  </data>
+  <data name="&gt;&gt;col_FK_DiscountSlabID.Name" xml:space="preserve">
+    <value>col_FK_DiscountSlabID</value>
+  </data>
+  <data name="txtTotalTax.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="&gt;&gt;col_IGSTAmount.Name" xml:space="preserve">
+    <value>col_IGSTAmount</value>
+  </data>
+  <data name="&gt;&gt;col_FK_DiscountSlabID.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="btnClose.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="totqtycap.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="&gt;&gt;lblNetTotal.ZOrder" xml:space="preserve">
+    <value>8</value>
+  </data>
+  <data name="&gt;&gt;col_AddnlTaxPerc.Name" xml:space="preserve">
+    <value>col_AddnlTaxPerc</value>
+  </data>
+  <data name="&gt;&gt;btnClose.Name" xml:space="preserve">
+    <value>btnClose</value>
+  </data>
+  <data name="&gt;&gt;dgDetails.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atGridView, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="col_IGSTPerc.HeaderText" xml:space="preserve">
+    <value>IGST %</value>
+  </data>
+  <data name="lblNetTotal.TabIndex" type="System.Int32, mscorlib">
+    <value>249</value>
+  </data>
+  <data name="&gt;&gt;col_FK_AddnlTaxSlabID.Name" xml:space="preserve">
+    <value>col_FK_AddnlTaxSlabID</value>
+  </data>
+  <data name="&gt;&gt;pnlBottom.ZOrder" xml:space="preserve">
+    <value>11</value>
+  </data>
+  <data name="&gt;&gt;txtGross.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="col_SGSTAmount.HeaderText" xml:space="preserve">
+    <value>SGST Amount</value>
+  </data>
+  <data name="&gt;&gt;lblTotQty.Name" xml:space="preserve">
+    <value>lblTotQty</value>
+  </data>
+  <data name="txtTotalTax.TabIndex" type="System.Int32, mscorlib">
+    <value>246</value>
+  </data>
+  <data name="totqtycap.TabIndex" type="System.Int32, mscorlib">
+    <value>254</value>
+  </data>
+  <data name="txtGross.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans SemiBold, 9.75pt</value>
+  </data>
+  <data name="pnlBottom.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="&gt;&gt;lblNetTotal.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="totqtycap.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="dgDetails.Size" type="System.Drawing.Size, System.Drawing">
+    <value>986, 362</value>
+  </data>
+  <data name="&gt;&gt;col_Tax1Amount.Name" xml:space="preserve">
+    <value>col_Tax1Amount</value>
+  </data>
+  <data name="&gt;&gt;col_AddnlTaxAmount.Name" xml:space="preserve">
+    <value>col_AddnlTaxAmount</value>
+  </data>
+  <data name="&gt;&gt;lblTotalTax.ZOrder" xml:space="preserve">
+    <value>6</value>
+  </data>
+  <data name="&gt;&gt;col_Tax2Perc.Name" xml:space="preserve">
+    <value>col_Tax2Perc</value>
+  </data>
+  <data name="&gt;&gt;col_DeductionPerc.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;txtTotalTax.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="col_SlabDiscountPerc.HeaderText" xml:space="preserve">
+    <value>Discount %</value>
+  </data>
+  <data name="lblCaption.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="totqtycap.Text" xml:space="preserve">
+    <value>Total Qty</value>
+  </data>
+  <data name="&gt;&gt;col_SlabDiscount.Name" xml:space="preserve">
+    <value>col_SlabDiscount</value>
+  </data>
+  <data name="&gt;&gt;col_Code.Name" xml:space="preserve">
+    <value>col_Code</value>
+  </data>
+  <data name="&gt;&gt;pnlBottom.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atPanel, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="txtNetTotal.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="col_FK_TAX3SlabID.HeaderText" xml:space="preserve">
+    <value>FK_TAX3SlabID</value>
+  </data>
+  <data name="&gt;&gt;lblTotal.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="col_FK_TAX2SlabID.HeaderText" xml:space="preserve">
+    <value>FK_TAX2SlabID</value>
+  </data>
+  <data name="&gt;&gt;col_TotalTax.Name" xml:space="preserve">
+    <value>col_TotalTax</value>
+  </data>
+  <data name="&gt;&gt;col_CGSTPerc.Name" xml:space="preserve">
+    <value>col_CGSTPerc</value>
+  </data>
+  <data name="txtTotalDiscount.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans SemiBold, 9.75pt</value>
+  </data>
+  <data name="col_CGSTAmount.HeaderText" xml:space="preserve">
+    <value>CGST Amount</value>
+  </data>
+  <data name="&gt;&gt;col_FK_TAX1SlabID.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="btnClose.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="lblNetTotal.Size" type="System.Drawing.Size, System.Drawing">
+    <value>63, 18</value>
+  </data>
+  <data name="txtNetTotal.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans SemiBold, 9.75pt</value>
+  </data>
+  <data name="&gt;&gt;col_DeductionAmount.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;totqtycap.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;pnlBottom.Name" xml:space="preserve">
+    <value>pnlBottom</value>
+  </data>
+  <data name="&gt;&gt;btnOK.Parent" xml:space="preserve">
+    <value>pnlBottom</value>
+  </data>
+  <data name="&gt;&gt;txtNetTotal.Name" xml:space="preserve">
+    <value>txtNetTotal</value>
+  </data>
+  <data name="&gt;&gt;dgDetails.Parent" xml:space="preserve">
+    <value>pnldgDetails</value>
+  </data>
+  <data name="lblTotalDisc.TabIndex" type="System.Int32, mscorlib">
+    <value>251</value>
+  </data>
+  <data name="&gt;&gt;btnClose.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;txtTotalDiscount.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atNumericLabel, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="txtGross.Text" xml:space="preserve">
+    <value>0.00</value>
+  </data>
+  <data name="&gt;&gt;txtGross.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="col_Qty.HeaderText" xml:space="preserve">
+    <value>Qty</value>
+  </data>
+  <data name="col_Tax2Perc.HeaderText" xml:space="preserve">
+    <value>Tax 2%</value>
+  </data>
+  <data name="col_Tax1Amount.HeaderText" xml:space="preserve">
+    <value>Tax 1 Amount</value>
+  </data>
+  <data name="&gt;&gt;col_ExciseAmount.Name" xml:space="preserve">
+    <value>col_ExciseAmount</value>
+  </data>
+  <data name="&gt;&gt;col_Tax3Perc.Name" xml:space="preserve">
+    <value>col_Tax3Perc</value>
+  </data>
+  <data name="txtTotalDiscount.TabIndex" type="System.Int32, mscorlib">
+    <value>247</value>
+  </data>
+  <data name="txtNetTotal.TabIndex" type="System.Int32, mscorlib">
+    <value>248</value>
+  </data>
+  <data name="txtNetTotal.Size" type="System.Drawing.Size, System.Drawing">
+    <value>100, 25</value>
+  </data>
+  <data name="&gt;&gt;lblCaption.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="col_ExciseAmount.HeaderText" xml:space="preserve">
+    <value>Excise Amount</value>
+  </data>
+  <data name="lblTotalTax.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="btnClose.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>TopCenter</value>
+  </data>
+  <data name="&gt;&gt;col_Tax3Perc.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;col_FK_GSTSlabID.Name" xml:space="preserve">
+    <value>col_FK_GSTSlabID</value>
+  </data>
+  <data name="&gt;&gt;txtTotalDiscount.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="txtTotalTax.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Bottom, Right</value>
+  </data>
+  <data name="&gt;&gt;txtTotalTax.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atNumericLabel, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="lblTotQty.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Bottom, Right</value>
+  </data>
+  <data name="&gt;&gt;txtNetTotal.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atNumericLabel, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="lblTotalDisc.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Bottom, Right</value>
+  </data>
+  <data name="&gt;&gt;col_VATPerc.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;btnClose.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="col_AddnlTaxAmount.HeaderText" xml:space="preserve">
+    <value>Addl. Tax Amount</value>
+  </data>
+  <data name="btnClose.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Verdana, 14pt</value>
+  </data>
+  <data name="txtTotalTax.Text" xml:space="preserve">
+    <value>0.00</value>
+  </data>
+  <data name="col_IGSTAmount.HeaderText" xml:space="preserve">
+    <value>IGST Amount</value>
+  </data>
+  <data name="&gt;&gt;col_AddnlTaxAmount.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;col_Tax3Amount.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="lblTotalDisc.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblTotalTax.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Bottom, Right</value>
+  </data>
+  <data name="lblTotal.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Bottom, Right</value>
+  </data>
+  <data name="lblTotalDisc.Location" type="System.Drawing.Point, System.Drawing">
+    <value>425, 423</value>
+  </data>
+  <data name="&gt;&gt;$this.Name" xml:space="preserve">
+    <value>CheckInExtraServicesView</value>
+  </data>
+  <data name="col_NetAmount.HeaderText" xml:space="preserve">
+    <value>Net Amount</value>
+  </data>
+  <data name="&gt;&gt;col_FK_TAX1SlabID.Name" xml:space="preserve">
+    <value>col_FK_TAX1SlabID</value>
+  </data>
+  <data name="col_SGSTPerc.Visible" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="col_CGSTPerc.HeaderText" xml:space="preserve">
+    <value>CGST %</value>
+  </data>
+  <data name="&gt;&gt;txtTotalDiscount.Name" xml:space="preserve">
+    <value>txtTotalDiscount</value>
+  </data>
+  <data name="btnOK.Location" type="System.Drawing.Point, System.Drawing">
+    <value>896, 0</value>
+  </data>
+  <data name="&gt;&gt;col_FK_ExtraServiceID.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;col_FK_ExtraServiceID.Name" xml:space="preserve">
+    <value>col_FK_ExtraServiceID</value>
+  </data>
+  <data name="&gt;&gt;col_FK_VATSlabID.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;col_TotalTax.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="col_slno.HeaderText" xml:space="preserve">
+    <value>Sl.No</value>
+  </data>
+  <data name="&gt;&gt;col_Tax1Perc.Name" xml:space="preserve">
+    <value>col_Tax1Perc</value>
+  </data>
+  <data name="col_AddnlTaxAmount.Visible" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="col_AddnlTaxPerc.HeaderText" xml:space="preserve">
+    <value>Addl.Tax %</value>
+  </data>
+  <data name="&gt;&gt;col_VATPerc.Name" xml:space="preserve">
+    <value>col_VATPerc</value>
+  </data>
+  <data name="col_FK_VATSlabID.Visible" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="&gt;&gt;lblTotQty.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;col_Amount.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="dgDetails.ColumnHeadersHeight" type="System.Int32, mscorlib">
+    <value>40</value>
+  </data>
+  <data name="pnldgDetails.Size" type="System.Drawing.Size, System.Drawing">
+    <value>986, 362</value>
+  </data>
+  <data name="&gt;&gt;txtTotalTax.ZOrder" xml:space="preserve">
+    <value>9</value>
+  </data>
+  <data name="&gt;&gt;col_Rate.Name" xml:space="preserve">
+    <value>col_Rate</value>
+  </data>
+  <data name="col_FK_GSTSlabID.HeaderText" xml:space="preserve">
+    <value>FK_GSTSlabID</value>
+  </data>
+  <data name="&gt;&gt;btnClose.ZOrder" xml:space="preserve">
+    <value>12</value>
+  </data>
+  <data name="&gt;&gt;lblTotalDisc.Name" xml:space="preserve">
+    <value>lblTotalDisc</value>
+  </data>
+  <data name="lblTotQty.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleRight</value>
+  </data>
+  <data name="btnClose.TabIndex" type="System.Int32, mscorlib">
+    <value>16</value>
+  </data>
+  <data name="&gt;&gt;txtGross.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atNumericLabel, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="col_ExciseAmount.Visible" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="txtGross.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="col_Tax2Amount.Visible" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="&gt;&gt;col_Qty.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="pnlBottom.Size" type="System.Drawing.Size, System.Drawing">
+    <value>996, 41</value>
+  </data>
+  <data name="&gt;&gt;col_IGSTAmount.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;col_IGSTPerc.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="lblNetTotal.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="&gt;&gt;pnldgDetails.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="totqtycap.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="&gt;&gt;col_Tax1Perc.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="txtTotalDiscount.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Bottom, Right</value>
+  </data>
+  <data name="&gt;&gt;pnldgDetails.ZOrder" xml:space="preserve">
+    <value>10</value>
+  </data>
+  <data name="col_AddnlTaxPerc.Visible" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="&gt;&gt;col_Service.Name" xml:space="preserve">
+    <value>col_Service</value>
+  </data>
+  <data name="&gt;&gt;pnldgDetails.Name" xml:space="preserve">
+    <value>pnldgDetails</value>
+  </data>
+  <data name="&gt;&gt;col_Code.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;txtGross.Name" xml:space="preserve">
+    <value>txtGross</value>
+  </data>
+  <data name="&gt;&gt;lblNetTotal.Name" xml:space="preserve">
+    <value>lblNetTotal</value>
+  </data>
+  <data name="&gt;&gt;bindCheckInExtraServiceDTL.Type" xml:space="preserve">
+    <value>System.Windows.Forms.BindingSource, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;col_FK_GSTSlabID.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;col_SGSTAmount.Name" xml:space="preserve">
+    <value>col_SGSTAmount</value>
+  </data>
+  <data name="&gt;&gt;col_FK_AddnlTaxSlabID.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;col_FK_TAX3SlabID.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="lblCaption.Size" type="System.Drawing.Size, System.Drawing">
+    <value>218, 26</value>
+  </data>
+  <data name="txtGross.Size" type="System.Drawing.Size, System.Drawing">
+    <value>100, 25</value>
+  </data>
+  <data name="totqtycap.Location" type="System.Drawing.Point, System.Drawing">
+    <value>85, 426</value>
+  </data>
+  <data name="txtTotalDiscount.Text" xml:space="preserve">
+    <value>0.00</value>
+  </data>
+  <data name="col_Tax2Amount.HeaderText" xml:space="preserve">
+    <value>Tax 2 Amount</value>
+  </data>
+  <data name="col_Tax3Perc.HeaderText" xml:space="preserve">
+    <value>Tax 3%</value>
+  </data>
+  <data name="lblCaption.Location" type="System.Drawing.Point, System.Drawing">
+    <value>10, 10</value>
+  </data>
+  <data name="col_Amount.HeaderText" xml:space="preserve">
+    <value>Amount</value>
+  </data>
+  <data name="lblTotalTax.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="lblNetTotal.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Bottom, Right</value>
+  </data>
+  <data name="col_FK_DiscountSlabID.Visible" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="btnOK.Size" type="System.Drawing.Size, System.Drawing">
+    <value>93, 35</value>
+  </data>
+  <data name="&gt;&gt;col_AddnlTaxPerc.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="lblTotalTax.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblTotQty.Text" xml:space="preserve">
+    <value>0.00</value>
+  </data>
+  <data name="&gt;&gt;col_FK_TAX2SlabID.Name" xml:space="preserve">
+    <value>col_FK_TAX2SlabID</value>
+  </data>
+  <data name="$this.ClientSize" type="System.Drawing.Size, System.Drawing">
+    <value>1000, 500</value>
+  </data>
+  <data name="col_DeductionAmount.HeaderText" xml:space="preserve">
+    <value>Deduction</value>
+  </data>
+  <data name="pnldgDetails.Location" type="System.Drawing.Point, System.Drawing">
+    <value>7, 45</value>
+  </data>
+  <data name="col_VATAmount.HeaderText" xml:space="preserve">
+    <value>VAT Amount</value>
+  </data>
+  <data name="lblTotal.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleRight</value>
+  </data>
+  <data name="col_FK_GSTSlabID.Visible" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="&gt;&gt;lblTotQty.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atNumericLabel, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;col_ExcisePerc.Name" xml:space="preserve">
+    <value>col_ExcisePerc</value>
+  </data>
+  <data name="col_Tax1Perc.HeaderText" xml:space="preserve">
+    <value>Tax 1%</value>
+  </data>
+  <data name="&gt;&gt;col_CGSTPerc.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="col_FK_VATSlabID.HeaderText" xml:space="preserve">
+    <value>FK_VATSlabID</value>
+  </data>
+  <data name="&gt;&gt;col_Tax2Amount.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="col_ExcisePerc.Visible" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="col_FK_ExtraServiceID.Visible" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="&gt;&gt;btnOK.Name" xml:space="preserve">
+    <value>btnOK</value>
+  </data>
+  <data name="lblTotalDisc.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleRight</value>
+  </data>
+  <data name="col_Tax3Amount.Visible" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="col_Tax2Perc.Visible" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="&gt;&gt;col_CGSTAmount.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lblTotal.Name" xml:space="preserve">
+    <value>lblTotal</value>
+  </data>
+  <data name="&gt;&gt;totqtycap.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;col_SlabDiscountPerc.Name" xml:space="preserve">
+    <value>col_SlabDiscountPerc</value>
+  </data>
+  <data name="col_FK_TAX1SlabID.HeaderText" xml:space="preserve">
+    <value>FK_TAX1SlabID</value>
+  </data>
+  <data name="txtNetTotal.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Bottom, Right</value>
+  </data>
+  <data name="txtTotalTax.Location" type="System.Drawing.Point, System.Drawing">
+    <value>712, 420</value>
+  </data>
+  <data name="&gt;&gt;col_FK_ExciseSlabID.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="col_Tax3Amount.HeaderText" xml:space="preserve">
+    <value>Tax 3 Amount</value>
+  </data>
+  <data name="dgDetails.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
+  </data>
+  <data name="&gt;&gt;totqtycap.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;col_VATAmount.Name" xml:space="preserve">
+    <value>col_VATAmount</value>
+  </data>
+  <data name="btnOK.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="&gt;&gt;txtNetTotal.ZOrder" xml:space="preserve">
+    <value>7</value>
+  </data>
+  <data name="btnClose.Size" type="System.Drawing.Size, System.Drawing">
+    <value>28, 34</value>
+  </data>
+  <data name="col_DeductionPerc.HeaderText" xml:space="preserve">
+    <value>Deduction %</value>
+  </data>
+  <data name="col_SlabDiscount.HeaderText" xml:space="preserve">
+    <value>Discount</value>
+  </data>
+  <data name="btnClose.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="&gt;&gt;lblCaption.Name" xml:space="preserve">
+    <value>lblCaption</value>
+  </data>
+  <data name="lblTotalTax.Text" xml:space="preserve">
+    <value>Total Tax </value>
+  </data>
+  <data name="col_ExcisePerc.HeaderText" xml:space="preserve">
+    <value>Excise %</value>
+  </data>
+  <data name="&gt;&gt;lblTotalDisc.ZOrder" xml:space="preserve">
+    <value>5</value>
+  </data>
+  <data name="&gt;&gt;col_Tax1Amount.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="lblCaption.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="pnlBottom.TabIndex" type="System.Int32, mscorlib">
+    <value>17</value>
+  </data>
+  <data name="lblTotal.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="&gt;&gt;col_SlabDiscountPerc.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <metadata name="col_FK_TAX3SlabID.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="col_SlabDiscount.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="col_FK_TAX1SlabID.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="$this.Localizable" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="col_Rate.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="col_FK_ExciseSlabID.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="col_DeductionPerc.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="col_TotalDiscount.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="col_Code.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="col_SlabDiscountPerc.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="col_FK_TAX2SlabID.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="col_FK_AddnlTaxSlabID.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="col_slno.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="col_InclusiveRate.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="col_FK_VATSlabID.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="col_Amount.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="col_Qty.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="bindCheckInExtraServiceDTL.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>17, 17</value>
+  </metadata>
+</root>

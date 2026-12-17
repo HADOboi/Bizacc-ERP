@@ -1,0 +1,1043 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{72A92240-68EA-40BE-92A1-175942617A5F}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>atACC.HTL.Transactions</RootNamespace>
+    <AssemblyName>ERP.HTL.Transactions</AssemblyName>
+    <TargetFrameworkVersion>v4.5.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>X:\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="ERP.ADM.Masters, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>X:\ERP.ADM.Masters.dll</HintPath>
+    </Reference>
+    <Reference Include="ERP.Common, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>X:\ERP.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="ERP.CommonMessages">
+      <HintPath>X:\ERP.CommonMessages.dll</HintPath>
+    </Reference>
+    <Reference Include="ERP.HTL.Masters, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>X:\ERP.HTL.Masters.dll</HintPath>
+    </Reference>
+    <Reference Include="ERP.HTL.ORM, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>X:\ERP.HTL.ORM.dll</HintPath>
+    </Reference>
+    <Reference Include="ERP.HTL.UI, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>X:\ERP.HTL.UI.exe</HintPath>
+    </Reference>
+    <Reference Include="ERPFramework">
+      <HintPath>X:\ERPFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="ERPFramework.UserControls">
+      <HintPath>X:\ERPFramework.UserControls.dll</HintPath>
+    </Reference>
+    <Reference Include="CommonExtensions, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>X:\CommonExtensions.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.CrystalReports.Engine, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>X:\CrystalDecisions.CrystalReports.Engine.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.ReportSource, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>X:\CrystalDecisions.ReportSource.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.Shared, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>X:\CrystalDecisions.Shared.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.Windows.Forms, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>X:\CrystalDecisions.Windows.Forms.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="DotmatrixPrint, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>X:\DotmatrixPrint.dll</HintPath>
+    </Reference>
+    <Reference Include="LocalORM, Version=1.0.2.1, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>X:\LocalORM.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.Common, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.WebForms.150.1449.0\lib\net40\Microsoft.ReportViewer.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.DataVisualization, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.WebForms.150.1449.0\lib\net40\Microsoft.ReportViewer.DataVisualization.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.Design, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.WebForms.150.1449.0\lib\net40\Microsoft.ReportViewer.Design.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.ProcessingObjectModel, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.WebForms.150.1449.0\lib\net40\Microsoft.ReportViewer.ProcessingObjectModel.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.WebDesign, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.WebForms.150.1449.0\lib\net40\Microsoft.ReportViewer.WebDesign.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.WebForms, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.WebForms.150.1449.0\lib\net40\Microsoft.ReportViewer.WebForms.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.WinForms, Version=10.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>X:\Microsoft.ReportViewer.WinForms.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.SqlServer.Types, Version=14.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.SqlServer.Types.14.0.314.76\lib\net40\Microsoft.SqlServer.Types.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.Entity" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+    <Reference Include="zxing, Version=0.16.6.0, Culture=neutral, PublicKeyToken=4e88037ac681fe60, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>X:\\zxing.dll</HintPath>
+    </Reference>
+    <Reference Include="zxing.presentation, Version=0.16.6.0, Culture=neutral, PublicKeyToken=4e88037ac681fe60, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>X:\\zxing.presentation.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Classes\AccountLabel.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Classes\atExtension.cs" />
+    <Compile Include="Classes\EnquiryCallingSearchClass.cs" />
+    <Compile Include="Forms\GroupCheckInDTLView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\GroupCheckInDTLView.Designer.cs">
+      <DependentUpon>GroupCheckInDTLView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\GroupBookingDTLView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\GroupBookingDTLView.Designer.cs">
+      <DependentUpon>GroupBookingDTLView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Classes\CurrencyClass.cs" />
+    <Compile Include="Classes\GroupTransactionSwitchControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Classes\GroupTransactionSwitchControl.Designer.cs">
+      <DependentUpon>GroupTransactionSwitchControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Classes\PrintInvoiceHelper.cs" />
+    <Compile Include="Classes\RateCalculationClass.cs" />
+    <Compile Include="Classes\ServiceSearchClasss.cs" />
+    <Compile Include="Classes\SlabCalculationClass.cs" />
+    <Compile Include="Forms\AccountBalanceDetailsView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AccountBalanceDetailsView.Designer.cs">
+      <DependentUpon>AccountBalanceDetailsView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\BookingPaymentView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\BookingPaymentView.designer.cs">
+      <DependentUpon>BookingPaymentView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\BookingView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\BookingView.Designer.cs">
+      <DependentUpon>BookingView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\CheckInExtraServicesView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\CheckInExtraServicesView.Designer.cs">
+      <DependentUpon>CheckInExtraServicesView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\CheckInPaymentView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\CheckInPaymentView.designer.cs">
+      <DependentUpon>CheckInPaymentView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\CheckOutPaymentView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\CheckOutPaymentView.Designer.cs">
+      <DependentUpon>CheckOutPaymentView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\CheckOutRefundView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\CheckOutRefundView.Designer.cs">
+      <DependentUpon>CheckOutRefundView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\CheckOutView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\CheckOutView.Designer.cs">
+      <DependentUpon>CheckOutView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\ComplaintRegisterView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\ComplaintRegisterView.Designer.cs">
+      <DependentUpon>ComplaintRegisterView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\EnquiryView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\EnquiryView.Designer.cs">
+      <DependentUpon>EnquiryView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\ExtraServiceSearchView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\ExtraServiceSearchView.designer.cs">
+      <DependentUpon>ExtraServiceSearchView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\CheckInView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\CheckInView.designer.cs">
+      <DependentUpon>CheckInView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\GroupBookingPaymentView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\GroupBookingPaymentView.designer.cs">
+      <DependentUpon>GroupBookingPaymentView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\GroupBookingView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\GroupBookingView.designer.cs">
+      <DependentUpon>GroupBookingView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\GroupCheckInAttach.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\GroupCheckInAttach.Designer.cs">
+      <DependentUpon>GroupCheckInAttach.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\GroupCheckInPaymentView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\GroupCheckInPaymentView.designer.cs">
+      <DependentUpon>GroupCheckInPaymentView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\GroupCheckInView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\GroupCheckInView.designer.cs">
+      <DependentUpon>GroupCheckInView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\GroupCheckOutPaymentView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\GroupCheckOutPaymentView.Designer.cs">
+      <DependentUpon>GroupCheckOutPaymentView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\GroupCheckOutRefundView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\GroupCheckOutRefundView.Designer.cs">
+      <DependentUpon>GroupCheckOutRefundView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\GroupCheckOutView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\GroupCheckOutView.Designer.cs">
+      <DependentUpon>GroupCheckOutView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\HouseKeepingView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\HouseKeepingView.designer.cs">
+      <DependentUpon>HouseKeepingView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\LaundryPaymentView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\LaundryPaymentView.designer.cs">
+      <DependentUpon>LaundryPaymentView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\LaundryView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\LaundryView.designer.cs">
+      <DependentUpon>LaundryView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\RoomOutofOrderView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\RoomOutofOrderView.Designer.cs">
+      <DependentUpon>RoomOutofOrderView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\RoomServicePaymentView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\RoomServicePaymentView.designer.cs">
+      <DependentUpon>RoomServicePaymentView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\RoomServiceView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\RoomServiceView.designer.cs">
+      <DependentUpon>RoomServiceView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\RoomShiftView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\RoomShiftView.designer.cs">
+      <DependentUpon>RoomShiftView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HTL.PrintFormats\Crystal Report\PrintCheckOut.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>PrintCheckOut.rpt</DependentUpon>
+      <SubType>Component</SubType>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Compile>
+    <Compile Include="HTL.PrintFormats\Crystal Report\PrintComplaintRegister.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>PrintComplaintRegister.rpt</DependentUpon>
+      <SubType>Component</SubType>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Compile>
+    <Compile Include="HTL.PrintFormats\Crystal Report\PrintEnquiry1.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>PrintEnquiry.rpt</DependentUpon>
+      <SubType>Component</SubType>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Compile>
+    <Compile Include="HTL.PrintFormats\Crystal Report\PrintGroupBooking.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>PrintGroupBooking.rpt</DependentUpon>
+      <SubType>Component</SubType>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Compile>
+    <Compile Include="HTL.PrintFormats\Crystal Report\PrintGroupCheckIn.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>PrintGroupCheckIn.rpt</DependentUpon>
+      <SubType>Component</SubType>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Compile>
+    <Compile Include="HTL.PrintFormats\Crystal Report\PrintGroupCheckOut.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>PrintGroupCheckOut.rpt</DependentUpon>
+      <SubType>Component</SubType>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Compile>
+    <Compile Include="HTL.PrintFormats\Crystal Report\PrintHouseKeeping.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>PrintHouseKeeping.rpt</DependentUpon>
+      <SubType>Component</SubType>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Compile>
+    <Compile Include="HTL.PrintFormats\Crystal Report\PrintLaundry.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>PrintLaundry.rpt</DependentUpon>
+      <SubType>Component</SubType>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Compile>
+    <Compile Include="HTL.PrintFormats\Crystal Report\PrintRoomService.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>PrintRoomService.rpt</DependentUpon>
+      <SubType>Component</SubType>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Compile>
+    <Compile Include="HTL.PrintFormats\Crystal Report\PrintRoomShift.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>PrintRoomShift.rpt</DependentUpon>
+      <SubType>Component</SubType>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Compile>
+    <Compile Include="HTL.PrintFormats\DataSets\DataSetPrintCheckIn.cs">
+      <DependentUpon>DataSetPrintCheckIn.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="HTL.PrintFormats\DataSets\DataSetPrintCheckOut.cs">
+      <DependentUpon>DataSetPrintCheckOut.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="HTL.PrintFormats\DataSets\DataSetPrintCheckOut.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetPrintCheckOut.xsd</DependentUpon>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Compile>
+    <Compile Include="HTL.PrintFormats\DataSets\DataSetPrintComplaintRegister.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetPrintComplaintRegister.xsd</DependentUpon>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Compile>
+    <Compile Include="HTL.PrintFormats\DataSets\DataSetPrintGroupBooking.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetPrintGroupBooking.xsd</DependentUpon>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Compile>
+    <Compile Include="HTL.PrintFormats\DataSets\DataSetPrintBooking.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetPrintBooking.xsd</DependentUpon>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Compile>
+    <Compile Include="HTL.PrintFormats\DataSets\DataSetPrintCheckIn.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetPrintCheckIn.xsd</DependentUpon>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Compile>
+    <Compile Include="HTL.PrintFormats\DataSets\DataSetPrintEnquiry.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetPrintEnquiry.xsd</DependentUpon>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Compile>
+    <Compile Include="HTL.PrintFormats\DataSets\DataSetPrintGroupCheckIn.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetPrintGroupCheckIn.xsd</DependentUpon>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Compile>
+    <Compile Include="HTL.PrintFormats\DataSets\DataSetPrintGroupCheckOut.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetPrintGroupCheckOut.xsd</DependentUpon>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Compile>
+    <Compile Include="HTL.PrintFormats\DataSets\DataSetPrintHouseKeeping.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetPrintHouseKeeping.xsd</DependentUpon>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Compile>
+    <Compile Include="HTL.PrintFormats\DataSets\DataSetPrintLaundry.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetPrintLaundry.xsd</DependentUpon>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Compile>
+    <Compile Include="HTL.PrintFormats\DataSets\DataSetPrintRoomService.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetPrintRoomService.xsd</DependentUpon>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Compile>
+    <Compile Include="HTL.PrintFormats\DataSets\DataSetPrintRoomShift.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetPrintRoomShift.xsd</DependentUpon>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Compile>
+    <Compile Include="HTL.PrintFormats\Crystal Report\PrintBooking.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>PrintBooking.rpt</DependentUpon>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="HTL.PrintFormats\Crystal Report\PrintCheckIn.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>PrintCheckIn.rpt</DependentUpon>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+      <DependentUpon>Settings.settings</DependentUpon>
+    </Compile>
+    <Compile Include="Sub Forms\AllocateRoomAndHalls.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Sub Forms\AllocateRoomAndHalls.Designer.cs">
+      <DependentUpon>AllocateRoomAndHalls.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Sub Forms\frmCheckInAdultDetails.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Sub Forms\frmCheckInAdultDetails.Designer.cs">
+      <DependentUpon>frmCheckInAdultDetails.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Sub Forms\EmailConfirmationView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Sub Forms\EmailConfirmationView.Designer.cs">
+      <DependentUpon>EmailConfirmationView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Sub Forms\EnquiryCallingSearch.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Sub Forms\EnquiryCallingSearch.Designer.cs">
+      <DependentUpon>EnquiryCallingSearch.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Sub Forms\UserWiseSettingsView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Sub Forms\UserWiseSettingsView.Designer.cs">
+      <DependentUpon>UserWiseSettingsView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\GuestDetailsToolTip.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\GuestDetailsToolTip.Designer.cs">
+      <DependentUpon>GuestDetailsToolTip.cs</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Forms\GroupCheckInDTLView.ar-QA.resx">
+      <DependentUpon>GroupCheckInDTLView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\GroupCheckInDTLView.resx">
+      <DependentUpon>GroupCheckInDTLView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\GroupBookingDTLView.ar-QA.resx">
+      <DependentUpon>GroupBookingDTLView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\GroupBookingDTLView.resx">
+      <DependentUpon>GroupBookingDTLView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Classes\GroupTransactionSwitchControl.resx">
+      <DependentUpon>GroupTransactionSwitchControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AccountBalanceDetailsView.ar-QA.resx">
+      <DependentUpon>AccountBalanceDetailsView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AccountBalanceDetailsView.resx">
+      <DependentUpon>AccountBalanceDetailsView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\BookingPaymentView.ar-QA.resx">
+      <DependentUpon>BookingPaymentView.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\BookingPaymentView.resx">
+      <DependentUpon>BookingPaymentView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\BookingView.ar-QA.resx">
+      <DependentUpon>BookingView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\BookingView.resx">
+      <DependentUpon>BookingView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CheckInExtraServicesView.ar-QA.resx">
+      <DependentUpon>CheckInExtraServicesView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CheckInExtraServicesView.resx">
+      <DependentUpon>CheckInExtraServicesView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CheckInPaymentView.ar-QA.resx">
+      <DependentUpon>CheckInPaymentView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CheckInPaymentView.resx">
+      <DependentUpon>CheckInPaymentView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CheckInView.ar-QA.resx">
+      <DependentUpon>CheckInView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CheckOutPaymentView.ar-QA.resx">
+      <DependentUpon>CheckOutPaymentView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CheckOutPaymentView.resx">
+      <DependentUpon>CheckOutPaymentView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CheckOutRefundView.ar-QA.resx">
+      <DependentUpon>CheckOutRefundView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CheckOutRefundView.resx">
+      <DependentUpon>CheckOutRefundView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CheckOutView.ar-QA.resx">
+      <DependentUpon>CheckOutView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CheckOutView.resx">
+      <DependentUpon>CheckOutView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ComplaintRegisterView.ar-QA.resx">
+      <DependentUpon>ComplaintRegisterView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ComplaintRegisterView.resx">
+      <DependentUpon>ComplaintRegisterView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\EnquiryView.ar-QA.resx">
+      <DependentUpon>EnquiryView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\EnquiryView.resx">
+      <DependentUpon>EnquiryView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ExtraServiceSearchView.ar-QA.resx">
+      <DependentUpon>ExtraServiceSearchView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ExtraServiceSearchView.resx">
+      <DependentUpon>ExtraServiceSearchView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CheckInView.resx">
+      <DependentUpon>CheckInView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\GroupBookingPaymentView.ar-QA.resx">
+      <DependentUpon>GroupBookingPaymentView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\GroupBookingPaymentView.resx">
+      <DependentUpon>GroupBookingPaymentView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\GroupBookingView.ar-QA.resx">
+      <DependentUpon>GroupBookingView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\GroupBookingView.resx">
+      <DependentUpon>GroupBookingView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\GroupCheckInAttach.ar-QA.resx">
+      <DependentUpon>GroupCheckInAttach.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\GroupCheckInAttach.resx">
+      <DependentUpon>GroupCheckInAttach.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\GroupCheckInPaymentView.ar-QA.resx">
+      <DependentUpon>GroupCheckInPaymentView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\GroupCheckInPaymentView.resx">
+      <DependentUpon>GroupCheckInPaymentView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\GroupCheckInView.ar-QA.resx">
+      <DependentUpon>GroupCheckInView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\GroupCheckInView.resx">
+      <DependentUpon>GroupCheckInView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\GroupCheckOutPaymentView.ar-QA.resx">
+      <DependentUpon>GroupCheckOutPaymentView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\GroupCheckOutPaymentView.resx">
+      <DependentUpon>GroupCheckOutPaymentView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\GroupCheckOutRefundView.ar-QA.resx">
+      <DependentUpon>GroupCheckOutRefundView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\GroupCheckOutRefundView.resx">
+      <DependentUpon>GroupCheckOutRefundView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\GroupCheckOutView.ar-QA.resx">
+      <DependentUpon>GroupCheckOutView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\GroupCheckOutView.resx">
+      <DependentUpon>GroupCheckOutView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\HouseKeepingView.ar-QA.resx">
+      <DependentUpon>HouseKeepingView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\HouseKeepingView.resx">
+      <DependentUpon>HouseKeepingView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\LaundryPaymentView.ar-QA.resx">
+      <DependentUpon>LaundryPaymentView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\LaundryPaymentView.resx">
+      <DependentUpon>LaundryPaymentView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\LaundryView.ar-QA.resx">
+      <DependentUpon>LaundryView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\LaundryView.resx">
+      <DependentUpon>LaundryView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\RoomOutofOrderView.ar-QA.resx">
+      <DependentUpon>RoomOutofOrderView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\RoomOutofOrderView.resx">
+      <DependentUpon>RoomOutofOrderView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\RoomServicePaymentView.ar-QA.resx">
+      <DependentUpon>RoomServicePaymentView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\RoomServicePaymentView.resx">
+      <DependentUpon>RoomServicePaymentView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\RoomServiceView.ar-QA.resx">
+      <DependentUpon>RoomServiceView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\RoomServiceView.resx">
+      <DependentUpon>RoomServiceView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\RoomShiftView.ar-QA.resx">
+      <DependentUpon>RoomShiftView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\RoomShiftView.resx">
+      <DependentUpon>RoomShiftView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sub Forms\AllocateRoomAndHalls.resx">
+      <DependentUpon>AllocateRoomAndHalls.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sub Forms\frmCheckInAdultDetails.ar-QA.resx">
+      <DependentUpon>frmCheckInAdultDetails.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sub Forms\frmCheckInAdultDetails.resx">
+      <DependentUpon>frmCheckInAdultDetails.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sub Forms\EnquiryCallingSearch.ar-QA.resx">
+      <DependentUpon>EnquiryCallingSearch.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sub Forms\EnquiryCallingSearch.resx">
+      <DependentUpon>EnquiryCallingSearch.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sub Forms\UserWiseSettingsView.ar-QA.resx">
+      <DependentUpon>UserWiseSettingsView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sub Forms\UserWiseSettingsView.resx">
+      <DependentUpon>UserWiseSettingsView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\GuestDetailsToolTip.ar-QA.resx">
+      <DependentUpon>GuestDetailsToolTip.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\GuestDetailsToolTip.resx">
+      <DependentUpon>GuestDetailsToolTip.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="HTL.PrintFormats\Crystal Report\PrintBooking.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>PrintBooking.cs</LastGenOutput>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="HTL.PrintFormats\Crystal Report\PrintCheckIn.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>PrintCheckIn.cs</LastGenOutput>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <EmbeddedResource Include="HTL.PrintFormats\Crystal Report\PrintCheckOut.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>PrintCheckOut.cs</LastGenOutput>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="HTL.PrintFormats\Crystal Report\PrintComplaintRegister.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>PrintComplaintRegister.cs</LastGenOutput>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="HTL.PrintFormats\Crystal Report\PrintEnquiry.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>PrintEnquiry1.cs</LastGenOutput>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="HTL.PrintFormats\Crystal Report\PrintGroupBooking.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>PrintGroupBooking.cs</LastGenOutput>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="HTL.PrintFormats\Crystal Report\PrintGroupCheckIn.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>PrintGroupCheckIn.cs</LastGenOutput>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="HTL.PrintFormats\Crystal Report\PrintGroupCheckOut.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>PrintGroupCheckOut.cs</LastGenOutput>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="HTL.PrintFormats\Crystal Report\PrintHouseKeeping.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>PrintHouseKeeping.cs</LastGenOutput>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="HTL.PrintFormats\Crystal Report\PrintLaundry.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>PrintLaundry.cs</LastGenOutput>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="HTL.PrintFormats\Crystal Report\PrintRoomService.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>PrintRoomService.cs</LastGenOutput>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="HTL.PrintFormats\Crystal Report\PrintRoomShift.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>PrintRoomShift.cs</LastGenOutput>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sub Forms\EmailConfirmationView.ar-QA.resx">
+      <DependentUpon>EmailConfirmationView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sub Forms\EmailConfirmationView.resx">
+      <DependentUpon>EmailConfirmationView.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="HTL.PrintFormats\RDLC\PrintBooking.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="HTL.PrintFormats\RDLC\PrintCheckIn.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="HTL.PrintFormats\RDLC\PrintCheckOut.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="HTL.PrintFormats\RDLC\PrintComplaintRegister.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="HTL.PrintFormats\RDLC\PrintGroupBooking.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="HTL.PrintFormats\RDLC\PrintGroupCheckIn.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="HTL.PrintFormats\RDLC\PrintGroupCheckOut.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="HTL.PrintFormats\RDLC\PrintHouseKeeping.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="HTL.PrintFormats\RDLC\PrintLaundry.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="HTL.PrintFormats\RDLC\PrintRoomService.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="HTL.PrintFormats\RDLC\PrintRoomShift.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <None Include="HTL.PrintFormats\DataSets\DataSetPrintCheckOut.xsc">
+      <DependentUpon>DataSetPrintCheckOut.xsd</DependentUpon>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="HTL.PrintFormats\DataSets\DataSetPrintCheckOut.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetPrintCheckOut.Designer.cs</LastGenOutput>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="HTL.PrintFormats\DataSets\DataSetPrintCheckOut.xss">
+      <DependentUpon>DataSetPrintCheckOut.xsd</DependentUpon>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="HTL.PrintFormats\DataSets\DataSetPrintComplaintRegister.xsc">
+      <DependentUpon>DataSetPrintComplaintRegister.xsd</DependentUpon>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="HTL.PrintFormats\DataSets\DataSetPrintComplaintRegister.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetPrintComplaintRegister.Designer.cs</LastGenOutput>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="HTL.PrintFormats\DataSets\DataSetPrintComplaintRegister.xss">
+      <DependentUpon>DataSetPrintComplaintRegister.xsd</DependentUpon>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="HTL.PrintFormats\DataSets\DataSetPrintGroupBooking.xsc">
+      <DependentUpon>DataSetPrintGroupBooking.xsd</DependentUpon>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="HTL.PrintFormats\DataSets\DataSetPrintGroupBooking.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetPrintGroupBooking.Designer.cs</LastGenOutput>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="HTL.PrintFormats\DataSets\DataSetPrintGroupBooking.xss">
+      <DependentUpon>DataSetPrintGroupBooking.xsd</DependentUpon>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="HTL.PrintFormats\DataSets\DataSetPrintBooking.xsc">
+      <DependentUpon>DataSetPrintBooking.xsd</DependentUpon>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="HTL.PrintFormats\DataSets\DataSetPrintBooking.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetPrintBooking.Designer.cs</LastGenOutput>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="HTL.PrintFormats\DataSets\DataSetPrintBooking.xss">
+      <DependentUpon>DataSetPrintBooking.xsd</DependentUpon>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="HTL.PrintFormats\DataSets\DataSetPrintCheckIn.xsc">
+      <DependentUpon>DataSetPrintCheckIn.xsd</DependentUpon>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="HTL.PrintFormats\DataSets\DataSetPrintCheckIn.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetPrintCheckIn.Designer.cs</LastGenOutput>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="HTL.PrintFormats\DataSets\DataSetPrintCheckIn.xss">
+      <DependentUpon>DataSetPrintCheckIn.xsd</DependentUpon>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="HTL.PrintFormats\DataSets\DataSetPrintGroupCheckIn.xsc">
+      <DependentUpon>DataSetPrintGroupCheckIn.xsd</DependentUpon>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="HTL.PrintFormats\DataSets\DataSetPrintGroupCheckIn.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetPrintGroupCheckIn.Designer.cs</LastGenOutput>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="HTL.PrintFormats\DataSets\DataSetPrintGroupCheckIn.xss">
+      <DependentUpon>DataSetPrintGroupCheckIn.xsd</DependentUpon>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="HTL.PrintFormats\DataSets\DataSetPrintGroupCheckOut.xsc">
+      <DependentUpon>DataSetPrintGroupCheckOut.xsd</DependentUpon>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="HTL.PrintFormats\DataSets\DataSetPrintGroupCheckOut.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetPrintGroupCheckOut.Designer.cs</LastGenOutput>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="HTL.PrintFormats\DataSets\DataSetPrintGroupCheckOut.xss">
+      <DependentUpon>DataSetPrintGroupCheckOut.xsd</DependentUpon>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="HTL.PrintFormats\DataSets\DataSetPrintHouseKeeping.xsc">
+      <DependentUpon>DataSetPrintHouseKeeping.xsd</DependentUpon>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="HTL.PrintFormats\DataSets\DataSetPrintHouseKeeping.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetPrintHouseKeeping.Designer.cs</LastGenOutput>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="HTL.PrintFormats\DataSets\DataSetPrintHouseKeeping.xss">
+      <DependentUpon>DataSetPrintHouseKeeping.xsd</DependentUpon>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="HTL.PrintFormats\DataSets\DataSetPrintLaundry.xsc">
+      <DependentUpon>DataSetPrintLaundry.xsd</DependentUpon>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="HTL.PrintFormats\DataSets\DataSetPrintLaundry.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetPrintLaundry.Designer.cs</LastGenOutput>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="HTL.PrintFormats\DataSets\DataSetPrintLaundry.xss">
+      <DependentUpon>DataSetPrintLaundry.xsd</DependentUpon>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="HTL.PrintFormats\DataSets\DataSetPrintRoomService.xsc">
+      <DependentUpon>DataSetPrintRoomService.xsd</DependentUpon>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="HTL.PrintFormats\DataSets\DataSetPrintRoomService.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetPrintRoomService.Designer.cs</LastGenOutput>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="HTL.PrintFormats\DataSets\DataSetPrintRoomService.xss">
+      <DependentUpon>DataSetPrintRoomService.xsd</DependentUpon>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="HTL.PrintFormats\DataSets\DataSetPrintRoomShift.xsc">
+      <DependentUpon>DataSetPrintRoomShift.xsd</DependentUpon>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="HTL.PrintFormats\DataSets\DataSetPrintRoomShift.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetPrintRoomShift.Designer.cs</LastGenOutput>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="HTL.PrintFormats\DataSets\DataSetPrintRoomShift.xss">
+      <DependentUpon>DataSetPrintRoomShift.xsd</DependentUpon>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="HTL.PrintFormats\RDLC\PrintEnquiry.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config" />
+    <None Include="HTL.PrintFormats\DataSets\DataSetPrintEnquiry.xsc">
+      <DependentUpon>DataSetPrintEnquiry.xsd</DependentUpon>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="HTL.PrintFormats\DataSets\DataSetPrintEnquiry.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetPrintEnquiry.Designer.cs</LastGenOutput>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="HTL.PrintFormats\DataSets\DataSetPrintEnquiry.xss">
+      <DependentUpon>DataSetPrintEnquiry.xsd</DependentUpon>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Copy.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\SMS.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{C0C07587-41A7-46C8-8FBD-3F9C8EBE2DDC}" />
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Service References\" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

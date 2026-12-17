@@ -1,0 +1,1417 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <metadata name="notify.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>17, 17</value>
+  </metadata>
+  <data name="notify.Text" xml:space="preserve">
+    <value>notifyIcon1</value>
+  </data>
+  <assembly alias="mscorlib" name="mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="notify.Visible" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <metadata name="tooltips.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>431, 17</value>
+  </metadata>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="pnlReminderHeading.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left, Right</value>
+  </data>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="lblReminderCap.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans SemiBold, 11.25pt, style=Bold</value>
+  </data>
+  <data name="lblReminderCap.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblReminderCap.Location" type="System.Drawing.Point, System.Drawing">
+    <value>3, 4</value>
+  </data>
+  <data name="lblReminderCap.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>0, 0, 0, 0</value>
+  </data>
+  <data name="lblReminderCap.Size" type="System.Drawing.Size, System.Drawing">
+    <value>105, 22</value>
+  </data>
+  <data name="lblReminderCap.TabIndex" type="System.Int32, mscorlib">
+    <value>29</value>
+  </data>
+  <data name="lblReminderCap.Text" xml:space="preserve">
+    <value>Notifications</value>
+  </data>
+  <data name="lblReminderCap.ToolTip" xml:space="preserve">
+    <value>Click to Refresh</value>
+  </data>
+  <data name="&gt;&gt;lblReminderCap.Name" xml:space="preserve">
+    <value>lblReminderCap</value>
+  </data>
+  <data name="&gt;&gt;lblReminderCap.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lblReminderCap.Parent" xml:space="preserve">
+    <value>pnlReminderHeading</value>
+  </data>
+  <data name="&gt;&gt;lblReminderCap.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="lblCloseReminder.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="lblCloseReminder.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblCloseReminder.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI Semibold, 14.25pt, style=Bold</value>
+  </data>
+  <data name="lblCloseReminder.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblCloseReminder.Location" type="System.Drawing.Point, System.Drawing">
+    <value>336, 1</value>
+  </data>
+  <data name="lblCloseReminder.Size" type="System.Drawing.Size, System.Drawing">
+    <value>24, 25</value>
+  </data>
+  <data name="lblCloseReminder.TabIndex" type="System.Int32, mscorlib">
+    <value>33</value>
+  </data>
+  <data name="lblCloseReminder.Text" xml:space="preserve">
+    <value>X</value>
+  </data>
+  <data name="lblCloseReminder.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>TopRight</value>
+  </data>
+  <data name="&gt;&gt;lblCloseReminder.Name" xml:space="preserve">
+    <value>lblCloseReminder</value>
+  </data>
+  <data name="&gt;&gt;lblCloseReminder.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lblCloseReminder.Parent" xml:space="preserve">
+    <value>pnlReminderHeading</value>
+  </data>
+  <data name="&gt;&gt;lblCloseReminder.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="pnlReminderHeading.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
+  </data>
+  <data name="pnlReminderHeading.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>0, 0, 0, 0</value>
+  </data>
+  <data name="pnlReminderHeading.Size" type="System.Drawing.Size, System.Drawing">
+    <value>358, 30</value>
+  </data>
+  <data name="pnlReminderHeading.TabIndex" type="System.Int32, mscorlib">
+    <value>34</value>
+  </data>
+  <data name="pnlReminderHeading.ToolTip" xml:space="preserve">
+    <value>Click to Refresh</value>
+  </data>
+  <data name="&gt;&gt;pnlReminderHeading.Name" xml:space="preserve">
+    <value>pnlReminderHeading</value>
+  </data>
+  <data name="&gt;&gt;pnlReminderHeading.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atGradientPanel, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;pnlReminderHeading.Parent" xml:space="preserve">
+    <value>pnlRemindContain</value>
+  </data>
+  <data name="&gt;&gt;pnlReminderHeading.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <metadata name="tmrdash.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>647, 17</value>
+  </metadata>
+  <metadata name="tmrTime.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>891, 17</value>
+  </metadata>
+  <metadata name="bndAllmenus.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>524, 17</value>
+  </metadata>
+  <data name="pnlCenter.BackgroundImageLayout" type="System.Windows.Forms.ImageLayout, System.Windows.Forms">
+    <value>Zoom</value>
+  </data>
+  <data name="pnlRemindContain.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="pnlRemindContain.AutoScroll" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="pnlReminderItems.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Bottom, Left, Right</value>
+  </data>
+  <data name="pnlReminderItems.AutoScroll" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="pnlReminderItems.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 8.25pt</value>
+  </data>
+  <data name="pnlReminderItems.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 30</value>
+  </data>
+  <data name="pnlReminderItems.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>0, 0, 0, 0</value>
+  </data>
+  <data name="pnlReminderItems.Size" type="System.Drawing.Size, System.Drawing">
+    <value>358, 662</value>
+  </data>
+  <data name="pnlReminderItems.TabIndex" type="System.Int32, mscorlib">
+    <value>35</value>
+  </data>
+  <data name="&gt;&gt;pnlReminderItems.Name" xml:space="preserve">
+    <value>pnlReminderItems</value>
+  </data>
+  <data name="&gt;&gt;pnlReminderItems.Type" xml:space="preserve">
+    <value>System.Windows.Forms.FlowLayoutPanel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;pnlReminderItems.Parent" xml:space="preserve">
+    <value>pnlRemindContain</value>
+  </data>
+  <data name="&gt;&gt;pnlReminderItems.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="pnlRemindContain.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 8.25pt</value>
+  </data>
+  <data name="pnlRemindContain.Location" type="System.Drawing.Point, System.Drawing">
+    <value>359, 1</value>
+  </data>
+  <data name="pnlRemindContain.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>0, 0, 0, 0</value>
+  </data>
+  <data name="pnlRemindContain.Size" type="System.Drawing.Size, System.Drawing">
+    <value>360, 694</value>
+  </data>
+  <data name="pnlRemindContain.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="pnlRemindContain.Visible" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="&gt;&gt;pnlRemindContain.Name" xml:space="preserve">
+    <value>pnlRemindContain</value>
+  </data>
+  <data name="&gt;&gt;pnlRemindContain.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;pnlRemindContain.Parent" xml:space="preserve">
+    <value>pnlCenter</value>
+  </data>
+  <data name="&gt;&gt;pnlRemindContain.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="tabMain.Alignment" type="System.Windows.Forms.TabAlignment, System.Windows.Forms">
+    <value>Right</value>
+  </data>
+  <data name="atdashflowpanel.AutoScroll" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="atdashflowpanel.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="atdashflowpanel.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Fill</value>
+  </data>
+  <data name="atdashflowpanel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>3, 3</value>
+  </data>
+  <data name="atdashflowpanel.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>0, 0, 0, 0</value>
+  </data>
+  <data name="atdashflowpanel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>787, 685</value>
+  </data>
+  <data name="atdashflowpanel.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;atdashflowpanel.Name" xml:space="preserve">
+    <value>atdashflowpanel</value>
+  </data>
+  <data name="&gt;&gt;atdashflowpanel.Type" xml:space="preserve">
+    <value>atACC.UI.UserControls.atDashFlowLayout, ERP.UI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;atdashflowpanel.Parent" xml:space="preserve">
+    <value>tbpDashboard</value>
+  </data>
+  <data name="&gt;&gt;atdashflowpanel.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="tbpDashboard.Location" type="System.Drawing.Point, System.Drawing">
+    <value>4, 4</value>
+  </data>
+  <data name="tbpDashboard.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>3, 3, 3, 3</value>
+  </data>
+  <data name="tbpDashboard.Size" type="System.Drawing.Size, System.Drawing">
+    <value>793, 691</value>
+  </data>
+  <data name="tbpDashboard.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="tbpDashboard.Text" xml:space="preserve">
+    <value>Dashboard</value>
+  </data>
+  <data name="&gt;&gt;tbpDashboard.Name" xml:space="preserve">
+    <value>tbpDashboard</value>
+  </data>
+  <data name="&gt;&gt;tbpDashboard.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TabPage, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;tbpDashboard.Parent" xml:space="preserve">
+    <value>tabMain</value>
+  </data>
+  <data name="&gt;&gt;tbpDashboard.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="tabMain.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Fill</value>
+  </data>
+  <data name="tabMain.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
+  </data>
+  <data name="tabMain.Size" type="System.Drawing.Size, System.Drawing">
+    <value>820, 699</value>
+  </data>
+  <data name="tabMain.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;tabMain.Name" xml:space="preserve">
+    <value>tabMain</value>
+  </data>
+  <data name="&gt;&gt;tabMain.Type" xml:space="preserve">
+    <value>atACC.UI.UserControls.atDashTab, ERP.UI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;tabMain.Parent" xml:space="preserve">
+    <value>pnlCenter</value>
+  </data>
+  <data name="&gt;&gt;tabMain.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="pnlCenter.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Fill</value>
+  </data>
+  <data name="pnlCenter.Location" type="System.Drawing.Point, System.Drawing">
+    <value>200, 43</value>
+  </data>
+  <data name="pnlCenter.Size" type="System.Drawing.Size, System.Drawing">
+    <value>820, 699</value>
+  </data>
+  <data name="pnlCenter.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="&gt;&gt;pnlCenter.Name" xml:space="preserve">
+    <value>pnlCenter</value>
+  </data>
+  <data name="&gt;&gt;pnlCenter.Type" xml:space="preserve">
+    <value>atACC.UI.UserControls.DashPanel, ERP.UI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;pnlCenter.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;pnlCenter.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="btnTime.BackgroundImage" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAA
+        cAAAAHABznhikwAAAAd0SU1FB+YHEAYxIvlA41QAAAEcSURBVDhPfZPJSkMxFECDurUbxWFVFRTBlQoq
+        VDcurLP4Ac6COEF15YT+uufE0L7avBw4cG9e7k14SUKGKdzHR/zAd3xIY5NYyzAe4w9e4BrOJ9fT2Dce
+        oXP7GEEnvGDTgRpm8BWda00Xu1rciFmP7WQV59jkMGYwjW47t/JJ8j+zaI3/K67ulnLUNZBLPDB4Rn9S
+        jlKDDXwy+MIFgwxXyRzWeMzhExcNMpyiR7cas36s8Y6Ee2wZ1LCMNlmJWY9NvDNo47VBAZu84VDM/rjF
+        HYNxdAUvSYlq8RxaMxYz2MUOjsasjBfJS+fOu3i3z9EmpZ14gSw+w4H34IAXw635T7ZwKWl8g37zVQ4U
+        V/HJ7qFP2GNST8qxCawQwi/XMiKAEaxVIAAAAABJRU5ErkJggg==
+</value>
+  </data>
+  <data name="btnTime.BackgroundImageLayout" type="System.Windows.Forms.ImageLayout, System.Windows.Forms">
+    <value>Stretch</value>
+  </data>
+  <data name="btnTime.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="btnTime.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Verdana, 15.75pt</value>
+  </data>
+  <data name="btnTime.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="btnTime.Location" type="System.Drawing.Point, System.Drawing">
+    <value>14, 12</value>
+  </data>
+  <data name="btnTime.Size" type="System.Drawing.Size, System.Drawing">
+    <value>20, 20</value>
+  </data>
+  <data name="btnTime.TabIndex" type="System.Int32, mscorlib">
+    <value>181</value>
+  </data>
+  <data name="btnTime.Visible" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="&gt;&gt;btnTime.Name" xml:space="preserve">
+    <value>btnTime</value>
+  </data>
+  <data name="&gt;&gt;btnTime.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;btnTime.Parent" xml:space="preserve">
+    <value>pnlHeader</value>
+  </data>
+  <data name="&gt;&gt;btnTime.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="lblTime.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblTime.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 11.25pt</value>
+  </data>
+  <data name="lblTime.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblTime.Location" type="System.Drawing.Point, System.Drawing">
+    <value>38, 12</value>
+  </data>
+  <data name="lblTime.Size" type="System.Drawing.Size, System.Drawing">
+    <value>42, 20</value>
+  </data>
+  <data name="lblTime.TabIndex" type="System.Int32, mscorlib">
+    <value>31</value>
+  </data>
+  <data name="lblTime.Text" xml:space="preserve">
+    <value>Time</value>
+  </data>
+  <data name="lblTime.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>TopRight</value>
+  </data>
+  <data name="lblTime.Visible" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="&gt;&gt;lblTime.Name" xml:space="preserve">
+    <value>lblTime</value>
+  </data>
+  <data name="&gt;&gt;lblTime.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lblTime.Parent" xml:space="preserve">
+    <value>pnlHeader</value>
+  </data>
+  <data name="&gt;&gt;lblTime.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="lblLoading.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblLoading.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="lblLoading.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblLoading.Location" type="System.Drawing.Point, System.Drawing">
+    <value>82, 13</value>
+  </data>
+  <data name="lblLoading.Size" type="System.Drawing.Size, System.Drawing">
+    <value>134, 18</value>
+  </data>
+  <data name="lblLoading.TabIndex" type="System.Int32, mscorlib">
+    <value>30</value>
+  </data>
+  <data name="lblLoading.Text" xml:space="preserve">
+    <value>Loading Dashboard...</value>
+  </data>
+  <data name="lblLoading.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>TopRight</value>
+  </data>
+  <data name="lblLoading.Visible" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="&gt;&gt;lblLoading.Name" xml:space="preserve">
+    <value>lblLoading</value>
+  </data>
+  <data name="&gt;&gt;lblLoading.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lblLoading.Parent" xml:space="preserve">
+    <value>pnlHeader</value>
+  </data>
+  <data name="&gt;&gt;lblLoading.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="lblCompany.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left, Right</value>
+  </data>
+  <data name="lblCompany.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 11.25pt</value>
+  </data>
+  <data name="lblCompany.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblCompany.Location" type="System.Drawing.Point, System.Drawing">
+    <value>237, 11</value>
+  </data>
+  <data name="lblCompany.Size" type="System.Drawing.Size, System.Drawing">
+    <value>209, 20</value>
+  </data>
+  <data name="lblCompany.TabIndex" type="System.Int32, mscorlib">
+    <value>43</value>
+  </data>
+  <data name="lblCompany.Text" xml:space="preserve">
+    <value>Company</value>
+  </data>
+  <data name="lblCompany.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleCenter</value>
+  </data>
+  <data name="&gt;&gt;lblCompany.Name" xml:space="preserve">
+    <value>lblCompany</value>
+  </data>
+  <data name="&gt;&gt;lblCompany.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lblCompany.Parent" xml:space="preserve">
+    <value>pnlHeader</value>
+  </data>
+  <data name="&gt;&gt;lblCompany.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="lblUserName.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="lblUserName.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 11.25pt</value>
+  </data>
+  <data name="lblUserName.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblUserName.Location" type="System.Drawing.Point, System.Drawing">
+    <value>461, 11</value>
+  </data>
+  <data name="lblUserName.Size" type="System.Drawing.Size, System.Drawing">
+    <value>154, 21</value>
+  </data>
+  <data name="lblUserName.TabIndex" type="System.Int32, mscorlib">
+    <value>25</value>
+  </data>
+  <data name="lblUserName.Text" xml:space="preserve">
+    <value>---</value>
+  </data>
+  <data name="lblUserName.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>TopRight</value>
+  </data>
+  <data name="&gt;&gt;lblUserName.Name" xml:space="preserve">
+    <value>lblUserName</value>
+  </data>
+  <data name="&gt;&gt;lblUserName.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lblUserName.Parent" xml:space="preserve">
+    <value>pnlHeader</value>
+  </data>
+  <data name="&gt;&gt;lblUserName.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="btnUserImage.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="btnUserImage.BackgroundImageLayout" type="System.Windows.Forms.ImageLayout, System.Windows.Forms">
+    <value>Stretch</value>
+  </data>
+  <data name="btnUserImage.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="btnUserImage.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Verdana, 15.75pt</value>
+  </data>
+  <data name="btnUserImage.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABGdBTUEAALGPC/xhBQAAACBjSFJNAAB6
+        JgAAgIQAAPoAAACA6AAAdTAAAOpgAAA6mAAAF3CculE8AAAACXBIWXMAAA68AAAOvAGVvHJJAAAAB3RJ
+        TUUH4wgVEggHQqxHVQAAABl0RVh0U29mdHdhcmUAd3d3Lmlua3NjYXBlLm9yZ5vuPBoAAANHSURBVFhH
+        tZdJyI1RGMc/Q2YWkqGUeWUIpcgsbCgZEmWHLztlYcUGGRZCMstUyMwOGxuzBTKuTAvzkKmM8fud937X
+        /e73TvfiX7/bc84977nPe85znvPcmgrUFmbDdrgKL+FbAe0r4HezwLH/TF1gC3yGV7AL5sIoGFxA277d
+        4BjH7oDeULWawzL4BKdhDDSBLDnGsWfA1VkNzlWROsNFuA3j7ahSE+AOXIBOduRRP3gCJ6CNHTFqDSNh
+        SoERhb44GQ8n4TE4d6p8c398PTS2o0zu6RH4Dm/gfoG34HIfgl5QLufaADqRuBItwGX3zeN+XO/90QMw
+        ABpBnbTtOwivIe5NnfMUnIfYmDDg3POkZb8EmyIzVZ4Y9zxObsddWBlaJfKoGe1JAdcDfkCH0EpXR/gJ
+        3UKroSbCV+gZWgXptUctScPBZJNXjvWZJJ2FbZEZLYuJY3RoxWssPI/MXHoKPpMkv3PFw3abXvU4LclU
+        6sAzSHOgKRisM22Yv02vaZoMlTjg2EmRmag9sFXDi8U8nqbDsDMyc8mx5oQ0zYfLGl4e5u40eXZ9IK8c
+        6zNpcoteaHgkBmqk6H84MAi+aPhhI02m382RmSmzoltgRk1T0QFPQNYWuELmf9NtllaAET4ktJI1DkJg
+        Gwh5ltfksTwyE9UMPILheGWoFrx7wjEMxyFD08E3axda8VoED8BzniUzoRk4ePsQSm+3OHmbeckUU2iZ
+        vKrfg/VBlvytRzDDhqn4I1hgZMl0HQInRkvhXGRmynk+QPHmdRuOR2aqipEbIx04GpmZskKqt+1et+aD
+        YaGVrGlgkMVpIYTMliHLN1+ie2iVaBVYQFoZlcugWgCWXkvsiFFX8HtTcB87YtQS7oFHtYH84RuwL7T+
+        aCpY91krzrEjRQai94b14V4odcTA2w/XIbFMdyvMz2thKJhO38FiiFuZJPUHs2edIzq2Dkw8SZVSURaU
+        ZsdfYA3YHqqVjliIWs45Z1/IJT2+CbfAlahWPusczuWcFcmA8W+VEXsMjN48cq8tbn1zT9YacK6qZfXq
+        mTXLGYju6TwwmdT9OdW2qHGcWdWx2vUq37+Vf71MnRvBv+IGqzekgaZ9DfzOO6MV5FBNzW+BX7bf95Xc
+        XwAAAABJRU5ErkJggg==
+</value>
+  </data>
+  <data name="btnUserImage.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="btnUserImage.Location" type="System.Drawing.Point, System.Drawing">
+    <value>621, 5</value>
+  </data>
+  <data name="btnUserImage.Size" type="System.Drawing.Size, System.Drawing">
+    <value>33, 33</value>
+  </data>
+  <data name="btnUserImage.TabIndex" type="System.Int32, mscorlib">
+    <value>24</value>
+  </data>
+  <data name="&gt;&gt;btnUserImage.Name" xml:space="preserve">
+    <value>btnUserImage</value>
+  </data>
+  <data name="&gt;&gt;btnUserImage.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;btnUserImage.Parent" xml:space="preserve">
+    <value>pnlHeader</value>
+  </data>
+  <data name="&gt;&gt;btnUserImage.ZOrder" xml:space="preserve">
+    <value>5</value>
+  </data>
+  <data name="btnNotify.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="btnNotify.BackgroundImage" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAABGdBTUEAALGPC/xhBQAAACBjSFJNAAB6
+        JgAAgIQAAPoAAACA6AAAdTAAAOpgAAA6mAAAF3CculE8AAAACXBIWXMAAA68AAAOvAGVvHJJAAAAB3RJ
+        TUUH4wgYCwIXRGn/mQAAABl0RVh0U29mdHdhcmUAd3d3Lmlua3NjYXBlLm9yZ5vuPBoAAAE8SURBVEhL
+        tZVNKwVRHIcHJW7E1svyks+AtSLJF5DFLSsWFmzYs/GSzyCS2CifQGIliRQrL1s72Sie3/xHcTPj/O89
+        nnq6z5xmztTMOXcSB2P4mDmqgdho4kEcxgcNxOYj+xXfOwrtqEnnM9VtWDetuIoveIFrmWqNrWAL1kQn
+        nuMudmmgim7cwzPs0ICXY9y0zKUBt/AoPXIwjpfYlB4Vo3OuUMs4mAOcsgxiGvctw3jGHssgevHJMox3
+        DHk8X+hcXRNMLRvJdc2/3qCEr5Yu3jBo0w3gnaWLe+y3LGYGty1d7GDFsphTnLB0MYknlvloN15jY3rk
+        Q0v1BnM/Rs14i64tX8UI6v39+rKX8dCyLjTHkuVPtAq0lmOouVws4LplygYuWsZBH3o92zL2ZT2EUZlD
+        /cvKWQ38TZJ8AirrSzmyc/SQAAAAAElFTkSuQmCC
+</value>
+  </data>
+  <data name="btnNotify.BackgroundImageLayout" type="System.Windows.Forms.ImageLayout, System.Windows.Forms">
+    <value>None</value>
+  </data>
+  <data name="lblnoofNotifications.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="lblnoofNotifications.BackgroundImageLayout" type="System.Windows.Forms.ImageLayout, System.Windows.Forms">
+    <value>Stretch</value>
+  </data>
+  <data name="lblnoofNotifications.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt, style=Bold</value>
+  </data>
+  <data name="lblnoofNotifications.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAABGdBTUEAALGPC/xhBQAAASNJREFUSEvd
+        lNkNwjAQRCMkKA+wOUqgDv64uuDsiDMUgeCD8EGYjQZZmAUSI34Y6UmRd3YCsb3RfytttSpJo9G+GDMH
+        64u1pwx5xprUxEN7MSXGWITtQfqBOLHWsO2z0m63hPChEvQWvGQgvYx5LfztkRaQB/T2GaOLn0Vtzgte
+        Umfco2SzYIj9hgD26sZnp0VvKAz2o8lYJxQWvvELpox1wuLWM4WDe8JYJxSOT8Zwjox1kkXPFI4xB8Y6
+        obB5MoazYqwTFmee6RvGjHX6+TFNO50yijvfHIB+0UQyFZWGIlzP1lYZpytkkt5Bb48xr5WNa4xeLeAN
+        V5mkucb1XTIV0ZhnT7b45TW2FZNsvJwIhEzBCshlFJa4TBOpiYf2v1QU3QBGo2WMqFGtYgAAAABJRU5E
+        rkJggg==
+</value>
+  </data>
+  <data name="lblnoofNotifications.ImageAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleLeft</value>
+  </data>
+  <data name="lblnoofNotifications.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblnoofNotifications.Location" type="System.Drawing.Point, System.Drawing">
+    <value>11, 8</value>
+  </data>
+  <data name="lblnoofNotifications.Size" type="System.Drawing.Size, System.Drawing">
+    <value>30, 22</value>
+  </data>
+  <data name="lblnoofNotifications.TabIndex" type="System.Int32, mscorlib">
+    <value>26</value>
+  </data>
+  <data name="lblnoofNotifications.Text" xml:space="preserve">
+    <value>223</value>
+  </data>
+  <data name="lblnoofNotifications.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleCenter</value>
+  </data>
+  <data name="lblnoofNotifications.Visible" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="&gt;&gt;lblnoofNotifications.Name" xml:space="preserve">
+    <value>lblnoofNotifications</value>
+  </data>
+  <data name="&gt;&gt;lblnoofNotifications.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lblnoofNotifications.Parent" xml:space="preserve">
+    <value>btnNotify</value>
+  </data>
+  <data name="&gt;&gt;lblnoofNotifications.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="btnNotify.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Verdana, 15.75pt</value>
+  </data>
+  <data name="btnNotify.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="btnNotify.Location" type="System.Drawing.Point, System.Drawing">
+    <value>678, 9</value>
+  </data>
+  <data name="btnNotify.Size" type="System.Drawing.Size, System.Drawing">
+    <value>37, 31</value>
+  </data>
+  <data name="btnNotify.TabIndex" type="System.Int32, mscorlib">
+    <value>23</value>
+  </data>
+  <data name="&gt;&gt;btnNotify.Name" xml:space="preserve">
+    <value>btnNotify</value>
+  </data>
+  <data name="&gt;&gt;btnNotify.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;btnNotify.Parent" xml:space="preserve">
+    <value>pnlHeader</value>
+  </data>
+  <data name="&gt;&gt;btnNotify.ZOrder" xml:space="preserve">
+    <value>6</value>
+  </data>
+  <data name="btnMaximize.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="btnMaximize.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="btnMaximize.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Tahoma, 18pt</value>
+  </data>
+  <data name="btnMaximize.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="btnMaximize.Location" type="System.Drawing.Point, System.Drawing">
+    <value>751, 1</value>
+  </data>
+  <data name="btnMaximize.Size" type="System.Drawing.Size, System.Drawing">
+    <value>32, 41</value>
+  </data>
+  <data name="btnMaximize.TabIndex" type="System.Int32, mscorlib">
+    <value>22</value>
+  </data>
+  <data name="btnMaximize.Text" xml:space="preserve">
+    <value>◩</value>
+  </data>
+  <data name="&gt;&gt;btnMaximize.Name" xml:space="preserve">
+    <value>btnMaximize</value>
+  </data>
+  <data name="&gt;&gt;btnMaximize.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;btnMaximize.Parent" xml:space="preserve">
+    <value>pnlHeader</value>
+  </data>
+  <data name="&gt;&gt;btnMaximize.ZOrder" xml:space="preserve">
+    <value>7</value>
+  </data>
+  <data name="btnMinimize.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="btnMinimize.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="btnMinimize.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Verdana, 18pt</value>
+  </data>
+  <data name="btnMinimize.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="btnMinimize.Location" type="System.Drawing.Point, System.Drawing">
+    <value>715, 1</value>
+  </data>
+  <data name="btnMinimize.Size" type="System.Drawing.Size, System.Drawing">
+    <value>32, 41</value>
+  </data>
+  <data name="btnMinimize.TabIndex" type="System.Int32, mscorlib">
+    <value>21</value>
+  </data>
+  <data name="btnMinimize.Text" xml:space="preserve">
+    <value>-</value>
+  </data>
+  <data name="&gt;&gt;btnMinimize.Name" xml:space="preserve">
+    <value>btnMinimize</value>
+  </data>
+  <data name="&gt;&gt;btnMinimize.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;btnMinimize.Parent" xml:space="preserve">
+    <value>pnlHeader</value>
+  </data>
+  <data name="&gt;&gt;btnMinimize.ZOrder" xml:space="preserve">
+    <value>8</value>
+  </data>
+  <data name="btnClose.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="btnClose.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="btnClose.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Verdana, 13pt</value>
+  </data>
+  <data name="btnClose.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="btnClose.Location" type="System.Drawing.Point, System.Drawing">
+    <value>787, 1</value>
+  </data>
+  <data name="btnClose.Size" type="System.Drawing.Size, System.Drawing">
+    <value>32, 41</value>
+  </data>
+  <data name="btnClose.TabIndex" type="System.Int32, mscorlib">
+    <value>20</value>
+  </data>
+  <data name="btnClose.Text" xml:space="preserve">
+    <value>X</value>
+  </data>
+  <data name="&gt;&gt;btnClose.Name" xml:space="preserve">
+    <value>btnClose</value>
+  </data>
+  <data name="&gt;&gt;btnClose.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;btnClose.Parent" xml:space="preserve">
+    <value>pnlHeader</value>
+  </data>
+  <data name="&gt;&gt;btnClose.ZOrder" xml:space="preserve">
+    <value>9</value>
+  </data>
+  <metadata name="dummymenustrip.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>743, 17</value>
+  </metadata>
+  <data name="dummymenustrip.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
+  </data>
+  <data name="dummymenustrip.Size" type="System.Drawing.Size, System.Drawing">
+    <value>820, 24</value>
+  </data>
+  <data name="dummymenustrip.TabIndex" type="System.Int32, mscorlib">
+    <value>29</value>
+  </data>
+  <data name="dummymenustrip.Text" xml:space="preserve">
+    <value>menuStrip1</value>
+  </data>
+  <data name="dummymenustrip.Visible" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="&gt;&gt;dummymenustrip.Name" xml:space="preserve">
+    <value>dummymenustrip</value>
+  </data>
+  <data name="&gt;&gt;dummymenustrip.Type" xml:space="preserve">
+    <value>System.Windows.Forms.MenuStrip, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;dummymenustrip.Parent" xml:space="preserve">
+    <value>pnlHeader</value>
+  </data>
+  <data name="&gt;&gt;dummymenustrip.ZOrder" xml:space="preserve">
+    <value>10</value>
+  </data>
+  <data name="pnlHeader.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Top</value>
+  </data>
+  <data name="pnlHeader.Location" type="System.Drawing.Point, System.Drawing">
+    <value>200, 0</value>
+  </data>
+  <data name="pnlHeader.Size" type="System.Drawing.Size, System.Drawing">
+    <value>820, 43</value>
+  </data>
+  <data name="pnlHeader.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;pnlHeader.Name" xml:space="preserve">
+    <value>pnlHeader</value>
+  </data>
+  <data name="&gt;&gt;pnlHeader.Type" xml:space="preserve">
+    <value>atACC.UI.UserControls.DashPanel, ERP.UI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;pnlHeader.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;pnlHeader.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="dashPanel2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 61</value>
+  </data>
+  <data name="dashPanel2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>200, 1</value>
+  </data>
+  <data name="dashPanel2.TabIndex" type="System.Int32, mscorlib">
+    <value>46</value>
+  </data>
+  <data name="&gt;&gt;dashPanel2.Name" xml:space="preserve">
+    <value>dashPanel2</value>
+  </data>
+  <data name="&gt;&gt;dashPanel2.Type" xml:space="preserve">
+    <value>atACC.UI.UserControls.DashPanel, ERP.UI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;dashPanel2.Parent" xml:space="preserve">
+    <value>pnlLeft</value>
+  </data>
+  <data name="&gt;&gt;dashPanel2.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="dashPanel1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 103</value>
+  </data>
+  <data name="dashPanel1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>200, 1</value>
+  </data>
+  <data name="dashPanel1.TabIndex" type="System.Int32, mscorlib">
+    <value>45</value>
+  </data>
+  <data name="dashPanel1.Visible" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="&gt;&gt;dashPanel1.Name" xml:space="preserve">
+    <value>dashPanel1</value>
+  </data>
+  <data name="&gt;&gt;dashPanel1.Type" xml:space="preserve">
+    <value>atACC.UI.UserControls.DashPanel, ERP.UI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;dashPanel1.Parent" xml:space="preserve">
+    <value>pnlLeft</value>
+  </data>
+  <data name="&gt;&gt;dashPanel1.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="btnMenu.BackgroundImage" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAABGdBTUEAALGPC/xhBQAAADZJREFUOE9j
+        GAXUAf///3cD4qsUYjeocTQwcAQCkP/RwoMcPBop1AQg/6OFBzl4NFIGJ2BgAAC5mpX0j6x1jAAAAABJ
+        RU5ErkJggg==
+</value>
+  </data>
+  <data name="btnMenu.BackgroundImageLayout" type="System.Windows.Forms.ImageLayout, System.Windows.Forms">
+    <value>Stretch</value>
+  </data>
+  <data name="btnMenu.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="btnMenu.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Verdana, 15.75pt</value>
+  </data>
+  <data name="btnMenu.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="btnMenu.Location" type="System.Drawing.Point, System.Drawing">
+    <value>14, 19</value>
+  </data>
+  <data name="btnMenu.Size" type="System.Drawing.Size, System.Drawing">
+    <value>21, 23</value>
+  </data>
+  <data name="btnMenu.TabIndex" type="System.Int32, mscorlib">
+    <value>42</value>
+  </data>
+  <data name="&gt;&gt;btnMenu.Name" xml:space="preserve">
+    <value>btnMenu</value>
+  </data>
+  <data name="&gt;&gt;btnMenu.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;btnMenu.Parent" xml:space="preserve">
+    <value>pnlLeft</value>
+  </data>
+  <data name="&gt;&gt;btnMenu.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="grpsearch.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left, Right</value>
+  </data>
+  <data name="txtSearch.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left, Right</value>
+  </data>
+  <data name="txtSearch.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 11.25pt</value>
+  </data>
+  <data name="txtSearch.Location" type="System.Drawing.Point, System.Drawing">
+    <value>45, 8</value>
+  </data>
+  <data name="txtSearch.Size" type="System.Drawing.Size, System.Drawing">
+    <value>140, 21</value>
+  </data>
+  <data name="txtSearch.TabIndex" type="System.Int32, mscorlib">
+    <value>20</value>
+  </data>
+  <data name="txtSearch.WaterMark" xml:space="preserve">
+    <value>Search</value>
+  </data>
+  <data name="&gt;&gt;txtSearch.Name" xml:space="preserve">
+    <value>txtSearch</value>
+  </data>
+  <data name="&gt;&gt;txtSearch.Type" xml:space="preserve">
+    <value>atACC.UI.UserControls.usrDashTextbox, ERP.UI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;txtSearch.Parent" xml:space="preserve">
+    <value>grpsearch</value>
+  </data>
+  <data name="&gt;&gt;txtSearch.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="btnSearch.BackgroundImageLayout" type="System.Windows.Forms.ImageLayout, System.Windows.Forms">
+    <value>Stretch</value>
+  </data>
+  <data name="btnSearch.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="btnSearch.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Verdana, 15.75pt</value>
+  </data>
+  <data name="btnSearch.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABkAAAAZCAYAAADE6YVjAAAABGdBTUEAALGPC/xhBQAAACBjSFJNAAB6
+        JgAAgIQAAPoAAACA6AAAdTAAAOpgAAA6mAAAF3CculE8AAAACXBIWXMAAA3QAAAN0AEQbD0HAAAAB3RJ
+        TUUH5gsNDAoQZzG6eQAAABl0RVh0U29mdHdhcmUAd3d3Lmlua3NjYXBlLm9yZ5vuPBoAAANVSURBVEhL
+        xZHLS1RhGIdfcwhSkIgIQlzn0jZC7Vu1c+cfkCt39TdEtdCNqyioRUWi3TSzJsus1KyxnJkzF2eaOXM7
+        ztFuEoNgi3rec9FBx7FC6gcP3/m+9/4e+f/6siDyFfTc+u3z11qJiBSSnGGRT7D6oZECLXAImuXnlPvu
+        25fx/yOVo5t8CrdCj3wOD0IIDJiFq7x3QYuUKaC+S/BbKhoiFs7LkUaxI92cUVhzzpXIEFyDUe5Z592O
+        BOGklLw4ja8rM+Y6lYxGsYxzBFXoboYuu+j2MG/75Oesdhzg3sZ7L98mfkViTjuxOo0Z9xLW0o+QSJ5C
+        +Vi3FGIVKRi3CT7qrMJmJYruXk9/RUXjOH7z+GeJ65Ac8R8TXsKtSvKTM3SQibdKNh6lmxkmO0rw5gqr
+        ZTkTu02Z8RPE2HBLMon9Tp6a+pAWSdNBKtHDuQZdTkeaRAvVktoy+KhfOnEevhHfCSKxRc+pWnEeY4uN
+        klgclEQyymSHN6arJ7WrXzLZSewqnCXeLb5N0ZTSIkYqBEOwDzzjLlI/I3UEUnDZmULzbdMC61pIHwID
+        rnl3z7iLXN+DEIYbEk431I6d/6g0w6yEMqMQAM9YRzOmOH6hTCuYxA/IO+7vybdNbzGk2OVc9ipk5U22
+        DURe5TyHHaR29ZvLnoIKnIEdtqDdaFczZpdMm2vQK69JoEwWPKctmsy7RV7nAvhfB4v49o3ptsnv+lWu
+        RV7mgvIyb8pU/rg8p8BE0cXXU+/+DJvap/LdxHyHizJrNtSffhrjC7qbzJ8kuAjzJDoh45bIk5LI4yr0
+        /rwQwN7NaUOBiY85hbWJcew1NUWBCa+7ieJpnLMSLNoSLJ0naSccgYPQCqewXcfnOxSgwr2f92anwBiN
+        PVzyEm+V34mu40mpg65vEfSNaVYhBWEwocK7hf0Sfsc4+7mvyyOrH5pklAIjZZH7UFNBCii6krGl/XTV
+        CWfhsjy0bnAOQA+0y/BKg7O+MauZzvthnQJ9MrLUJA8ocNf2ktaS/odHHjq6nrrKm19ISgP+m4+u5kFZ
+        E/fR/brcK1+UO3agfpFq6eg74dtHQFdz124i+QW4wvcBTtdnT6QF7pFQOx9cCcjQ8gHnW1e2pxpeFpK7
+        Z/X3v5HIL+LRnwty9nAnAAAAAElFTkSuQmCC
+</value>
+  </data>
+  <data name="btnSearch.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="btnSearch.Location" type="System.Drawing.Point, System.Drawing">
+    <value>10, 6</value>
+  </data>
+  <data name="btnSearch.Size" type="System.Drawing.Size, System.Drawing">
+    <value>19, 23</value>
+  </data>
+  <data name="btnSearch.TabIndex" type="System.Int32, mscorlib">
+    <value>27</value>
+  </data>
+  <data name="&gt;&gt;btnSearch.Name" xml:space="preserve">
+    <value>btnSearch</value>
+  </data>
+  <data name="&gt;&gt;btnSearch.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;btnSearch.Parent" xml:space="preserve">
+    <value>grpsearch</value>
+  </data>
+  <data name="&gt;&gt;btnSearch.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="grpsearch.Location" type="System.Drawing.Point, System.Drawing">
+    <value>3, 65</value>
+  </data>
+  <data name="grpsearch.Size" type="System.Drawing.Size, System.Drawing">
+    <value>191, 37</value>
+  </data>
+  <data name="grpsearch.TabIndex" type="System.Int32, mscorlib">
+    <value>28</value>
+  </data>
+  <data name="grpsearch.Visible" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="&gt;&gt;grpsearch.Name" xml:space="preserve">
+    <value>grpsearch</value>
+  </data>
+  <data name="&gt;&gt;grpsearch.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;grpsearch.Parent" xml:space="preserve">
+    <value>pnlLeft</value>
+  </data>
+  <data name="&gt;&gt;grpsearch.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="picBox.BackgroundImageLayout" type="System.Windows.Forms.ImageLayout, System.Windows.Forms">
+    <value>Center</value>
+  </data>
+  <data name="picBox.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="picBox.Location" type="System.Drawing.Point, System.Drawing">
+    <value>53, 1</value>
+  </data>
+  <data name="picBox.Size" type="System.Drawing.Size, System.Drawing">
+    <value>120, 60</value>
+  </data>
+  <data name="picBox.TabIndex" type="System.Int32, mscorlib">
+    <value>41</value>
+  </data>
+  <data name="&gt;&gt;picBox.Name" xml:space="preserve">
+    <value>picBox</value>
+  </data>
+  <data name="&gt;&gt;picBox.Type" xml:space="preserve">
+    <value>System.Windows.Forms.PictureBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;picBox.Parent" xml:space="preserve">
+    <value>pnlLeft</value>
+  </data>
+  <data name="&gt;&gt;picBox.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="btnFav.BackgroundImageLayout" type="System.Windows.Forms.ImageLayout, System.Windows.Forms">
+    <value>Stretch</value>
+  </data>
+  <data name="btnFav.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="btnFav.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Verdana, 15.75pt</value>
+  </data>
+  <data name="btnFav.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAABGdBTUEAALGPC/xhBQAAApBJREFUSEut
+        VD2L1FAUjV/4LSqIjQhaiCIqOsUy5iUGlF0zyRu1GBsttLTZTiwUV6xc2T8gVioogthY+FWJWgiCWFiI
+        uoPu7EuysrVgM57z5s6wrIkZmTlwmXfuO/fkzX03cf4HRnuHGEKHjzT2niexeiZ0uDBabU9j1WJwLenh
+        ASefSLS6gd/JRHtXJT0ctB1nCYy/GV3d3aqpXVhPt685S2V7cGSROgbT10KdNFJvcB9HhQ4OmD9AW84J
+        JT9vInVf6GBongw2wnBurhGsk5STjo6uRS6bGatullQxWIgW7Jyt+wdxyiOYEm1i90wSeReSSF0Cfwx+
+        W+Q9MMc9aqhlDWvpQS968iBOErlNnOaXidVbTMlTFDxMtbqVxO5N5K5gPd4Kg200ZSGDa+a4Rw21tga1
+        9LBe8KS3FYK8p6BdqaxgcREw/5cZQnPRbjSWyTh/TLW/wyY7PXUfJdp9lYTeFpvMQdkDvkdqEy7/Bcyf
+        zIcjGyTdgcz6BOKzifw9krZtsSeygQPY6PBuuwjWsJYe9JL030D/TkE0i5bF5DDc27lIBL5DNroce9RQ
+        yxrWkpcirfn7cMKvMDgtKYu8FlFDLWsk1R9S7d7j6Am1yHuAibyzOP1dof3B3odWJquPbJWUBfu88H4I
+        aqj9Z98XI4vVAbw0H4T20A6C5QyhPVDLGqHlSGLvIv72pFCLLPIP42I/MbiWtAW1rBFaDkzDy+7X0ujK
+        Go4kTH6k2juBno9hPc0X82fdXU8Nv7acf65LMdOorobBPH/zzIjFD20GwSrWMC+SYojpO8SdvHYsRK9t
+        1KKGtbJVDJxsCvEbX8XrX8JwpaQLQQ21nRo1Jeli4MUJs7q3X2jfYI2pqeNCBY7zB3OfhKnTULn0AAAA
+        AElFTkSuQmCC
+</value>
+  </data>
+  <data name="btnFav.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="btnFav.Location" type="System.Drawing.Point, System.Drawing">
+    <value>13, 376</value>
+  </data>
+  <data name="btnFav.Size" type="System.Drawing.Size, System.Drawing">
+    <value>22, 22</value>
+  </data>
+  <data name="btnFav.TabIndex" type="System.Int32, mscorlib">
+    <value>40</value>
+  </data>
+  <data name="&gt;&gt;btnFav.Name" xml:space="preserve">
+    <value>btnFav</value>
+  </data>
+  <data name="&gt;&gt;btnFav.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;btnFav.Parent" xml:space="preserve">
+    <value>pnlLeft</value>
+  </data>
+  <data name="&gt;&gt;btnFav.ZOrder" xml:space="preserve">
+    <value>5</value>
+  </data>
+  <data name="pnlFavourites.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Bottom, Left, Right</value>
+  </data>
+  <data name="pnlFavourites.AutoScroll" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="pnlFavourites.FlowDirection" type="System.Windows.Forms.FlowDirection, System.Windows.Forms">
+    <value>TopDown</value>
+  </data>
+  <data name="pnlFavourites.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 409</value>
+  </data>
+  <data name="pnlFavourites.Size" type="System.Drawing.Size, System.Drawing">
+    <value>200, 331</value>
+  </data>
+  <data name="pnlFavourites.TabIndex" type="System.Int32, mscorlib">
+    <value>39</value>
+  </data>
+  <data name="pnlFavourites.WrapContents" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="&gt;&gt;pnlFavourites.Name" xml:space="preserve">
+    <value>pnlFavourites</value>
+  </data>
+  <data name="&gt;&gt;pnlFavourites.Type" xml:space="preserve">
+    <value>System.Windows.Forms.FlowLayoutPanel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;pnlFavourites.Parent" xml:space="preserve">
+    <value>pnlLeft</value>
+  </data>
+  <data name="&gt;&gt;pnlFavourites.ZOrder" xml:space="preserve">
+    <value>6</value>
+  </data>
+  <data name="pnlfavline1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>1, 369</value>
+  </data>
+  <data name="pnlfavline1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>200, 1</value>
+  </data>
+  <data name="pnlfavline1.TabIndex" type="System.Int32, mscorlib">
+    <value>38</value>
+  </data>
+  <data name="&gt;&gt;pnlfavline1.Name" xml:space="preserve">
+    <value>pnlfavline1</value>
+  </data>
+  <data name="&gt;&gt;pnlfavline1.Type" xml:space="preserve">
+    <value>atACC.UI.UserControls.DashPanel, ERP.UI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;pnlfavline1.Parent" xml:space="preserve">
+    <value>pnlLeft</value>
+  </data>
+  <data name="&gt;&gt;pnlfavline1.ZOrder" xml:space="preserve">
+    <value>7</value>
+  </data>
+  <data name="btnFavourites.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="btnFavourites.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 9.75pt</value>
+  </data>
+  <data name="btnFavourites.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="btnFavourites.Location" type="System.Drawing.Point, System.Drawing">
+    <value>5, 373</value>
+  </data>
+  <data name="btnFavourites.Size" type="System.Drawing.Size, System.Drawing">
+    <value>189, 32</value>
+  </data>
+  <data name="btnFavourites.TabIndex" type="System.Int32, mscorlib">
+    <value>37</value>
+  </data>
+  <data name="btnFavourites.Text" xml:space="preserve">
+    <value>            Favourites</value>
+  </data>
+  <data name="btnFavourites.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleLeft</value>
+  </data>
+  <data name="&gt;&gt;btnFavourites.Name" xml:space="preserve">
+    <value>btnFavourites</value>
+  </data>
+  <data name="&gt;&gt;btnFavourites.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;btnFavourites.Parent" xml:space="preserve">
+    <value>pnlLeft</value>
+  </data>
+  <data name="&gt;&gt;btnFavourites.ZOrder" xml:space="preserve">
+    <value>8</value>
+  </data>
+  <data name="pnlMainMenus.FlowDirection" type="System.Windows.Forms.FlowDirection, System.Windows.Forms">
+    <value>TopDown</value>
+  </data>
+  <data name="pnlMainMenus.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 108</value>
+  </data>
+  <data name="pnlMainMenus.Size" type="System.Drawing.Size, System.Drawing">
+    <value>206, 254</value>
+  </data>
+  <data name="pnlMainMenus.TabIndex" type="System.Int32, mscorlib">
+    <value>34</value>
+  </data>
+  <data name="&gt;&gt;pnlMainMenus.Name" xml:space="preserve">
+    <value>pnlMainMenus</value>
+  </data>
+  <data name="&gt;&gt;pnlMainMenus.Type" xml:space="preserve">
+    <value>System.Windows.Forms.FlowLayoutPanel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;pnlMainMenus.Parent" xml:space="preserve">
+    <value>pnlLeft</value>
+  </data>
+  <data name="&gt;&gt;pnlMainMenus.ZOrder" xml:space="preserve">
+    <value>9</value>
+  </data>
+  <data name="pnlLeft.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Left</value>
+  </data>
+  <data name="pnlLeft.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
+  </data>
+  <data name="pnlLeft.Size" type="System.Drawing.Size, System.Drawing">
+    <value>200, 742</value>
+  </data>
+  <data name="pnlLeft.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;pnlLeft.Name" xml:space="preserve">
+    <value>pnlLeft</value>
+  </data>
+  <data name="&gt;&gt;pnlLeft.Type" xml:space="preserve">
+    <value>atACC.UI.UserControls.DashPanel, ERP.UI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;pnlLeft.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;pnlLeft.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <metadata name="$this.Localizable" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="$this.TrayHeight" type="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>81</value>
+  </metadata>
+  <data name="$this.AutoScaleDimensions" type="System.Drawing.SizeF, System.Drawing">
+    <value>6, 13</value>
+  </data>
+  <data name="$this.ClientSize" type="System.Drawing.Size, System.Drawing">
+    <value>1020, 742</value>
+  </data>
+  <data name="$this.StartPosition" type="System.Windows.Forms.FormStartPosition, System.Windows.Forms">
+    <value>CenterScreen</value>
+  </data>
+  <data name="$this.Text" xml:space="preserve">
+    <value>NewDashboardView</value>
+  </data>
+  <data name="&gt;&gt;notify.Name" xml:space="preserve">
+    <value>notify</value>
+  </data>
+  <data name="&gt;&gt;notify.Type" xml:space="preserve">
+    <value>System.Windows.Forms.NotifyIcon, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;tooltips.Name" xml:space="preserve">
+    <value>tooltips</value>
+  </data>
+  <data name="&gt;&gt;tooltips.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolTip, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;tmrdash.Name" xml:space="preserve">
+    <value>tmrdash</value>
+  </data>
+  <data name="&gt;&gt;tmrdash.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Timer, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;tmrTime.Name" xml:space="preserve">
+    <value>tmrTime</value>
+  </data>
+  <data name="&gt;&gt;tmrTime.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Timer, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;bndAllmenus.Name" xml:space="preserve">
+    <value>bndAllmenus</value>
+  </data>
+  <data name="&gt;&gt;bndAllmenus.Type" xml:space="preserve">
+    <value>System.Windows.Forms.BindingSource, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;$this.Name" xml:space="preserve">
+    <value>NewDashboardView</value>
+  </data>
+  <data name="&gt;&gt;$this.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Form, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+</root>

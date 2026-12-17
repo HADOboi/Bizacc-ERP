@@ -1,0 +1,2388 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <metadata name="errProvider.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>17, 17</value>
+  </metadata>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="pnlMain.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Bottom, Left, Right</value>
+  </data>
+  <data name="btnSelected.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="btnSelected.Location" type="System.Drawing.Point, System.Drawing">
+    <value>9, 72</value>
+  </data>
+  <data name="btnSelected.Size" type="System.Drawing.Size, System.Drawing">
+    <value>47, 5</value>
+  </data>
+  <assembly alias="mscorlib" name="mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="btnSelected.TabIndex" type="System.Int32, mscorlib">
+    <value>171</value>
+  </data>
+  <data name="&gt;&gt;btnSelected.Name" xml:space="preserve">
+    <value>btnSelected</value>
+  </data>
+  <data name="&gt;&gt;btnSelected.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atButton, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;btnSelected.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="&gt;&gt;btnSelected.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="rbtAll.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="rbtAll.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="rbtAll.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="rbtAll.Location" type="System.Drawing.Point, System.Drawing">
+    <value>12, 47</value>
+  </data>
+  <data name="rbtAll.Size" type="System.Drawing.Size, System.Drawing">
+    <value>40, 22</value>
+  </data>
+  <data name="rbtAll.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="rbtAll.Text" xml:space="preserve">
+    <value>All</value>
+  </data>
+  <data name="&gt;&gt;rbtAll.Name" xml:space="preserve">
+    <value>rbtAll</value>
+  </data>
+  <data name="&gt;&gt;rbtAll.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atRadioButton, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;rbtAll.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="&gt;&gt;rbtAll.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="rbtGroupwise.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="rbtGroupwise.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="rbtGroupwise.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="rbtGroupwise.Location" type="System.Drawing.Point, System.Drawing">
+    <value>236, 48</value>
+  </data>
+  <data name="rbtGroupwise.Size" type="System.Drawing.Size, System.Drawing">
+    <value>93, 22</value>
+  </data>
+  <data name="rbtGroupwise.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="rbtGroupwise.Text" xml:space="preserve">
+    <value>Group wise</value>
+  </data>
+  <data name="&gt;&gt;rbtGroupwise.Name" xml:space="preserve">
+    <value>rbtGroupwise</value>
+  </data>
+  <data name="&gt;&gt;rbtGroupwise.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atRadioButton, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;rbtGroupwise.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="&gt;&gt;rbtGroupwise.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="&gt;&gt;txtProductName.Name" xml:space="preserve">
+    <value>txtProductName</value>
+  </data>
+  <data name="&gt;&gt;txtProductName.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.TextBoxExt, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;txtProductName.Parent" xml:space="preserve">
+    <value>grpProductwise</value>
+  </data>
+  <data name="&gt;&gt;txtProductName.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;lblProductName.Name" xml:space="preserve">
+    <value>lblProductName</value>
+  </data>
+  <data name="&gt;&gt;lblProductName.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;lblProductName.Parent" xml:space="preserve">
+    <value>grpProductwise</value>
+  </data>
+  <data name="&gt;&gt;lblProductName.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="grpProductwise.Location" type="System.Drawing.Point, System.Drawing">
+    <value>6, 76</value>
+  </data>
+  <data name="grpProductwise.Size" type="System.Drawing.Size, System.Drawing">
+    <value>435, 50</value>
+  </data>
+  <data name="grpProductwise.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="&gt;&gt;grpProductwise.Name" xml:space="preserve">
+    <value>grpProductwise</value>
+  </data>
+  <data name="&gt;&gt;grpProductwise.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atGroupBox, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;grpProductwise.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="&gt;&gt;grpProductwise.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="lblSalesExciseDuty.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblSalesExciseDuty.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="lblSalesExciseDuty.Location" type="System.Drawing.Point, System.Drawing">
+    <value>427, 323</value>
+  </data>
+  <data name="lblSalesExciseDuty.Size" type="System.Drawing.Size, System.Drawing">
+    <value>82, 18</value>
+  </data>
+  <data name="lblSalesExciseDuty.TabIndex" type="System.Int32, mscorlib">
+    <value>24</value>
+  </data>
+  <data name="lblSalesExciseDuty.Text" xml:space="preserve">
+    <value>Excise Duty :</value>
+  </data>
+  <data name="&gt;&gt;lblSalesExciseDuty.Name" xml:space="preserve">
+    <value>lblSalesExciseDuty</value>
+  </data>
+  <data name="&gt;&gt;lblSalesExciseDuty.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;lblSalesExciseDuty.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="&gt;&gt;lblSalesExciseDuty.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="lblPurExciseDuty.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblPurExciseDuty.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="lblPurExciseDuty.Location" type="System.Drawing.Point, System.Drawing">
+    <value>72, 323</value>
+  </data>
+  <data name="lblPurExciseDuty.Size" type="System.Drawing.Size, System.Drawing">
+    <value>82, 18</value>
+  </data>
+  <data name="lblPurExciseDuty.TabIndex" type="System.Int32, mscorlib">
+    <value>7</value>
+  </data>
+  <data name="lblPurExciseDuty.Text" xml:space="preserve">
+    <value>Excise Duty :</value>
+  </data>
+  <data name="&gt;&gt;lblPurExciseDuty.Name" xml:space="preserve">
+    <value>lblPurExciseDuty</value>
+  </data>
+  <data name="&gt;&gt;lblPurExciseDuty.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;lblPurExciseDuty.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="&gt;&gt;lblPurExciseDuty.ZOrder" xml:space="preserve">
+    <value>5</value>
+  </data>
+  <data name="lblSalesDiscount.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblSalesDiscount.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="lblSalesDiscount.Location" type="System.Drawing.Point, System.Drawing">
+    <value>442, 293</value>
+  </data>
+  <data name="lblSalesDiscount.Size" type="System.Drawing.Size, System.Drawing">
+    <value>67, 18</value>
+  </data>
+  <data name="lblSalesDiscount.TabIndex" type="System.Int32, mscorlib">
+    <value>5</value>
+  </data>
+  <data name="lblSalesDiscount.Text" xml:space="preserve">
+    <value>Discount :</value>
+  </data>
+  <data name="&gt;&gt;lblSalesDiscount.Name" xml:space="preserve">
+    <value>lblSalesDiscount</value>
+  </data>
+  <data name="&gt;&gt;lblSalesDiscount.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;lblSalesDiscount.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="&gt;&gt;lblSalesDiscount.ZOrder" xml:space="preserve">
+    <value>6</value>
+  </data>
+  <data name="lblSalesAddnlTax.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblSalesAddnlTax.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="lblSalesAddnlTax.Location" type="System.Drawing.Point, System.Drawing">
+    <value>410, 443</value>
+  </data>
+  <data name="lblSalesAddnlTax.Size" type="System.Drawing.Size, System.Drawing">
+    <value>99, 18</value>
+  </data>
+  <data name="lblSalesAddnlTax.TabIndex" type="System.Int32, mscorlib">
+    <value>29</value>
+  </data>
+  <data name="lblSalesAddnlTax.Text" xml:space="preserve">
+    <value>Additional Tax :</value>
+  </data>
+  <data name="&gt;&gt;lblSalesAddnlTax.Name" xml:space="preserve">
+    <value>lblSalesAddnlTax</value>
+  </data>
+  <data name="&gt;&gt;lblSalesAddnlTax.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;lblSalesAddnlTax.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="&gt;&gt;lblSalesAddnlTax.ZOrder" xml:space="preserve">
+    <value>7</value>
+  </data>
+  <data name="button4.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="button4.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="button4.Location" type="System.Drawing.Point, System.Drawing">
+    <value>402, 277</value>
+  </data>
+  <data name="button4.Size" type="System.Drawing.Size, System.Drawing">
+    <value>170, 1</value>
+  </data>
+  <data name="button4.TabIndex" type="System.Int32, mscorlib">
+    <value>162</value>
+  </data>
+  <data name="&gt;&gt;button4.Name" xml:space="preserve">
+    <value>button4</value>
+  </data>
+  <data name="&gt;&gt;button4.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;button4.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="&gt;&gt;button4.ZOrder" xml:space="preserve">
+    <value>8</value>
+  </data>
+  <data name="lblSalesGST.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblSalesGST.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="lblSalesGST.Location" type="System.Drawing.Point, System.Drawing">
+    <value>472, 503</value>
+  </data>
+  <data name="lblSalesGST.Size" type="System.Drawing.Size, System.Drawing">
+    <value>37, 18</value>
+  </data>
+  <data name="lblSalesGST.TabIndex" type="System.Int32, mscorlib">
+    <value>4</value>
+  </data>
+  <data name="lblSalesGST.Text" xml:space="preserve">
+    <value>GST :</value>
+  </data>
+  <data name="&gt;&gt;lblSalesGST.Name" xml:space="preserve">
+    <value>lblSalesGST</value>
+  </data>
+  <data name="&gt;&gt;lblSalesGST.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;lblSalesGST.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="&gt;&gt;lblSalesGST.ZOrder" xml:space="preserve">
+    <value>9</value>
+  </data>
+  <data name="lblPurAddnlTax.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblPurAddnlTax.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="lblPurAddnlTax.Location" type="System.Drawing.Point, System.Drawing">
+    <value>55, 443</value>
+  </data>
+  <data name="lblPurAddnlTax.Size" type="System.Drawing.Size, System.Drawing">
+    <value>99, 18</value>
+  </data>
+  <data name="lblPurAddnlTax.TabIndex" type="System.Int32, mscorlib">
+    <value>14</value>
+  </data>
+  <data name="lblPurAddnlTax.Text" xml:space="preserve">
+    <value>Additional Tax :</value>
+  </data>
+  <data name="&gt;&gt;lblPurAddnlTax.Name" xml:space="preserve">
+    <value>lblPurAddnlTax</value>
+  </data>
+  <data name="&gt;&gt;lblPurAddnlTax.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;lblPurAddnlTax.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="&gt;&gt;lblPurAddnlTax.ZOrder" xml:space="preserve">
+    <value>10</value>
+  </data>
+  <data name="lblSalesTax3.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblSalesTax3.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="lblSalesTax3.Location" type="System.Drawing.Point, System.Drawing">
+    <value>464, 413</value>
+  </data>
+  <data name="lblSalesTax3.Size" type="System.Drawing.Size, System.Drawing">
+    <value>45, 18</value>
+  </data>
+  <data name="lblSalesTax3.TabIndex" type="System.Int32, mscorlib">
+    <value>28</value>
+  </data>
+  <data name="lblSalesTax3.Text" xml:space="preserve">
+    <value>Tax 3 :</value>
+  </data>
+  <data name="&gt;&gt;lblSalesTax3.Name" xml:space="preserve">
+    <value>lblSalesTax3</value>
+  </data>
+  <data name="&gt;&gt;lblSalesTax3.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;lblSalesTax3.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="&gt;&gt;lblSalesTax3.ZOrder" xml:space="preserve">
+    <value>11</value>
+  </data>
+  <data name="atLabel4.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="atLabel4.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 11.25pt</value>
+  </data>
+  <data name="atLabel4.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="atLabel4.Location" type="System.Drawing.Point, System.Drawing">
+    <value>409, 246</value>
+  </data>
+  <data name="atLabel4.Size" type="System.Drawing.Size, System.Drawing">
+    <value>77, 20</value>
+  </data>
+  <data name="atLabel4.TabIndex" type="System.Int32, mscorlib">
+    <value>161</value>
+  </data>
+  <data name="atLabel4.Text" xml:space="preserve">
+    <value>Sales Slab</value>
+  </data>
+  <data name="&gt;&gt;atLabel4.Name" xml:space="preserve">
+    <value>atLabel4</value>
+  </data>
+  <data name="&gt;&gt;atLabel4.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;atLabel4.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="&gt;&gt;atLabel4.ZOrder" xml:space="preserve">
+    <value>12</value>
+  </data>
+  <data name="lblSalesVAT.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblSalesVAT.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="lblSalesVAT.Location" type="System.Drawing.Point, System.Drawing">
+    <value>472, 473</value>
+  </data>
+  <data name="lblSalesVAT.Size" type="System.Drawing.Size, System.Drawing">
+    <value>37, 18</value>
+  </data>
+  <data name="lblSalesVAT.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="lblSalesVAT.Text" xml:space="preserve">
+    <value>VAT :</value>
+  </data>
+  <data name="&gt;&gt;lblSalesVAT.Name" xml:space="preserve">
+    <value>lblSalesVAT</value>
+  </data>
+  <data name="&gt;&gt;lblSalesVAT.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;lblSalesVAT.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="&gt;&gt;lblSalesVAT.ZOrder" xml:space="preserve">
+    <value>13</value>
+  </data>
+  <data name="lblPurTax3.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblPurTax3.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="lblPurTax3.Location" type="System.Drawing.Point, System.Drawing">
+    <value>109, 413</value>
+  </data>
+  <data name="lblPurTax3.Size" type="System.Drawing.Size, System.Drawing">
+    <value>45, 18</value>
+  </data>
+  <data name="lblPurTax3.TabIndex" type="System.Int32, mscorlib">
+    <value>13</value>
+  </data>
+  <data name="lblPurTax3.Text" xml:space="preserve">
+    <value>Tax 3 :</value>
+  </data>
+  <data name="&gt;&gt;lblPurTax3.Name" xml:space="preserve">
+    <value>lblPurTax3</value>
+  </data>
+  <data name="&gt;&gt;lblPurTax3.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;lblPurTax3.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="&gt;&gt;lblPurTax3.ZOrder" xml:space="preserve">
+    <value>14</value>
+  </data>
+  <data name="lblSalesTax2.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblSalesTax2.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="lblSalesTax2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>464, 383</value>
+  </data>
+  <data name="lblSalesTax2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>45, 18</value>
+  </data>
+  <data name="lblSalesTax2.TabIndex" type="System.Int32, mscorlib">
+    <value>27</value>
+  </data>
+  <data name="lblSalesTax2.Text" xml:space="preserve">
+    <value>Tax 2 :</value>
+  </data>
+  <data name="&gt;&gt;lblSalesTax2.Name" xml:space="preserve">
+    <value>lblSalesTax2</value>
+  </data>
+  <data name="&gt;&gt;lblSalesTax2.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;lblSalesTax2.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="&gt;&gt;lblSalesTax2.ZOrder" xml:space="preserve">
+    <value>15</value>
+  </data>
+  <data name="button3.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="button3.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="button3.Location" type="System.Drawing.Point, System.Drawing">
+    <value>2, 277</value>
+  </data>
+  <data name="button3.Size" type="System.Drawing.Size, System.Drawing">
+    <value>170, 1</value>
+  </data>
+  <data name="button3.TabIndex" type="System.Int32, mscorlib">
+    <value>160</value>
+  </data>
+  <data name="&gt;&gt;button3.Name" xml:space="preserve">
+    <value>button3</value>
+  </data>
+  <data name="&gt;&gt;button3.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;button3.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="&gt;&gt;button3.ZOrder" xml:space="preserve">
+    <value>16</value>
+  </data>
+  <data name="cmbSalesDiscount.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left, Right</value>
+  </data>
+  <data name="cmbSalesDiscount.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="cmbSalesDiscount.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="cmbSalesDiscount.IntegralHeight" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="cmbSalesDiscount.Location" type="System.Drawing.Point, System.Drawing">
+    <value>515, 290</value>
+  </data>
+  <data name="cmbSalesDiscount.Size" type="System.Drawing.Size, System.Drawing">
+    <value>180, 26</value>
+  </data>
+  <data name="cmbSalesDiscount.TabIndex" type="System.Int32, mscorlib">
+    <value>7</value>
+  </data>
+  <data name="&gt;&gt;cmbSalesDiscount.Name" xml:space="preserve">
+    <value>cmbSalesDiscount</value>
+  </data>
+  <data name="&gt;&gt;cmbSalesDiscount.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.ComboBoxExt, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;cmbSalesDiscount.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="&gt;&gt;cmbSalesDiscount.ZOrder" xml:space="preserve">
+    <value>17</value>
+  </data>
+  <data name="lblPurTax2.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblPurTax2.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="lblPurTax2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>109, 383</value>
+  </data>
+  <data name="lblPurTax2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>45, 18</value>
+  </data>
+  <data name="lblPurTax2.TabIndex" type="System.Int32, mscorlib">
+    <value>12</value>
+  </data>
+  <data name="lblPurTax2.Text" xml:space="preserve">
+    <value>Tax 2 :</value>
+  </data>
+  <data name="&gt;&gt;lblPurTax2.Name" xml:space="preserve">
+    <value>lblPurTax2</value>
+  </data>
+  <data name="&gt;&gt;lblPurTax2.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;lblPurTax2.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="&gt;&gt;lblPurTax2.ZOrder" xml:space="preserve">
+    <value>18</value>
+  </data>
+  <data name="lblSalesTax1.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblSalesTax1.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="lblSalesTax1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>464, 353</value>
+  </data>
+  <data name="lblSalesTax1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>45, 18</value>
+  </data>
+  <data name="lblSalesTax1.TabIndex" type="System.Int32, mscorlib">
+    <value>21</value>
+  </data>
+  <data name="lblSalesTax1.Text" xml:space="preserve">
+    <value>Tax 1 :</value>
+  </data>
+  <data name="&gt;&gt;lblSalesTax1.Name" xml:space="preserve">
+    <value>lblSalesTax1</value>
+  </data>
+  <data name="&gt;&gt;lblSalesTax1.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;lblSalesTax1.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="&gt;&gt;lblSalesTax1.ZOrder" xml:space="preserve">
+    <value>19</value>
+  </data>
+  <data name="atLabel3.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="atLabel3.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 11.25pt</value>
+  </data>
+  <data name="atLabel3.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="atLabel3.Location" type="System.Drawing.Point, System.Drawing">
+    <value>10, 246</value>
+  </data>
+  <data name="atLabel3.Size" type="System.Drawing.Size, System.Drawing">
+    <value>105, 20</value>
+  </data>
+  <data name="atLabel3.TabIndex" type="System.Int32, mscorlib">
+    <value>159</value>
+  </data>
+  <data name="atLabel3.Text" xml:space="preserve">
+    <value>Purchase Slab</value>
+  </data>
+  <data name="&gt;&gt;atLabel3.Name" xml:space="preserve">
+    <value>atLabel3</value>
+  </data>
+  <data name="&gt;&gt;atLabel3.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;atLabel3.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="&gt;&gt;atLabel3.ZOrder" xml:space="preserve">
+    <value>20</value>
+  </data>
+  <data name="cmbSalesGST.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left, Right</value>
+  </data>
+  <data name="cmbSalesGST.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="cmbSalesGST.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="cmbSalesGST.IntegralHeight" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="cmbSalesGST.Location" type="System.Drawing.Point, System.Drawing">
+    <value>515, 500</value>
+  </data>
+  <data name="cmbSalesGST.Size" type="System.Drawing.Size, System.Drawing">
+    <value>180, 26</value>
+  </data>
+  <data name="cmbSalesGST.TabIndex" type="System.Int32, mscorlib">
+    <value>21</value>
+  </data>
+  <data name="&gt;&gt;cmbSalesGST.Name" xml:space="preserve">
+    <value>cmbSalesGST</value>
+  </data>
+  <data name="&gt;&gt;cmbSalesGST.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.ComboBoxExt, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;cmbSalesGST.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="&gt;&gt;cmbSalesGST.ZOrder" xml:space="preserve">
+    <value>21</value>
+  </data>
+  <data name="lblPurTax1.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblPurTax1.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="lblPurTax1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>109, 353</value>
+  </data>
+  <data name="lblPurTax1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>45, 18</value>
+  </data>
+  <data name="lblPurTax1.TabIndex" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
+  <data name="lblPurTax1.Text" xml:space="preserve">
+    <value>Tax 1 :</value>
+  </data>
+  <data name="&gt;&gt;lblPurTax1.Name" xml:space="preserve">
+    <value>lblPurTax1</value>
+  </data>
+  <data name="&gt;&gt;lblPurTax1.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;lblPurTax1.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="&gt;&gt;lblPurTax1.ZOrder" xml:space="preserve">
+    <value>22</value>
+  </data>
+  <data name="cmbSalesTax3.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left, Right</value>
+  </data>
+  <data name="cmbSalesTax3.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="cmbSalesTax3.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="cmbSalesTax3.IntegralHeight" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="cmbSalesTax3.Location" type="System.Drawing.Point, System.Drawing">
+    <value>515, 410</value>
+  </data>
+  <data name="cmbSalesTax3.Size" type="System.Drawing.Size, System.Drawing">
+    <value>180, 26</value>
+  </data>
+  <data name="cmbSalesTax3.TabIndex" type="System.Int32, mscorlib">
+    <value>15</value>
+  </data>
+  <data name="&gt;&gt;cmbSalesTax3.Name" xml:space="preserve">
+    <value>cmbSalesTax3</value>
+  </data>
+  <data name="&gt;&gt;cmbSalesTax3.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.ComboBoxExt, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;cmbSalesTax3.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="&gt;&gt;cmbSalesTax3.ZOrder" xml:space="preserve">
+    <value>23</value>
+  </data>
+  <data name="button2.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="button2.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="button2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>6, 233</value>
+  </data>
+  <data name="button2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>731, 1</value>
+  </data>
+  <data name="button2.TabIndex" type="System.Int32, mscorlib">
+    <value>158</value>
+  </data>
+  <data name="&gt;&gt;button2.Name" xml:space="preserve">
+    <value>button2</value>
+  </data>
+  <data name="&gt;&gt;button2.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;button2.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="&gt;&gt;button2.ZOrder" xml:space="preserve">
+    <value>24</value>
+  </data>
+  <data name="cmbSalesVAT.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left, Right</value>
+  </data>
+  <data name="cmbSalesVAT.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="cmbSalesVAT.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="cmbSalesVAT.IntegralHeight" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="cmbSalesVAT.Location" type="System.Drawing.Point, System.Drawing">
+    <value>515, 470</value>
+  </data>
+  <data name="cmbSalesVAT.Size" type="System.Drawing.Size, System.Drawing">
+    <value>180, 26</value>
+  </data>
+  <data name="cmbSalesVAT.TabIndex" type="System.Int32, mscorlib">
+    <value>19</value>
+  </data>
+  <data name="&gt;&gt;cmbSalesVAT.Name" xml:space="preserve">
+    <value>cmbSalesVAT</value>
+  </data>
+  <data name="&gt;&gt;cmbSalesVAT.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.ComboBoxExt, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;cmbSalesVAT.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="&gt;&gt;cmbSalesVAT.ZOrder" xml:space="preserve">
+    <value>25</value>
+  </data>
+  <data name="cmbPurTax3.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left, Right</value>
+  </data>
+  <data name="cmbPurTax3.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="cmbPurTax3.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="cmbPurTax3.IntegralHeight" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="cmbPurTax3.Location" type="System.Drawing.Point, System.Drawing">
+    <value>160, 410</value>
+  </data>
+  <data name="cmbPurTax3.Size" type="System.Drawing.Size, System.Drawing">
+    <value>170, 26</value>
+  </data>
+  <data name="cmbPurTax3.TabIndex" type="System.Int32, mscorlib">
+    <value>14</value>
+  </data>
+  <data name="&gt;&gt;cmbPurTax3.Name" xml:space="preserve">
+    <value>cmbPurTax3</value>
+  </data>
+  <data name="&gt;&gt;cmbPurTax3.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.ComboBoxExt, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;cmbPurTax3.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="&gt;&gt;cmbPurTax3.ZOrder" xml:space="preserve">
+    <value>26</value>
+  </data>
+  <data name="cmbSalesTax2.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left, Right</value>
+  </data>
+  <data name="cmbSalesTax2.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="cmbSalesTax2.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="cmbSalesTax2.IntegralHeight" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="cmbSalesTax2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>515, 380</value>
+  </data>
+  <data name="cmbSalesTax2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>180, 26</value>
+  </data>
+  <data name="cmbSalesTax2.TabIndex" type="System.Int32, mscorlib">
+    <value>13</value>
+  </data>
+  <data name="&gt;&gt;cmbSalesTax2.Name" xml:space="preserve">
+    <value>cmbSalesTax2</value>
+  </data>
+  <data name="&gt;&gt;cmbSalesTax2.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.ComboBoxExt, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;cmbSalesTax2.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="&gt;&gt;cmbSalesTax2.ZOrder" xml:space="preserve">
+    <value>27</value>
+  </data>
+  <data name="cmbSalesTax1.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left, Right</value>
+  </data>
+  <data name="cmbSalesTax1.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="cmbSalesTax1.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="cmbSalesTax1.IntegralHeight" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="cmbSalesTax1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>515, 350</value>
+  </data>
+  <data name="cmbSalesTax1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>180, 26</value>
+  </data>
+  <data name="cmbSalesTax1.TabIndex" type="System.Int32, mscorlib">
+    <value>11</value>
+  </data>
+  <data name="&gt;&gt;cmbSalesTax1.Name" xml:space="preserve">
+    <value>cmbSalesTax1</value>
+  </data>
+  <data name="&gt;&gt;cmbSalesTax1.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.ComboBoxExt, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;cmbSalesTax1.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="&gt;&gt;cmbSalesTax1.ZOrder" xml:space="preserve">
+    <value>28</value>
+  </data>
+  <data name="cmbPurAddnlTax.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left, Right</value>
+  </data>
+  <data name="cmbPurAddnlTax.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="cmbPurAddnlTax.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="cmbPurAddnlTax.IntegralHeight" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="cmbPurAddnlTax.Location" type="System.Drawing.Point, System.Drawing">
+    <value>160, 440</value>
+  </data>
+  <data name="cmbPurAddnlTax.Size" type="System.Drawing.Size, System.Drawing">
+    <value>170, 26</value>
+  </data>
+  <data name="cmbPurAddnlTax.TabIndex" type="System.Int32, mscorlib">
+    <value>16</value>
+  </data>
+  <data name="&gt;&gt;cmbPurAddnlTax.Name" xml:space="preserve">
+    <value>cmbPurAddnlTax</value>
+  </data>
+  <data name="&gt;&gt;cmbPurAddnlTax.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.ComboBoxExt, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;cmbPurAddnlTax.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="&gt;&gt;cmbPurAddnlTax.ZOrder" xml:space="preserve">
+    <value>29</value>
+  </data>
+  <data name="cmbSalesAddnlTax.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left, Right</value>
+  </data>
+  <data name="cmbSalesAddnlTax.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="cmbSalesAddnlTax.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="cmbSalesAddnlTax.IntegralHeight" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="cmbSalesAddnlTax.Location" type="System.Drawing.Point, System.Drawing">
+    <value>515, 440</value>
+  </data>
+  <data name="cmbSalesAddnlTax.Size" type="System.Drawing.Size, System.Drawing">
+    <value>180, 26</value>
+  </data>
+  <data name="cmbSalesAddnlTax.TabIndex" type="System.Int32, mscorlib">
+    <value>17</value>
+  </data>
+  <data name="&gt;&gt;cmbSalesAddnlTax.Name" xml:space="preserve">
+    <value>cmbSalesAddnlTax</value>
+  </data>
+  <data name="&gt;&gt;cmbSalesAddnlTax.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.ComboBoxExt, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;cmbSalesAddnlTax.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="&gt;&gt;cmbSalesAddnlTax.ZOrder" xml:space="preserve">
+    <value>30</value>
+  </data>
+  <data name="cmbSalesExiceDuty.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left, Right</value>
+  </data>
+  <data name="cmbSalesExiceDuty.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="cmbSalesExiceDuty.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="cmbSalesExiceDuty.IntegralHeight" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="cmbSalesExiceDuty.Location" type="System.Drawing.Point, System.Drawing">
+    <value>515, 320</value>
+  </data>
+  <data name="cmbSalesExiceDuty.Size" type="System.Drawing.Size, System.Drawing">
+    <value>180, 26</value>
+  </data>
+  <data name="cmbSalesExiceDuty.TabIndex" type="System.Int32, mscorlib">
+    <value>9</value>
+  </data>
+  <data name="&gt;&gt;cmbSalesExiceDuty.Name" xml:space="preserve">
+    <value>cmbSalesExiceDuty</value>
+  </data>
+  <data name="&gt;&gt;cmbSalesExiceDuty.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.ComboBoxExt, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;cmbSalesExiceDuty.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="&gt;&gt;cmbSalesExiceDuty.ZOrder" xml:space="preserve">
+    <value>31</value>
+  </data>
+  <data name="cmbPurTax2.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left, Right</value>
+  </data>
+  <data name="cmbPurTax2.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="cmbPurTax2.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="cmbPurTax2.IntegralHeight" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="cmbPurTax2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>160, 380</value>
+  </data>
+  <data name="cmbPurTax2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>170, 26</value>
+  </data>
+  <data name="cmbPurTax2.TabIndex" type="System.Int32, mscorlib">
+    <value>12</value>
+  </data>
+  <data name="&gt;&gt;cmbPurTax2.Name" xml:space="preserve">
+    <value>cmbPurTax2</value>
+  </data>
+  <data name="&gt;&gt;cmbPurTax2.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.ComboBoxExt, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;cmbPurTax2.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="&gt;&gt;cmbPurTax2.ZOrder" xml:space="preserve">
+    <value>32</value>
+  </data>
+  <data name="cmbPurTax1.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left, Right</value>
+  </data>
+  <data name="cmbPurTax1.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="cmbPurTax1.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="cmbPurTax1.IntegralHeight" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="cmbPurTax1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>160, 350</value>
+  </data>
+  <data name="cmbPurTax1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>170, 26</value>
+  </data>
+  <data name="cmbPurTax1.TabIndex" type="System.Int32, mscorlib">
+    <value>10</value>
+  </data>
+  <data name="&gt;&gt;cmbPurTax1.Name" xml:space="preserve">
+    <value>cmbPurTax1</value>
+  </data>
+  <data name="&gt;&gt;cmbPurTax1.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.ComboBoxExt, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;cmbPurTax1.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="&gt;&gt;cmbPurTax1.ZOrder" xml:space="preserve">
+    <value>33</value>
+  </data>
+  <data name="cmbPurExciseDuty.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left, Right</value>
+  </data>
+  <data name="cmbPurExciseDuty.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="cmbPurExciseDuty.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="cmbPurExciseDuty.IntegralHeight" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="cmbPurExciseDuty.Location" type="System.Drawing.Point, System.Drawing">
+    <value>160, 320</value>
+  </data>
+  <data name="cmbPurExciseDuty.Size" type="System.Drawing.Size, System.Drawing">
+    <value>170, 26</value>
+  </data>
+  <data name="cmbPurExciseDuty.TabIndex" type="System.Int32, mscorlib">
+    <value>8</value>
+  </data>
+  <data name="&gt;&gt;cmbPurExciseDuty.Name" xml:space="preserve">
+    <value>cmbPurExciseDuty</value>
+  </data>
+  <data name="&gt;&gt;cmbPurExciseDuty.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.ComboBoxExt, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;cmbPurExciseDuty.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="&gt;&gt;cmbPurExciseDuty.ZOrder" xml:space="preserve">
+    <value>34</value>
+  </data>
+  <data name="lblPurDiscount.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblPurDiscount.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="lblPurDiscount.Location" type="System.Drawing.Point, System.Drawing">
+    <value>87, 293</value>
+  </data>
+  <data name="lblPurDiscount.Size" type="System.Drawing.Size, System.Drawing">
+    <value>67, 18</value>
+  </data>
+  <data name="lblPurDiscount.TabIndex" type="System.Int32, mscorlib">
+    <value>5</value>
+  </data>
+  <data name="lblPurDiscount.Text" xml:space="preserve">
+    <value>Discount :</value>
+  </data>
+  <data name="&gt;&gt;lblPurDiscount.Name" xml:space="preserve">
+    <value>lblPurDiscount</value>
+  </data>
+  <data name="&gt;&gt;lblPurDiscount.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;lblPurDiscount.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="&gt;&gt;lblPurDiscount.ZOrder" xml:space="preserve">
+    <value>35</value>
+  </data>
+  <data name="lblPurGST.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblPurGST.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="lblPurGST.Location" type="System.Drawing.Point, System.Drawing">
+    <value>117, 503</value>
+  </data>
+  <data name="lblPurGST.Size" type="System.Drawing.Size, System.Drawing">
+    <value>37, 18</value>
+  </data>
+  <data name="lblPurGST.TabIndex" type="System.Int32, mscorlib">
+    <value>4</value>
+  </data>
+  <data name="lblPurGST.Text" xml:space="preserve">
+    <value>GST :</value>
+  </data>
+  <data name="&gt;&gt;lblPurGST.Name" xml:space="preserve">
+    <value>lblPurGST</value>
+  </data>
+  <data name="&gt;&gt;lblPurGST.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;lblPurGST.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="&gt;&gt;lblPurGST.ZOrder" xml:space="preserve">
+    <value>36</value>
+  </data>
+  <data name="lblPurVAT.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblPurVAT.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="lblPurVAT.Location" type="System.Drawing.Point, System.Drawing">
+    <value>117, 473</value>
+  </data>
+  <data name="lblPurVAT.Size" type="System.Drawing.Size, System.Drawing">
+    <value>37, 18</value>
+  </data>
+  <data name="lblPurVAT.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="lblPurVAT.Text" xml:space="preserve">
+    <value>VAT :</value>
+  </data>
+  <data name="&gt;&gt;lblPurVAT.Name" xml:space="preserve">
+    <value>lblPurVAT</value>
+  </data>
+  <data name="&gt;&gt;lblPurVAT.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;lblPurVAT.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="&gt;&gt;lblPurVAT.ZOrder" xml:space="preserve">
+    <value>37</value>
+  </data>
+  <data name="cmbPurDiscount.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left, Right</value>
+  </data>
+  <data name="cmbPurDiscount.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="cmbPurDiscount.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="cmbPurDiscount.IntegralHeight" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="cmbPurDiscount.Location" type="System.Drawing.Point, System.Drawing">
+    <value>160, 290</value>
+  </data>
+  <data name="cmbPurDiscount.Size" type="System.Drawing.Size, System.Drawing">
+    <value>170, 26</value>
+  </data>
+  <data name="cmbPurDiscount.TabIndex" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
+  <data name="&gt;&gt;cmbPurDiscount.Name" xml:space="preserve">
+    <value>cmbPurDiscount</value>
+  </data>
+  <data name="&gt;&gt;cmbPurDiscount.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.ComboBoxExt, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;cmbPurDiscount.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="&gt;&gt;cmbPurDiscount.ZOrder" xml:space="preserve">
+    <value>38</value>
+  </data>
+  <data name="cmbPurGST.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left, Right</value>
+  </data>
+  <data name="cmbPurGST.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="cmbPurGST.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="cmbPurGST.IntegralHeight" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="cmbPurGST.Location" type="System.Drawing.Point, System.Drawing">
+    <value>160, 500</value>
+  </data>
+  <data name="cmbPurGST.Size" type="System.Drawing.Size, System.Drawing">
+    <value>170, 26</value>
+  </data>
+  <data name="cmbPurGST.TabIndex" type="System.Int32, mscorlib">
+    <value>20</value>
+  </data>
+  <data name="&gt;&gt;cmbPurGST.Name" xml:space="preserve">
+    <value>cmbPurGST</value>
+  </data>
+  <data name="&gt;&gt;cmbPurGST.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.ComboBoxExt, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;cmbPurGST.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="&gt;&gt;cmbPurGST.ZOrder" xml:space="preserve">
+    <value>39</value>
+  </data>
+  <data name="cmbPurVAT.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left, Right</value>
+  </data>
+  <data name="cmbPurVAT.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="cmbPurVAT.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="cmbPurVAT.IntegralHeight" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="cmbPurVAT.Location" type="System.Drawing.Point, System.Drawing">
+    <value>160, 470</value>
+  </data>
+  <data name="cmbPurVAT.Size" type="System.Drawing.Size, System.Drawing">
+    <value>170, 26</value>
+  </data>
+  <data name="cmbPurVAT.TabIndex" type="System.Int32, mscorlib">
+    <value>18</value>
+  </data>
+  <data name="&gt;&gt;cmbPurVAT.Name" xml:space="preserve">
+    <value>cmbPurVAT</value>
+  </data>
+  <data name="&gt;&gt;cmbPurVAT.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.ComboBoxExt, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;cmbPurVAT.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="&gt;&gt;cmbPurVAT.ZOrder" xml:space="preserve">
+    <value>40</value>
+  </data>
+  <data name="btnSeperator2.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="btnSeperator2.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="btnSeperator2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>2, 41</value>
+  </data>
+  <data name="btnSeperator2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>170, 1</value>
+  </data>
+  <data name="btnSeperator2.TabIndex" type="System.Int32, mscorlib">
+    <value>5</value>
+  </data>
+  <data name="&gt;&gt;btnSeperator2.Name" xml:space="preserve">
+    <value>btnSeperator2</value>
+  </data>
+  <data name="&gt;&gt;btnSeperator2.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;btnSeperator2.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="&gt;&gt;btnSeperator2.ZOrder" xml:space="preserve">
+    <value>41</value>
+  </data>
+  <data name="lblByProducts.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblByProducts.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 11.25pt</value>
+  </data>
+  <data name="lblByProducts.Location" type="System.Drawing.Point, System.Drawing">
+    <value>10, 10</value>
+  </data>
+  <data name="lblByProducts.Size" type="System.Drawing.Size, System.Drawing">
+    <value>131, 20</value>
+  </data>
+  <data name="lblByProducts.TabIndex" type="System.Int32, mscorlib">
+    <value>4</value>
+  </data>
+  <data name="lblByProducts.Text" xml:space="preserve">
+    <value>Based on Product</value>
+  </data>
+  <data name="&gt;&gt;lblByProducts.Name" xml:space="preserve">
+    <value>lblByProducts</value>
+  </data>
+  <data name="&gt;&gt;lblByProducts.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;lblByProducts.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="&gt;&gt;lblByProducts.ZOrder" xml:space="preserve">
+    <value>42</value>
+  </data>
+  <data name="&gt;&gt;lblSalesRateTo.Name" xml:space="preserve">
+    <value>lblSalesRateTo</value>
+  </data>
+  <data name="&gt;&gt;lblSalesRateTo.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;lblSalesRateTo.Parent" xml:space="preserve">
+    <value>pnlBasedOnRate</value>
+  </data>
+  <data name="&gt;&gt;lblSalesRateTo.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;lblPurchaseRateTo.Name" xml:space="preserve">
+    <value>lblPurchaseRateTo</value>
+  </data>
+  <data name="&gt;&gt;lblPurchaseRateTo.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;lblPurchaseRateTo.Parent" xml:space="preserve">
+    <value>pnlBasedOnRate</value>
+  </data>
+  <data name="&gt;&gt;lblPurchaseRateTo.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;lblSalesRateFrom.Name" xml:space="preserve">
+    <value>lblSalesRateFrom</value>
+  </data>
+  <data name="&gt;&gt;lblSalesRateFrom.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;lblSalesRateFrom.Parent" xml:space="preserve">
+    <value>pnlBasedOnRate</value>
+  </data>
+  <data name="&gt;&gt;lblSalesRateFrom.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="&gt;&gt;atLabel2.Name" xml:space="preserve">
+    <value>atLabel2</value>
+  </data>
+  <data name="&gt;&gt;atLabel2.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;atLabel2.Parent" xml:space="preserve">
+    <value>pnlBasedOnRate</value>
+  </data>
+  <data name="&gt;&gt;atLabel2.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="&gt;&gt;txtSalesRateTo.Name" xml:space="preserve">
+    <value>txtSalesRateTo</value>
+  </data>
+  <data name="&gt;&gt;txtSalesRateTo.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.TextBoxExt, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;txtSalesRateTo.Parent" xml:space="preserve">
+    <value>pnlBasedOnRate</value>
+  </data>
+  <data name="&gt;&gt;txtSalesRateTo.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="&gt;&gt;txtSalesRateFrom.Name" xml:space="preserve">
+    <value>txtSalesRateFrom</value>
+  </data>
+  <data name="&gt;&gt;txtSalesRateFrom.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.TextBoxExt, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;txtSalesRateFrom.Parent" xml:space="preserve">
+    <value>pnlBasedOnRate</value>
+  </data>
+  <data name="&gt;&gt;txtSalesRateFrom.ZOrder" xml:space="preserve">
+    <value>5</value>
+  </data>
+  <data name="&gt;&gt;lblPurchaseRateFrom.Name" xml:space="preserve">
+    <value>lblPurchaseRateFrom</value>
+  </data>
+  <data name="&gt;&gt;lblPurchaseRateFrom.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;lblPurchaseRateFrom.Parent" xml:space="preserve">
+    <value>pnlBasedOnRate</value>
+  </data>
+  <data name="&gt;&gt;lblPurchaseRateFrom.ZOrder" xml:space="preserve">
+    <value>6</value>
+  </data>
+  <data name="&gt;&gt;atLabel1.Name" xml:space="preserve">
+    <value>atLabel1</value>
+  </data>
+  <data name="&gt;&gt;atLabel1.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;atLabel1.Parent" xml:space="preserve">
+    <value>pnlBasedOnRate</value>
+  </data>
+  <data name="&gt;&gt;atLabel1.ZOrder" xml:space="preserve">
+    <value>7</value>
+  </data>
+  <data name="&gt;&gt;txtPurchaseRateTo.Name" xml:space="preserve">
+    <value>txtPurchaseRateTo</value>
+  </data>
+  <data name="&gt;&gt;txtPurchaseRateTo.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.TextBoxExt, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;txtPurchaseRateTo.Parent" xml:space="preserve">
+    <value>pnlBasedOnRate</value>
+  </data>
+  <data name="&gt;&gt;txtPurchaseRateTo.ZOrder" xml:space="preserve">
+    <value>8</value>
+  </data>
+  <data name="&gt;&gt;txtPurchaseRateFrom.Name" xml:space="preserve">
+    <value>txtPurchaseRateFrom</value>
+  </data>
+  <data name="&gt;&gt;txtPurchaseRateFrom.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.TextBoxExt, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;txtPurchaseRateFrom.Parent" xml:space="preserve">
+    <value>pnlBasedOnRate</value>
+  </data>
+  <data name="&gt;&gt;txtPurchaseRateFrom.ZOrder" xml:space="preserve">
+    <value>9</value>
+  </data>
+  <data name="&gt;&gt;lblByProductRates.Name" xml:space="preserve">
+    <value>lblByProductRates</value>
+  </data>
+  <data name="&gt;&gt;lblByProductRates.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;lblByProductRates.Parent" xml:space="preserve">
+    <value>pnlBasedOnRate</value>
+  </data>
+  <data name="&gt;&gt;lblByProductRates.ZOrder" xml:space="preserve">
+    <value>10</value>
+  </data>
+  <data name="&gt;&gt;button1.Name" xml:space="preserve">
+    <value>button1</value>
+  </data>
+  <data name="&gt;&gt;button1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;button1.Parent" xml:space="preserve">
+    <value>pnlBasedOnRate</value>
+  </data>
+  <data name="&gt;&gt;button1.ZOrder" xml:space="preserve">
+    <value>11</value>
+  </data>
+  <data name="&gt;&gt;btnSeperator0.Name" xml:space="preserve">
+    <value>btnSeperator0</value>
+  </data>
+  <data name="&gt;&gt;btnSeperator0.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;btnSeperator0.Parent" xml:space="preserve">
+    <value>pnlBasedOnRate</value>
+  </data>
+  <data name="&gt;&gt;btnSeperator0.ZOrder" xml:space="preserve">
+    <value>12</value>
+  </data>
+  <data name="pnlBasedOnRate.Location" type="System.Drawing.Point, System.Drawing">
+    <value>446, 5</value>
+  </data>
+  <data name="pnlBasedOnRate.Size" type="System.Drawing.Size, System.Drawing">
+    <value>285, 222</value>
+  </data>
+  <data name="pnlBasedOnRate.TabIndex" type="System.Int32, mscorlib">
+    <value>5</value>
+  </data>
+  <data name="&gt;&gt;pnlBasedOnRate.Name" xml:space="preserve">
+    <value>pnlBasedOnRate</value>
+  </data>
+  <data name="&gt;&gt;pnlBasedOnRate.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atPanel, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;pnlBasedOnRate.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="&gt;&gt;pnlBasedOnRate.ZOrder" xml:space="preserve">
+    <value>43</value>
+  </data>
+  <data name="&gt;&gt;CmbProductGroup.Name" xml:space="preserve">
+    <value>CmbProductGroup</value>
+  </data>
+  <data name="&gt;&gt;CmbProductGroup.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.ComboBoxExt, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;CmbProductGroup.Parent" xml:space="preserve">
+    <value>grpGroupwise</value>
+  </data>
+  <data name="&gt;&gt;CmbProductGroup.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;lblProductGroup.Name" xml:space="preserve">
+    <value>lblProductGroup</value>
+  </data>
+  <data name="&gt;&gt;lblProductGroup.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;lblProductGroup.Parent" xml:space="preserve">
+    <value>grpGroupwise</value>
+  </data>
+  <data name="&gt;&gt;lblProductGroup.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;rbtApplySubGroupInside.Name" xml:space="preserve">
+    <value>rbtApplySubGroupInside</value>
+  </data>
+  <data name="&gt;&gt;rbtApplySubGroupInside.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atRadioButton, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;rbtApplySubGroupInside.Parent" xml:space="preserve">
+    <value>grpGroupwise</value>
+  </data>
+  <data name="&gt;&gt;rbtApplySubGroupInside.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="&gt;&gt;rbtApplySelectedGrp.Name" xml:space="preserve">
+    <value>rbtApplySelectedGrp</value>
+  </data>
+  <data name="&gt;&gt;rbtApplySelectedGrp.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atRadioButton, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;rbtApplySelectedGrp.Parent" xml:space="preserve">
+    <value>grpGroupwise</value>
+  </data>
+  <data name="&gt;&gt;rbtApplySelectedGrp.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="grpGroupwise.Location" type="System.Drawing.Point, System.Drawing">
+    <value>6, 123</value>
+  </data>
+  <data name="grpGroupwise.Size" type="System.Drawing.Size, System.Drawing">
+    <value>435, 106</value>
+  </data>
+  <data name="grpGroupwise.TabIndex" type="System.Int32, mscorlib">
+    <value>4</value>
+  </data>
+  <data name="&gt;&gt;grpGroupwise.Name" xml:space="preserve">
+    <value>grpGroupwise</value>
+  </data>
+  <data name="&gt;&gt;grpGroupwise.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atGroupBox, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;grpGroupwise.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="&gt;&gt;grpGroupwise.ZOrder" xml:space="preserve">
+    <value>44</value>
+  </data>
+  <data name="rbtProductwise.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="rbtProductwise.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="rbtProductwise.Location" type="System.Drawing.Point, System.Drawing">
+    <value>98, 47</value>
+  </data>
+  <data name="rbtProductwise.Size" type="System.Drawing.Size, System.Drawing">
+    <value>103, 22</value>
+  </data>
+  <data name="rbtProductwise.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="rbtProductwise.Text" xml:space="preserve">
+    <value>Product wise</value>
+  </data>
+  <data name="&gt;&gt;rbtProductwise.Name" xml:space="preserve">
+    <value>rbtProductwise</value>
+  </data>
+  <data name="&gt;&gt;rbtProductwise.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atRadioButton, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;rbtProductwise.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="&gt;&gt;rbtProductwise.ZOrder" xml:space="preserve">
+    <value>45</value>
+  </data>
+  <data name="pnlMain.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="pnlMain.Location" type="System.Drawing.Point, System.Drawing">
+    <value>3, 40</value>
+  </data>
+  <data name="pnlMain.Size" type="System.Drawing.Size, System.Drawing">
+    <value>734, 534</value>
+  </data>
+  <data name="pnlMain.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;pnlMain.Name" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="&gt;&gt;pnlMain.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atPanel, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;pnlMain.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;pnlMain.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="txtProductName.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="txtProductName.Location" type="System.Drawing.Point, System.Drawing">
+    <value>118, 21</value>
+  </data>
+  <data name="txtProductName.Size" type="System.Drawing.Size, System.Drawing">
+    <value>300, 18</value>
+  </data>
+  <data name="txtProductName.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="txtProductName.WaterMark" type="System.Resources.ResXNullRef, System.Windows.Forms">
+    <value />
+  </data>
+  <data name="&gt;&gt;txtProductName.Name" xml:space="preserve">
+    <value>txtProductName</value>
+  </data>
+  <data name="&gt;&gt;txtProductName.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.TextBoxExt, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;txtProductName.Parent" xml:space="preserve">
+    <value>grpProductwise</value>
+  </data>
+  <data name="&gt;&gt;txtProductName.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="lblProductName.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblProductName.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="lblProductName.Location" type="System.Drawing.Point, System.Drawing">
+    <value>8, 21</value>
+  </data>
+  <data name="lblProductName.Size" type="System.Drawing.Size, System.Drawing">
+    <value>101, 18</value>
+  </data>
+  <data name="lblProductName.TabIndex" type="System.Int32, mscorlib">
+    <value>7</value>
+  </data>
+  <data name="lblProductName.Text" xml:space="preserve">
+    <value>Product Name :</value>
+  </data>
+  <data name="&gt;&gt;lblProductName.Name" xml:space="preserve">
+    <value>lblProductName</value>
+  </data>
+  <data name="&gt;&gt;lblProductName.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;lblProductName.Parent" xml:space="preserve">
+    <value>grpProductwise</value>
+  </data>
+  <data name="&gt;&gt;lblProductName.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="lblSalesRateTo.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblSalesRateTo.Location" type="System.Drawing.Point, System.Drawing">
+    <value>80, 182</value>
+  </data>
+  <data name="lblSalesRateTo.Size" type="System.Drawing.Size, System.Drawing">
+    <value>29, 18</value>
+  </data>
+  <data name="lblSalesRateTo.TabIndex" type="System.Int32, mscorlib">
+    <value>19</value>
+  </data>
+  <data name="lblSalesRateTo.Text" xml:space="preserve">
+    <value>To :</value>
+  </data>
+  <data name="&gt;&gt;lblSalesRateTo.Name" xml:space="preserve">
+    <value>lblSalesRateTo</value>
+  </data>
+  <data name="&gt;&gt;lblSalesRateTo.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;lblSalesRateTo.Parent" xml:space="preserve">
+    <value>pnlBasedOnRate</value>
+  </data>
+  <data name="&gt;&gt;lblSalesRateTo.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="lblPurchaseRateTo.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblPurchaseRateTo.Location" type="System.Drawing.Point, System.Drawing">
+    <value>83, 99</value>
+  </data>
+  <data name="lblPurchaseRateTo.Size" type="System.Drawing.Size, System.Drawing">
+    <value>26, 18</value>
+  </data>
+  <data name="lblPurchaseRateTo.TabIndex" type="System.Int32, mscorlib">
+    <value>17</value>
+  </data>
+  <data name="lblPurchaseRateTo.Text" xml:space="preserve">
+    <value>To:</value>
+  </data>
+  <data name="&gt;&gt;lblPurchaseRateTo.Name" xml:space="preserve">
+    <value>lblPurchaseRateTo</value>
+  </data>
+  <data name="&gt;&gt;lblPurchaseRateTo.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;lblPurchaseRateTo.Parent" xml:space="preserve">
+    <value>pnlBasedOnRate</value>
+  </data>
+  <data name="&gt;&gt;lblPurchaseRateTo.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="lblSalesRateFrom.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblSalesRateFrom.Location" type="System.Drawing.Point, System.Drawing">
+    <value>63, 157</value>
+  </data>
+  <data name="lblSalesRateFrom.Size" type="System.Drawing.Size, System.Drawing">
+    <value>46, 18</value>
+  </data>
+  <data name="lblSalesRateFrom.TabIndex" type="System.Int32, mscorlib">
+    <value>18</value>
+  </data>
+  <data name="lblSalesRateFrom.Text" xml:space="preserve">
+    <value>From :</value>
+  </data>
+  <data name="&gt;&gt;lblSalesRateFrom.Name" xml:space="preserve">
+    <value>lblSalesRateFrom</value>
+  </data>
+  <data name="&gt;&gt;lblSalesRateFrom.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;lblSalesRateFrom.Parent" xml:space="preserve">
+    <value>pnlBasedOnRate</value>
+  </data>
+  <data name="&gt;&gt;lblSalesRateFrom.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="atLabel2.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="atLabel2.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 11.25pt</value>
+  </data>
+  <data name="atLabel2.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="atLabel2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>5, 127</value>
+  </data>
+  <data name="atLabel2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>78, 20</value>
+  </data>
+  <data name="atLabel2.TabIndex" type="System.Int32, mscorlib">
+    <value>157</value>
+  </data>
+  <data name="atLabel2.Text" xml:space="preserve">
+    <value>Sales Rate</value>
+  </data>
+  <data name="&gt;&gt;atLabel2.Name" xml:space="preserve">
+    <value>atLabel2</value>
+  </data>
+  <data name="&gt;&gt;atLabel2.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;atLabel2.Parent" xml:space="preserve">
+    <value>pnlBasedOnRate</value>
+  </data>
+  <data name="&gt;&gt;atLabel2.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="txtSalesRateTo.Location" type="System.Drawing.Point, System.Drawing">
+    <value>115, 182</value>
+  </data>
+  <data name="txtSalesRateTo.Size" type="System.Drawing.Size, System.Drawing">
+    <value>151, 18</value>
+  </data>
+  <data name="txtSalesRateTo.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="txtSalesRateTo.Text" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="txtSalesRateTo.TextAlign" type="System.Windows.Forms.HorizontalAlignment, System.Windows.Forms">
+    <value>Right</value>
+  </data>
+  <data name="txtSalesRateTo.WaterMark" type="System.Resources.ResXNullRef, System.Windows.Forms">
+    <value />
+  </data>
+  <data name="&gt;&gt;txtSalesRateTo.Name" xml:space="preserve">
+    <value>txtSalesRateTo</value>
+  </data>
+  <data name="&gt;&gt;txtSalesRateTo.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.TextBoxExt, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;txtSalesRateTo.Parent" xml:space="preserve">
+    <value>pnlBasedOnRate</value>
+  </data>
+  <data name="&gt;&gt;txtSalesRateTo.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="txtSalesRateFrom.Location" type="System.Drawing.Point, System.Drawing">
+    <value>115, 157</value>
+  </data>
+  <data name="txtSalesRateFrom.Size" type="System.Drawing.Size, System.Drawing">
+    <value>151, 18</value>
+  </data>
+  <data name="txtSalesRateFrom.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="txtSalesRateFrom.Text" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="txtSalesRateFrom.TextAlign" type="System.Windows.Forms.HorizontalAlignment, System.Windows.Forms">
+    <value>Right</value>
+  </data>
+  <data name="txtSalesRateFrom.WaterMark" type="System.Resources.ResXNullRef, System.Windows.Forms">
+    <value />
+  </data>
+  <data name="&gt;&gt;txtSalesRateFrom.Name" xml:space="preserve">
+    <value>txtSalesRateFrom</value>
+  </data>
+  <data name="&gt;&gt;txtSalesRateFrom.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.TextBoxExt, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;txtSalesRateFrom.Parent" xml:space="preserve">
+    <value>pnlBasedOnRate</value>
+  </data>
+  <data name="&gt;&gt;txtSalesRateFrom.ZOrder" xml:space="preserve">
+    <value>5</value>
+  </data>
+  <data name="lblPurchaseRateFrom.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblPurchaseRateFrom.Location" type="System.Drawing.Point, System.Drawing">
+    <value>63, 73</value>
+  </data>
+  <data name="lblPurchaseRateFrom.Size" type="System.Drawing.Size, System.Drawing">
+    <value>46, 18</value>
+  </data>
+  <data name="lblPurchaseRateFrom.TabIndex" type="System.Int32, mscorlib">
+    <value>16</value>
+  </data>
+  <data name="lblPurchaseRateFrom.Text" xml:space="preserve">
+    <value>From :</value>
+  </data>
+  <data name="&gt;&gt;lblPurchaseRateFrom.Name" xml:space="preserve">
+    <value>lblPurchaseRateFrom</value>
+  </data>
+  <data name="&gt;&gt;lblPurchaseRateFrom.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;lblPurchaseRateFrom.Parent" xml:space="preserve">
+    <value>pnlBasedOnRate</value>
+  </data>
+  <data name="&gt;&gt;lblPurchaseRateFrom.ZOrder" xml:space="preserve">
+    <value>6</value>
+  </data>
+  <data name="atLabel1.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="atLabel1.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 11.25pt</value>
+  </data>
+  <data name="atLabel1.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="atLabel1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>5, 42</value>
+  </data>
+  <data name="atLabel1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>106, 20</value>
+  </data>
+  <data name="atLabel1.TabIndex" type="System.Int32, mscorlib">
+    <value>156</value>
+  </data>
+  <data name="atLabel1.Text" xml:space="preserve">
+    <value>Purchase Rate</value>
+  </data>
+  <data name="&gt;&gt;atLabel1.Name" xml:space="preserve">
+    <value>atLabel1</value>
+  </data>
+  <data name="&gt;&gt;atLabel1.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;atLabel1.Parent" xml:space="preserve">
+    <value>pnlBasedOnRate</value>
+  </data>
+  <data name="&gt;&gt;atLabel1.ZOrder" xml:space="preserve">
+    <value>7</value>
+  </data>
+  <data name="txtPurchaseRateTo.Location" type="System.Drawing.Point, System.Drawing">
+    <value>115, 99</value>
+  </data>
+  <data name="txtPurchaseRateTo.Size" type="System.Drawing.Size, System.Drawing">
+    <value>151, 18</value>
+  </data>
+  <data name="txtPurchaseRateTo.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="txtPurchaseRateTo.Text" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="txtPurchaseRateTo.TextAlign" type="System.Windows.Forms.HorizontalAlignment, System.Windows.Forms">
+    <value>Right</value>
+  </data>
+  <data name="txtPurchaseRateTo.WaterMark" type="System.Resources.ResXNullRef, System.Windows.Forms">
+    <value />
+  </data>
+  <data name="&gt;&gt;txtPurchaseRateTo.Name" xml:space="preserve">
+    <value>txtPurchaseRateTo</value>
+  </data>
+  <data name="&gt;&gt;txtPurchaseRateTo.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.TextBoxExt, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;txtPurchaseRateTo.Parent" xml:space="preserve">
+    <value>pnlBasedOnRate</value>
+  </data>
+  <data name="&gt;&gt;txtPurchaseRateTo.ZOrder" xml:space="preserve">
+    <value>8</value>
+  </data>
+  <data name="txtPurchaseRateFrom.Location" type="System.Drawing.Point, System.Drawing">
+    <value>115, 73</value>
+  </data>
+  <data name="txtPurchaseRateFrom.Size" type="System.Drawing.Size, System.Drawing">
+    <value>151, 18</value>
+  </data>
+  <data name="txtPurchaseRateFrom.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="txtPurchaseRateFrom.Text" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="txtPurchaseRateFrom.TextAlign" type="System.Windows.Forms.HorizontalAlignment, System.Windows.Forms">
+    <value>Right</value>
+  </data>
+  <data name="txtPurchaseRateFrom.WaterMark" type="System.Resources.ResXNullRef, System.Windows.Forms">
+    <value />
+  </data>
+  <data name="&gt;&gt;txtPurchaseRateFrom.Name" xml:space="preserve">
+    <value>txtPurchaseRateFrom</value>
+  </data>
+  <data name="&gt;&gt;txtPurchaseRateFrom.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.TextBoxExt, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;txtPurchaseRateFrom.Parent" xml:space="preserve">
+    <value>pnlBasedOnRate</value>
+  </data>
+  <data name="&gt;&gt;txtPurchaseRateFrom.ZOrder" xml:space="preserve">
+    <value>9</value>
+  </data>
+  <data name="lblByProductRates.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblByProductRates.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 11.25pt</value>
+  </data>
+  <data name="lblByProductRates.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblByProductRates.Location" type="System.Drawing.Point, System.Drawing">
+    <value>2, 5</value>
+  </data>
+  <data name="lblByProductRates.Size" type="System.Drawing.Size, System.Drawing">
+    <value>165, 20</value>
+  </data>
+  <data name="lblByProductRates.TabIndex" type="System.Int32, mscorlib">
+    <value>5</value>
+  </data>
+  <data name="lblByProductRates.Text" xml:space="preserve">
+    <value>Based on Product Rate</value>
+  </data>
+  <data name="&gt;&gt;lblByProductRates.Name" xml:space="preserve">
+    <value>lblByProductRates</value>
+  </data>
+  <data name="&gt;&gt;lblByProductRates.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;lblByProductRates.Parent" xml:space="preserve">
+    <value>pnlBasedOnRate</value>
+  </data>
+  <data name="&gt;&gt;lblByProductRates.ZOrder" xml:space="preserve">
+    <value>10</value>
+  </data>
+  <data name="button1.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="button1.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="button1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>1, 36</value>
+  </data>
+  <data name="button1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>190, 1</value>
+  </data>
+  <data name="button1.TabIndex" type="System.Int32, mscorlib">
+    <value>155</value>
+  </data>
+  <data name="&gt;&gt;button1.Name" xml:space="preserve">
+    <value>button1</value>
+  </data>
+  <data name="&gt;&gt;button1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;button1.Parent" xml:space="preserve">
+    <value>pnlBasedOnRate</value>
+  </data>
+  <data name="&gt;&gt;button1.ZOrder" xml:space="preserve">
+    <value>11</value>
+  </data>
+  <data name="btnSeperator0.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Bottom, Left</value>
+  </data>
+  <data name="btnSeperator0.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="btnSeperator0.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="btnSeperator0.Location" type="System.Drawing.Point, System.Drawing">
+    <value>1, 0</value>
+  </data>
+  <data name="btnSeperator0.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1, 209</value>
+  </data>
+  <data name="btnSeperator0.TabIndex" type="System.Int32, mscorlib">
+    <value>153</value>
+  </data>
+  <data name="&gt;&gt;btnSeperator0.Name" xml:space="preserve">
+    <value>btnSeperator0</value>
+  </data>
+  <data name="&gt;&gt;btnSeperator0.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;btnSeperator0.Parent" xml:space="preserve">
+    <value>pnlBasedOnRate</value>
+  </data>
+  <data name="&gt;&gt;btnSeperator0.ZOrder" xml:space="preserve">
+    <value>12</value>
+  </data>
+  <data name="CmbProductGroup.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="CmbProductGroup.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="CmbProductGroup.IntegralHeight" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="CmbProductGroup.Location" type="System.Drawing.Point, System.Drawing">
+    <value>118, 17</value>
+  </data>
+  <data name="CmbProductGroup.Size" type="System.Drawing.Size, System.Drawing">
+    <value>300, 26</value>
+  </data>
+  <data name="CmbProductGroup.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;CmbProductGroup.Name" xml:space="preserve">
+    <value>CmbProductGroup</value>
+  </data>
+  <data name="&gt;&gt;CmbProductGroup.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.ComboBoxExt, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;CmbProductGroup.Parent" xml:space="preserve">
+    <value>grpGroupwise</value>
+  </data>
+  <data name="&gt;&gt;CmbProductGroup.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="lblProductGroup.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblProductGroup.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="lblProductGroup.Location" type="System.Drawing.Point, System.Drawing">
+    <value>9, 20</value>
+  </data>
+  <data name="lblProductGroup.Size" type="System.Drawing.Size, System.Drawing">
+    <value>103, 18</value>
+  </data>
+  <data name="lblProductGroup.TabIndex" type="System.Int32, mscorlib">
+    <value>8</value>
+  </data>
+  <data name="lblProductGroup.Text" xml:space="preserve">
+    <value>Product Group :</value>
+  </data>
+  <data name="&gt;&gt;lblProductGroup.Name" xml:space="preserve">
+    <value>lblProductGroup</value>
+  </data>
+  <data name="&gt;&gt;lblProductGroup.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;lblProductGroup.Parent" xml:space="preserve">
+    <value>grpGroupwise</value>
+  </data>
+  <data name="&gt;&gt;lblProductGroup.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="rbtApplySubGroupInside.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="rbtApplySubGroupInside.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="rbtApplySubGroupInside.Location" type="System.Drawing.Point, System.Drawing">
+    <value>12, 79</value>
+  </data>
+  <data name="rbtApplySubGroupInside.Size" type="System.Drawing.Size, System.Drawing">
+    <value>350, 22</value>
+  </data>
+  <data name="rbtApplySubGroupInside.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="rbtApplySubGroupInside.Text" xml:space="preserve">
+    <value>Apply changes to sub groups inside the selected group</value>
+  </data>
+  <data name="&gt;&gt;rbtApplySubGroupInside.Name" xml:space="preserve">
+    <value>rbtApplySubGroupInside</value>
+  </data>
+  <data name="&gt;&gt;rbtApplySubGroupInside.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atRadioButton, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;rbtApplySubGroupInside.Parent" xml:space="preserve">
+    <value>grpGroupwise</value>
+  </data>
+  <data name="&gt;&gt;rbtApplySubGroupInside.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="rbtApplySelectedGrp.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="rbtApplySelectedGrp.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="rbtApplySelectedGrp.Location" type="System.Drawing.Point, System.Drawing">
+    <value>12, 51</value>
+  </data>
+  <data name="rbtApplySelectedGrp.Size" type="System.Drawing.Size, System.Drawing">
+    <value>271, 22</value>
+  </data>
+  <data name="rbtApplySelectedGrp.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="rbtApplySelectedGrp.Text" xml:space="preserve">
+    <value>Apply changes to the selected group only</value>
+  </data>
+  <data name="&gt;&gt;rbtApplySelectedGrp.Name" xml:space="preserve">
+    <value>rbtApplySelectedGrp</value>
+  </data>
+  <data name="&gt;&gt;rbtApplySelectedGrp.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atRadioButton, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;rbtApplySelectedGrp.Parent" xml:space="preserve">
+    <value>grpGroupwise</value>
+  </data>
+  <data name="&gt;&gt;rbtApplySelectedGrp.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="progressBar.Location" type="System.Drawing.Point, System.Drawing">
+    <value>20, 585</value>
+  </data>
+  <data name="progressBar.Size" type="System.Drawing.Size, System.Drawing">
+    <value>501, 23</value>
+  </data>
+  <data name="progressBar.TabIndex" type="System.Int32, mscorlib">
+    <value>172</value>
+  </data>
+  <data name="progressBar.Visible" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="&gt;&gt;progressBar.Name" xml:space="preserve">
+    <value>progressBar</value>
+  </data>
+  <data name="&gt;&gt;progressBar.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ProgressBar, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;progressBar.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;progressBar.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <metadata name="$this.Localizable" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="$this.TrayHeight" type="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>36</value>
+  </metadata>
+  <data name="$this.AutoScaleDimensions" type="System.Drawing.SizeF, System.Drawing">
+    <value>6, 13</value>
+  </data>
+  <data name="$this.ClientSize" type="System.Drawing.Size, System.Drawing">
+    <value>740, 620</value>
+  </data>
+  <data name="$this.Text" xml:space="preserve">
+    <value>Apply Slabs</value>
+  </data>
+  <data name="&gt;&gt;errProvider.Name" xml:space="preserve">
+    <value>errProvider</value>
+  </data>
+  <data name="&gt;&gt;errProvider.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ErrorProvider, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;$this.Name" xml:space="preserve">
+    <value>ApplySlabView</value>
+  </data>
+  <data name="&gt;&gt;$this.Type" xml:space="preserve">
+    <value>atACCFramework.BaseClasses.DialogBase, ERPFramework, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+</root>

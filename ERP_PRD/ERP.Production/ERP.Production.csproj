@@ -1,0 +1,649 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="..\packages\EntityFramework.6.5.2\build\EntityFramework.props" Condition="Exists('..\packages\EntityFramework.6.5.2\build\EntityFramework.props')" />
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{AEF629C3-525E-4FB5-9CCD-64165732256A}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>atACC.Production</RootNamespace>
+    <AssemblyName>ERP.Production</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+    <TargetFrameworkProfile />
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>.\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="CrystalDecisions.CrystalReports.Engine, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <HintPath>..\packages\CrystalDecisions.CrystalReports.Engine.1.0.0\lib\CrystalDecisions.CrystalReports.Engine.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.ReportSource, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <HintPath>..\packages\CrystalDecisions.ReportSource.1.0.0\lib\CrystalDecisions.ReportSource.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.Shared, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <HintPath>..\packages\CrystalDecisions.Shared.1.0.0\lib\CrystalDecisions.Shared.dll</HintPath>
+    </Reference>
+    <Reference Include="EntityFramework, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\packages\EntityFramework.6.5.2\lib\net45\EntityFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="EntityFramework.SqlServer, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\packages\EntityFramework.6.5.2\lib\net45\EntityFramework.SqlServer.dll</HintPath>
+    </Reference>
+    <Reference Include="ERP.Common">
+      <HintPath>..\..\ERP_COMMON\ERP.Common\ERP.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="ERP.CommonMessages">
+      <HintPath>..\..\ERP_COMMON\CommonMessages.cs\ERP.CommonMessages.dll</HintPath>
+    </Reference>
+    <Reference Include="ERP.ProductionORM, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\ERP.ProductionORM\ERP.ProductionORM.dll</HintPath>
+    </Reference>
+    <Reference Include="ERPFramework">
+      <HintPath>..\..\ERP_FrameWork\ERPFramework\bin\Debug\ERPFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="ERPFramework.UserControls">
+      <HintPath>..\..\ERP_FrameWork\ERPFramework.UserControls\ERPFramework.UserControls.dll</HintPath>
+    </Reference>
+    <Reference Include="CommonExtensions">
+      <HintPath>..\..\ERP_COMMON\CommonExtensions\obj\Debug\CommonExtensions.dll</HintPath>
+    </Reference>
+    <Reference Include="LocalORM">
+      <HintPath>..\..\ERP_ORM\LocalORM\LocalORM.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.Common, Version=10.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportViewer.Common.10.0.40219.1\lib\Microsoft.ReportViewer.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.DataVisualization, Version=10.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportViewer.Common.10.0.40219.1\lib\Microsoft.ReportViewer.DataVisualization.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.ProcessingObjectModel, Version=10.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportViewer.Common.10.0.40219.1\lib\Microsoft.ReportViewer.ProcessingObjectModel.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.WinForms, Version=10.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportViewer.WinForms.10.0.40219.1\lib\Microsoft.ReportViewer.WinForms.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Data.Entity" />
+    <Reference Include="System.Data.Linq" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.Security" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Classes\ANICommon.cs" />
+    <Compile Include="Classes\GlobalMethods.cs" />
+    <Compile Include="Classes\ResouceSearchClass.cs" />
+    <Compile Include="DataSets\DataSetPrintProductionOrder.cs">
+      <DependentUpon>DataSetPrintProductionOrder.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSets\DataSetPrintProductionOrder.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetPrintProductionOrder.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSets\DataSetPrintProductionReceipt.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetPrintProductionReceipt.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSets\DataSetProductionReceiptReportVoucherWise.cs">
+      <DependentUpon>DataSetProductionReceiptReportVoucherWise.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Masters\BillofMaterialsView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Masters\BillofMaterialsView.designer.cs">
+      <DependentUpon>BillofMaterialsView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Masters\ResourceView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Masters\ResourceView.designer.cs">
+      <DependentUpon>ResourceView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Masters\StageView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Masters\StageView.designer.cs">
+      <DependentUpon>StageView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Masters\MachineView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Masters\MachineView.designer.cs">
+      <DependentUpon>MachineView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+      <DependentUpon>Settings.settings</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\BillofMaterialsReportView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reports\BillofMaterialsReportView.Designer.cs">
+      <DependentUpon>BillofMaterialsReportView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DataSets\DataSetBillofMaterials.cs">
+      <DependentUpon>DataSetBillofMaterials.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSets\DataSetBillofMaterials.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetBillofMaterials.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSets\DataSetProductionOrderReportProductWise.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetProductionOrderReportProductWise.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSets\DataSetProductionOrderVoucherWise.cs">
+      <DependentUpon>DataSetProductionOrderVoucherWise.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSets\DataSetProductionOrderVoucherWise.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetProductionOrderVoucherWise.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSets\DataSetProductionReceiptReportProductWise.cs">
+      <DependentUpon>DataSetProductionReceiptReportProductWise.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSets\DataSetProductionReceiptReportProductWise.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetProductionReceiptReportProductWise.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSets\DataSetProductionReceiptReportVoucherWise.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetProductionReceiptReportVoucherWise.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\ProductionOrderReportView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reports\ProductionOrderReportView.Designer.cs">
+      <DependentUpon>ProductionOrderReportView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\ProductionReceiptReportView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reports\ProductionReceiptReportView.Designer.cs">
+      <DependentUpon>ProductionReceiptReportView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SubForms\BatchSelectionView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SubForms\BatchSelectionView.designer.cs">
+      <DependentUpon>BatchSelectionView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SubForms\ExpressionValueView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SubForms\ExpressionValueView.designer.cs">
+      <DependentUpon>ExpressionValueView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SubForms\ItemSearchReportView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SubForms\ItemSearchReportView.designer.cs">
+      <DependentUpon>ItemSearchReportView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SubForms\ItemSearchView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SubForms\ItemSearchView.designer.cs">
+      <DependentUpon>ItemSearchView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SubForms\MultiRateSelectionView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SubForms\MultiRateSelectionView.designer.cs">
+      <DependentUpon>MultiRateSelectionView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SubForms\NewBatchView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SubForms\NewBatchView.designer.cs">
+      <DependentUpon>NewBatchView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SubForms\NewProductView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SubForms\NewProductView.designer.cs">
+      <DependentUpon>NewProductView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SubForms\ProductionOrderAnalysisView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SubForms\ProductionOrderAnalysisView.designer.cs">
+      <DependentUpon>ProductionOrderAnalysisView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SubForms\ProductionReceiptAnalysisView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SubForms\ProductionReceiptAnalysisView.designer.cs">
+      <DependentUpon>ProductionReceiptAnalysisView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SubForms\ProductionReceiveMappingView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SubForms\ProductionReceiveMappingView.designer.cs">
+      <DependentUpon>ProductionReceiveMappingView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SubForms\ProductionSalesMappingView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SubForms\ProductionSalesMappingView.designer.cs">
+      <DependentUpon>ProductionSalesMappingView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SubForms\ResourceSearchView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SubForms\ResourceSearchView.designer.cs">
+      <DependentUpon>ResourceSearchView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SubForms\SelectBatchView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SubForms\SelectBatchView.designer.cs">
+      <DependentUpon>SelectBatchView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SubForms\SelectSerialNoView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SubForms\SelectSerialNoView.designer.cs">
+      <DependentUpon>SelectSerialNoView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SubForms\UnitSelectionView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SubForms\UnitSelectionView.designer.cs">
+      <DependentUpon>UnitSelectionView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Transactions\ProductionOrderView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Transactions\ProductionOrderView.designer.cs">
+      <DependentUpon>ProductionOrderView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Transactions\ProductionReceiptView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Transactions\ProductionReceiptView.designer.cs">
+      <DependentUpon>ProductionReceiptView.cs</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.Config" />
+    <None Include="DataSets\DataSetPrintProductionOrder.xsc">
+      <DependentUpon>DataSetPrintProductionOrder.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\DataSetPrintProductionOrder.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetPrintProductionOrder.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSets\DataSetPrintProductionOrder.xss">
+      <DependentUpon>DataSetPrintProductionOrder.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\DataSetPrintProductionReceipt.xsc">
+      <DependentUpon>DataSetPrintProductionReceipt.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\DataSetPrintProductionReceipt.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetPrintProductionReceipt.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSets\DataSetPrintProductionReceipt.xss">
+      <DependentUpon>DataSetPrintProductionReceipt.xsd</DependentUpon>
+    </None>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSets\DataSetBillofMaterials.xsc">
+      <DependentUpon>DataSetBillofMaterials.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\DataSetBillofMaterials.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetBillofMaterials.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSets\DataSetBillofMaterials.xss">
+      <DependentUpon>DataSetBillofMaterials.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\DataSetProductionOrderReportProductWise.xsc">
+      <DependentUpon>DataSetProductionOrderReportProductWise.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\DataSetProductionOrderReportProductWise.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetProductionOrderReportProductWise.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSets\DataSetProductionOrderReportProductWise.xss">
+      <DependentUpon>DataSetProductionOrderReportProductWise.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\DataSetProductionOrderVoucherWise.xsc">
+      <DependentUpon>DataSetProductionOrderVoucherWise.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\DataSetProductionOrderVoucherWise.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetProductionOrderVoucherWise.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSets\DataSetProductionOrderVoucherWise.xss">
+      <DependentUpon>DataSetProductionOrderVoucherWise.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\DataSetProductionReceiptReportProductWise.xsc">
+      <DependentUpon>DataSetProductionReceiptReportProductWise.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\DataSetProductionReceiptReportProductWise.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetProductionReceiptReportProductWise.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSets\DataSetProductionReceiptReportProductWise.xss">
+      <DependentUpon>DataSetProductionReceiptReportProductWise.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\DataSetProductionReceiptReportVoucherWise.xsc">
+      <DependentUpon>DataSetProductionReceiptReportVoucherWise.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\DataSetProductionReceiptReportVoucherWise.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetProductionReceiptReportVoucherWise.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSets\DataSetProductionReceiptReportVoucherWise.xss">
+      <DependentUpon>DataSetProductionReceiptReportVoucherWise.xsd</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{508349B6-6B84-4DF5-91F0-309BEEBAD82D}" />
+    <Service Include="{C0C07587-41A7-46C8-8FBD-3F9C8EBE2DDC}" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Masters\BillofMaterialsView.ar-QA.resx">
+      <DependentUpon>BillofMaterialsView.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Masters\BillofMaterialsView.fr-FR.resx">
+      <DependentUpon>BillofMaterialsView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Masters\BillofMaterialsView.resx">
+      <DependentUpon>BillofMaterialsView.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Masters\MachineView.ar-QA.resx">
+      <DependentUpon>MachineView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Masters\MachineView.resx">
+      <DependentUpon>MachineView.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Masters\ResourceView.ar-QA.resx">
+      <DependentUpon>ResourceView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Masters\ResourceView.resx">
+      <DependentUpon>ResourceView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Masters\StageView.ar-QA.resx">
+      <DependentUpon>StageView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Masters\StageView.resx">
+      <DependentUpon>StageView.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <None Include="PRD.Reports\rptProductionOrderReportSummary.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="PRD.Reports\rptProductionOrderReportDetail.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="PRD.Reports\rptProductionOrderReportDetailSub.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="PRD.Reports\rptProductionOrderReportDetailAnalysisSub.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="PRD.Reports\rptProductionOrderReportProductWiseSummary.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="PRD.Reports\rptProductionOrderReportProductWiseDetail.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="PRD.Reports\rptProductionReceiptReportDetail.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="PRD.Reports\rptProductionReceiptReportDetailAnalysisSub.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="PRD.Reports\rptProductionReceiptReportDetailSub.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="PRD.Reports\rptProductionReceiptReportProductWiseDetail.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="PRD.Reports\rptProductionReceiptReportProductWiseSummary.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="PRD.Reports\rptProductionReceiptReportSummary.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="PRD.PrintFormats\Crystal Report\PrintProductionOrder.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>PrintProductionOrder.cs</LastGenOutput>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="PRD.PrintFormats\Crystal Report\PrintProductionReceipt.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>PrintProductionReceipt.cs</LastGenOutput>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="PRD.PrintFormats\RDLC\PrintProductionOrder.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="PRD.PrintFormats\RDLC\PrintProductionReceipt.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <EmbeddedResource Include="Reports\BillofMaterialsReportView.ar-QA.resx">
+      <DependentUpon>BillofMaterialsReportView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\BillofMaterialsReportView.resx">
+      <DependentUpon>BillofMaterialsReportView.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="PRD.Reports\rptBillOfMaterialsReport.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <EmbeddedResource Include="Reports\ProductionOrderReportView.ar-QA.resx">
+      <DependentUpon>ProductionOrderReportView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\ProductionOrderReportView.resx">
+      <DependentUpon>ProductionOrderReportView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\ProductionReceiptReportView.ar-QA.resx">
+      <DependentUpon>ProductionReceiptReportView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\ProductionReceiptReportView.resx">
+      <DependentUpon>ProductionReceiptReportView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubForms\BatchSelectionView.ar-QA.resx">
+      <DependentUpon>BatchSelectionView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubForms\BatchSelectionView.resx">
+      <DependentUpon>BatchSelectionView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubForms\ExpressionValueView.resx">
+      <DependentUpon>ExpressionValueView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubForms\ItemSearchReportView.ar-QA.resx">
+      <DependentUpon>ItemSearchReportView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubForms\ItemSearchReportView.fr-FR.resx">
+      <DependentUpon>ItemSearchReportView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubForms\ItemSearchReportView.resx">
+      <DependentUpon>ItemSearchReportView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubForms\ItemSearchView.ar-QA.resx">
+      <DependentUpon>ItemSearchView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubForms\ItemSearchView.fr-FR.resx">
+      <DependentUpon>ItemSearchView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubForms\ItemSearchView.resx">
+      <DependentUpon>ItemSearchView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubForms\MultiRateSelectionView.ar-QA.resx">
+      <DependentUpon>MultiRateSelectionView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubForms\MultiRateSelectionView.resx">
+      <DependentUpon>MultiRateSelectionView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubForms\NewBatchView.ar-QA.resx">
+      <DependentUpon>NewBatchView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubForms\NewBatchView.fr-FR.resx">
+      <DependentUpon>NewBatchView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubForms\NewBatchView.resx">
+      <DependentUpon>NewBatchView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubForms\NewProductView.ar-QA.resx">
+      <DependentUpon>NewProductView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubForms\NewProductView.fr-FR.resx">
+      <DependentUpon>NewProductView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubForms\NewProductView.resx">
+      <DependentUpon>NewProductView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubForms\ProductionOrderAnalysisView.ar-QA.resx">
+      <DependentUpon>ProductionOrderAnalysisView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubForms\ProductionOrderAnalysisView.fr-FR.resx">
+      <DependentUpon>ProductionOrderAnalysisView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubForms\ProductionOrderAnalysisView.resx">
+      <DependentUpon>ProductionOrderAnalysisView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubForms\ProductionReceiptAnalysisView.ar-QA.resx">
+      <DependentUpon>ProductionReceiptAnalysisView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubForms\ProductionReceiptAnalysisView.fr-FR.resx">
+      <DependentUpon>ProductionReceiptAnalysisView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubForms\ProductionReceiptAnalysisView.resx">
+      <DependentUpon>ProductionReceiptAnalysisView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubForms\ProductionReceiveMappingView.ar-QA.resx">
+      <DependentUpon>ProductionReceiveMappingView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubForms\ProductionReceiveMappingView.fr-FR.resx">
+      <DependentUpon>ProductionReceiveMappingView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubForms\ProductionReceiveMappingView.resx">
+      <DependentUpon>ProductionReceiveMappingView.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubForms\ProductionSalesMappingView.ar-QA.resx">
+      <DependentUpon>ProductionSalesMappingView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubForms\ProductionSalesMappingView.fr-FR.resx">
+      <DependentUpon>ProductionSalesMappingView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubForms\ProductionSalesMappingView.resx">
+      <DependentUpon>ProductionSalesMappingView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubForms\ResourceSearchView.ar-QA.resx">
+      <DependentUpon>ResourceSearchView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubForms\ResourceSearchView.fr-FR.resx">
+      <DependentUpon>ResourceSearchView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubForms\ResourceSearchView.resx">
+      <DependentUpon>ResourceSearchView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubForms\SelectBatchView.ar-QA.resx">
+      <DependentUpon>SelectBatchView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubForms\SelectBatchView.fr-FR.resx">
+      <DependentUpon>SelectBatchView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubForms\SelectBatchView.resx">
+      <DependentUpon>SelectBatchView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubForms\SelectSerialNoView.ar-QA.resx">
+      <DependentUpon>SelectSerialNoView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubForms\SelectSerialNoView.resx">
+      <DependentUpon>SelectSerialNoView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubForms\UnitSelectionView.ar-QA.resx">
+      <DependentUpon>UnitSelectionView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubForms\UnitSelectionView.resx">
+      <DependentUpon>UnitSelectionView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transactions\ProductionOrderView.ar-QA.resx">
+      <DependentUpon>ProductionOrderView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transactions\ProductionOrderView.fr-FR.resx">
+      <DependentUpon>ProductionOrderView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transactions\ProductionOrderView.resx">
+      <DependentUpon>ProductionOrderView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transactions\ProductionReceiptView.ar-QA.resx">
+      <DependentUpon>ProductionReceiptView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transactions\ProductionReceiptView.fr-FR.resx">
+      <DependentUpon>ProductionReceiptView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transactions\ProductionReceiptView.resx">
+      <DependentUpon>ProductionReceiptView.cs</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>This project references NuGet package(s) that are missing on this computer. Use NuGet Package Restore to download them.  For more information, see http://go.microsoft.com/fwlink/?LinkID=322105. The missing file is {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\packages\EntityFramework.6.5.2\build\EntityFramework.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\EntityFramework.6.5.2\build\EntityFramework.props'))" />
+    <Error Condition="!Exists('..\packages\EntityFramework.6.5.2\build\EntityFramework.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\EntityFramework.6.5.2\build\EntityFramework.targets'))" />
+  </Target>
+  <Import Project="..\packages\EntityFramework.6.5.2\build\EntityFramework.targets" Condition="Exists('..\packages\EntityFramework.6.5.2\build\EntityFramework.targets')" />
+</Project>

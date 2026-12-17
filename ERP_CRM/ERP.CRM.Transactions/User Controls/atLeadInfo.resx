@@ -1,0 +1,584 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <assembly alias="mscorlib" name="mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="lblLeadRating.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="lblLeadRating.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="lblLeadRating.Location" type="System.Drawing.Point, System.Drawing">
+    <value>21, 169</value>
+  </data>
+  <data name="lblLeadRating.Size" type="System.Drawing.Size, System.Drawing">
+    <value>78, 18</value>
+  </data>
+  <data name="lblLeadRating.TabIndex" type="System.Int32, mscorlib">
+    <value>14</value>
+  </data>
+  <data name="lblLeadRating.Text" xml:space="preserve">
+    <value>Lead Rating</value>
+  </data>
+  <data name="&gt;&gt;lblLeadRating.Name" xml:space="preserve">
+    <value>lblLeadRating</value>
+  </data>
+  <data name="&gt;&gt;lblLeadRating.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;lblLeadRating.Parent" xml:space="preserve">
+    <value>pnlToolTip</value>
+  </data>
+  <data name="&gt;&gt;lblLeadRating.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="atRating1.Enabled" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="atRating1.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="atRating1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>137, 162</value>
+  </data>
+  <data name="atRating1.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>3, 4, 3, 4</value>
+  </data>
+  <data name="atRating1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>161, 29</value>
+  </data>
+  <data name="atRating1.TabIndex" type="System.Int32, mscorlib">
+    <value>13</value>
+  </data>
+  <data name="&gt;&gt;atRating1.Name" xml:space="preserve">
+    <value>atRating1</value>
+  </data>
+  <data name="&gt;&gt;atRating1.Type" xml:space="preserve">
+    <value>atACC.CRM.Transactions.User_Controls.atStarRating, atACC.CRM.Transactions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;atRating1.Parent" xml:space="preserve">
+    <value>pnlToolTip</value>
+  </data>
+  <data name="&gt;&gt;atRating1.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="lblLeadStatusValue.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblLeadStatusValue.Location" type="System.Drawing.Point, System.Drawing">
+    <value>134, 125</value>
+  </data>
+  <data name="lblLeadStatusValue.Size" type="System.Drawing.Size, System.Drawing">
+    <value>248, 18</value>
+  </data>
+  <data name="lblLeadStatusValue.TabIndex" type="System.Int32, mscorlib">
+    <value>12</value>
+  </data>
+  <data name="lblLeadStatusValue.Text" xml:space="preserve">
+    <value>..</value>
+  </data>
+  <data name="&gt;&gt;lblLeadStatusValue.Name" xml:space="preserve">
+    <value>lblLeadStatusValue</value>
+  </data>
+  <data name="&gt;&gt;lblLeadStatusValue.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;lblLeadStatusValue.Parent" xml:space="preserve">
+    <value>pnlToolTip</value>
+  </data>
+  <data name="&gt;&gt;lblLeadStatusValue.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="lblLeadStatus.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblLeadStatus.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblLeadStatus.Location" type="System.Drawing.Point, System.Drawing">
+    <value>21, 125</value>
+  </data>
+  <data name="lblLeadStatus.Size" type="System.Drawing.Size, System.Drawing">
+    <value>78, 18</value>
+  </data>
+  <data name="lblLeadStatus.TabIndex" type="System.Int32, mscorlib">
+    <value>11</value>
+  </data>
+  <data name="lblLeadStatus.Text" xml:space="preserve">
+    <value>Lead Status</value>
+  </data>
+  <data name="&gt;&gt;lblLeadStatus.Name" xml:space="preserve">
+    <value>lblLeadStatus</value>
+  </data>
+  <data name="&gt;&gt;lblLeadStatus.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;lblLeadStatus.Parent" xml:space="preserve">
+    <value>pnlToolTip</value>
+  </data>
+  <data name="&gt;&gt;lblLeadStatus.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="lblClose.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblClose.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 11.25pt</value>
+  </data>
+  <data name="lblClose.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblClose.Location" type="System.Drawing.Point, System.Drawing">
+    <value>379, 0</value>
+  </data>
+  <data name="lblClose.Size" type="System.Drawing.Size, System.Drawing">
+    <value>18, 20</value>
+  </data>
+  <data name="lblClose.TabIndex" type="System.Int32, mscorlib">
+    <value>10</value>
+  </data>
+  <data name="lblClose.Text" xml:space="preserve">
+    <value>X</value>
+  </data>
+  <data name="&gt;&gt;lblClose.Name" xml:space="preserve">
+    <value>lblClose</value>
+  </data>
+  <data name="&gt;&gt;lblClose.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;lblClose.Parent" xml:space="preserve">
+    <value>pnlToolTip</value>
+  </data>
+  <data name="&gt;&gt;lblClose.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="lblLeadModeValue.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblLeadModeValue.Location" type="System.Drawing.Point, System.Drawing">
+    <value>134, 101</value>
+  </data>
+  <data name="lblLeadModeValue.Size" type="System.Drawing.Size, System.Drawing">
+    <value>248, 18</value>
+  </data>
+  <data name="lblLeadModeValue.TabIndex" type="System.Int32, mscorlib">
+    <value>9</value>
+  </data>
+  <data name="lblLeadModeValue.Text" xml:space="preserve">
+    <value>..</value>
+  </data>
+  <data name="&gt;&gt;lblLeadModeValue.Name" xml:space="preserve">
+    <value>lblLeadModeValue</value>
+  </data>
+  <data name="&gt;&gt;lblLeadModeValue.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;lblLeadModeValue.Parent" xml:space="preserve">
+    <value>pnlToolTip</value>
+  </data>
+  <data name="&gt;&gt;lblLeadModeValue.ZOrder" xml:space="preserve">
+    <value>5</value>
+  </data>
+  <data name="lblLeadSourceValue.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblLeadSourceValue.Location" type="System.Drawing.Point, System.Drawing">
+    <value>134, 78</value>
+  </data>
+  <data name="lblLeadSourceValue.Size" type="System.Drawing.Size, System.Drawing">
+    <value>248, 18</value>
+  </data>
+  <data name="lblLeadSourceValue.TabIndex" type="System.Int32, mscorlib">
+    <value>8</value>
+  </data>
+  <data name="lblLeadSourceValue.Text" xml:space="preserve">
+    <value>..</value>
+  </data>
+  <data name="&gt;&gt;lblLeadSourceValue.Name" xml:space="preserve">
+    <value>lblLeadSourceValue</value>
+  </data>
+  <data name="&gt;&gt;lblLeadSourceValue.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;lblLeadSourceValue.Parent" xml:space="preserve">
+    <value>pnlToolTip</value>
+  </data>
+  <data name="&gt;&gt;lblLeadSourceValue.ZOrder" xml:space="preserve">
+    <value>6</value>
+  </data>
+  <data name="lblMobileNoValue.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblMobileNoValue.Location" type="System.Drawing.Point, System.Drawing">
+    <value>134, 55</value>
+  </data>
+  <data name="lblMobileNoValue.Size" type="System.Drawing.Size, System.Drawing">
+    <value>248, 18</value>
+  </data>
+  <data name="lblMobileNoValue.TabIndex" type="System.Int32, mscorlib">
+    <value>7</value>
+  </data>
+  <data name="lblMobileNoValue.Text" xml:space="preserve">
+    <value>..</value>
+  </data>
+  <data name="&gt;&gt;lblMobileNoValue.Name" xml:space="preserve">
+    <value>lblMobileNoValue</value>
+  </data>
+  <data name="&gt;&gt;lblMobileNoValue.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;lblMobileNoValue.Parent" xml:space="preserve">
+    <value>pnlToolTip</value>
+  </data>
+  <data name="&gt;&gt;lblMobileNoValue.ZOrder" xml:space="preserve">
+    <value>7</value>
+  </data>
+  <data name="atLabel1.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="atLabel1.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 12pt</value>
+  </data>
+  <data name="atLabel1.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="atLabel1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>114, 55</value>
+  </data>
+  <data name="atLabel1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>14, 132</value>
+  </data>
+  <data name="atLabel1.TabIndex" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
+  <data name="atLabel1.Text" xml:space="preserve">
+    <value>:
+:
+:
+:
+
+:</value>
+  </data>
+  <data name="&gt;&gt;atLabel1.Name" xml:space="preserve">
+    <value>atLabel1</value>
+  </data>
+  <data name="&gt;&gt;atLabel1.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;atLabel1.Parent" xml:space="preserve">
+    <value>pnlToolTip</value>
+  </data>
+  <data name="&gt;&gt;atLabel1.ZOrder" xml:space="preserve">
+    <value>8</value>
+  </data>
+  <data name="lblLeadMode.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblLeadMode.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblLeadMode.Location" type="System.Drawing.Point, System.Drawing">
+    <value>21, 101</value>
+  </data>
+  <data name="lblLeadMode.Size" type="System.Drawing.Size, System.Drawing">
+    <value>75, 18</value>
+  </data>
+  <data name="lblLeadMode.TabIndex" type="System.Int32, mscorlib">
+    <value>5</value>
+  </data>
+  <data name="lblLeadMode.Text" xml:space="preserve">
+    <value>Lead Mode</value>
+  </data>
+  <data name="&gt;&gt;lblLeadMode.Name" xml:space="preserve">
+    <value>lblLeadMode</value>
+  </data>
+  <data name="&gt;&gt;lblLeadMode.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;lblLeadMode.Parent" xml:space="preserve">
+    <value>pnlToolTip</value>
+  </data>
+  <data name="&gt;&gt;lblLeadMode.ZOrder" xml:space="preserve">
+    <value>9</value>
+  </data>
+  <data name="lblLeadSource.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblLeadSource.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblLeadSource.Location" type="System.Drawing.Point, System.Drawing">
+    <value>21, 78</value>
+  </data>
+  <data name="lblLeadSource.Size" type="System.Drawing.Size, System.Drawing">
+    <value>81, 18</value>
+  </data>
+  <data name="lblLeadSource.TabIndex" type="System.Int32, mscorlib">
+    <value>4</value>
+  </data>
+  <data name="lblLeadSource.Text" xml:space="preserve">
+    <value>Lead Source</value>
+  </data>
+  <data name="&gt;&gt;lblLeadSource.Name" xml:space="preserve">
+    <value>lblLeadSource</value>
+  </data>
+  <data name="&gt;&gt;lblLeadSource.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;lblLeadSource.Parent" xml:space="preserve">
+    <value>pnlToolTip</value>
+  </data>
+  <data name="&gt;&gt;lblLeadSource.ZOrder" xml:space="preserve">
+    <value>10</value>
+  </data>
+  <data name="lblMobileNo.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblMobileNo.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblMobileNo.Location" type="System.Drawing.Point, System.Drawing">
+    <value>21, 55</value>
+  </data>
+  <data name="lblMobileNo.Size" type="System.Drawing.Size, System.Drawing">
+    <value>73, 18</value>
+  </data>
+  <data name="lblMobileNo.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="lblMobileNo.Text" xml:space="preserve">
+    <value>Mobile No.</value>
+  </data>
+  <data name="&gt;&gt;lblMobileNo.Name" xml:space="preserve">
+    <value>lblMobileNo</value>
+  </data>
+  <data name="&gt;&gt;lblMobileNo.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;lblMobileNo.Parent" xml:space="preserve">
+    <value>pnlToolTip</value>
+  </data>
+  <data name="&gt;&gt;lblMobileNo.ZOrder" xml:space="preserve">
+    <value>11</value>
+  </data>
+  <data name="lblLeadName.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblLeadName.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans SemiBold, 11.25pt, style=Bold</value>
+  </data>
+  <data name="lblLeadName.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblLeadName.Location" type="System.Drawing.Point, System.Drawing">
+    <value>5, 23</value>
+  </data>
+  <data name="lblLeadName.Size" type="System.Drawing.Size, System.Drawing">
+    <value>92, 20</value>
+  </data>
+  <data name="lblLeadName.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="lblLeadName.Text" xml:space="preserve">
+    <value>Lead Name</value>
+  </data>
+  <data name="&gt;&gt;lblLeadName.Name" xml:space="preserve">
+    <value>lblLeadName</value>
+  </data>
+  <data name="&gt;&gt;lblLeadName.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;lblLeadName.Parent" xml:space="preserve">
+    <value>pnlToolTip</value>
+  </data>
+  <data name="&gt;&gt;lblLeadName.ZOrder" xml:space="preserve">
+    <value>12</value>
+  </data>
+  <data name="lblLeadDetails.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Top</value>
+  </data>
+  <data name="lblLeadDetails.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblLeadDetails.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
+  </data>
+  <data name="lblLeadDetails.Size" type="System.Drawing.Size, System.Drawing">
+    <value>396, 21</value>
+  </data>
+  <data name="lblLeadDetails.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblLeadDetails.Text" xml:space="preserve">
+    <value>Lead Details</value>
+  </data>
+  <data name="&gt;&gt;lblLeadDetails.Name" xml:space="preserve">
+    <value>lblLeadDetails</value>
+  </data>
+  <data name="&gt;&gt;lblLeadDetails.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;lblLeadDetails.Parent" xml:space="preserve">
+    <value>pnlToolTip</value>
+  </data>
+  <data name="&gt;&gt;lblLeadDetails.ZOrder" xml:space="preserve">
+    <value>13</value>
+  </data>
+  <data name="pnlToolTip.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Fill</value>
+  </data>
+  <data name="pnlToolTip.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="pnlToolTip.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
+  </data>
+  <data name="pnlToolTip.Size" type="System.Drawing.Size, System.Drawing">
+    <value>398, 218</value>
+  </data>
+  <data name="pnlToolTip.TabIndex" type="System.Int32, mscorlib">
+    <value>338</value>
+  </data>
+  <data name="&gt;&gt;pnlToolTip.Name" xml:space="preserve">
+    <value>pnlToolTip</value>
+  </data>
+  <data name="&gt;&gt;pnlToolTip.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atPanel, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;pnlToolTip.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;pnlToolTip.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <metadata name="$this.Localizable" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <data name="$this.Size" type="System.Drawing.Size, System.Drawing">
+    <value>398, 218</value>
+  </data>
+  <data name="&gt;&gt;$this.Name" xml:space="preserve">
+    <value>atLeadInfo</value>
+  </data>
+  <data name="&gt;&gt;$this.Type" xml:space="preserve">
+    <value>System.Windows.Forms.UserControl, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+</root>

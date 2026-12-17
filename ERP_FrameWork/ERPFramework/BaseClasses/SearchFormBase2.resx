@@ -1,0 +1,881 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="tsBarcode.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Bottom, Left</value>
+  </data>
+  <data name="tsBarcode.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="tsBarcode.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 9pt, style=Bold</value>
+  </data>
+  <data name="tsBarcode.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAABGdBTUEAALGPC/xhBQAAAV9JREFUOE/d
+        0z8oRWEYx/ETqYuSfyXjLSwMFoOuDNem7sJgMVhIKQOLkmyUzb/8Ld2FYmI12E0GciOL1UDIQBzf332f
+        e9Ipt3vOYPCrT+f0vO/z3Hvfc4/3/+L7fjfm0Wml+GFIEi/I4hkNthQvDOjCG2agdNhStNCYxgTa0YJL
+        bNhytNC4BOUVHxiwpeihuQafuEIPlAtbjh6aG92MfFJ2zdlyvDDg0M3xc3adtKXiYWMdpnCCI/RavQLj
+        WEHGak1oRiVaVQtCQU9tDTr0cLZRbVu1tx6reIf+h/dQdnCKWW06U6VIbjCCWugchzCHR4RzrIEZd19S
+        HqCzXMe0CpYvbKJKA8twjXD0ii1jAVs/aFg/DqDcIW2n4kJhLL/k/nNP7jbIOXZRGLgHvSnaqw8MzjgI
+        xQT20YZyDEJNv0U/O2XtpYUGHcUwblGInu4iErYtemjWN+7DKJJW/qt43jcuRXJCdHVaFgAAAABJRU5E
+        rkJggg==
+</value>
+  </data>
+  <data name="tsBarcode.ImageAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleLeft</value>
+  </data>
+  <data name="tsBarcode.Location" type="System.Drawing.Point, System.Drawing">
+    <value>3, 3</value>
+  </data>
+  <data name="tsBarcode.Size" type="System.Drawing.Size, System.Drawing">
+    <value>95, 39</value>
+  </data>
+  <assembly alias="mscorlib" name="mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="tsBarcode.TabIndex" type="System.Int32, mscorlib">
+    <value>73</value>
+  </data>
+  <data name="tsBarcode.Text" xml:space="preserve">
+    <value>Barcode</value>
+  </data>
+  <data name="tsBarcode.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleLeft</value>
+  </data>
+  <data name="tsBarcode.TextImageRelation" type="System.Windows.Forms.TextImageRelation, System.Windows.Forms">
+    <value>ImageBeforeText</value>
+  </data>
+  <data name="&gt;&gt;tsBarcode.Name" xml:space="preserve">
+    <value>tsBarcode</value>
+  </data>
+  <data name="&gt;&gt;tsBarcode.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;tsBarcode.Parent" xml:space="preserve">
+    <value>pnlflow</value>
+  </data>
+  <data name="&gt;&gt;tsBarcode.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="tsSearch.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Bottom, Left</value>
+  </data>
+  <data name="tsSearch.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="tsSearch.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 9pt, style=Bold</value>
+  </data>
+  <data name="tsSearch.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAABGdBTUEAALGPC/xhBQAAAV5JREFUOE+9
+        1MErg3Ecx/G5cGJWpDBKXJUcnNnObv4IS7sQx0fsMLWLCyc7UJRcRCkt+QOMotzcHFw4kSj9vL8/35+e
+        PfM81rPap17t+X3X79Pz7LctYYyZwA2+ECcvKCRcWFzbcfPJusK4dxbMoiuUbCIV0ygky/7CDbuIEfb2
+        /FS0opDXETxgDvI4ch2mqHsiC/txiGl06nWYed3T2kcexhVm0a3Xoog2zGAPFexgCh24RcOFl0hiFe/Y
+        Qh5lfGABA8jVFYaF9+XOpGxSRzasM/jEOLrcUBJ1KEPYxbbdEAjzI5R0WVf419emFxfI2w2BMF/HgS5r
+        C8PC+3IAZV3WhPkJPF02XCinKQeQ0ZENa3mSN6R1ZIfPOEMf/D96v3bIacoByGe2hlO84gnHSLnCAv7L
+        HdKQ0yxhHx4G4f5Pq/gtzWIJKxHkDpN2gy/MxvAIybmOmwtFUnpvjPG+AcB4tR2vMHj7AAAAAElFTkSu
+        QmCC
+</value>
+  </data>
+  <data name="tsSearch.Location" type="System.Drawing.Point, System.Drawing">
+    <value>599, 3</value>
+  </data>
+  <data name="tsSearch.Size" type="System.Drawing.Size, System.Drawing">
+    <value>93, 39</value>
+  </data>
+  <data name="tsSearch.TabIndex" type="System.Int32, mscorlib">
+    <value>72</value>
+  </data>
+  <data name="tsSearch.Text" xml:space="preserve">
+    <value> Searc&amp;h</value>
+  </data>
+  <data name="tsSearch.TextImageRelation" type="System.Windows.Forms.TextImageRelation, System.Windows.Forms">
+    <value>ImageBeforeText</value>
+  </data>
+  <data name="&gt;&gt;tsSearch.Name" xml:space="preserve">
+    <value>tsSearch</value>
+  </data>
+  <data name="&gt;&gt;tsSearch.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;tsSearch.Parent" xml:space="preserve">
+    <value>pnlflow</value>
+  </data>
+  <data name="&gt;&gt;tsSearch.ZOrder" xml:space="preserve">
+    <value>6</value>
+  </data>
+  <data name="tsPrint.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Bottom, Left</value>
+  </data>
+  <data name="tsPrint.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="tsPrint.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 9pt, style=Bold</value>
+  </data>
+  <data name="tsPrint.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAABGdBTUEAALGPC/xhBQAAATNJREFUOE/N
+        lT1OQkEUhd8GWIAU2BhL3AtLsDW6AxJDRUdoTAglmtBpLcHYaEFBZWNBRUy00RAL4h/jd+ZdETKjjx8L
+        T/Llce6de5IHM0MyK+fcNlzDO2TpDS5h08ZD0byAR6hBNYM6PMOZjYei+QRNs5libRuGZkPRHMGR2Uyx
+        tgV3ZkP9z0AKeTiBW/gAhQ4WRD+KdoRmj2FDgR1YVa/QhbF3zp0rUMVVVba33Eute5FZR9o2OWh4h9YN
+        DBQL7EPsZMS4gTnFApfdNnNS8SH9OJUP5NkDnesYvR8C71U8gIm3qb4CK6AvO0YlEqiMfdXV2IFd0H76
+        LbDkB0x4BepC0WzRyt+iOD16PGOvfOgXmvDh0ZsVzT+/vnSMFLrMBXtq46FobsEVLPoXoBu+YOMoST4B
+        gCnvYYLu5ZoAAAAASUVORK5CYII=
+</value>
+  </data>
+  <data name="tsPrint.Location" type="System.Drawing.Point, System.Drawing">
+    <value>500, 3</value>
+  </data>
+  <data name="tsPrint.Size" type="System.Drawing.Size, System.Drawing">
+    <value>93, 39</value>
+  </data>
+  <data name="tsPrint.TabIndex" type="System.Int32, mscorlib">
+    <value>71</value>
+  </data>
+  <data name="tsPrint.Text" xml:space="preserve">
+    <value> &amp;Print</value>
+  </data>
+  <data name="tsPrint.TextImageRelation" type="System.Windows.Forms.TextImageRelation, System.Windows.Forms">
+    <value>ImageBeforeText</value>
+  </data>
+  <data name="&gt;&gt;tsPrint.Name" xml:space="preserve">
+    <value>tsPrint</value>
+  </data>
+  <data name="&gt;&gt;tsPrint.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;tsPrint.Parent" xml:space="preserve">
+    <value>pnlflow</value>
+  </data>
+  <data name="&gt;&gt;tsPrint.ZOrder" xml:space="preserve">
+    <value>5</value>
+  </data>
+  <data name="tsDelete.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Bottom, Left</value>
+  </data>
+  <data name="tsDelete.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="tsDelete.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 9pt, style=Bold</value>
+  </data>
+  <data name="tsDelete.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAABGdBTUEAALGPC/xhBQAAANpJREFUOE/t
+        kzEKwkAURHMVbTxAsPIAsdLeQ+QcNmnsvIK9WCiC6BX0DIaAhZ1YrDPZCS5Zohtt8+DB8v/8aUKiJowx
+        MbzAOmcYKxYOjnbwBhdwLvnmbKtYMwhN4crxDq+1GeWMO3c2UY0FgxQ+4K/wNlVdWZjA5Z8mqnuDYVYL
+        hZjp3AfLAral0LkPlzZTsoEn+zR7STjjriK4cAD55clIEs64q+gKHbi0mZKu8P/CIZzZpxlLwhl3FR8L
+        c5tpRa5zHyzdXyqUtc59sOzDI3wy+QVmDrCncxBFL7mdDJ3e1V06AAAAAElFTkSuQmCC
+</value>
+  </data>
+  <data name="tsDelete.Location" type="System.Drawing.Point, System.Drawing">
+    <value>401, 3</value>
+  </data>
+  <data name="tsDelete.Size" type="System.Drawing.Size, System.Drawing">
+    <value>93, 39</value>
+  </data>
+  <data name="tsDelete.TabIndex" type="System.Int32, mscorlib">
+    <value>70</value>
+  </data>
+  <data name="tsDelete.Text" xml:space="preserve">
+    <value>&amp;Delete</value>
+  </data>
+  <data name="tsDelete.TextImageRelation" type="System.Windows.Forms.TextImageRelation, System.Windows.Forms">
+    <value>ImageBeforeText</value>
+  </data>
+  <data name="&gt;&gt;tsDelete.Name" xml:space="preserve">
+    <value>tsDelete</value>
+  </data>
+  <data name="&gt;&gt;tsDelete.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;tsDelete.Parent" xml:space="preserve">
+    <value>pnlflow</value>
+  </data>
+  <data name="&gt;&gt;tsDelete.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="tsEdit.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Bottom, Left</value>
+  </data>
+  <data name="tsEdit.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="tsEdit.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 9pt, style=Bold</value>
+  </data>
+  <data name="tsEdit.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAABGdBTUEAALGPC/xhBQAAAUhJREFUOE/l
+        lE8rRFEYh+/422AsWIgsJPIB2CpbH2A2ii9gb2Elq2FloZRSk88wJUUxlpY2yo5iIWuFOp73nPfgdM69
+        zN166mnumfd3f/c2czqZMaYHt/AeU7ziIfZnf4GglAktbCR8QuEMh/S2fAjJm7V0GcFsHz3nWNVRGpcz
+        u7qMkJmLfNHGAR3HuIzZ0WWEzFwk4AR7NRLi5oWFGy4Ssa6REB0WFVZwCqdxDpfxHY80EsJAyC1MQf4Z
+        /3Mh11Xs8wuhTOG2Xs/iA97iRNnCPezGGs6gFArtsoWylWQLPeIq+tJG2ULZl/6tPnAFx7DScSHZcbyz
+        d31zgV0+8IJNu/gFcsN4gz+5wppGbKiJb7iJ9RwXNbuGCyh/iiAnT3hG8sUInsq0APuT8CkPX8JjvMRB
+        W5KC4STO5ziqmWs8QDkg3EYOyLJPryiEW7cJvhwAAAAASUVORK5CYII=
+</value>
+  </data>
+  <data name="tsEdit.Location" type="System.Drawing.Point, System.Drawing">
+    <value>203, 3</value>
+  </data>
+  <data name="tsEdit.Size" type="System.Drawing.Size, System.Drawing">
+    <value>93, 39</value>
+  </data>
+  <data name="tsEdit.TabIndex" type="System.Int32, mscorlib">
+    <value>69</value>
+  </data>
+  <data name="tsEdit.Text" xml:space="preserve">
+    <value> &amp;Edit</value>
+  </data>
+  <data name="tsEdit.TextImageRelation" type="System.Windows.Forms.TextImageRelation, System.Windows.Forms">
+    <value>ImageBeforeText</value>
+  </data>
+  <data name="&gt;&gt;tsEdit.Name" xml:space="preserve">
+    <value>tsEdit</value>
+  </data>
+  <data name="&gt;&gt;tsEdit.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;tsEdit.Parent" xml:space="preserve">
+    <value>pnlflow</value>
+  </data>
+  <data name="&gt;&gt;tsEdit.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="tsSave.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Bottom, Left</value>
+  </data>
+  <data name="tsSave.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="tsSave.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 9pt, style=Bold</value>
+  </data>
+  <data name="tsSave.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAABGdBTUEAALGPC/xhBQAAANtJREFUOE/t
+        lD0KwkAQRmOR1pPE2mNYWQl2YmepoBdJozfwBHoBo42dYGNlKdr6w/omswsmIiYm6XzwyM7OzkcIYT1j
+        TAM3+EBhj1J/c4s3DNH3HLbpOGLNtt6g18QR9mw9R2GBdXfIvZmwizc/QH+ox/Qcz6mWMUv0ZfOVIoFC
+        WHbgtexAkzdwgCeMbD3DBOlA+Q362M5gBw+YIB1YmEoDx/GH+gFmJxqRDGzZfm5kViP+gbafG5nViIoC
+        3fVVRuBdirWuTdf2cyOzGmFWUgQY4RnT13xWL0iGCZ56+VLSF0xJywAAAABJRU5ErkJggg==
+</value>
+  </data>
+  <data name="tsSave.ImageAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleLeft</value>
+  </data>
+  <data name="tsSave.Location" type="System.Drawing.Point, System.Drawing">
+    <value>104, 3</value>
+  </data>
+  <data name="tsSave.Size" type="System.Drawing.Size, System.Drawing">
+    <value>93, 39</value>
+  </data>
+  <data name="tsSave.TabIndex" type="System.Int32, mscorlib">
+    <value>68</value>
+  </data>
+  <data name="tsSave.Text" xml:space="preserve">
+    <value> &amp;Save</value>
+  </data>
+  <data name="tsSave.TextImageRelation" type="System.Windows.Forms.TextImageRelation, System.Windows.Forms">
+    <value>ImageBeforeText</value>
+  </data>
+  <data name="&gt;&gt;tsSave.Name" xml:space="preserve">
+    <value>tsSave</value>
+  </data>
+  <data name="&gt;&gt;tsSave.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;tsSave.Parent" xml:space="preserve">
+    <value>pnlflow</value>
+  </data>
+  <data name="&gt;&gt;tsSave.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="tsNew.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Bottom, Left</value>
+  </data>
+  <data name="tsNew.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="tsNew.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 9pt, style=Bold</value>
+  </data>
+  <data name="tsNew.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAABGdBTUEAALGPC/xhBQAAAHRJREFUOE/t
+        lMEJwCAMRTOWblhH6cU5ulX6YyL2kJaS9tCCDz5IDA9CRPo/zJyR1ZKtHAeSgnSKleOIRF2NKbwAzbLN
+        xcmGdOTs9STTDFCsSJRqmoEU9S6EK0yIN05s5DPQPN/hQ0SirsYrwuP3dX+bH4VoB0e+oiB6+7rEAAAA
+        AElFTkSuQmCC
+</value>
+  </data>
+  <data name="tsNew.Location" type="System.Drawing.Point, System.Drawing">
+    <value>302, 3</value>
+  </data>
+  <data name="tsNew.Size" type="System.Drawing.Size, System.Drawing">
+    <value>93, 39</value>
+  </data>
+  <data name="tsNew.TabIndex" type="System.Int32, mscorlib">
+    <value>67</value>
+  </data>
+  <data name="tsNew.Text" xml:space="preserve">
+    <value> &amp;New</value>
+  </data>
+  <data name="tsNew.TextImageRelation" type="System.Windows.Forms.TextImageRelation, System.Windows.Forms">
+    <value>ImageBeforeText</value>
+  </data>
+  <data name="&gt;&gt;tsNew.Name" xml:space="preserve">
+    <value>tsNew</value>
+  </data>
+  <data name="&gt;&gt;tsNew.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;tsNew.Parent" xml:space="preserve">
+    <value>pnlflow</value>
+  </data>
+  <data name="&gt;&gt;tsNew.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <metadata name="errProvider.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>17, 17</value>
+  </metadata>
+  <metadata name="$this.Localizable" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <data name="$this.AutoScaleDimensions" type="System.Drawing.SizeF, System.Drawing">
+    <value>6, 13</value>
+  </data>
+  <data name="$this.ClientSize" type="System.Drawing.Size, System.Drawing">
+    <value>703, 211</value>
+  </data>
+  <data name="pnlflow.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="pnlflow.AutoSizeMode" type="System.Windows.Forms.AutoSizeMode, System.Windows.Forms">
+    <value>GrowAndShrink</value>
+  </data>
+  <data name="pnlflow.Location" type="System.Drawing.Point, System.Drawing">
+    <value>3, 2</value>
+  </data>
+  <data name="pnlflow.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>0, 0, 0, 0</value>
+  </data>
+  <data name="pnlflow.Size" type="System.Drawing.Size, System.Drawing">
+    <value>695, 45</value>
+  </data>
+  <data name="pnlflow.TabIndex" type="System.Int32, mscorlib">
+    <value>74</value>
+  </data>
+  <data name="&gt;&gt;pnlflow.Name" xml:space="preserve">
+    <value>pnlflow</value>
+  </data>
+  <data name="&gt;&gt;pnlflow.Type" xml:space="preserve">
+    <value>System.Windows.Forms.FlowLayoutPanel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;pnlflow.Parent" xml:space="preserve">
+    <value>panel1</value>
+  </data>
+  <data name="&gt;&gt;pnlflow.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="panel1.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Bottom</value>
+  </data>
+  <data name="panel1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 160</value>
+  </data>
+  <data name="panel1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>703, 51</value>
+  </data>
+  <data name="panel1.TabIndex" type="System.Int32, mscorlib">
+    <value>75</value>
+  </data>
+  <data name="&gt;&gt;panel1.Name" xml:space="preserve">
+    <value>panel1</value>
+  </data>
+  <data name="&gt;&gt;panel1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;panel1.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;panel1.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="picCap.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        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
+        WdG/CNc8m40YicYAAAAASUVORK5CYII=
+</value>
+  </data>
+  <data name="picCap.Location" type="System.Drawing.Point, System.Drawing">
+    <value>7, 1</value>
+  </data>
+  <data name="picCap.Size" type="System.Drawing.Size, System.Drawing">
+    <value>33, 35</value>
+  </data>
+  <data name="picCap.TabIndex" type="System.Int32, mscorlib">
+    <value>116</value>
+  </data>
+  <data name="&gt;&gt;picCap.Name" xml:space="preserve">
+    <value>picCap</value>
+  </data>
+  <data name="&gt;&gt;picCap.Type" xml:space="preserve">
+    <value>System.Windows.Forms.PictureBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;picCap.Parent" xml:space="preserve">
+    <value>pnlHeader</value>
+  </data>
+  <data name="&gt;&gt;picCap.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="lblCaption.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblCaption.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Century Gothic, 15.75pt</value>
+  </data>
+  <data name="lblCaption.Location" type="System.Drawing.Point, System.Drawing">
+    <value>47, 7</value>
+  </data>
+  <data name="lblCaption.Size" type="System.Drawing.Size, System.Drawing">
+    <value>143, 24</value>
+  </data>
+  <data name="lblCaption.TabIndex" type="System.Int32, mscorlib">
+    <value>115</value>
+  </data>
+  <data name="lblCaption.Text" xml:space="preserve">
+    <value>Sales Invoice</value>
+  </data>
+  <data name="&gt;&gt;lblCaption.Name" xml:space="preserve">
+    <value>lblCaption</value>
+  </data>
+  <data name="&gt;&gt;lblCaption.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lblCaption.Parent" xml:space="preserve">
+    <value>pnlHeader</value>
+  </data>
+  <data name="&gt;&gt;lblCaption.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="picMax.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="picMax.BackgroundImage" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAABGdBTUEAALGPC/xhBQAAACBjSFJNAAB6
+        JgAAgIQAAPoAAACA6AAAdTAAAOpgAAA6mAAAF3CculE8AAAACXBIWXMAAA6/AAAOvwE4BVMkAAAAB3RJ
+        TUUH4wcNDA8R+HwCGAAAABl0RVh0U29mdHdhcmUAd3d3Lmlua3NjYXBlLm9yZ5vuPBoAAACiSURBVDhP
+        7ZOxDQIxDEVvABiBhm1AQtDAClQUlKwFDHU1okXwniNQAjko0vKlF/nsb0unOB3q4Z5xgiGdIffaG8EN
+        9jCFMQzJmh699tgbxxYusDLxQ3PQu4PXgAk8C9+G5B57YoD/PDJAS7jCLL5KmbOmR9lzTGEpjesUFtpA
+        bfBfFS3gkMJC5qx9qHaNNaO592uMtW9eJI/mVW56TA3Puesff9E+DyBZDXQAAAAASUVORK5CYII=
+</value>
+  </data>
+  <data name="picMax.BackgroundImageLayout" type="System.Windows.Forms.ImageLayout, System.Windows.Forms">
+    <value>Stretch</value>
+  </data>
+  <data name="picMax.Location" type="System.Drawing.Point, System.Drawing">
+    <value>646, 8</value>
+  </data>
+  <data name="picMax.Size" type="System.Drawing.Size, System.Drawing">
+    <value>18, 20</value>
+  </data>
+  <data name="picMax.TabIndex" type="System.Int32, mscorlib">
+    <value>114</value>
+  </data>
+  <data name="&gt;&gt;picMax.Name" xml:space="preserve">
+    <value>picMax</value>
+  </data>
+  <data name="&gt;&gt;picMax.Type" xml:space="preserve">
+    <value>System.Windows.Forms.PictureBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;picMax.Parent" xml:space="preserve">
+    <value>pnlHeader</value>
+  </data>
+  <data name="&gt;&gt;picMax.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="pcEmail.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="pcEmail.BackgroundImage" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAABGdBTUEAALGPC/xhBQAAACBjSFJNAAB6
+        JgAAgIQAAPoAAACA6AAAdTAAAOpgAAA6mAAAF3CculE8AAAACXBIWXMAAA68AAAOvAGVvHJJAAAAB3RJ
+        TUUH4wgICikJmc0COwAAABl0RVh0U29mdHdhcmUAd3d3Lmlua3NjYXBlLm9yZ5vuPBoAAAFFSURBVEhL
+        7dXNK0RhFMfxhxBFLCw0JBaKQomys/GyULZsFUoh/gRL2YmVlWzIDgsLCwvvL3+U7+/cG8Z97uOae5vV
+        /OozzXlqzuneO2fG1ZIlbdjBXsHUU73dO64xi5mCqNcVXuEesYsLNOsgZ5pwigOod/RClnGHTqsqSwdu
+        sW7VrwHKNJ7QZ9X/0o0HzFsVJTFAGcYbJqzKllHofo9Z9R3vAKWEeyxYFc4c1KPXqvKkDlBaoW/ChlX+
+        rOAG7VYlExygNOAEx6jXQZw67OMMjTpIyZ8D9LB1b4+gZi2xcxxCz6ofaQkOGISWUA9QWcJzbFEHZAgf
+        GLEqmdQB41DzAavC0VXqSiatKo93wBRe0GNVtnRB+6M9+hnvgC1Uss36zGb09iveAUWmOgO0TKvw/ezm
+        sYZL2MZuw/enkYd6qnctoTj3CYo3W3ccH6PAAAAAAElFTkSuQmCC
+</value>
+  </data>
+  <data name="pcEmail.BackgroundImageLayout" type="System.Windows.Forms.ImageLayout, System.Windows.Forms">
+    <value>Stretch</value>
+  </data>
+  <data name="pcEmail.Location" type="System.Drawing.Point, System.Drawing">
+    <value>563, 8</value>
+  </data>
+  <data name="pcEmail.Size" type="System.Drawing.Size, System.Drawing">
+    <value>20, 22</value>
+  </data>
+  <data name="pcEmail.TabIndex" type="System.Int32, mscorlib">
+    <value>113</value>
+  </data>
+  <data name="&gt;&gt;pcEmail.Name" xml:space="preserve">
+    <value>pcEmail</value>
+  </data>
+  <data name="&gt;&gt;pcEmail.Type" xml:space="preserve">
+    <value>System.Windows.Forms.PictureBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;pcEmail.Parent" xml:space="preserve">
+    <value>pnlHeader</value>
+  </data>
+  <data name="&gt;&gt;pcEmail.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="lblMinimize.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="lblMinimize.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Century Gothic, 18pt</value>
+  </data>
+  <data name="lblMinimize.Location" type="System.Drawing.Point, System.Drawing">
+    <value>616, 6</value>
+  </data>
+  <data name="lblMinimize.Size" type="System.Drawing.Size, System.Drawing">
+    <value>21, 26</value>
+  </data>
+  <data name="lblMinimize.TabIndex" type="System.Int32, mscorlib">
+    <value>112</value>
+  </data>
+  <data name="lblMinimize.Text" xml:space="preserve">
+    <value>-</value>
+  </data>
+  <data name="&gt;&gt;lblMinimize.Name" xml:space="preserve">
+    <value>lblMinimize</value>
+  </data>
+  <data name="&gt;&gt;lblMinimize.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lblMinimize.Parent" xml:space="preserve">
+    <value>pnlHeader</value>
+  </data>
+  <data name="&gt;&gt;lblMinimize.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="pcSettings.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="pcSettings.BackgroundImage" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAABGdBTUEAALGPC/xhBQAAACBjSFJNAAB6
+        JgAAgIQAAPoAAACA6AAAdTAAAOpgAAA6mAAAF3CculE8AAAACXBIWXMAAA68AAAOvAGVvHJJAAAAB3RJ
+        TUUH4wcSCRAihEfosgAAABl0RVh0U29mdHdhcmUAd3d3Lmlua3NjYXBlLm9yZ5vuPBoAAAJUSURBVEhL
+        rZY7axVBGIZXBa+NeCEIVok3iIj4A0yixCLRwktAGzsbowjiDUNEK4moASu10DIIwUIFIUFtomjjDVQS
+        LwiCjfoffJ4d52SyZ1c8x7zwkG93z7w7O/N93yRrQJfgO3yGH7AAZlUTsCaE2Ti0h7BxdcPiENbUAl9h
+        Tn6VZefhZAhrcoxj/6oz8B7ewQ6YC8vgLpyCqBXwAY7AWtgLjhE9SnUUHoMz2QJj8Au+wXGIs4/yqy6D
+        y3ULNoFj9dCrTofgXgj/S3roVaoH0BPCprQT7oewXPvhSgjrtBoOwmHYCu5PUcPQF8JyuWnnQljTPBiC
+        j3/+DoDL8BrWQyqzqz+E9doAn6A1v5qWpndgCZg9/s6X9sIXWAlRbeBEZrxYA4vIFOv0RiKXxQGaH4Mp
+        eAQvYCn4NRchVReY6nrqnZe9by6Ta+6PnLnmi0CZ6y7HKnjpjRLpqXee51VyQ8+Cy+LMo3bBDfCFvrhK
+        ufdPsFguwHJvJOoAN9SMeQ6nQfO34LNtYJWn8mv10lPvbD7YuOwtlr8VGqXxK3BDXXOX5SZovhDewHaI
+        cqweJ0BPvWfINLX8U5kRtmg31DXX2JlrPgiprCGXtVLrwF5SlKlotrihk+CypDOPegKxpZdqD9i4mtVt
+        2B3CetkJrQW7YrNyrB7F8ySXh0X60MZ1DdzYYnVHeRbsg4351fQkKw8eC8g9MDXtrAfAjbea3dgos+s6
+        uCdX4RmMgmMrD5woD4tiPzeTLP8on49A2lG9V3rQ/KueQsyQh7A5hLMne1KD/7Zk2W90c3HnYobLEAAA
+        AABJRU5ErkJggg==
+</value>
+  </data>
+  <data name="pcSettings.BackgroundImageLayout" type="System.Windows.Forms.ImageLayout, System.Windows.Forms">
+    <value>Stretch</value>
+  </data>
+  <data name="pcSettings.Location" type="System.Drawing.Point, System.Drawing">
+    <value>589, 7</value>
+  </data>
+  <data name="pcSettings.Size" type="System.Drawing.Size, System.Drawing">
+    <value>20, 22</value>
+  </data>
+  <data name="pcSettings.TabIndex" type="System.Int32, mscorlib">
+    <value>111</value>
+  </data>
+  <data name="&gt;&gt;pcSettings.Name" xml:space="preserve">
+    <value>pcSettings</value>
+  </data>
+  <data name="&gt;&gt;pcSettings.Type" xml:space="preserve">
+    <value>System.Windows.Forms.PictureBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;pcSettings.Parent" xml:space="preserve">
+    <value>pnlHeader</value>
+  </data>
+  <data name="&gt;&gt;pcSettings.ZOrder" xml:space="preserve">
+    <value>5</value>
+  </data>
+  <data name="lblClose.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="lblClose.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblClose.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Century Gothic, 15.75pt</value>
+  </data>
+  <data name="lblClose.Location" type="System.Drawing.Point, System.Drawing">
+    <value>674, 6</value>
+  </data>
+  <data name="lblClose.Size" type="System.Drawing.Size, System.Drawing">
+    <value>23, 24</value>
+  </data>
+  <data name="lblClose.TabIndex" type="System.Int32, mscorlib">
+    <value>110</value>
+  </data>
+  <data name="lblClose.Text" xml:space="preserve">
+    <value>X</value>
+  </data>
+  <data name="lblClose.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleCenter</value>
+  </data>
+  <data name="&gt;&gt;lblClose.Name" xml:space="preserve">
+    <value>lblClose</value>
+  </data>
+  <data name="&gt;&gt;lblClose.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lblClose.Parent" xml:space="preserve">
+    <value>pnlHeader</value>
+  </data>
+  <data name="&gt;&gt;lblClose.ZOrder" xml:space="preserve">
+    <value>6</value>
+  </data>
+  <data name="pnlHeader.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Top</value>
+  </data>
+  <data name="pnlHeader.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
+  </data>
+  <data name="pnlHeader.Size" type="System.Drawing.Size, System.Drawing">
+    <value>703, 38</value>
+  </data>
+  <data name="pnlHeader.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="&gt;&gt;pnlHeader.Name" xml:space="preserve">
+    <value>pnlHeader</value>
+  </data>
+  <data name="&gt;&gt;pnlHeader.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;pnlHeader.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;pnlHeader.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="$this.Icon" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        AAABAAEAICAAAAAAAACoCAAAFgAAACgAAAAgAAAAQAAAAAEACAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAA
+        AAD///8A/v7+APXu7gD49PMA6drbAOXU1ADr3N0A/v39AM2opwD59PQA/Pr6APbu7gDRsLAA//7+AP78
+        /ADz7OwA5NDQAPLp6AD7+PgAtX56APn19QDs3t4A4czMAMmhnwDm09EA38XBAODGwwDfxMEA8OfnAPz5
+        +QDdxMAA7uHhAP7+/wD5+PoA4szLAP38/AC4h4QA9ezsANe6uQCROysAlUExAJM+LACpaWIA+PPzAKts
+        ZQCUPy0AoVhNAPn5/QDi1dsA6drZAOfW1gDAkYwApmJWAJI5KQCUPSgAjzYrANvAwADo19gAkTooAJM8
+        JwCQNysAw5eUAPz8/gDr7PgA1Le4ALJ5dADl09MAvo+MAMOYlQDClpIA1Le2AM+urgDIoJ0A6ez6ANfN
+        3QDhysoAtoF7AO3j5ADZw8QA2sbHANfAwQDUursA1bu7ANa+wADWv78A49PVAPz9/gDT2PMA0LW7APPr
+        6gCye3QA7ODgAJM8LACTPCsAuYWAALmGgQC9jYgAvIuGAMWbmQDq7voAvLPSAOHIxQDbw8MAzKemAJNA
+        LwDjz84AyZ+aAM2nowDLo58AyaCbAM6lnQDMoJcA/f3+AMnO8ADGoKQA7uLhALF4cwCSOycAnVJFAPbw
+        8ACVRDUAkz4wANa8vQDdzM0AyLfFAMu6yQDFs8UAy73NAPf2+gDl6vsAwrHIAOLNzQCUQC4AkjsoAOXS
+        0gCQOCoAna71AD5I7wCXq/cAlqn0AMbT+QD39/0Aur3mANCtqgDStbUAvY6LANi6uQC/kY8A9/j9AEBG
+        5wDN1fUAx8/0AMWptQDizs0Aqm5oAPr39wD9+/wAs3p2AOjX1wCmYlkA4eb7AEJK5AD09fwA3+T6ALuu
+        ywCeVkkAkjspAJxPQQCsbGEAmajzAGBr5gDx8/wAuLXdAN/GwgDOrKsA7uHfAK5yagD9/PsA69vbALuG
+        ewD7+vwAdofuAI2a7QC2ueYA0rOxAL+QjADav78A/Pz9AF1r6wCwu/IA+/v9ALe85wDDnqEA2b27ALR9
+        dwDNrKwAkzwoAMWenQDNq6gA06+tAPLy+QBOW+wAqrXxAKuz6gDCmZwAxpqXAMSdmQDRsrEAxpqTAO3s
+        9AB3ifEAfYztANvf9wD6+vwAydH1AKWt6wDWvr0ApmdcAMCTkADCmJgAuHxrAOvj6ABZZecAZXnwAOjm
+        8QDfyckAol5VAJE5KQD59fQAlUAmAM6trADaz90A0s/kAOXg6QDCk40AyaSjANm+vwCiW1EA9/LzAJdF
+        LwCWPyIAmUMoAJU9JQCjXlMA3cbHAJhJOgDAko4A7eLjAPHp6QCxeXQA0rGvAPTs6wC/kowApF5VAAAA
+        AAAAAAAA/v7+/v7+/v7+/v7+/v7+/v7+/v4y/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/gX+
+        /v7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+BTL+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+
+        /v4yMv7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v74w/7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+
+        /v7+/v7+/iPDZf7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+TXf5/v7+/v7+/v7+/v7+/v7+/v7+
+        /v7+/v7+/v7+/v7+d3vF/v7+/v7+/v7+Hh4eHh4eHh4eHh4eHh7+/v7+/v5mIyT+/v7+/v7+/v6QOicn
+        JzrZHtk6Jycndv7+/v7+/lUFBWH+/v7+/v7+/v40N/Ly8jdGBTo68vI3/P7+/v7+kJD4sP7+/v7+/v7+
+        /vxh/Pz8/JAew/z8/PzF/v7+/v7+Sh5m+f7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v5xkE10/v7+
+        /v7+/v7+/Do6J1paWmFhYWFhYdD+/v7+/v5kVFJI/v7+/v7+/v7+0Do6eyNl0G7F0G5ubx7+/v7+/nHM
+        BrD+/v7+/v7+/v7+2Tp2+Ph4OkZ7fn5+f4j+/v7+t6RU/Kj+/v7+/v7+/v7+Jzr5Ixg3SCOIiYmJif7+
+        /v7+t8aQYf7+/v7+/v7+/v78OjqQI2E3GIiV/v7+/v7+/v6XmHvZ/v7+/v7+/v7+/v50OicFIzR4d4ih
+        /v7+/v7+/v6kZqg0/v7+/v7+/v7+/v52OngP+HioI6nJ/v7+/v7+/qwexTT+/v7+/v7+/v7+/vw6OrDu
+        BTdaorXJ/v7+/v7+t5DDN/7+/v7+/v7+/v7+/vw6OlojRjduI6rJ/v7+/v63zJA3/P7+/v7+/v7+/v7+
+        /vw6OsUjxjfDyMmJ/v7+/svMkDf8/v7+/v7+/v7+/v7+/tA6OtAjwzfQ0cnJ1/7X19BGN/z+/v7+/v7+
+        /v7+/v7+/vw6OvwjRjrc6dfJ3t/pWlQ3/P7+/v7+/v7+/v7+/v7+/tA6N2F3BXbyw0ro6fzFRjf8/v7+
+        /v7+/v7+/v7+/v7+/sMnOqUYD0jv8PLypfiwN/z+/v7+/v7+/v7+/v7+/v7+/vx4Oif8Bk1mkFQPRjc3
+        /v7+/v7+/v7+/v7+/v7+/v7+/vywOjo6+cNURmE3N/z+/v7+/v7+/v7+/v7+/v7+/v7+/v78NDo6Ojo6
+        Nzf8/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/vz9eDRI/P7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+
+        /v7+/v7+/v7+/v//9/////f////z////8/////n////4////+P////x/wAD8f8AA/D/gAHw/4AB+H///
+        /h/wAD8P+AAfD/wADwf+AA+H/gB/h/8AP8P/gB/D/4APw//AB8H/4APB//AAgf/4AAH//AAB//4AAf//
+        AAP//4AD///gB////A//////
+</value>
+  </data>
+  <data name="$this.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>3, 2, 3, 2</value>
+  </data>
+  <data name="$this.StartPosition" type="System.Windows.Forms.FormStartPosition, System.Windows.Forms">
+    <value>CenterScreen</value>
+  </data>
+  <data name="$this.Text" xml:space="preserve">
+    <value>Search Form</value>
+  </data>
+  <data name="&gt;&gt;errProvider.Name" xml:space="preserve">
+    <value>errProvider</value>
+  </data>
+  <data name="&gt;&gt;errProvider.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ErrorProvider, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;$this.Name" xml:space="preserve">
+    <value>SearchFormBase2</value>
+  </data>
+  <data name="&gt;&gt;$this.Type" xml:space="preserve">
+    <value>atACCFramework.BaseClasses.FormBase, atACCFramework, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+</root>

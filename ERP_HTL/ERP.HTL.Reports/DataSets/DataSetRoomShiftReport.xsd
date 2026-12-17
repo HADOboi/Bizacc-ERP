@@ -1,0 +1,122 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="DataSetRoomShiftReport" targetNamespace="http://tempuri.org/DataSetRoomShiftReport.xsd" xmlns:mstns="http://tempuri.org/DataSetRoomShiftReport.xsd" xmlns="http://tempuri.org/DataSetRoomShiftReport.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections>
+          <Connection ConnectionStringObject="Data Source=localhost;Initial Catalog=&quot;Hotel Management and RMS&quot;;Integrated Security=True" IsAppSettingsProperty="false" Modifier="Assembly" Name="acer-pc.Hotel Management and RMS.dbo" ParameterPrefix="@" Provider="System.Data.SqlClient" />
+        </Connections>
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="DataSetRoomShiftReport" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="True" msprop:Generator_DataSetName="DataSetRoomShiftReport" msprop:Generator_UserDSName="DataSetRoomShiftReport">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="SPRoomShiftReport" msprop:Generator_TableClassName="SPRoomShiftReportDataTable" msprop:Generator_TableVarName="tableSPRoomShiftReport" msprop:Generator_RowChangedName="SPRoomShiftReportRowChanged" msprop:Generator_TablePropName="SPRoomShiftReport" msprop:Generator_RowDeletingName="SPRoomShiftReportRowDeleting" msprop:Generator_RowChangingName="SPRoomShiftReportRowChanging" msprop:Generator_RowEvHandlerName="SPRoomShiftReportRowChangeEventHandler" msprop:Generator_RowDeletedName="SPRoomShiftReportRowDeleted" msprop:Generator_RowClassName="SPRoomShiftReportRow" msprop:Generator_UserTableName="SPRoomShiftReport" msprop:Generator_RowEvArgName="SPRoomShiftReportRowChangeEvent">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="VoucherNo" msprop:Generator_ColumnVarNameInTable="columnVoucherNo" msprop:Generator_ColumnPropNameInRow="VoucherNo" msprop:Generator_ColumnPropNameInTable="VoucherNoColumn" msprop:Generator_UserColumnName="VoucherNo" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="VoucherDate" msprop:Generator_ColumnVarNameInTable="columnVoucherDate" msprop:Generator_ColumnPropNameInRow="VoucherDate" msprop:Generator_ColumnPropNameInTable="VoucherDateColumn" msprop:Generator_UserColumnName="VoucherDate" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="FromRoomOrHall" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnFromRoomOrHall" msprop:Generator_ColumnPropNameInRow="FromRoomOrHall" msprop:Generator_ColumnPropNameInTable="FromRoomOrHallColumn" msprop:Generator_UserColumnName="FromRoomOrHall" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="4" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="FromRoomOrHallType" msprop:Generator_ColumnVarNameInTable="columnFromRoomOrHallType" msprop:Generator_ColumnPropNameInRow="FromRoomOrHallType" msprop:Generator_ColumnPropNameInTable="FromRoomOrHallTypeColumn" msprop:Generator_UserColumnName="FromRoomOrHallType" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="500" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="FromRoomOrHallCode" msprop:Generator_ColumnVarNameInTable="columnFromRoomOrHallCode" msprop:Generator_ColumnPropNameInRow="FromRoomOrHallCode" msprop:Generator_ColumnPropNameInTable="FromRoomOrHallCodeColumn" msprop:Generator_UserColumnName="FromRoomOrHallCode" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="FromRoomOrHallName" msprop:Generator_ColumnVarNameInTable="columnFromRoomOrHallName" msprop:Generator_ColumnPropNameInRow="FromRoomOrHallName" msprop:Generator_ColumnPropNameInTable="FromRoomOrHallNameColumn" msprop:Generator_UserColumnName="FromRoomOrHallName" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="500" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="ToRoomOrHall" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnToRoomOrHall" msprop:Generator_ColumnPropNameInRow="ToRoomOrHall" msprop:Generator_ColumnPropNameInTable="ToRoomOrHallColumn" msprop:Generator_UserColumnName="ToRoomOrHall" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="4" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="ToRoomOrHallType" msprop:Generator_ColumnVarNameInTable="columnToRoomOrHallType" msprop:Generator_ColumnPropNameInRow="ToRoomOrHallType" msprop:Generator_ColumnPropNameInTable="ToRoomOrHallTypeColumn" msprop:Generator_UserColumnName="ToRoomOrHallType" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="500" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="ToRoomOrHallCode" msprop:Generator_ColumnVarNameInTable="columnToRoomOrHallCode" msprop:Generator_ColumnPropNameInRow="ToRoomOrHallCode" msprop:Generator_ColumnPropNameInTable="ToRoomOrHallCodeColumn" msprop:Generator_UserColumnName="ToRoomOrHallCode" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="ToRoomOrHallName" msprop:Generator_ColumnVarNameInTable="columnToRoomOrHallName" msprop:Generator_ColumnPropNameInRow="ToRoomOrHallName" msprop:Generator_ColumnPropNameInTable="ToRoomOrHallNameColumn" msprop:Generator_UserColumnName="ToRoomOrHallName" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="500" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="ShiftDate" msprop:Generator_ColumnVarNameInTable="columnShiftDate" msprop:Generator_ColumnPropNameInRow="ShiftDate" msprop:Generator_ColumnPropNameInTable="ShiftDateColumn" msprop:Generator_UserColumnName="ShiftDate" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="Reason" msprop:Generator_ColumnVarNameInTable="columnReason" msprop:Generator_ColumnPropNameInRow="Reason" msprop:Generator_ColumnPropNameInTable="ReasonColumn" msprop:Generator_UserColumnName="Reason" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Employee" msprop:Generator_ColumnVarNameInTable="columnEmployee" msprop:Generator_ColumnPropNameInRow="Employee" msprop:Generator_ColumnPropNameInTable="EmployeeColumn" msprop:Generator_UserColumnName="Employee" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Remarks" msprop:Generator_ColumnVarNameInTable="columnRemarks" msprop:Generator_ColumnPropNameInRow="Remarks" msprop:Generator_ColumnPropNameInTable="RemarksColumn" msprop:Generator_UserColumnName="Remarks" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Guest" msprop:Generator_ColumnVarNameInTable="columnGuest" msprop:Generator_ColumnPropNameInRow="Guest" msprop:Generator_ColumnPropNameInTable="GuestColumn" msprop:Generator_UserColumnName="Guest" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="500" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="CheckInArrivalDate" msprop:Generator_ColumnVarNameInTable="columnCheckInArrivalDate" msprop:Generator_ColumnPropNameInRow="CheckInArrivalDate" msprop:Generator_ColumnPropNameInTable="CheckInArrivalDateColumn" msprop:Generator_UserColumnName="CheckInArrivalDate" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="CheckInDepartureDate" msprop:Generator_ColumnVarNameInTable="columnCheckInDepartureDate" msprop:Generator_ColumnPropNameInRow="CheckInDepartureDate" msprop:Generator_ColumnPropNameInTable="CheckInDepartureDateColumn" msprop:Generator_UserColumnName="CheckInDepartureDate" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="Branch" msprop:Generator_ColumnVarNameInTable="columnBranch" msprop:Generator_ColumnPropNameInRow="Branch" msprop:Generator_ColumnPropNameInTable="BranchColumn" msprop:Generator_UserColumnName="Branch" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

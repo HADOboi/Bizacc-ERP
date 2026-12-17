@@ -1,0 +1,513 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="pnlHeader2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>392, 32</value>
+  </data>
+  <data name="lblHeading.Location" type="System.Drawing.Point, System.Drawing">
+    <value>230, 3</value>
+  </data>
+  <data name="lblHeading.Size" type="System.Drawing.Size, System.Drawing">
+    <value>158, 28</value>
+  </data>
+  <data name="lblHeading.Text" xml:space="preserve">
+    <value>تقرير مقارنة المبيعات</value>
+  </data>
+  <data name="pnlOptionalBar.Location" type="System.Drawing.Point, System.Drawing">
+    <value>4, 39</value>
+  </data>
+  <data name="pnlSearchBy.Location" type="System.Drawing.Point, System.Drawing">
+    <value>4, 98</value>
+  </data>
+  <data name="chkPOS.Location" type="System.Drawing.Point, System.Drawing">
+    <value>72, 94</value>
+  </data>
+  <data name="chkPOS.Size" type="System.Drawing.Size, System.Drawing">
+    <value>73, 22</value>
+  </data>
+  <data name="chkPOS.Text" xml:space="preserve">
+    <value>نقاط البيع</value>
+  </data>
+  <data name="chkSalesReturn.Location" type="System.Drawing.Point, System.Drawing">
+    <value>54, 66</value>
+  </data>
+  <data name="chkSalesReturn.Size" type="System.Drawing.Size, System.Drawing">
+    <value>91, 22</value>
+  </data>
+  <data name="chkSalesReturn.Text" xml:space="preserve">
+    <value>عائد المبيعات</value>
+  </data>
+  <data name="chkSalesInvoice.Location" type="System.Drawing.Point, System.Drawing">
+    <value>42, 38</value>
+  </data>
+  <data name="chkSalesInvoice.Text" xml:space="preserve">
+    <value>فاتورة المبيعات</value>
+  </data>
+  <data name="lblSearchBy.Location" type="System.Drawing.Point, System.Drawing">
+    <value>55, 4</value>
+  </data>
+  <data name="lblSearchBy.Size" type="System.Drawing.Size, System.Drawing">
+    <value>94, 22</value>
+  </data>
+  <data name="lblSearchBy.Text" xml:space="preserve">
+    <value>البحث عن طريق</value>
+  </data>
+  <data name="btnSeperator3.Location" type="System.Drawing.Point, System.Drawing">
+    <value>12, 31</value>
+  </data>
+  <data name="pnlSearchBylist.Location" type="System.Drawing.Point, System.Drawing">
+    <value>4, 2</value>
+  </data>
+  <data name="radProductwise.Location" type="System.Drawing.Point, System.Drawing">
+    <value>57, 38</value>
+  </data>
+  <data name="radProductwise.Size" type="System.Drawing.Size, System.Drawing">
+    <value>89, 22</value>
+  </data>
+  <data name="radProductwise.Text" xml:space="preserve">
+    <value>المنتج الحكيم</value>
+  </data>
+  <data name="radPartywise.Location" type="System.Drawing.Point, System.Drawing">
+    <value>57, 66</value>
+  </data>
+  <data name="radPartywise.Size" type="System.Drawing.Size, System.Drawing">
+    <value>89, 22</value>
+  </data>
+  <data name="radPartywise.Text" xml:space="preserve">
+    <value>الحزب الحكيم</value>
+  </data>
+  <data name="lblReportFormat.Location" type="System.Drawing.Point, System.Drawing">
+    <value>72, 4</value>
+  </data>
+  <data name="lblReportFormat.Size" type="System.Drawing.Size, System.Drawing">
+    <value>73, 22</value>
+  </data>
+  <data name="lblReportFormat.Text" xml:space="preserve">
+    <value>شكل التقرير</value>
+  </data>
+  <data name="btnSeperator1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>11, 31</value>
+  </data>
+  <data name="btnSeperator0.Location" type="System.Drawing.Point, System.Drawing">
+    <value>2, 6</value>
+  </data>
+  <data name="lblSalesman.Location" type="System.Drawing.Point, System.Drawing">
+    <value>385, 23</value>
+  </data>
+  <data name="lblSalesman.Size" type="System.Drawing.Size, System.Drawing">
+    <value>29, 18</value>
+  </data>
+  <data name="lblSalesman.Text" xml:space="preserve">
+    <value>بائع</value>
+  </data>
+  <data name="cmbSalesman.Location" type="System.Drawing.Point, System.Drawing">
+    <value>34, 20</value>
+  </data>
+  <data name="grpPeriod.Text" xml:space="preserve">
+    <value>فترة</value>
+  </data>
+  <data name="chkPeriod12.Location" type="System.Drawing.Point, System.Drawing">
+    <value>405, 342</value>
+  </data>
+  <data name="chkPeriod11.Location" type="System.Drawing.Point, System.Drawing">
+    <value>405, 313</value>
+  </data>
+  <data name="chkPeriod10.Location" type="System.Drawing.Point, System.Drawing">
+    <value>405, 284</value>
+  </data>
+  <data name="chkPeriod9.Location" type="System.Drawing.Point, System.Drawing">
+    <value>412, 255</value>
+  </data>
+  <data name="chkPeriod8.Location" type="System.Drawing.Point, System.Drawing">
+    <value>412, 226</value>
+  </data>
+  <data name="chkPeriod7.Location" type="System.Drawing.Point, System.Drawing">
+    <value>412, 197</value>
+  </data>
+  <data name="chkPeriod6.Location" type="System.Drawing.Point, System.Drawing">
+    <value>412, 169</value>
+  </data>
+  <data name="chkPeriod5.Location" type="System.Drawing.Point, System.Drawing">
+    <value>412, 140</value>
+  </data>
+  <data name="chkPeriod4.Location" type="System.Drawing.Point, System.Drawing">
+    <value>412, 111</value>
+  </data>
+  <data name="chkPeriod3.Location" type="System.Drawing.Point, System.Drawing">
+    <value>412, 82</value>
+  </data>
+  <data name="chkPeriod2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>412, 53</value>
+  </data>
+  <data name="chkPeriod1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>412, 24</value>
+  </data>
+  <data name="chkJanuary.Location" type="System.Drawing.Point, System.Drawing">
+    <value>310, 24</value>
+  </data>
+  <data name="chkJanuary.Size" type="System.Drawing.Size, System.Drawing">
+    <value>89, 22</value>
+  </data>
+  <data name="chkJanuary.Text" xml:space="preserve">
+    <value>كانون الثاني</value>
+  </data>
+  <data name="chkDecember.Location" type="System.Drawing.Point, System.Drawing">
+    <value>338, 342</value>
+  </data>
+  <data name="chkDecember.Size" type="System.Drawing.Size, System.Drawing">
+    <value>61, 22</value>
+  </data>
+  <data name="chkDecember.Text" xml:space="preserve">
+    <value>ديسمبر</value>
+  </data>
+  <data name="chkFebruary.Location" type="System.Drawing.Point, System.Drawing">
+    <value>319, 53</value>
+  </data>
+  <data name="chkFebruary.Size" type="System.Drawing.Size, System.Drawing">
+    <value>80, 22</value>
+  </data>
+  <data name="chkFebruary.Text" xml:space="preserve">
+    <value>شهر فبراير</value>
+  </data>
+  <data name="chkNovember.Location" type="System.Drawing.Point, System.Drawing">
+    <value>316, 313</value>
+  </data>
+  <data name="chkNovember.Size" type="System.Drawing.Size, System.Drawing">
+    <value>83, 22</value>
+  </data>
+  <data name="chkNovember.Text" xml:space="preserve">
+    <value>شهر نوفمبر</value>
+  </data>
+  <data name="chkMarch.Location" type="System.Drawing.Point, System.Drawing">
+    <value>341, 82</value>
+  </data>
+  <data name="chkMarch.Size" type="System.Drawing.Size, System.Drawing">
+    <value>58, 22</value>
+  </data>
+  <data name="chkMarch.Text" xml:space="preserve">
+    <value>مارس</value>
+  </data>
+  <data name="chkOctober.Location" type="System.Drawing.Point, System.Drawing">
+    <value>341, 284</value>
+  </data>
+  <data name="chkOctober.Size" type="System.Drawing.Size, System.Drawing">
+    <value>58, 22</value>
+  </data>
+  <data name="chkOctober.Text" xml:space="preserve">
+    <value>اكتوبر</value>
+  </data>
+  <data name="chkApril.Location" type="System.Drawing.Point, System.Drawing">
+    <value>346, 111</value>
+  </data>
+  <data name="chkApril.Size" type="System.Drawing.Size, System.Drawing">
+    <value>53, 22</value>
+  </data>
+  <data name="chkApril.Text" xml:space="preserve">
+    <value>أبريل</value>
+  </data>
+  <data name="chkSeptember.Location" type="System.Drawing.Point, System.Drawing">
+    <value>339, 255</value>
+  </data>
+  <data name="chkSeptember.Size" type="System.Drawing.Size, System.Drawing">
+    <value>60, 22</value>
+  </data>
+  <data name="chkSeptember.Text" xml:space="preserve">
+    <value>سبتمبر</value>
+  </data>
+  <data name="chkMay.Location" type="System.Drawing.Point, System.Drawing">
+    <value>351, 140</value>
+  </data>
+  <data name="chkMay.Size" type="System.Drawing.Size, System.Drawing">
+    <value>48, 22</value>
+  </data>
+  <data name="chkMay.Text" xml:space="preserve">
+    <value>مايو</value>
+  </data>
+  <data name="chkAugust.Location" type="System.Drawing.Point, System.Drawing">
+    <value>330, 226</value>
+  </data>
+  <data name="chkAugust.Text" xml:space="preserve">
+    <value>أغسطس</value>
+  </data>
+  <data name="chkJune.Location" type="System.Drawing.Point, System.Drawing">
+    <value>348, 169</value>
+  </data>
+  <data name="chkJune.Size" type="System.Drawing.Size, System.Drawing">
+    <value>51, 22</value>
+  </data>
+  <data name="chkJune.Text" xml:space="preserve">
+    <value>يونيو</value>
+  </data>
+  <data name="dtpPeriod12To.Location" type="System.Drawing.Point, System.Drawing">
+    <value>165, 342</value>
+  </data>
+  <data name="chkJuly.Location" type="System.Drawing.Point, System.Drawing">
+    <value>349, 197</value>
+  </data>
+  <data name="chkJuly.Size" type="System.Drawing.Size, System.Drawing">
+    <value>50, 22</value>
+  </data>
+  <data name="chkJuly.Text" xml:space="preserve">
+    <value>يوليو</value>
+  </data>
+  <data name="dtpPeriod12From.Location" type="System.Drawing.Point, System.Drawing">
+    <value>5, 342</value>
+  </data>
+  <data name="dtpPeriod1From.Location" type="System.Drawing.Point, System.Drawing">
+    <value>5, 24</value>
+  </data>
+  <data name="dtpPeriod11To.Location" type="System.Drawing.Point, System.Drawing">
+    <value>165, 313</value>
+  </data>
+  <data name="dtpPeriod1To.Location" type="System.Drawing.Point, System.Drawing">
+    <value>165, 24</value>
+  </data>
+  <data name="dtpPeriod11From.Location" type="System.Drawing.Point, System.Drawing">
+    <value>5, 313</value>
+  </data>
+  <data name="dtpPeriod2From.Location" type="System.Drawing.Point, System.Drawing">
+    <value>5, 53</value>
+  </data>
+  <data name="dtpPeriod10To.Location" type="System.Drawing.Point, System.Drawing">
+    <value>165, 284</value>
+  </data>
+  <data name="dtpPeriod2To.Location" type="System.Drawing.Point, System.Drawing">
+    <value>165, 53</value>
+  </data>
+  <data name="dtpPeriod10From.Location" type="System.Drawing.Point, System.Drawing">
+    <value>5, 284</value>
+  </data>
+  <data name="dtpPeriod3From.Location" type="System.Drawing.Point, System.Drawing">
+    <value>5, 82</value>
+  </data>
+  <data name="dtpPeriod9To.Location" type="System.Drawing.Point, System.Drawing">
+    <value>165, 255</value>
+  </data>
+  <data name="dtpPeriod3To.Location" type="System.Drawing.Point, System.Drawing">
+    <value>165, 82</value>
+  </data>
+  <data name="dtpPeriod9From.Location" type="System.Drawing.Point, System.Drawing">
+    <value>5, 255</value>
+  </data>
+  <data name="dtpPeriod4From.Location" type="System.Drawing.Point, System.Drawing">
+    <value>5, 111</value>
+  </data>
+  <data name="dtpPeriod8To.Location" type="System.Drawing.Point, System.Drawing">
+    <value>165, 226</value>
+  </data>
+  <data name="dtpPeriod4To.Location" type="System.Drawing.Point, System.Drawing">
+    <value>165, 111</value>
+  </data>
+  <data name="dtpPeriod8From.Location" type="System.Drawing.Point, System.Drawing">
+    <value>5, 226</value>
+  </data>
+  <data name="dtpPeriod5From.Location" type="System.Drawing.Point, System.Drawing">
+    <value>5, 140</value>
+  </data>
+  <data name="dtpPeriod7To.Location" type="System.Drawing.Point, System.Drawing">
+    <value>165, 197</value>
+  </data>
+  <data name="dtpPeriod5To.Location" type="System.Drawing.Point, System.Drawing">
+    <value>165, 140</value>
+  </data>
+  <data name="dtpPeriod7From.Location" type="System.Drawing.Point, System.Drawing">
+    <value>5, 197</value>
+  </data>
+  <data name="dtpPeriod6From.Location" type="System.Drawing.Point, System.Drawing">
+    <value>5, 169</value>
+  </data>
+  <data name="dtpPeriod6To.Location" type="System.Drawing.Point, System.Drawing">
+    <value>165, 169</value>
+  </data>
+  <data name="grpProductwise.Text" xml:space="preserve">
+    <value>المنتج الحكيم</value>
+  </data>
+  <data name="cmbProductGroup.Location" type="System.Drawing.Point, System.Drawing">
+    <value>34, 52</value>
+  </data>
+  <data name="radProduct.Location" type="System.Drawing.Point, System.Drawing">
+    <value>356, 26</value>
+  </data>
+  <data name="radProduct.Size" type="System.Drawing.Size, System.Drawing">
+    <value>55, 22</value>
+  </data>
+  <data name="radProduct.Text" xml:space="preserve">
+    <value>المنتج</value>
+  </data>
+  <data name="radProductGroup.Location" type="System.Drawing.Point, System.Drawing">
+    <value>347, 56</value>
+  </data>
+  <data name="radProductGroup.Text" xml:space="preserve">
+    <value>مجموعة</value>
+  </data>
+  <data name="txtProductName.Location" type="System.Drawing.Point, System.Drawing">
+    <value>34, 28</value>
+  </data>
+  <data name="radAllProduct.Location" type="System.Drawing.Point, System.Drawing">
+    <value>364, 84</value>
+  </data>
+  <data name="radAllProduct.Size" type="System.Drawing.Size, System.Drawing">
+    <value>47, 22</value>
+  </data>
+  <data name="radAllProduct.Text" xml:space="preserve">
+    <value>الكل</value>
+  </data>
+  <data name="grpPartywise.Text" xml:space="preserve">
+    <value>الحزب الحكيم</value>
+  </data>
+  <data name="txtPartyName.Location" type="System.Drawing.Point, System.Drawing">
+    <value>29, 31</value>
+  </data>
+  <data name="cmbPartyGroup.Location" type="System.Drawing.Point, System.Drawing">
+    <value>29, 55</value>
+  </data>
+  <data name="radPartyGroup.Location" type="System.Drawing.Point, System.Drawing">
+    <value>360, 56</value>
+  </data>
+  <data name="radPartyGroup.Text" xml:space="preserve">
+    <value>مجموعة</value>
+  </data>
+  <data name="radAllParty.Location" type="System.Drawing.Point, System.Drawing">
+    <value>377, 84</value>
+  </data>
+  <data name="radAllParty.Size" type="System.Drawing.Size, System.Drawing">
+    <value>47, 22</value>
+  </data>
+  <data name="radAllParty.Text" xml:space="preserve">
+    <value>الكل</value>
+  </data>
+  <data name="radParty.Location" type="System.Drawing.Point, System.Drawing">
+    <value>378, 29</value>
+  </data>
+  <data name="radParty.Size" type="System.Drawing.Size, System.Drawing">
+    <value>46, 22</value>
+  </data>
+  <data name="radParty.Text" xml:space="preserve">
+    <value>حفل</value>
+  </data>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="$this.RightToLeft" type="System.Windows.Forms.RightToLeft, System.Windows.Forms">
+    <value>Yes</value>
+  </data>
+  <assembly alias="mscorlib" name="mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="$this.RightToLeftLayout" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+</root>

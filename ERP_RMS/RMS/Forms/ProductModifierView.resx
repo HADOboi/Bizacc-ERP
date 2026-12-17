@@ -1,0 +1,672 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="txtmodifier.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>3, 4, 3, 4</value>
+  </data>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="pictureBox1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>48, 42</value>
+  </data>
+  <assembly alias="mscorlib" name="mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="label1.TabIndex" type="System.Int32, mscorlib">
+    <value>148</value>
+  </data>
+  <data name="&gt;&gt;btnAdd.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="btnClose.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="&gt;&gt;colModifier.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="pnlFooter.TabIndex" type="System.Int32, mscorlib">
+    <value>145</value>
+  </data>
+  <data name="pnlheader.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Top</value>
+  </data>
+  <data name="txtproduct.Size" type="System.Drawing.Size, System.Drawing">
+    <value>381, 28</value>
+  </data>
+  <data name="label2.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 11.25pt</value>
+  </data>
+  <data name="btnOK.Location" type="System.Drawing.Point, System.Drawing">
+    <value>467, 6</value>
+  </data>
+  <data name="lbluser.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="$this.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>3, 4, 3, 4</value>
+  </data>
+  <data name="&gt;&gt;btnAdd.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;pnlheader.Name" xml:space="preserve">
+    <value>pnlheader</value>
+  </data>
+  <data name="&gt;&gt;skyPanel1.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="btnClose.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>3, 4, 3, 4</value>
+  </data>
+  <data name="txtproduct.Location" type="System.Drawing.Point, System.Drawing">
+    <value>115, 21</value>
+  </data>
+  <data name="&gt;&gt;dgdetails.Parent" xml:space="preserve">
+    <value>skyPanel1</value>
+  </data>
+  <data name="lbluser.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="label1.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="&gt;&gt;label2.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lbluser.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="btnOK.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABGdBTUEAALGPC/xhBQAAArhJREFUWEfV
+        l81OFEEUhYfAAnAr8AYCrhgfQFFXCgQfQUAXRl+A350xvgAQNYAagnGFCboHeQCiUbeCS3GnG4UM32nO
+        MDPUdE/P0BA8yZdMnXurqn+qqu/k/isVCoUWuAHT8Brewap/y7sOLU7PTgzaC0vwC/ZgC9bghdFveYrt
+        wiL0uHvjYpBOeAb/YB1GoMPhQIrBKGyA+sxDp8P1iY5X4Ad8htu2U4s+A/AFdiBvO53oMAR/YBlabdct
+        +rbBCvyGQdvJIlF3rskfQ5PthqUx4AnoIpKfBAl653rsuvMTT16UxoI3sA2xa0iJWnB65222MhNjtsNX
+        mLNVKQLdoJV7y1bmYmytLW3Vy7ZKwtQ+X3czELFxuOtmrMjRVh13MxCxj7Dg5qEwdMLpkBmxFYjYGOzD
+        A1uBFHPOqK1AxDSODqvSiUnjJujRxC8QRPweaIJHto6Ed9+xh7aqirgWuubqtxWZM7DlZqLIK97l0ZOo
+        5iWJvE8w5WZkvIQ1N2tKE0E0Yflvh2uK3Pew5GZk6Kv23M1U0oSgieuaXCJfH7BVN8/HBZz1K/gAi25G
+        hoqJs16Ek25GhioZDdBlq6qIx241vNgtWi7i2obKu2orMnUQ6XCodYAk3qVizhmzFYiYLvQnNNs6FIbK
+        qA03AxGbgNgLLIocXeiEm4GIbULlUSxhXoK/kK5waECMfQf0weu1VSkCquFURp3G5/gCfINZW6EIaoGo
+        aFAZlXVB8ha+w0Xb1UVCHlQ+qYzKqiR76jH7bCeLxEF3UBnVbrtuqS/ozjXWgO10ooOehF6Hyqgh26lF
+        n2HQO9djT3fnx0VH/dGYA61cVTLaYrF/NIh1gfa5tpp21Cwkv/M0YpAe0Dmhw0oHjY7S8r9m+rzKU0w5
+        C9Dt7tmJQZuhHybhFeiPqdDHTN41qDzhzrdyuQPgTNsDeQ2TqwAAAABJRU5ErkJggg==
+</value>
+  </data>
+  <data name="&gt;&gt;txtproduct.Parent" xml:space="preserve">
+    <value>skyPanel1</value>
+  </data>
+  <data name="btnClose.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Verdana, 18pt</value>
+  </data>
+  <data name="pictureBox1.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAYAAACM/rhtAAAABGdBTUEAALGPC/xhBQAABPlJREFUWEft
+        VltMm2UY7sQKbBTKoeWMUBBhHmJijFyYSLJdeKFGbxYvjHLFldGZqMG7P/NuIZp4QVKyMAYBK6JklFMF
+        WjsOpaUd6UrlvJZR6SwbbIxw2JTP9337lbQF0l8qcCFP8uT73uf93vd5kjYFyQlOEAVUy+qkko3aN0vX
+        as8H8+y6+vVXmVrKnx0PXtqsUZ1dUy8B2V584ZF6+FhDlq5e+apk9YqziH0fy6UdvLhelws9Vvyw9jUu
+        HT1KVq4Kz69cNfByF6DH4E05L48exUvXhOfuNewbsPheAytZajy+gEV/NglFvuZ9Axb5mljRQQMWL7Rk
+        F3o1lwvvatQHpldjBVLAQu8P9QGq7mqq/JqGFXk1Wv72MnqiLgoqz89mlafVXuBpVR+UsMMKJwWEsz5A
+        1UIrBYT9DKj1v221A0dQF4WC+ba/VfNt53h5IMC8UHCnbd+PGDxYvquNPmL0Qk9qiMGzrnYY1kb1Bc53
+        XRdgz74Bgz3wxJoaYpA328mAi8C5KLicO9tFAeHuzp/pKsub67gId80eHniKD5g71cOA1XnTusqDMmeq
+        R5s73UMBcV/ORHd53lS3kDup+y3cA0+sUReF7IleWNgb1UcM8wLsoYCBfVyjgMEeeGKNd1HIGtezHIch
+        qoBZjn4hc1xPAQP7UMt26ilgsAf1oMa7KGTajSxjLMqAdqOQeesGBQzsI81upIDBHnhijXdRSB8bguEB
+        Gk63DZZB7Q7hzSH6ou/SgagjMsaGhPSxYQoIOu3za0MUMKDhHU+s8S4KSusIyxg10bDCYslQ2EwVoRx+
+        i3q7dFMF6gjlqElQWEcoYGAfauk2MwUM9qAe1HgXBYV5lKWZRmlYzazSmi3bhzWPbZU73LK9TO8slopw
+        oo5QmkcFhWWUAirMlvpUq7VEaba+p7BY6S9JsAeeWONdFNJMN2F4jIarl6feqF6eZCG8P9nH37nDiToi
+        zWQToKaAewF6Ox54Yk0NMUgZtLO0Af/wNwsL5Zfu/MFCubivcQApA3YhefCWIdXkKE0dtH8MO78AXkwe
+        sn+QPmRXBnvgiTUNikGycZzJDQ4arnKslFc5H7IQ/r5KAZNvjLvDiToixegQko3Ov3AX0Cs3jluSjQ4H
+        aA8CesADT6xpUAzk+gkYnqDhTwZZ1qcjrDKYn1vYO/TOMFERTtQRcsPkZ7BnO0nvDP2ng7FTcv3kJezJ
+        Dc5XUIK5cvSkvhgk9s0wee8MBTxjcGXI+qcrxJIWIKxWKewZlvXNGCQtLIarkgTdrDKxb3YxsX/mWy5J
+        0As9eRkZMt1tltDtooCJva4y2a+33WJJCzjk3a582LUs07n6Zbq5Lri3Ax1As6TF+Qx/JkEv9ORlZCR0
+        ze8EjBayzvm3Yd827fRzJUnnLuBtAnphj5eRcbrDwxK0CxQwvstTBrVbLGlBGM50eL6DHgNux2sX3ufy
+        DtAL+7yMjPjrXhbX5vV/Bzt9GXHt3gqxpAXhUDMp7Pwyvt17gSshQC/05GVkxP3ig4BL/8lHLAbohZ68
+        jIzY1vss7qcjDAhe6MnLyJD++GArtmXlXV4eOtALPDd5GRnSprWmp5vX1mOaH80dBdFL2rzWyO1FAH5Y
+        Yxo3PgKypxo2vo5p3Kw8DPp3bzD0Cv4xFwc1O33q2mMfkB0yfRAunrv+S9QxhaT+yTlJ3ZPzh0LaDR4n
+        +P9CIvkHkIIvrAWpQjkAAAAASUVORK5CYII=
+</value>
+  </data>
+  <data name="&gt;&gt;txtmodifier.Type" xml:space="preserve">
+    <value>RMS.Controls.TextBoxEx, RMS, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="btnFindProduct.TabIndex" type="System.Int32, mscorlib">
+    <value>147</value>
+  </data>
+  <data name="&gt;&gt;lbluser.Name" xml:space="preserve">
+    <value>lbluser</value>
+  </data>
+  <data name="$this.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="$this.Text" xml:space="preserve">
+    <value>Product Modifier</value>
+  </data>
+  <data name="btnFindProduct.Location" type="System.Drawing.Point, System.Drawing">
+    <value>505, 9</value>
+  </data>
+  <data name="pnlFooter.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>3, 6, 3, 6</value>
+  </data>
+  <data name="&gt;&gt;label1.ZOrder" xml:space="preserve">
+    <value>6</value>
+  </data>
+  <data name="pictureBox1.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>3, 4, 3, 4</value>
+  </data>
+  <data name="btnFindProduct.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="&gt;&gt;dgdetails.Type" xml:space="preserve">
+    <value>RMS.Controls.SkyGridView, RMS, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="txtproduct.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 11.25pt</value>
+  </data>
+  <data name="dgdetails.ColumnHeadersHeight" type="System.Int32, mscorlib">
+    <value>35</value>
+  </data>
+  <data name="&gt;&gt;btnClose.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="&gt;&gt;pictureBox1.Name" xml:space="preserve">
+    <value>pictureBox1</value>
+  </data>
+  <data name="&gt;&gt;skyPanel1.Type" xml:space="preserve">
+    <value>RMS.Controls.SkyPanel, RMS, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="btnClose.Location" type="System.Drawing.Point, System.Drawing">
+    <value>552, 1</value>
+  </data>
+  <data name="&gt;&gt;label2.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="&gt;&gt;pictureBox1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.PictureBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="btnAdd.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>0, 0, 0, 0</value>
+  </data>
+  <data name="btnAdd.Text" xml:space="preserve">
+    <value>&amp;Add</value>
+  </data>
+  <data name="dgdetails.TabIndex" type="System.Int32, mscorlib">
+    <value>149</value>
+  </data>
+  <data name="&gt;&gt;skyPanel1.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="btnAdd.Location" type="System.Drawing.Point, System.Drawing">
+    <value>507, 57</value>
+  </data>
+  <data name="label2.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="btnOK.Size" type="System.Drawing.Size, System.Drawing">
+    <value>120, 48</value>
+  </data>
+  <data name="btnFindProduct.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lbluser.TabIndex" type="System.Int32, mscorlib">
+    <value>133</value>
+  </data>
+  <data name="pnlFooter.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 490</value>
+  </data>
+  <data name="&gt;&gt;btnOK.Parent" xml:space="preserve">
+    <value>pnlFooter</value>
+  </data>
+  <data name="&gt;&gt;label1.Name" xml:space="preserve">
+    <value>label1</value>
+  </data>
+  <data name="btnOK.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;btnAdd.Name" xml:space="preserve">
+    <value>btnAdd</value>
+  </data>
+  <data name="&gt;&gt;txtproduct.Name" xml:space="preserve">
+    <value>txtproduct</value>
+  </data>
+  <data name="pnlheader.TabIndex" type="System.Int32, mscorlib">
+    <value>144</value>
+  </data>
+  <data name="&gt;&gt;dgdetails.Name" xml:space="preserve">
+    <value>dgdetails</value>
+  </data>
+  <data name="btnOK.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>3, 4, 3, 4</value>
+  </data>
+  <data name="skyPanel1.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Fill</value>
+  </data>
+  <data name="pnlheader.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
+  </data>
+  <data name="&gt;&gt;dgdetails.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="label1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>38, 24</value>
+  </data>
+  <data name="&gt;&gt;btnOK.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;$this.Name" xml:space="preserve">
+    <value>ProductModifierView</value>
+  </data>
+  <data name="pnlheader.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>3, 6, 3, 6</value>
+  </data>
+  <data name="btnFindProduct.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans SemiBold, 24pt, style=Bold</value>
+  </data>
+  <data name="skyPanel1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 45</value>
+  </data>
+  <data name="txtmodifier.Location" type="System.Drawing.Point, System.Drawing">
+    <value>115, 57</value>
+  </data>
+  <data name="&gt;&gt;btnFindProduct.Name" xml:space="preserve">
+    <value>btnFindProduct</value>
+  </data>
+  <data name="lbluser.Location" type="System.Drawing.Point, System.Drawing">
+    <value>59, 12</value>
+  </data>
+  <data name="pnlFooter.Size" type="System.Drawing.Size, System.Drawing">
+    <value>596, 60</value>
+  </data>
+  <data name="&gt;&gt;btnOK.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;txtproduct.Type" xml:space="preserve">
+    <value>RMS.Controls.TextBoxEx, RMS, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="btnFindProduct.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABoAAAAaCAYAAACpSkzOAAAABGdBTUEAALGPC/xhBQAAAk9JREFUSEvN
+        ljtoFEEYx09FRRF8go2VhQgRRFLIkd3JimI4b2ZIikUsbQ4fCIqoUXeWKRQbO8HaQlARn5DGR2NpEUFB
+        FLGSdIKlepiL/5n9ny4me7erp/iDj7v7z/eYx36zV/tviJTdEKhEBtq0ApkeDJvpWBTbVRz+c0alqYfS
+        PA6V+Qab+8U+hyq5GeyzW+henTiOlwQqvZxL2oFNw+4JZR7i8w11Z21M5hBDq4GZXmOS2VClV6OG3cSh
+        H0RNuw3j9+k3F8rkFIfKEShzhMFtnMcE5UJCbU7Tf3ZUp7so92ZPfGY1Aj66QCGTo5T74lbNYtM1axdT
+        LsY9VQx4WSqABM3JtYj55GO1GaFcDA71gXeuut+ge67Y+kuUioHja+cs9HlBqTShTg5zRbcpFQPHGT8r
+        abZTKg3a4YAvpMwTSsUInbxwzkIleymVBnHH/SSVuUWpGCz/Omd1kVJpEON7Cg09SamYQKcxC80MK7uS
+        cl+Cpt2MmK+wzogyQ5SLGW61luIw3/pi0lyh3JPsujKPOMEpyv1x54MAf4kKlV6AtCgbmU89PrECE7rB
+        Ih3c8ls5VA4EuYN1F6lL8Bw9Mu6Sctg3qH9dKPOePt6wsjtuV+hWDiHT/QjOuj2zNrb1Az5dC+RfG19y
+        33+v2O6Js+vd9iHBu3yyLGHyCu1wMhq3a/D75y0OE9rcrVysy059biMS7HBWH7PrKHuGYrtsoMV64Z9Y
+        vBjzxWBTjcax5XQZHP+02ALb+LRK81eiuzK8354N9N/SQriV/bWV9KZW+w71bU6w6QGPZwAAAABJRU5E
+        rkJggg==
+</value>
+  </data>
+  <data name="&gt;&gt;btnOK.Name" xml:space="preserve">
+    <value>btnOK</value>
+  </data>
+  <data name="&gt;&gt;txtmodifier.Name" xml:space="preserve">
+    <value>txtmodifier</value>
+  </data>
+  <data name="label2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>76, 20</value>
+  </data>
+  <data name="txtproduct.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;pnlFooter.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="btnClose.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="&gt;&gt;txtmodifier.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="btnOK.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="$this.StartPosition" type="System.Windows.Forms.FormStartPosition, System.Windows.Forms">
+    <value>CenterScreen</value>
+  </data>
+  <data name="dgdetails.Size" type="System.Drawing.Size, System.Drawing">
+    <value>572, 327</value>
+  </data>
+  <data name="&gt;&gt;btnFindProduct.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;pictureBox1.Parent" xml:space="preserve">
+    <value>pnlheader</value>
+  </data>
+  <data name="&gt;&gt;label2.Parent" xml:space="preserve">
+    <value>skyPanel1</value>
+  </data>
+  <data name="btnFindProduct.Size" type="System.Drawing.Size, System.Drawing">
+    <value>50, 40</value>
+  </data>
+  <data name="&gt;&gt;lbluser.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;txtmodifier.Parent" xml:space="preserve">
+    <value>skyPanel1</value>
+  </data>
+  <data name="btnAdd.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans SemiBold, 12pt, style=Bold</value>
+  </data>
+  <data name="lbluser.Size" type="System.Drawing.Size, System.Drawing">
+    <value>182, 26</value>
+  </data>
+  <data name="lbluser.Text" xml:space="preserve">
+    <value>Product Modifiers</value>
+  </data>
+  <data name="&gt;&gt;pnlheader.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="btnClose.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="btnClose.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>TopCenter</value>
+  </data>
+  <data name="btnOK.Text" xml:space="preserve">
+    <value>  Close</value>
+  </data>
+  <data name="txtmodifier.Size" type="System.Drawing.Size, System.Drawing">
+    <value>381, 28</value>
+  </data>
+  <data name="&gt;&gt;btnFindProduct.Parent" xml:space="preserve">
+    <value>skyPanel1</value>
+  </data>
+  <data name="&gt;&gt;btnClose.Name" xml:space="preserve">
+    <value>btnClose</value>
+  </data>
+  <data name="&gt;&gt;pnlFooter.Name" xml:space="preserve">
+    <value>pnlFooter</value>
+  </data>
+  <data name="&gt;&gt;btnClose.Parent" xml:space="preserve">
+    <value>pnlheader</value>
+  </data>
+  <data name="skyPanel1.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="label2.TabIndex" type="System.Int32, mscorlib">
+    <value>160</value>
+  </data>
+  <data name="&gt;&gt;btnAdd.Parent" xml:space="preserve">
+    <value>skyPanel1</value>
+  </data>
+  <data name="btnFindProduct.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="txtproduct.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>3, 4, 3, 4</value>
+  </data>
+  <data name="btnOK.ImageAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleLeft</value>
+  </data>
+  <data name="&gt;&gt;pnlFooter.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="btnAdd.BackgroundImageLayout" type="System.Windows.Forms.ImageLayout, System.Windows.Forms">
+    <value>None</value>
+  </data>
+  <data name="&gt;&gt;btnClose.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="pnlFooter.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Bottom</value>
+  </data>
+  <data name="dgdetails.Location" type="System.Drawing.Point, System.Drawing">
+    <value>11, 107</value>
+  </data>
+  <data name="btnAdd.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="btnAdd.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="&gt;&gt;$this.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Form, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="label2.Text" xml:space="preserve">
+    <value>Modifier :</value>
+  </data>
+  <data name="&gt;&gt;skyPanel1.Name" xml:space="preserve">
+    <value>skyPanel1</value>
+  </data>
+  <data name="colModifier.HeaderText" xml:space="preserve">
+    <value>Modifiers</value>
+  </data>
+  <data name="label1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>71, 20</value>
+  </data>
+  <data name="txtmodifier.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 11.25pt</value>
+  </data>
+  <data name="btnOK.TextImageRelation" type="System.Windows.Forms.TextImageRelation, System.Windows.Forms">
+    <value>ImageBeforeText</value>
+  </data>
+  <data name="&gt;&gt;pictureBox1.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="$this.AutoScaleDimensions" type="System.Drawing.SizeF, System.Drawing">
+    <value>7, 18</value>
+  </data>
+  <data name="label1.Text" xml:space="preserve">
+    <value>Product :</value>
+  </data>
+  <data name="lbluser.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 14.25pt, style=Bold</value>
+  </data>
+  <data name="pnlheader.Size" type="System.Drawing.Size, System.Drawing">
+    <value>596, 45</value>
+  </data>
+  <data name="btnAdd.Size" type="System.Drawing.Size, System.Drawing">
+    <value>76, 41</value>
+  </data>
+  <data name="&gt;&gt;label2.Name" xml:space="preserve">
+    <value>label2</value>
+  </data>
+  <data name="&gt;&gt;pnlheader.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="btnOK.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 13pt</value>
+  </data>
+  <data name="label2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>33, 60</value>
+  </data>
+  <data name="btnOK.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="$this.ClientSize" type="System.Drawing.Size, System.Drawing">
+    <value>596, 550</value>
+  </data>
+  <data name="txtproduct.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left, Right</value>
+  </data>
+  <data name="&gt;&gt;lbluser.Parent" xml:space="preserve">
+    <value>pnlheader</value>
+  </data>
+  <data name="&gt;&gt;btnFindProduct.ZOrder" xml:space="preserve">
+    <value>5</value>
+  </data>
+  <data name="label1.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 11.25pt</value>
+  </data>
+  <data name="&gt;&gt;label1.Parent" xml:space="preserve">
+    <value>skyPanel1</value>
+  </data>
+  <data name="pictureBox1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>7, 3</value>
+  </data>
+  <data name="btnClose.Size" type="System.Drawing.Size, System.Drawing">
+    <value>43, 43</value>
+  </data>
+  <data name="dgdetails.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>3, 4, 3, 4</value>
+  </data>
+  <data name="btnClose.Text" xml:space="preserve">
+    <value>x</value>
+  </data>
+  <data name="label2.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="btnClose.TabIndex" type="System.Int32, mscorlib">
+    <value>132</value>
+  </data>
+  <data name="&gt;&gt;pnlFooter.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="btnAdd.TabIndex" type="System.Int32, mscorlib">
+    <value>161</value>
+  </data>
+  <data name="txtmodifier.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="btnFindProduct.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>3, 4, 3, 4</value>
+  </data>
+  <data name="skyPanel1.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>3, 4, 3, 4</value>
+  </data>
+  <data name="&gt;&gt;txtproduct.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="skyPanel1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>596, 445</value>
+  </data>
+  <data name="pictureBox1.TabIndex" type="System.Int32, mscorlib">
+    <value>135</value>
+  </data>
+  <data name="&gt;&gt;pnlheader.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="btnOK.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Bottom, Right</value>
+  </data>
+  <data name="label1.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="&gt;&gt;colModifier.Name" xml:space="preserve">
+    <value>colModifier</value>
+  </data>
+  <data name="&gt;&gt;label1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <metadata name="colModifier.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="$this.Localizable" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+</root>

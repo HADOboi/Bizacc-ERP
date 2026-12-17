@@ -1,0 +1,64 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="DataSetCustomerReport" targetNamespace="http://tempuri.org/DataSetCustomerReport.xsd" xmlns:mstns="http://tempuri.org/DataSetCustomerReport.xsd" xmlns="http://tempuri.org/DataSetCustomerReport.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections>
+          <Connection AppSettingsObjectName="Settings" AppSettingsPropertyName="developmentConnectionString" ConnectionStringObject="" IsAppSettingsProperty="true" Modifier="Assembly" Name="developmentConnectionString (Settings)" ParameterPrefix="@" PropertyReference="ApplicationSettings.atACC.ANI.Reports.Properties.Settings.GlobalReference.Default.developmentConnectionString" Provider="System.Data.SqlClient" />
+        </Connections>
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="DataSetCustomerReport" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:Generator_UserDSName="DataSetCustomerReport" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="DataSetCustomerReport">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="TB_ADM_LoyaltyCustomer" msprop:Generator_RowClassName="TB_ADM_LoyaltyCustomerRow" msprop:Generator_RowEvHandlerName="TB_ADM_LoyaltyCustomerRowChangeEventHandler" msprop:Generator_RowDeletedName="TB_ADM_LoyaltyCustomerRowDeleted" msprop:Generator_RowDeletingName="TB_ADM_LoyaltyCustomerRowDeleting" msprop:Generator_RowEvArgName="TB_ADM_LoyaltyCustomerRowChangeEvent" msprop:Generator_TablePropName="TB_ADM_LoyaltyCustomer" msprop:Generator_RowChangedName="TB_ADM_LoyaltyCustomerRowChanged" msprop:Generator_UserTableName="TB_ADM_LoyaltyCustomer" msprop:Generator_RowChangingName="TB_ADM_LoyaltyCustomerRowChanging" msprop:Generator_TableClassName="TB_ADM_LoyaltyCustomerDataTable" msprop:Generator_TableVarName="tableTB_ADM_LoyaltyCustomer">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="CustomerName" msprop:Generator_UserColumnName="CustomerName" msprop:Generator_ColumnPropNameInTable="CustomerNameColumn" msprop:Generator_ColumnPropNameInRow="CustomerName" msprop:Generator_ColumnVarNameInTable="columnCustomerName" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="MobileNo" msprop:Generator_UserColumnName="MobileNo" msprop:Generator_ColumnPropNameInTable="MobileNoColumn" msprop:Generator_ColumnPropNameInRow="MobileNo" msprop:Generator_ColumnVarNameInTable="columnMobileNo" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Address1" msprop:Generator_UserColumnName="Address1" msprop:Generator_ColumnPropNameInTable="Address1Column" msprop:Generator_ColumnPropNameInRow="Address1" msprop:Generator_ColumnVarNameInTable="columnAddress1" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Address2" msprop:Generator_UserColumnName="Address2" msprop:Generator_ColumnPropNameInTable="Address2Column" msprop:Generator_ColumnPropNameInRow="Address2" msprop:Generator_ColumnVarNameInTable="columnAddress2" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Address3" msprop:Generator_UserColumnName="Address3" msprop:Generator_ColumnPropNameInTable="Address3Column" msprop:Generator_ColumnPropNameInRow="Address3" msprop:Generator_ColumnVarNameInTable="columnAddress3" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="VoucherCount" msdata:ReadOnly="true" msprop:Generator_UserColumnName="VoucherCount" msprop:Generator_ColumnPropNameInTable="VoucherCountColumn" msprop:Generator_ColumnPropNameInRow="VoucherCount" msprop:Generator_ColumnVarNameInTable="columnVoucherCount" type="xs:int" minOccurs="0" />
+              <xs:element name="LastVoucherDate" msdata:ReadOnly="true" msprop:Generator_UserColumnName="LastVoucherDate" msprop:Generator_ColumnPropNameInTable="LastVoucherDateColumn" msprop:Generator_ColumnPropNameInRow="LastVoucherDate" msprop:Generator_ColumnVarNameInTable="columnLastVoucherDate" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="LastVoucherDays" msdata:ReadOnly="true" msprop:Generator_UserColumnName="LastVoucherDays" msprop:Generator_ColumnPropNameInTable="LastVoucherDaysColumn" msprop:Generator_ColumnPropNameInRow="LastVoucherDays" msprop:Generator_ColumnVarNameInTable="columnLastVoucherDays" type="xs:int" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

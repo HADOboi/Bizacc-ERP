@@ -1,0 +1,2157 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="&gt;&gt;chkSupplierGroup.Parent" xml:space="preserve">
+    <value>GrpSupplierWise</value>
+  </data>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="lblRemarks.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="PnlForDetail.Size" type="System.Drawing.Size, System.Drawing">
+    <value>419, 290</value>
+  </data>
+  <data name="&gt;&gt;rbtAll.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atRadioButton, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="atPanel7.Location" type="System.Drawing.Point, System.Drawing">
+    <value>-1, 114</value>
+  </data>
+  <data name="GrpAmountwise.Location" type="System.Drawing.Point, System.Drawing">
+    <value>7, 223</value>
+  </data>
+  <data name="txtVoucherNo.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="&gt;&gt;lblFrom.Name" xml:space="preserve">
+    <value>lblFrom</value>
+  </data>
+  <data name="&gt;&gt;errProvider.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ErrorProvider, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <assembly alias="mscorlib" name="mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="cmbServiceGroup.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblFrom.TabIndex" type="System.Int32, mscorlib">
+    <value>15</value>
+  </data>
+  <data name="&gt;&gt;txtServiceName.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.TextBoxExt, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;chkSupplierGroup.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="lblRemarks.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="rbtVoucherNo.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="&gt;&gt;rbtDetail.Name" xml:space="preserve">
+    <value>rbtDetail</value>
+  </data>
+  <data name="rbtVoucherNo.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="pnlOptionalBar.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="rbtNotSanctioned.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;atPanel2.Name" xml:space="preserve">
+    <value>atPanel2</value>
+  </data>
+  <data name="cmbPurchaseType.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblTo.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="&gt;&gt;atPanel9.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="lblHeading.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="&gt;&gt;lblTo.Name" xml:space="preserve">
+    <value>lblTo</value>
+  </data>
+  <data name="txtPartysName.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 9pt</value>
+  </data>
+  <data name="GrpVoucherNoWise.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblFrom.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="rbtAll.Text" xml:space="preserve">
+    <value>All</value>
+  </data>
+  <data name="rbtNotSanctioned.Location" type="System.Drawing.Point, System.Drawing">
+    <value>12, 56</value>
+  </data>
+  <data name="&gt;&gt;chkSupplierGroup.Name" xml:space="preserve">
+    <value>chkSupplierGroup</value>
+  </data>
+  <data name="&gt;&gt;rbtAllForSanctionedOrNot.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atRadioButton, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="lblSearchBy.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="&gt;&gt;lblRemarks.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="cmbServiceGroup.TabIndex" type="System.Int32, mscorlib">
+    <value>7</value>
+  </data>
+  <data name="&gt;&gt;lblSearchBy.Name" xml:space="preserve">
+    <value>lblSearchBy</value>
+  </data>
+  <data name="rbtServiceWise.Text" xml:space="preserve">
+    <value>Service Wise</value>
+  </data>
+  <data name="lblSupplier.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="PnlForDetail.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="pnlSanctionStatus.Size" type="System.Drawing.Size, System.Drawing">
+    <value>136, 85</value>
+  </data>
+  <data name="pnlReportFormat.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="rbtSummarised.Text" xml:space="preserve">
+    <value>Summarised</value>
+  </data>
+  <data name="pnlOptionalBar.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Bottom, Left</value>
+  </data>
+  <data name="txtAmountFrom.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="txtVoucherNo.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;rbtNotSanctioned.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atRadioButton, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="CmbServicePurchaseAccount.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="GrpAmountwise.TabIndex" type="System.Int32, mscorlib">
+    <value>38</value>
+  </data>
+  <data name="txtAmountTo.Text" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="lblSupplier.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 9pt</value>
+  </data>
+  <data name="&gt;&gt;lblBranchName.ZOrder" xml:space="preserve">
+    <value>8</value>
+  </data>
+  <data name="txtAmountTo.Size" type="System.Drawing.Size, System.Drawing">
+    <value>107, 21</value>
+  </data>
+  <data name="lblBranchName.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="&gt;&gt;chkServiceGroup.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="pnlFornatslist.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="txtRemarks.Size" type="System.Drawing.Size, System.Drawing">
+    <value>268, 21</value>
+  </data>
+  <data name="txtVoucherNo.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="rbtCash.TabIndex" type="System.Int32, mscorlib">
+    <value>4</value>
+  </data>
+  <data name="rbtServiceWise.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 9pt</value>
+  </data>
+  <data name="rbtAllForSanctionedOrNot.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 9pt</value>
+  </data>
+  <data name="txtVoucherNo.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="chkSupplierGroup.TabIndex" type="System.Int32, mscorlib">
+    <value>4</value>
+  </data>
+  <data name="atPanel2.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="txtPartysName.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblAnalysisType.Location" type="System.Drawing.Point, System.Drawing">
+    <value>37, 193</value>
+  </data>
+  <data name="rbtDetail.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="&gt;&gt;pnlReportFormat.Parent" xml:space="preserve">
+    <value>pnlOptionalBar</value>
+  </data>
+  <data name="GrpVoucherNoWise.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 9pt</value>
+  </data>
+  <data name="&gt;&gt;pnlOptionalBar.Name" xml:space="preserve">
+    <value>pnlOptionalBar</value>
+  </data>
+  <data name="&gt;&gt;pnlMain.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;rbtAll.Name" xml:space="preserve">
+    <value>rbtAll</value>
+  </data>
+  <data name="lblSeriveName.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="&gt;&gt;atPanel9.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atPanel, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="chkSupplierGroup.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 9pt</value>
+  </data>
+  <data name="cmbBranchName.Location" type="System.Drawing.Point, System.Drawing">
+    <value>127, 130</value>
+  </data>
+  <data name="&gt;&gt;pnlHead.Name" xml:space="preserve">
+    <value>pnlHead</value>
+  </data>
+  <data name="&gt;&gt;lblRemarks.Name" xml:space="preserve">
+    <value>lblRemarks</value>
+  </data>
+  <data name="rbtSanctioned.Location" type="System.Drawing.Point, System.Drawing">
+    <value>12, 31</value>
+  </data>
+  <data name="lblFrom.Location" type="System.Drawing.Point, System.Drawing">
+    <value>79, 23</value>
+  </data>
+  <data name="pnlHead.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="CmbServicePurchaseAccount.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="txtRemarks.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="txtRemarks.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="atPanel7.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="&gt;&gt;lblSearchBy.Parent" xml:space="preserve">
+    <value>pnlSearchBy</value>
+  </data>
+  <data name="lblSupplier.Location" type="System.Drawing.Point, System.Drawing">
+    <value>64, 22</value>
+  </data>
+  <data name="txtPartysName.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="GrpVoucherNoWise.Text" xml:space="preserve">
+    <value>Voucher No Wise</value>
+  </data>
+  <data name="&gt;&gt;lblAnalysisType.Name" xml:space="preserve">
+    <value>lblAnalysisType</value>
+  </data>
+  <data name="&gt;&gt;rbtVoucherNo.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;lblPurchaseAccount.ZOrder" xml:space="preserve">
+    <value>6</value>
+  </data>
+  <data name="pnlMain.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;lblSeriveName.Parent" xml:space="preserve">
+    <value>grpServiceWise</value>
+  </data>
+  <data name="lblSearchBy.Location" type="System.Drawing.Point, System.Drawing">
+    <value>13, 5</value>
+  </data>
+  <data name="&gt;&gt;pnlOptionalBar.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="rbtServiceWise.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblPurchaseAccount.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="GrpSupplierWise.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="CmbSupplierGroup.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="chkSupplierGroup.Location" type="System.Drawing.Point, System.Drawing">
+    <value>9, 40</value>
+  </data>
+  <data name="&gt;&gt;pnlSanctionStatus.Name" xml:space="preserve">
+    <value>pnlSanctionStatus</value>
+  </data>
+  <data name="&gt;&gt;$this.Name" xml:space="preserve">
+    <value>FrmServicePurchase</value>
+  </data>
+  <data name="&gt;&gt;cmbServiceGroup.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.ComboBoxExt, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="GrpAmountwise.Text" xml:space="preserve">
+    <value>Amount wise</value>
+  </data>
+  <data name="rbtNotSanctioned.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="&gt;&gt;cmbPurchaseType.Name" xml:space="preserve">
+    <value>cmbPurchaseType</value>
+  </data>
+  <data name="PnlPeriod.TabIndex" type="System.Int32, mscorlib">
+    <value>4</value>
+  </data>
+  <data name="&gt;&gt;GrpSupplierWise.ZOrder" xml:space="preserve">
+    <value>13</value>
+  </data>
+  <data name="lblSupplier.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="&gt;&gt;txtRemarks.Name" xml:space="preserve">
+    <value>txtRemarks</value>
+  </data>
+  <data name="grpServiceWise.Size" type="System.Drawing.Size, System.Drawing">
+    <value>409, 75</value>
+  </data>
+  <data name="&gt;&gt;txtPartysName.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.TextBoxExt, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="txtServiceName.Size" type="System.Drawing.Size, System.Drawing">
+    <value>268, 21</value>
+  </data>
+  <data name="rbtAllForSanctionedOrNot.Size" type="System.Drawing.Size, System.Drawing">
+    <value>38, 19</value>
+  </data>
+  <data name="pnlFornatslist.Size" type="System.Drawing.Size, System.Drawing">
+    <value>137, 62</value>
+  </data>
+  <data name="txtAmountTo.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="&gt;&gt;txtAmountFrom.Parent" xml:space="preserve">
+    <value>GrpAmountwise</value>
+  </data>
+  <data name="rbtVoucherNo.Location" type="System.Drawing.Point, System.Drawing">
+    <value>12, 29</value>
+  </data>
+  <data name="atPanel2.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="chkSupplierGroup.Text" xml:space="preserve">
+    <value>Supplier Group</value>
+  </data>
+  <data name="lblAnalysisType.Size" type="System.Drawing.Size, System.Drawing">
+    <value>80, 15</value>
+  </data>
+  <data name="&gt;&gt;pnlOptionalBar.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atPanel, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;GrpAmountwise.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atGroupBox, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="lblAnalysisType.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="&gt;&gt;CmbAnalysisType.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.ComboBoxExt, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;CmbSupplierGroup.Parent" xml:space="preserve">
+    <value>GrpSupplierWise</value>
+  </data>
+  <data name="rbtAll.Size" type="System.Drawing.Size, System.Drawing">
+    <value>38, 19</value>
+  </data>
+  <data name="txtAmountFrom.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="atPanel9.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="&gt;&gt;lblVoucherNo.Parent" xml:space="preserve">
+    <value>GrpVoucherNoWise</value>
+  </data>
+  <data name="pnlFornatslist.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="chkSupplierGroup.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="txtVoucherNo.Location" type="System.Drawing.Point, System.Drawing">
+    <value>120, 29</value>
+  </data>
+  <data name="pnlSearchBy.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="rbtAllForSanctionedOrNot.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="&gt;&gt;lblTo.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="ucrDatePicker.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 9pt</value>
+  </data>
+  <data name="&gt;&gt;CmbServicePurchaseAccount.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.ComboBoxExt, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="txtAmountTo.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left, Right</value>
+  </data>
+  <data name="&gt;&gt;CmbServicePurchaseAccount.ZOrder" xml:space="preserve">
+    <value>7</value>
+  </data>
+  <data name="&gt;&gt;lblReportFormat.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="PnlForDetail.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="&gt;&gt;errProvider.Name" xml:space="preserve">
+    <value>errProvider</value>
+  </data>
+  <data name="&gt;&gt;cmbServiceGroup.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="grpServiceWise.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;pnlMain.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="lblReportFormat.Location" type="System.Drawing.Point, System.Drawing">
+    <value>13, 5</value>
+  </data>
+  <data name="atPanel9.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="&gt;&gt;rbtServiceWise.Name" xml:space="preserve">
+    <value>rbtServiceWise</value>
+  </data>
+  <data name="GrpSupplierWise.Text" xml:space="preserve">
+    <value>Supplier Wise</value>
+  </data>
+  <data name="lblPurchaseType.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="&gt;&gt;lblSupplier.Parent" xml:space="preserve">
+    <value>GrpSupplierWise</value>
+  </data>
+  <data name="CmbSupplierGroup.Location" type="System.Drawing.Point, System.Drawing">
+    <value>120, 39</value>
+  </data>
+  <data name="pnlHead.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="&gt;&gt;rbtNotSanctioned.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="lblSearchBy.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="lblPurchaseAccount.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="GrpAmountwise.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="chkServiceGroup.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="PnlPeriod.Location" type="System.Drawing.Point, System.Drawing">
+    <value>136, 324</value>
+  </data>
+  <data name="&gt;&gt;rbtSanctioned.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atRadioButton, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="rbtServiceWise.Location" type="System.Drawing.Point, System.Drawing">
+    <value>12, 6</value>
+  </data>
+  <data name="rbtCredit.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="&gt;&gt;GrpVoucherNoWise.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atGroupBox, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="GrpVoucherNoWise.Size" type="System.Drawing.Size, System.Drawing">
+    <value>404, 78</value>
+  </data>
+  <data name="rbtAll.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 9pt</value>
+  </data>
+  <data name="&gt;&gt;CmbAnalysisType.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="rbtAll.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;rbtVoucherNo.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atRadioButton, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="pnlOptionalBar.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="$this.AutoScaleDimensions" type="System.Drawing.SizeF, System.Drawing">
+    <value>6, 13</value>
+  </data>
+  <data name="cmbBranchName.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;lblReportFormat.Parent" xml:space="preserve">
+    <value>pnlReportFormat</value>
+  </data>
+  <data name="txtAmountFrom.Location" type="System.Drawing.Point, System.Drawing">
+    <value>121, 20</value>
+  </data>
+  <data name="txtServiceName.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="rbtSanctioned.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblTo.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="atPanel2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>136, 424</value>
+  </data>
+  <data name="rbtDetail.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="cmbServiceGroup.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="&gt;&gt;$this.Type" xml:space="preserve">
+    <value>atACCFramework.ReportBases.atReportFormBase, atACCFramework, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;lblPurchaseAccount.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;pnlReportFormat.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atPanel, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="txtSupplier.Size" type="System.Drawing.Size, System.Drawing">
+    <value>268, 21</value>
+  </data>
+  <data name="PnlPeriod.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="&gt;&gt;lblBranchName.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="lblPurchaseType.TabIndex" type="System.Int32, mscorlib">
+    <value>35</value>
+  </data>
+  <data name="lblPartyName.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblFrom.Text" xml:space="preserve">
+    <value>From</value>
+  </data>
+  <data name="lblPartyName.Size" type="System.Drawing.Size, System.Drawing">
+    <value>80, 15</value>
+  </data>
+  <data name="&gt;&gt;atPanel2.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atPanel, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;pnlFornatslist.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atPanel, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;pnlSanctionStatus.Parent" xml:space="preserve">
+    <value>pnlOptionalBar</value>
+  </data>
+  <data name="lblReportFormat.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="&gt;&gt;lblAnalysisType.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;rbtAll.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="rbtCash.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="GrpAmountwise.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="pnlReportFormat.Location" type="System.Drawing.Point, System.Drawing">
+    <value>-1, -1</value>
+  </data>
+  <data name="atPanel7.Size" type="System.Drawing.Size, System.Drawing">
+    <value>136, 85</value>
+  </data>
+  <data name="&gt;&gt;cmbBranchName.Name" xml:space="preserve">
+    <value>cmbBranchName</value>
+  </data>
+  <data name="cmbPurchaseType.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="&gt;&gt;pnlHead.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="rbtAllForSanctionedOrNot.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="rbtAll.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblBranchName.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;txtRemarks.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.TextBoxExt, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="rbtCash.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="rbtNotSanctioned.Text" xml:space="preserve">
+    <value>Not Sanctioned</value>
+  </data>
+  <data name="&gt;&gt;txtServiceName.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="$this.Text" xml:space="preserve">
+    <value>FrmServicePurchase</value>
+  </data>
+  <data name="&gt;&gt;ucrDatePicker.Name" xml:space="preserve">
+    <value>ucrDatePicker</value>
+  </data>
+  <data name="&gt;&gt;rbtCredit.Parent" xml:space="preserve">
+    <value>atPanel7</value>
+  </data>
+  <data name="rbtSanctioned.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="&gt;&gt;txtServiceName.Name" xml:space="preserve">
+    <value>txtServiceName</value>
+  </data>
+  <data name="lblFrom.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="&gt;&gt;atPanel9.Parent" xml:space="preserve">
+    <value>pnlOptionalBar</value>
+  </data>
+  <data name="&gt;&gt;lblSeriveName.Name" xml:space="preserve">
+    <value>lblSeriveName</value>
+  </data>
+  <data name="&gt;&gt;txtAmountTo.Parent" xml:space="preserve">
+    <value>GrpAmountwise</value>
+  </data>
+  <data name="lblSupplier.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;rbtCash.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atRadioButton, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="atPanel9.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="&gt;&gt;atPanel7.Name" xml:space="preserve">
+    <value>atPanel7</value>
+  </data>
+  <data name="ucrDatePicker.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="rbtDetail.Size" type="System.Drawing.Size, System.Drawing">
+    <value>57, 19</value>
+  </data>
+  <data name="lblVoucherNo.Location" type="System.Drawing.Point, System.Drawing">
+    <value>47, 32</value>
+  </data>
+  <data name="&gt;&gt;lblSeriveName.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="txtPartysName.Location" type="System.Drawing.Point, System.Drawing">
+    <value>127, 91</value>
+  </data>
+  <data name="txtAmountTo.Location" type="System.Drawing.Point, System.Drawing">
+    <value>292, 20</value>
+  </data>
+  <data name="&gt;&gt;rbtDetail.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atRadioButton, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;txtAmountTo.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="pnlOptionalBar.Location" type="System.Drawing.Point, System.Drawing">
+    <value>1, 35</value>
+  </data>
+  <data name="lblPurchaseType.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="&gt;&gt;rbtDetail.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;rbtCredit.Name" xml:space="preserve">
+    <value>rbtCredit</value>
+  </data>
+  <data name="chkServiceGroup.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="CmbAnalysisType.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left, Right</value>
+  </data>
+  <data name="lblPurchaseAccount.TabIndex" type="System.Int32, mscorlib">
+    <value>33</value>
+  </data>
+  <data name="rbtSummarised.Location" type="System.Drawing.Point, System.Drawing">
+    <value>13, 8</value>
+  </data>
+  <data name="rbtVoucherNo.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;pnlFornatslist.Parent" xml:space="preserve">
+    <value>pnlOptionalBar</value>
+  </data>
+  <data name="&gt;&gt;pnlMain.Name" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="&gt;&gt;rbtCredit.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;lblSupplier.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="lblSearchBy.Text" xml:space="preserve">
+    <value>SearchBy</value>
+  </data>
+  <data name="lblPartyName.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="&gt;&gt;lblBranchName.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="rbtAll.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblPurchaseType.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="&gt;&gt;grpServiceWise.Parent" xml:space="preserve">
+    <value>PnlForDetail</value>
+  </data>
+  <data name="cmbBranchName.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left, Right</value>
+  </data>
+  <data name="&gt;&gt;txtVoucherNo.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="lblPurchaseType.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 9pt</value>
+  </data>
+  <data name="&gt;&gt;rbtSanctioned.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="lblReportFormat.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="pnlSanctionStatus.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="rbtSummarised.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="rbtNotSanctioned.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="txtRemarks.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblPurchaseAccount.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="&gt;&gt;lblPurchaseType.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="chkServiceGroup.Size" type="System.Drawing.Size, System.Drawing">
+    <value>103, 19</value>
+  </data>
+  <data name="lblHeading.Text" xml:space="preserve">
+    <value>Service Purchase Report</value>
+  </data>
+  <data name="lblReportFormat.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 9pt, style=Bold</value>
+  </data>
+  <data name="&gt;&gt;rbtCash.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;CmbSupplierGroup.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.ComboBoxExt, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="chkSupplierGroup.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="&gt;&gt;PnlForDetail.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;pnlHead.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atPanel, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="pnlMain.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="&gt;&gt;pnlReportFormat.Name" xml:space="preserve">
+    <value>pnlReportFormat</value>
+  </data>
+  <data name="lblFrom.Size" type="System.Drawing.Size, System.Drawing">
+    <value>36, 15</value>
+  </data>
+  <data name="lblBranchName.Location" type="System.Drawing.Point, System.Drawing">
+    <value>42, 133</value>
+  </data>
+  <data name="CmbSupplierGroup.Enabled" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="&gt;&gt;pnlHead.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="txtVoucherNo.Size" type="System.Drawing.Size, System.Drawing">
+    <value>268, 21</value>
+  </data>
+  <data name="txtSupplier.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblBranchName.Size" type="System.Drawing.Size, System.Drawing">
+    <value>83, 15</value>
+  </data>
+  <data name="&gt;&gt;txtAmountTo.Name" xml:space="preserve">
+    <value>txtAmountTo</value>
+  </data>
+  <data name="&gt;&gt;txtAmountFrom.Name" xml:space="preserve">
+    <value>txtAmountFrom</value>
+  </data>
+  <data name="rbtVoucherNo.Size" type="System.Drawing.Size, System.Drawing">
+    <value>89, 19</value>
+  </data>
+  <data name="GrpVoucherNoWise.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="&gt;&gt;rbtServiceWise.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="rbtNotSanctioned.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 9pt</value>
+  </data>
+  <data name="&gt;&gt;lblAnalysisType.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="&gt;&gt;pnlSanctionStatus.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atPanel, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;txtRemarks.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="&gt;&gt;txtPartysName.ZOrder" xml:space="preserve">
+    <value>11</value>
+  </data>
+  <data name="$this.ClientSize" type="System.Drawing.Size, System.Drawing">
+    <value>986, 457</value>
+  </data>
+  <data name="&gt;&gt;PnlForDetail.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;ucrDatePicker.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="lblSearchBy.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="&gt;&gt;lblPartyName.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="CmbServicePurchaseAccount.Size" type="System.Drawing.Size, System.Drawing">
+    <value>266, 21</value>
+  </data>
+  <data name="grpServiceWise.TabIndex" type="System.Int32, mscorlib">
+    <value>39</value>
+  </data>
+  <data name="rbtVoucherNo.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="atPanel2.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;CmbSupplierGroup.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="cmbServiceGroup.Location" type="System.Drawing.Point, System.Drawing">
+    <value>128, 35</value>
+  </data>
+  <data name="rbtVoucherNo.Text" xml:space="preserve">
+    <value>Voucher No</value>
+  </data>
+  <data name="&gt;&gt;GrpAmountwise.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="grpServiceWise.Text" xml:space="preserve">
+    <value>Service Wise</value>
+  </data>
+  <data name="&gt;&gt;txtAmountFrom.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="lblSearchBy.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="pnlSanctionStatus.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblTo.Size" type="System.Drawing.Size, System.Drawing">
+    <value>21, 15</value>
+  </data>
+  <data name="lblReportFormat.Text" xml:space="preserve">
+    <value>Report Format</value>
+  </data>
+  <data name="txtPartysName.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="GrpAmountwise.Size" type="System.Drawing.Size, System.Drawing">
+    <value>414, 57</value>
+  </data>
+  <data name="&gt;&gt;lblSearchBy.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="lblReportFormat.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblSearchBy.Size" type="System.Drawing.Size, System.Drawing">
+    <value>67, 15</value>
+  </data>
+  <data name="CmbServicePurchaseAccount.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="txtServiceName.Location" type="System.Drawing.Point, System.Drawing">
+    <value>128, 16</value>
+  </data>
+  <data name="pnlSanctionStatus.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="lblHeading.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 12pt, style=Bold</value>
+  </data>
+  <data name="&gt;&gt;lblPurchaseType.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="pnlOptionalBar.Size" type="System.Drawing.Size, System.Drawing">
+    <value>136, 366</value>
+  </data>
+  <data name="CmbSupplierGroup.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblPurchaseAccount.Size" type="System.Drawing.Size, System.Drawing">
+    <value>95, 13</value>
+  </data>
+  <data name="ucrDatePicker.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="&gt;&gt;rbtSummarised.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atRadioButton, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="pnlMain.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="chkServiceGroup.Location" type="System.Drawing.Point, System.Drawing">
+    <value>16, 37</value>
+  </data>
+  <data name="&gt;&gt;atPanel7.Parent" xml:space="preserve">
+    <value>pnlOptionalBar</value>
+  </data>
+  <data name="lblPurchaseType.Size" type="System.Drawing.Size, System.Drawing">
+    <value>88, 15</value>
+  </data>
+  <data name="txtRemarks.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 9pt</value>
+  </data>
+  <data name="&gt;&gt;pnlOptionalBar.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="&gt;&gt;rbtNotSanctioned.Parent" xml:space="preserve">
+    <value>pnlSanctionStatus</value>
+  </data>
+  <data name="&gt;&gt;atPanel9.Name" xml:space="preserve">
+    <value>atPanel9</value>
+  </data>
+  <data name="&gt;&gt;rbtSummarised.Name" xml:space="preserve">
+    <value>rbtSummarised</value>
+  </data>
+  <data name="CmbAnalysisType.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="&gt;&gt;pnlSearchBy.Name" xml:space="preserve">
+    <value>pnlSearchBy</value>
+  </data>
+  <data name="lblAnalysisType.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;lblRemarks.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="ucrDatePicker.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;PnlPeriod.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="rbtDetail.Location" type="System.Drawing.Point, System.Drawing">
+    <value>13, 33</value>
+  </data>
+  <data name="&gt;&gt;lblVoucherNo.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;txtServiceName.Parent" xml:space="preserve">
+    <value>grpServiceWise</value>
+  </data>
+  <data name="rbtVoucherNo.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="&gt;&gt;GrpAmountwise.Name" xml:space="preserve">
+    <value>GrpAmountwise</value>
+  </data>
+  <data name="&gt;&gt;GrpVoucherNoWise.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;pnlSanctionStatus.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="lblTo.Text" xml:space="preserve">
+    <value>To</value>
+  </data>
+  <data name="cmbPurchaseType.Location" type="System.Drawing.Point, System.Drawing">
+    <value>127, 170</value>
+  </data>
+  <data name="pnlSanctionStatus.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="chkServiceGroup.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="&gt;&gt;txtVoucherNo.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.TextBoxExt, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="cmbBranchName.TabIndex" type="System.Int32, mscorlib">
+    <value>39</value>
+  </data>
+  <data name="&gt;&gt;rbtSanctioned.Name" xml:space="preserve">
+    <value>rbtSanctioned</value>
+  </data>
+  <data name="rbtCash.Location" type="System.Drawing.Point, System.Drawing">
+    <value>12, 54</value>
+  </data>
+  <data name="cmbBranchName.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="&gt;&gt;rbtCash.Parent" xml:space="preserve">
+    <value>atPanel7</value>
+  </data>
+  <data name="ucrDatePicker.Location" type="System.Drawing.Point, System.Drawing">
+    <value>168, -1</value>
+  </data>
+  <data name="&gt;&gt;rbtSanctioned.Parent" xml:space="preserve">
+    <value>pnlSanctionStatus</value>
+  </data>
+  <data name="&gt;&gt;rbtAllForSanctionedOrNot.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="atPanel9.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;PnlForDetail.Name" xml:space="preserve">
+    <value>PnlForDetail</value>
+  </data>
+  <data name="&gt;&gt;pnlFornatslist.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="&gt;&gt;lblPurchaseAccount.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="lblHeading.Size" type="System.Drawing.Size, System.Drawing">
+    <value>208, 20</value>
+  </data>
+  <data name="&gt;&gt;rbtCredit.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atRadioButton, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="rbtCredit.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="&gt;&gt;txtSupplier.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="cmbServiceGroup.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="&gt;&gt;rbtAllForSanctionedOrNot.Parent" xml:space="preserve">
+    <value>pnlSanctionStatus</value>
+  </data>
+  <data name="&gt;&gt;lblReportFormat.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;txtSupplier.Parent" xml:space="preserve">
+    <value>GrpSupplierWise</value>
+  </data>
+  <data name="&gt;&gt;lblReportFormat.Name" xml:space="preserve">
+    <value>lblReportFormat</value>
+  </data>
+  <data name="lblPurchaseType.Location" type="System.Drawing.Point, System.Drawing">
+    <value>37, 173</value>
+  </data>
+  <data name="txtServiceName.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="rbtNotSanctioned.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblPurchaseType.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblSupplier.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="GrpAmountwise.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 9pt</value>
+  </data>
+  <data name="rbtDetail.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblPurchaseAccount.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;PnlPeriod.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="txtAmountFrom.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblSearchBy.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 9pt, style=Bold</value>
+  </data>
+  <data name="rbtAllForSanctionedOrNot.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="rbtAllForSanctionedOrNot.Text" xml:space="preserve">
+    <value>All</value>
+  </data>
+  <data name="lblAnalysisType.Text" xml:space="preserve">
+    <value>Analysis Type</value>
+  </data>
+  <data name="&gt;&gt;pnlSearchBy.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="grpServiceWise.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="atPanel2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 35</value>
+  </data>
+  <data name="lblTo.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="rbtCredit.Location" type="System.Drawing.Point, System.Drawing">
+    <value>12, 31</value>
+  </data>
+  <data name="lblSeriveName.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;CmbServicePurchaseAccount.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="lblBranchName.TabIndex" type="System.Int32, mscorlib">
+    <value>31</value>
+  </data>
+  <data name="rbtCredit.Size" type="System.Drawing.Size, System.Drawing">
+    <value>57, 19</value>
+  </data>
+  <data name="rbtAll.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="lblTo.Location" type="System.Drawing.Point, System.Drawing">
+    <value>265, 22</value>
+  </data>
+  <data name="&gt;&gt;chkServiceGroup.Parent" xml:space="preserve">
+    <value>grpServiceWise</value>
+  </data>
+  <data name="&gt;&gt;CmbServicePurchaseAccount.Name" xml:space="preserve">
+    <value>CmbServicePurchaseAccount</value>
+  </data>
+  <data name="lblBranchName.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 9pt</value>
+  </data>
+  <data name="&gt;&gt;rbtServiceWise.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atRadioButton, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="rbtServiceWise.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="PnlForDetail.Location" type="System.Drawing.Point, System.Drawing">
+    <value>566, 35</value>
+  </data>
+  <data name="chkServiceGroup.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="txtSupplier.Location" type="System.Drawing.Point, System.Drawing">
+    <value>120, 20</value>
+  </data>
+  <data name="lblSeriveName.Text" xml:space="preserve">
+    <value>Service Name</value>
+  </data>
+  <data name="grpServiceWise.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 9pt</value>
+  </data>
+  <data name="rbtServiceWise.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="atPanel7.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="&gt;&gt;cmbBranchName.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="txtAmountFrom.Size" type="System.Drawing.Size, System.Drawing">
+    <value>107, 21</value>
+  </data>
+  <data name="&gt;&gt;lblTo.Parent" xml:space="preserve">
+    <value>GrpAmountwise</value>
+  </data>
+  <data name="rbtCash.Text" xml:space="preserve">
+    <value>Cash</value>
+  </data>
+  <data name="&gt;&gt;cmbServiceGroup.Parent" xml:space="preserve">
+    <value>grpServiceWise</value>
+  </data>
+  <data name="lblPartyName.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="ucrDatePicker.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;rbtVoucherNo.Parent" xml:space="preserve">
+    <value>atPanel9</value>
+  </data>
+  <data name="&gt;&gt;lblAnalysisType.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="lblRemarks.TabIndex" type="System.Int32, mscorlib">
+    <value>29</value>
+  </data>
+  <data name="cmbBranchName.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="atPanel9.Size" type="System.Drawing.Size, System.Drawing">
+    <value>136, 83</value>
+  </data>
+  <data name="lblSupplier.Text" xml:space="preserve">
+    <value>Supplier</value>
+  </data>
+  <data name="lblSeriveName.Size" type="System.Drawing.Size, System.Drawing">
+    <value>84, 15</value>
+  </data>
+  <data name="rbtAllForSanctionedOrNot.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="rbtCredit.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="grpServiceWise.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="&gt;&gt;txtRemarks.ZOrder" xml:space="preserve">
+    <value>10</value>
+  </data>
+  <data name="cmbPurchaseType.Size" type="System.Drawing.Size, System.Drawing">
+    <value>266, 23</value>
+  </data>
+  <data name="lblVoucherNo.Text" xml:space="preserve">
+    <value>Voucher No</value>
+  </data>
+  <data name="lblFrom.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="&gt;&gt;chkServiceGroup.Name" xml:space="preserve">
+    <value>chkServiceGroup</value>
+  </data>
+  <data name="txtSupplier.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 9pt</value>
+  </data>
+  <data name="&gt;&gt;ucrDatePicker.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.ucReportCriteria, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="lblHeading.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="CmbSupplierGroup.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblPurchaseAccount.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="CmbAnalysisType.Size" type="System.Drawing.Size, System.Drawing">
+    <value>266, 23</value>
+  </data>
+  <data name="lblPartyName.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="lblAnalysisType.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblPurchaseAccount.Text" xml:space="preserve">
+    <value>Purchase Account</value>
+  </data>
+  <data name="CmbAnalysisType.Location" type="System.Drawing.Point, System.Drawing">
+    <value>127, 190</value>
+  </data>
+  <data name="&gt;&gt;GrpSupplierWise.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atGroupBox, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="txtSupplier.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="GrpSupplierWise.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;txtVoucherNo.Name" xml:space="preserve">
+    <value>txtVoucherNo</value>
+  </data>
+  <data name="rbtSummarised.Size" type="System.Drawing.Size, System.Drawing">
+    <value>96, 19</value>
+  </data>
+  <data name="lblVoucherNo.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 9pt</value>
+  </data>
+  <data name="lblBranchName.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="rbtSummarised.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;pnlSearchBy.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atPanel, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="lblSearchBy.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblPartyName.Text" xml:space="preserve">
+    <value>Party's Name</value>
+  </data>
+  <data name="txtAmountFrom.Text" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;PnlForDetail.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atPanel, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;cmbServiceGroup.Name" xml:space="preserve">
+    <value>cmbServiceGroup</value>
+  </data>
+  <data name="GrpVoucherNoWise.TabIndex" type="System.Int32, mscorlib">
+    <value>40</value>
+  </data>
+  <data name="&gt;&gt;rbtAll.Parent" xml:space="preserve">
+    <value>atPanel7</value>
+  </data>
+  <data name="&gt;&gt;rbtCash.Name" xml:space="preserve">
+    <value>rbtCash</value>
+  </data>
+  <data name="&gt;&gt;lblVoucherNo.Name" xml:space="preserve">
+    <value>lblVoucherNo</value>
+  </data>
+  <data name="lblPurchaseAccount.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 8pt</value>
+  </data>
+  <data name="lblSeriveName.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="chkSupplierGroup.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="chkSupplierGroup.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="rbtSummarised.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="GrpSupplierWise.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblPartyName.Location" type="System.Drawing.Point, System.Drawing">
+    <value>44, 93</value>
+  </data>
+  <data name="rbtServiceWise.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="&gt;&gt;lblHeading.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="txtAmountFrom.TextAlign" type="System.Windows.Forms.HorizontalAlignment, System.Windows.Forms">
+    <value>Right</value>
+  </data>
+  <data name="&gt;&gt;txtAmountTo.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.TextBoxExt, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="GrpSupplierWise.Size" type="System.Drawing.Size, System.Drawing">
+    <value>404, 78</value>
+  </data>
+  <data name="rbtServiceWise.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="&gt;&gt;txtSupplier.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.TextBoxExt, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="lblAnalysisType.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="&gt;&gt;lblPartyName.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="rbtCredit.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="&gt;&gt;CmbAnalysisType.Name" xml:space="preserve">
+    <value>CmbAnalysisType</value>
+  </data>
+  <data name="CmbSupplierGroup.Size" type="System.Drawing.Size, System.Drawing">
+    <value>268, 21</value>
+  </data>
+  <data name="chkSupplierGroup.Size" type="System.Drawing.Size, System.Drawing">
+    <value>109, 19</value>
+  </data>
+  <data name="lblVoucherNo.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="&gt;&gt;rbtAllForSanctionedOrNot.Name" xml:space="preserve">
+    <value>rbtAllForSanctionedOrNot</value>
+  </data>
+  <data name="&gt;&gt;CmbAnalysisType.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="&gt;&gt;atPanel2.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="rbtDetail.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 9pt</value>
+  </data>
+  <data name="rbtDetail.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;lblSearchBy.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;txtPartysName.Name" xml:space="preserve">
+    <value>txtPartysName</value>
+  </data>
+  <data name="CmbSupplierGroup.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="cmbPurchaseType.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 9pt</value>
+  </data>
+  <data name="PnlPeriod.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="rbtSanctioned.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;cmbBranchName.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="rbtCredit.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblHeading.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;lblSupplier.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="rbtSanctioned.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 9pt</value>
+  </data>
+  <data name="pnlSearchBy.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="&gt;&gt;lblVoucherNo.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="pnlReportFormat.Size" type="System.Drawing.Size, System.Drawing">
+    <value>136, 28</value>
+  </data>
+  <data name="&gt;&gt;lblTo.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;txtPartysName.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="lblAnalysisType.TabIndex" type="System.Int32, mscorlib">
+    <value>37</value>
+  </data>
+  <data name="lblHeading.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblSupplier.Size" type="System.Drawing.Size, System.Drawing">
+    <value>53, 15</value>
+  </data>
+  <data name="chkServiceGroup.Text" xml:space="preserve">
+    <value>Service Group</value>
+  </data>
+  <data name="&gt;&gt;atPanel7.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="pnlHead.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;pnlSearchBy.Parent" xml:space="preserve">
+    <value>pnlOptionalBar</value>
+  </data>
+  <data name="&gt;&gt;cmbPurchaseType.ZOrder" xml:space="preserve">
+    <value>5</value>
+  </data>
+  <data name="&gt;&gt;rbtSummarised.Parent" xml:space="preserve">
+    <value>pnlFornatslist</value>
+  </data>
+  <data name="&gt;&gt;lblPartyName.Name" xml:space="preserve">
+    <value>lblPartyName</value>
+  </data>
+  <data name="lblSeriveName.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="&gt;&gt;lblPurchaseType.Name" xml:space="preserve">
+    <value>lblPurchaseType</value>
+  </data>
+  <data name="pnlFornatslist.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblRemarks.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="&gt;&gt;grpServiceWise.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atGroupBox, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="txtServiceName.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="PnlPeriod.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="rbtCash.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="pnlSearchBy.Size" type="System.Drawing.Size, System.Drawing">
+    <value>136, 28</value>
+  </data>
+  <data name="cmbPurchaseType.TabIndex" type="System.Int32, mscorlib">
+    <value>34</value>
+  </data>
+  <data name="pnlReportFormat.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="cmbBranchName.Size" type="System.Drawing.Size, System.Drawing">
+    <value>266, 23</value>
+  </data>
+  <data name="lblPurchaseType.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblRemarks.Size" type="System.Drawing.Size, System.Drawing">
+    <value>57, 15</value>
+  </data>
+  <data name="rbtSummarised.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 9pt</value>
+  </data>
+  <data name="txtRemarks.Location" type="System.Drawing.Point, System.Drawing">
+    <value>127, 110</value>
+  </data>
+  <data name="lblReportFormat.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="GrpVoucherNoWise.Location" type="System.Drawing.Point, System.Drawing">
+    <value>6, 91</value>
+  </data>
+  <data name="CmbAnalysisType.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 9pt</value>
+  </data>
+  <data name="&gt;&gt;lblRemarks.ZOrder" xml:space="preserve">
+    <value>9</value>
+  </data>
+  <data name="txtPartysName.Size" type="System.Drawing.Size, System.Drawing">
+    <value>268, 21</value>
+  </data>
+  <data name="&gt;&gt;cmbBranchName.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.ComboBoxExt, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="GrpSupplierWise.Location" type="System.Drawing.Point, System.Drawing">
+    <value>7, 3</value>
+  </data>
+  <data name="grpServiceWise.Location" type="System.Drawing.Point, System.Drawing">
+    <value>6, 6</value>
+  </data>
+  <data name="&gt;&gt;lblFrom.Parent" xml:space="preserve">
+    <value>GrpAmountwise</value>
+  </data>
+  <data name="GrpSupplierWise.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="txtPartysName.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblVoucherNo.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="pnlOptionalBar.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="&gt;&gt;rbtSummarised.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;chkServiceGroup.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.CheckBoxTouch, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;rbtVoucherNo.Name" xml:space="preserve">
+    <value>rbtVoucherNo</value>
+  </data>
+  <data name="&gt;&gt;lblBranchName.Name" xml:space="preserve">
+    <value>lblBranchName</value>
+  </data>
+  <data name="atPanel7.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="lblTo.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="cmbBranchName.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 9pt</value>
+  </data>
+  <data name="CmbServicePurchaseAccount.Location" type="System.Drawing.Point, System.Drawing">
+    <value>127, 150</value>
+  </data>
+  <data name="txtServiceName.TabIndex" type="System.Int32, mscorlib">
+    <value>5</value>
+  </data>
+  <data name="pnlHead.Location" type="System.Drawing.Point, System.Drawing">
+    <value>1, 1</value>
+  </data>
+  <data name="rbtCredit.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 9pt</value>
+  </data>
+  <data name="&gt;&gt;GrpAmountwise.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="&gt;&gt;rbtNotSanctioned.Name" xml:space="preserve">
+    <value>rbtNotSanctioned</value>
+  </data>
+  <data name="lblAnalysisType.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 9pt</value>
+  </data>
+  <data name="lblPurchaseType.Text" xml:space="preserve">
+    <value>Purchase Type</value>
+  </data>
+  <data name="lblPartyName.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 9pt</value>
+  </data>
+  <data name="&gt;&gt;chkSupplierGroup.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.CheckBoxTouch, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="pnlSearchBy.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="rbtDetail.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="&gt;&gt;GrpSupplierWise.Name" xml:space="preserve">
+    <value>GrpSupplierWise</value>
+  </data>
+  <data name="&gt;&gt;lblSeriveName.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="txtAmountTo.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblHeading.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="&gt;&gt;txtVoucherNo.Parent" xml:space="preserve">
+    <value>GrpVoucherNoWise</value>
+  </data>
+  <data name="rbtNotSanctioned.Size" type="System.Drawing.Size, System.Drawing">
+    <value>109, 19</value>
+  </data>
+  <data name="lblBranchName.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="cmbServiceGroup.Size" type="System.Drawing.Size, System.Drawing">
+    <value>268, 23</value>
+  </data>
+  <data name="&gt;&gt;pnlReportFormat.ZOrder" xml:space="preserve">
+    <value>5</value>
+  </data>
+  <data name="&gt;&gt;lblSupplier.Name" xml:space="preserve">
+    <value>lblSupplier</value>
+  </data>
+  <data name="lblRemarks.Location" type="System.Drawing.Point, System.Drawing">
+    <value>67, 113</value>
+  </data>
+  <data name="lblBranchName.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="&gt;&gt;txtAmountFrom.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.TextBoxExt, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="cmbPurchaseType.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left, Right</value>
+  </data>
+  <data name="rbtAllForSanctionedOrNot.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="pnlMain.Location" type="System.Drawing.Point, System.Drawing">
+    <value>136, 35</value>
+  </data>
+  <data name="&gt;&gt;pnlMain.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atPanel, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="rbtAll.Location" type="System.Drawing.Point, System.Drawing">
+    <value>12, 6</value>
+  </data>
+  <data name="rbtSanctioned.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="txtRemarks.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblFrom.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblTo.TabIndex" type="System.Int32, mscorlib">
+    <value>16</value>
+  </data>
+  <data name="lblVoucherNo.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="PnlForDetail.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="lblVoucherNo.Size" type="System.Drawing.Size, System.Drawing">
+    <value>71, 15</value>
+  </data>
+  <data name="CmbAnalysisType.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="pnlSanctionStatus.Location" type="System.Drawing.Point, System.Drawing">
+    <value>-1, 198</value>
+  </data>
+  <data name="lblFrom.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="txtAmountTo.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="rbtAllForSanctionedOrNot.Location" type="System.Drawing.Point, System.Drawing">
+    <value>12, 6</value>
+  </data>
+  <data name="rbtServiceWise.Size" type="System.Drawing.Size, System.Drawing">
+    <value>95, 19</value>
+  </data>
+  <data name="rbtCash.Size" type="System.Drawing.Size, System.Drawing">
+    <value>53, 19</value>
+  </data>
+  <data name="&gt;&gt;txtSupplier.Name" xml:space="preserve">
+    <value>txtSupplier</value>
+  </data>
+  <data name="PnlForDetail.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;rbtServiceWise.Parent" xml:space="preserve">
+    <value>atPanel9</value>
+  </data>
+  <data name="&gt;&gt;lblFrom.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="lblRemarks.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="txtAmountTo.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="&gt;&gt;CmbSupplierGroup.Name" xml:space="preserve">
+    <value>CmbSupplierGroup</value>
+  </data>
+  <data name="rbtDetail.Text" xml:space="preserve">
+    <value>Detail</value>
+  </data>
+  <data name="CmbServicePurchaseAccount.TabIndex" type="System.Int32, mscorlib">
+    <value>32</value>
+  </data>
+  <data name="lblVoucherNo.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="chkServiceGroup.TabIndex" type="System.Int32, mscorlib">
+    <value>8</value>
+  </data>
+  <data name="PnlPeriod.Size" type="System.Drawing.Size, System.Drawing">
+    <value>849, 77</value>
+  </data>
+  <data name="&gt;&gt;grpServiceWise.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;rbtDetail.Parent" xml:space="preserve">
+    <value>pnlFornatslist</value>
+  </data>
+  <data name="&gt;&gt;lblFrom.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;lblHeading.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="txtSupplier.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblRemarks.Text" xml:space="preserve">
+    <value>Remarks</value>
+  </data>
+  <data name="pnlMain.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblReportFormat.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="pnlReportFormat.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="pnlSearchBy.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="atPanel7.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="atPanel9.Location" type="System.Drawing.Point, System.Drawing">
+    <value>-1, 282</value>
+  </data>
+  <data name="CmbAnalysisType.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="pnlFornatslist.Location" type="System.Drawing.Point, System.Drawing">
+    <value>-2, 26</value>
+  </data>
+  <data name="pnlHead.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="pnlFornatslist.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="lblBranchName.Text" xml:space="preserve">
+    <value>Branch Name</value>
+  </data>
+  <data name="&gt;&gt;PnlPeriod.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atPanel, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="rbtCash.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 9pt</value>
+  </data>
+  <data name="rbtNotSanctioned.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="pnlOptionalBar.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="CmbAnalysisType.TabIndex" type="System.Int32, mscorlib">
+    <value>36</value>
+  </data>
+  <data name="&gt;&gt;lblPurchaseAccount.Name" xml:space="preserve">
+    <value>lblPurchaseAccount</value>
+  </data>
+  <data name="lblAnalysisType.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="GrpAmountwise.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;lblHeading.Name" xml:space="preserve">
+    <value>lblHeading</value>
+  </data>
+  <data name="pnlSearchBy.Location" type="System.Drawing.Point, System.Drawing">
+    <value>-1, 87</value>
+  </data>
+  <data name="PnlPeriod.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Bottom, Left</value>
+  </data>
+  <data name="txtAmountFrom.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="pnlHead.Size" type="System.Drawing.Size, System.Drawing">
+    <value>985, 35</value>
+  </data>
+  <data name="lblRemarks.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 9pt</value>
+  </data>
+  <data name="&gt;&gt;cmbPurchaseType.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="&gt;&gt;grpServiceWise.Name" xml:space="preserve">
+    <value>grpServiceWise</value>
+  </data>
+  <data name="&gt;&gt;GrpVoucherNoWise.Parent" xml:space="preserve">
+    <value>PnlForDetail</value>
+  </data>
+  <data name="lblSeriveName.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 9pt</value>
+  </data>
+  <data name="&gt;&gt;pnlFornatslist.Name" xml:space="preserve">
+    <value>pnlFornatslist</value>
+  </data>
+  <data name="&gt;&gt;GrpVoucherNoWise.Name" xml:space="preserve">
+    <value>GrpVoucherNoWise</value>
+  </data>
+  <data name="CmbServicePurchaseAccount.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left, Right</value>
+  </data>
+  <data name="rbtAll.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="&gt;&gt;lblPurchaseType.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="lblTo.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblPartyName.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblReportFormat.Size" type="System.Drawing.Size, System.Drawing">
+    <value>99, 15</value>
+  </data>
+  <data name="rbtCash.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="rbtSanctioned.Size" type="System.Drawing.Size, System.Drawing">
+    <value>87, 19</value>
+  </data>
+  <data name="&gt;&gt;atPanel7.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atPanel, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="pnlMain.Size" type="System.Drawing.Size, System.Drawing">
+    <value>431, 290</value>
+  </data>
+  <data name="lblRemarks.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblSeriveName.Location" type="System.Drawing.Point, System.Drawing">
+    <value>41, 19</value>
+  </data>
+  <data name="&gt;&gt;cmbPurchaseType.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.ComboBoxExt, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="lblHeading.Location" type="System.Drawing.Point, System.Drawing">
+    <value>11, 7</value>
+  </data>
+  <data name="pnlReportFormat.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblVoucherNo.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblPurchaseAccount.Location" type="System.Drawing.Point, System.Drawing">
+    <value>29, 154</value>
+  </data>
+  <data name="&gt;&gt;PnlPeriod.Name" xml:space="preserve">
+    <value>PnlPeriod</value>
+  </data>
+  <data name="txtSupplier.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="txtAmountTo.TextAlign" type="System.Windows.Forms.HorizontalAlignment, System.Windows.Forms">
+    <value>Right</value>
+  </data>
+  <data name="cmbPurchaseType.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="&gt;&gt;GrpSupplierWise.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="rbtSummarised.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="&gt;&gt;lblPartyName.ZOrder" xml:space="preserve">
+    <value>12</value>
+  </data>
+  <data name="lblSupplier.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="chkServiceGroup.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 9pt</value>
+  </data>
+  <data name="&gt;&gt;atPanel2.Parent" xml:space="preserve">
+    <value>pnlHead</value>
+  </data>
+  <data name="lblSeriveName.TabIndex" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
+  <data name="rbtVoucherNo.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 9pt</value>
+  </data>
+  <data name="ucrDatePicker.Size" type="System.Drawing.Size, System.Drawing">
+    <value>525, 77</value>
+  </data>
+  <data name="GrpVoucherNoWise.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="&gt;&gt;lblHeading.Parent" xml:space="preserve">
+    <value>pnlHead</value>
+  </data>
+  <data name="rbtCredit.Text" xml:space="preserve">
+    <value>Credit</value>
+  </data>
+  <data name="&gt;&gt;ucrDatePicker.Parent" xml:space="preserve">
+    <value>PnlPeriod</value>
+  </data>
+  <data name="rbtSummarised.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="rbtSanctioned.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="rbtSanctioned.Text" xml:space="preserve">
+    <value>Sanctioned</value>
+  </data>
+  <data name="atPanel2.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <metadata name="$this.Localizable" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="errProvider.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>122, 17</value>
+  </metadata>
+</root>

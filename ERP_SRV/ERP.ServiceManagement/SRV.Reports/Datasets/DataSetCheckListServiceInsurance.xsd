@@ -1,0 +1,55 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="DataSetCheckListServiceInsurance" targetNamespace="http://tempuri.org/DataSetCheckListServiceInsurance.xsd" xmlns:mstns="http://tempuri.org/DataSetCheckListServiceInsurance.xsd" xmlns="http://tempuri.org/DataSetCheckListServiceInsurance.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections>
+          <Connection AppSettingsObjectName="Settings" AppSettingsPropertyName="CompanyConnectionString" ConnectionStringObject="" IsAppSettingsProperty="true" Modifier="Assembly" Name="CompanyConnectionString (Settings)" ParameterPrefix="@" PropertyReference="ApplicationSettings.atACC.ServiceManagement.Properties.Settings.GlobalReference.Default.CompanyConnectionString" Provider="System.Data.SqlClient" />
+        </Connections>
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="DataSetCheckListServiceInsurance" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="DataSetCheckListServiceInsurance" msprop:Generator_UserDSName="DataSetCheckListServiceInsurance">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="SPCheckListServiceInsurance" msprop:Generator_TableClassName="SPCheckListServiceInsuranceDataTable" msprop:Generator_TableVarName="tableSPCheckListServiceInsurance" msprop:Generator_RowChangedName="SPCheckListServiceInsuranceRowChanged" msprop:Generator_TablePropName="SPCheckListServiceInsurance" msprop:Generator_RowDeletingName="SPCheckListServiceInsuranceRowDeleting" msprop:Generator_RowChangingName="SPCheckListServiceInsuranceRowChanging" msprop:Generator_RowEvHandlerName="SPCheckListServiceInsuranceRowChangeEventHandler" msprop:Generator_RowDeletedName="SPCheckListServiceInsuranceRowDeleted" msprop:Generator_RowClassName="SPCheckListServiceInsuranceRow" msprop:Generator_UserTableName="SPCheckListServiceInsurance" msprop:Generator_RowEvArgName="SPCheckListServiceInsuranceRowChangeEvent">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="InsuranceCode" msprop:Generator_ColumnVarNameInTable="columnInsuranceCode" msprop:Generator_ColumnPropNameInRow="InsuranceCode" msprop:Generator_ColumnPropNameInTable="InsuranceCodeColumn" msprop:Generator_UserColumnName="InsuranceCode" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="InsuranceName" msprop:Generator_ColumnVarNameInTable="columnInsuranceName" msprop:Generator_ColumnPropNameInRow="InsuranceName" msprop:Generator_ColumnPropNameInTable="InsuranceNameColumn" msprop:Generator_UserColumnName="InsuranceName" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="200" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Description" msprop:Generator_ColumnVarNameInTable="columnDescription" msprop:Generator_ColumnPropNameInRow="Description" msprop:Generator_ColumnPropNameInTable="DescriptionColumn" msprop:Generator_UserColumnName="Description" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="200" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="CompanyName" msprop:Generator_ColumnVarNameInTable="columnCompanyName" msprop:Generator_ColumnPropNameInRow="CompanyName" msprop:Generator_ColumnPropNameInTable="CompanyNameColumn" msprop:Generator_UserColumnName="CompanyName" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="id" msprop:Generator_ColumnVarNameInTable="columnid" msprop:Generator_ColumnPropNameInRow="id" msprop:Generator_ColumnPropNameInTable="idColumn" msprop:Generator_UserColumnName="id" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

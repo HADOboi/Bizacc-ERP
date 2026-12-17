@@ -1,0 +1,56 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="DataSetBankVoucherDetailAllocationSub" targetNamespace="http://tempuri.org/DataSetBankVoucherDetailAllocationSub.xsd" xmlns:mstns="http://tempuri.org/DataSetBankVoucherDetailAllocationSub.xsd" xmlns="http://tempuri.org/DataSetBankVoucherDetailAllocationSub.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections>
+          <Connection AppSettingsObjectName="Settings" AppSettingsPropertyName="DevelopmentDbConnectionString" ConnectionStringObject="" IsAppSettingsProperty="true" Modifier="Assembly" Name="DevelopmentDbConnectionString (Settings)" ParameterPrefix="@" PropertyReference="ApplicationSettings.atACC.ANI.Reports.Properties.Settings.GlobalReference.Default.DevelopmentDbConnectionString" Provider="System.Data.SqlClient" />
+        </Connections>
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="DataSetBankVoucherDetailAllocationSub" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="True" msprop:Generator_DataSetName="DataSetBankVoucherDetailAllocationSub" msprop:Generator_UserDSName="DataSetBankVoucherDetailAllocationSub">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="SPBankVoucherDetailAllocationSub" msprop:Generator_TableClassName="SPBankVoucherDetailAllocationSubDataTable" msprop:Generator_TableVarName="tableSPBankVoucherDetailAllocationSub" msprop:Generator_RowChangedName="SPBankVoucherDetailAllocationSubRowChanged" msprop:Generator_TablePropName="SPBankVoucherDetailAllocationSub" msprop:Generator_RowDeletingName="SPBankVoucherDetailAllocationSubRowDeleting" msprop:Generator_RowChangingName="SPBankVoucherDetailAllocationSubRowChanging" msprop:Generator_RowEvHandlerName="SPBankVoucherDetailAllocationSubRowChangeEventHandler" msprop:Generator_RowDeletedName="SPBankVoucherDetailAllocationSubRowDeleted" msprop:Generator_RowClassName="SPBankVoucherDetailAllocationSubRow" msprop:Generator_UserTableName="SPBankVoucherDetailAllocationSub" msprop:Generator_RowEvArgName="SPBankVoucherDetailAllocationSubRowChangeEvent">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="AllocatedAccountName" msprop:Generator_ColumnVarNameInTable="columnAllocatedAccountName" msprop:Generator_ColumnPropNameInRow="AllocatedAccountName" msprop:Generator_ColumnPropNameInTable="AllocatedAccountNameColumn" msprop:Generator_UserColumnName="AllocatedAccountName" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="AllocatedTotalAmount" msprop:Generator_ColumnVarNameInTable="columnAllocatedTotalAmount" msprop:Generator_ColumnPropNameInRow="AllocatedTotalAmount" msprop:Generator_ColumnPropNameInTable="AllocatedTotalAmountColumn" msprop:Generator_UserColumnName="AllocatedTotalAmount" type="xs:decimal" minOccurs="0" />
+              <xs:element name="AllocatedTransactionType" msprop:Generator_ColumnVarNameInTable="columnAllocatedTransactionType" msprop:Generator_ColumnPropNameInRow="AllocatedTransactionType" msprop:Generator_ColumnPropNameInTable="AllocatedTransactionTypeColumn" msprop:Generator_UserColumnName="AllocatedTransactionType" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="AllocatedVoucherNo" msprop:Generator_ColumnVarNameInTable="columnAllocatedVoucherNo" msprop:Generator_ColumnPropNameInRow="AllocatedVoucherNo" msprop:Generator_ColumnPropNameInTable="AllocatedVoucherNoColumn" msprop:Generator_UserColumnName="AllocatedVoucherNo" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="AllocatedVoucherDate" msprop:Generator_ColumnVarNameInTable="columnAllocatedVoucherDate" msprop:Generator_ColumnPropNameInRow="AllocatedVoucherDate" msprop:Generator_ColumnPropNameInTable="AllocatedVoucherDateColumn" msprop:Generator_UserColumnName="AllocatedVoucherDate" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="AllocatedBillAmount" msprop:Generator_ColumnVarNameInTable="columnAllocatedBillAmount" msprop:Generator_ColumnPropNameInRow="AllocatedBillAmount" msprop:Generator_ColumnPropNameInTable="AllocatedBillAmountColumn" msprop:Generator_UserColumnName="AllocatedBillAmount" type="xs:decimal" minOccurs="0" />
+              <xs:element name="AllocatedPaidAmount" msprop:Generator_ColumnVarNameInTable="columnAllocatedPaidAmount" msprop:Generator_ColumnPropNameInRow="AllocatedPaidAmount" msprop:Generator_ColumnPropNameInTable="AllocatedPaidAmountColumn" msprop:Generator_UserColumnName="AllocatedPaidAmount" type="xs:decimal" minOccurs="0" />
+              <xs:element name="AllocatedBillBalance" msprop:Generator_ColumnVarNameInTable="columnAllocatedBillBalance" msprop:Generator_ColumnPropNameInRow="AllocatedBillBalance" msprop:Generator_ColumnPropNameInTable="AllocatedBillBalanceColumn" msprop:Generator_UserColumnName="AllocatedBillBalance" type="xs:decimal" minOccurs="0" />
+              <xs:element name="AllocatedDiscount" msprop:Generator_ColumnVarNameInTable="columnAllocatedDiscount" msprop:Generator_ColumnPropNameInRow="AllocatedDiscount" msprop:Generator_ColumnPropNameInTable="AllocatedDiscountColumn" msprop:Generator_UserColumnName="AllocatedDiscount" type="xs:decimal" minOccurs="0" />
+              <xs:element name="AllocatedPayment" msprop:Generator_ColumnVarNameInTable="columnAllocatedPayment" msprop:Generator_ColumnPropNameInRow="AllocatedPayment" msprop:Generator_ColumnPropNameInTable="AllocatedPaymentColumn" msprop:Generator_UserColumnName="AllocatedPayment" type="xs:decimal" minOccurs="0" />
+              <xs:element name="AllocatedBillFinalBalance" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnAllocatedBillFinalBalance" msprop:Generator_ColumnPropNameInRow="AllocatedBillFinalBalance" msprop:Generator_ColumnPropNameInTable="AllocatedBillFinalBalanceColumn" msprop:Generator_UserColumnName="AllocatedBillFinalBalance" type="xs:decimal" minOccurs="0" />
+              <xs:element name="ExRate" msprop:Generator_ColumnVarNameInTable="columnExRate" msprop:Generator_ColumnPropNameInRow="ExRate" msprop:Generator_ColumnPropNameInTable="ExRateColumn" msprop:Generator_UserColumnName="ExRate" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

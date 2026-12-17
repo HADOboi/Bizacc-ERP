@@ -1,0 +1,2142 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="cmbMeetingMode.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="&gt;&gt;dtVoucherDate.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atDateTimePicker, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="lblMeetingPoints.Size" type="System.Drawing.Size, System.Drawing">
+    <value>104, 18</value>
+  </data>
+  <data name="&gt;&gt;lblParty.Name" xml:space="preserve">
+    <value>lblParty</value>
+  </data>
+  <data name="lblMeetingPoints.Location" type="System.Drawing.Point, System.Drawing">
+    <value>503, 125</value>
+  </data>
+  <data name="&gt;&gt;txtCustomer.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <assembly alias="mscorlib" name="mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="lblParticipants.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblRelatedTo.Size" type="System.Drawing.Size, System.Drawing">
+    <value>77, 18</value>
+  </data>
+  <data name="txtVoucherNo.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblCancelStatus.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="&gt;&gt;lblCancelStatus.Name" xml:space="preserve">
+    <value>lblCancelStatus</value>
+  </data>
+  <data name="&gt;&gt;errProvider.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ErrorProvider, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="txtMeetingPoints.Location" type="System.Drawing.Point, System.Drawing">
+    <value>613, 125</value>
+  </data>
+  <data name="lblRemarks.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblMeetingMode.Location" type="System.Drawing.Point, System.Drawing">
+    <value>33, 188</value>
+  </data>
+  <data name="&gt;&gt;lblVoucherNo.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="lblParticipants.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="lblCustomer.TabIndex" type="System.Int32, mscorlib">
+    <value>362</value>
+  </data>
+  <data name="lblMandatory2.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="lblStatus.TabIndex" type="System.Int32, mscorlib">
+    <value>409</value>
+  </data>
+  <data name="lblMeetingLocations.Size" type="System.Drawing.Size, System.Drawing">
+    <value>118, 18</value>
+  </data>
+  <data name="lblMandatory7.TabIndex" type="System.Int32, mscorlib">
+    <value>397</value>
+  </data>
+  <data name="&gt;&gt;lblMandatory4.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="lblMeetingSubject.Text" xml:space="preserve">
+    <value>Subject :</value>
+  </data>
+  <data name="lblRegisteredBy.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="&gt;&gt;lblMandatory1.ZOrder" xml:space="preserve">
+    <value>38</value>
+  </data>
+  <data name="lblMeetingSubject.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="&gt;&gt;lblCustomer.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="lblOutComePoints.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblMandatory1.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="btnCreateMeetingMode.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblMeetingFrom.TabIndex" type="System.Int32, mscorlib">
+    <value>374</value>
+  </data>
+  <data name="&gt;&gt;cmbStatus.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.ComboBoxExt, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="btnCreateMeetingMode.TabIndex" type="System.Int32, mscorlib">
+    <value>371</value>
+  </data>
+  <data name="btnCreateMeetingMode.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="&gt;&gt;lblRegisteredBy.ZOrder" xml:space="preserve">
+    <value>17</value>
+  </data>
+  <data name="&gt;&gt;txtMeetingPoints.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="&gt;&gt;panel1.Name" xml:space="preserve">
+    <value>panel1</value>
+  </data>
+  <data name="&gt;&gt;cmbMeetingMode.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="&gt;&gt;btnNewStatus.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atButton, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="dtMeetingTo.Size" type="System.Drawing.Size, System.Drawing">
+    <value>300, 27</value>
+  </data>
+  <data name="dtMeetingTo.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>3, 33, 3, 33</value>
+  </data>
+  <data name="&gt;&gt;txtOutcomePoints.Name" xml:space="preserve">
+    <value>txtOutcomePoints</value>
+  </data>
+  <data name="&gt;&gt;panel1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="lblStatus.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="txtVoucherNo.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="pnlHeader2.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="&gt;&gt;lblMandatory2.ZOrder" xml:space="preserve">
+    <value>39</value>
+  </data>
+  <data name="lblParty.Size" type="System.Drawing.Size, System.Drawing">
+    <value>46, 18</value>
+  </data>
+  <data name="&gt;&gt;dtMeetingFrom.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="btnCreateRegisteredBy.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="&gt;&gt;lblHandledBy.ZOrder" xml:space="preserve">
+    <value>16</value>
+  </data>
+  <data name="&gt;&gt;lblMandatory6.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;txtMeetingPoints.ZOrder" xml:space="preserve">
+    <value>10</value>
+  </data>
+  <data name="lblMeetingPoints.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="txtRemarks.Size" type="System.Drawing.Size, System.Drawing">
+    <value>280, 63</value>
+  </data>
+  <data name="&gt;&gt;lblCustomer.Name" xml:space="preserve">
+    <value>lblCustomer</value>
+  </data>
+  <data name="&gt;&gt;lblMandatory3.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="btnCreateRegisteredBy.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Century Gothic, 11.25pt, style=Bold</value>
+  </data>
+  <data name="txtVoucherNo.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblOutComePoints.Text" xml:space="preserve">
+    <value>Outcome Points :</value>
+  </data>
+  <data name="&gt;&gt;txtOutcomePoints.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="&gt;&gt;txtMeetingSubject.Name" xml:space="preserve">
+    <value>txtMeetingSubject</value>
+  </data>
+  <data name="lblCustomer.Size" type="System.Drawing.Size, System.Drawing">
+    <value>73, 18</value>
+  </data>
+  <data name="&gt;&gt;txtParticipants.Name" xml:space="preserve">
+    <value>txtParticipants</value>
+  </data>
+  <data name="&gt;&gt;lblMandatory6.Name" xml:space="preserve">
+    <value>lblMandatory6</value>
+  </data>
+  <data name="lblMeetingLocations.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="&gt;&gt;dtMeetingFrom.ZOrder" xml:space="preserve">
+    <value>21</value>
+  </data>
+  <data name="&gt;&gt;pnlMain.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="btnCreateRegisteredBy.TabIndex" type="System.Int32, mscorlib">
+    <value>386</value>
+  </data>
+  <data name="lblMeetingMode.TabIndex" type="System.Int32, mscorlib">
+    <value>369</value>
+  </data>
+  <data name="dtVoucherDate.CustomFormat" type="System.Resources.ResXNullRef, System.Windows.Forms">
+    <value />
+  </data>
+  <data name="lblMandatory6.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="lblMandatory5.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="txtMeetingPoints.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="&gt;&gt;lblRemarks.Name" xml:space="preserve">
+    <value>lblRemarks</value>
+  </data>
+  <data name="&gt;&gt;cmbRegisteredBy.ZOrder" xml:space="preserve">
+    <value>15</value>
+  </data>
+  <data name="&gt;&gt;btnCreateHandledBy.ZOrder" xml:space="preserve">
+    <value>12</value>
+  </data>
+  <data name="lblMandatory4.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="&gt;&gt;lblMeetingLocations.Name" xml:space="preserve">
+    <value>lblMeetingLocations</value>
+  </data>
+  <data name="dtMeetingTo.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="txtOutcomePoints.TabIndex" type="System.Int32, mscorlib">
+    <value>14</value>
+  </data>
+  <data name="&gt;&gt;lblMandatory5.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="pnlMain.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="dtVoucherDate.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>3, 33, 3, 33</value>
+  </data>
+  <data name="&gt;&gt;lblMandatory6.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="&gt;&gt;lblMeetingFrom.ZOrder" xml:space="preserve">
+    <value>23</value>
+  </data>
+  <data name="txtParticipants.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="&gt;&gt;lblMeetingFrom.Name" xml:space="preserve">
+    <value>lblMeetingFrom</value>
+  </data>
+  <data name="&gt;&gt;txtParticipants.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.TextBoxExt, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="lblMeetingFrom.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="&gt;&gt;lblMeetingLocations.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="lblMandatory3.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="dtVoucherDate.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="&gt;&gt;$this.Name" xml:space="preserve">
+    <value>frmMeeting</value>
+  </data>
+  <data name="&gt;&gt;pnlHeader2.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atPanel, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="lblMeetingPoints.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="lblVoucherDate.Location" type="System.Drawing.Point, System.Drawing">
+    <value>446, 9</value>
+  </data>
+  <data name="lblMeetingLocations.Text" xml:space="preserve">
+    <value>Meeting Location :</value>
+  </data>
+  <data name="lblParty.TabIndex" type="System.Int32, mscorlib">
+    <value>365</value>
+  </data>
+  <data name="&gt;&gt;cmbHandledBy.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.ComboBoxExt, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;txtRemarks.Name" xml:space="preserve">
+    <value>txtRemarks</value>
+  </data>
+  <data name="lblMeetingName.TabIndex" type="System.Int32, mscorlib">
+    <value>361</value>
+  </data>
+  <data name="&gt;&gt;cmbStatus.Name" xml:space="preserve">
+    <value>cmbStatus</value>
+  </data>
+  <data name="lblMeetingFrom.Text" xml:space="preserve">
+    <value>Meeting From :</value>
+  </data>
+  <data name="lblVoucherNo.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblMandatory4.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="txtParty.Location" type="System.Drawing.Point, System.Drawing">
+    <value>141, 48</value>
+  </data>
+  <data name="lblMeetingMode.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="dtMeetingFrom.Size" type="System.Drawing.Size, System.Drawing">
+    <value>300, 27</value>
+  </data>
+  <data name="txtCustomer.Location" type="System.Drawing.Point, System.Drawing">
+    <value>141, 76</value>
+  </data>
+  <data name="txtMeetingSubject.Size" type="System.Drawing.Size, System.Drawing">
+    <value>300, 18</value>
+  </data>
+  <data name="btnNewStatus.Text" xml:space="preserve">
+    <value>+</value>
+  </data>
+  <data name="&gt;&gt;lblMandatory4.Name" xml:space="preserve">
+    <value>lblMandatory4</value>
+  </data>
+  <data name="&gt;&gt;txtMeetingPoints.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.TextBoxExt, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="btnNewStatus.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Century Gothic, 11.25pt, style=Bold</value>
+  </data>
+  <data name="&gt;&gt;lblVoucherNo.Parent" xml:space="preserve">
+    <value>pnlHeader2</value>
+  </data>
+  <data name="btnNewStatus.Size" type="System.Drawing.Size, System.Drawing">
+    <value>24, 24</value>
+  </data>
+  <data name="lblMandatory6.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblMandatory2.Text" xml:space="preserve">
+    <value>*</value>
+  </data>
+  <data name="label1.TabIndex" type="System.Int32, mscorlib">
+    <value>410</value>
+  </data>
+  <data name="lblMandatory6.TabIndex" type="System.Int32, mscorlib">
+    <value>377</value>
+  </data>
+  <data name="label1.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;txtParty.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.TextBoxExt, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="label1.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="&gt;&gt;errProvider.Name" xml:space="preserve">
+    <value>errProvider</value>
+  </data>
+  <data name="panel1.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="txtRemarks.Multiline" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="txtOutcomePoints.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="&gt;&gt;pnlMain.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="dtMeetingFrom.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblMandatory1.Text" xml:space="preserve">
+    <value>*</value>
+  </data>
+  <data name="cmbStatus.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblMandatory2.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblCustomer.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;lblMeetingLocations.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="lblMandatory4.TabIndex" type="System.Int32, mscorlib">
+    <value>385</value>
+  </data>
+  <data name="lblParty.Text" xml:space="preserve">
+    <value>Party :</value>
+  </data>
+  <data name="lblRegisteredBy.Location" type="System.Drawing.Point, System.Drawing">
+    <value>40, 276</value>
+  </data>
+  <data name="lblParticipants.Location" type="System.Drawing.Point, System.Drawing">
+    <value>522, 52</value>
+  </data>
+  <data name="lblMandatory1.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="btnNewStatus.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblMandatory7.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="lblRelatedTo.Location" type="System.Drawing.Point, System.Drawing">
+    <value>58, 132</value>
+  </data>
+  <data name="txtMeetingSubject.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="&gt;&gt;txtParty.Name" xml:space="preserve">
+    <value>txtParty</value>
+  </data>
+  <data name="lblMandatory2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>67, 104</value>
+  </data>
+  <data name="txtParty.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="cmbRegisteredBy.IntegralHeight" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="label1.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="txtParticipants.TabIndex" type="System.Int32, mscorlib">
+    <value>12</value>
+  </data>
+  <data name="txtCustomer.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="&gt;&gt;lblParticipants.ZOrder" xml:space="preserve">
+    <value>6</value>
+  </data>
+  <data name="lblOutComePoints.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblCancelStatus.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 14.25pt, style=Bold</value>
+  </data>
+  <data name="txtParticipants.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="lblMandatory6.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="txtRemarks.TabIndex" type="System.Int32, mscorlib">
+    <value>15</value>
+  </data>
+  <data name="&gt;&gt;txtMeetingName.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="lblMeetingTo.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblCancelStatus.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Bottom, Left</value>
+  </data>
+  <data name="lblMandatory6.Text" xml:space="preserve">
+    <value>*</value>
+  </data>
+  <data name="txtVoucherNo.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="txtMeetingPoints.WaterMark" type="System.Resources.ResXNullRef, System.Windows.Forms">
+    <value />
+  </data>
+  <data name="txtCustomer.Size" type="System.Drawing.Size, System.Drawing">
+    <value>300, 18</value>
+  </data>
+  <data name="&gt;&gt;lblCancelStatus.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="$this.AutoScaleDimensions" type="System.Drawing.SizeF, System.Drawing">
+    <value>6, 13</value>
+  </data>
+  <data name="lblRelatedTo.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="&gt;&gt;txtMeetingSubject.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="lblMeetingFrom.Location" type="System.Drawing.Point, System.Drawing">
+    <value>36, 217</value>
+  </data>
+  <data name="lblMandatory7.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="dtVoucherDate.TabIndex" type="System.Int32, mscorlib">
+    <value>21</value>
+  </data>
+  <data name="lblMandatory6.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="dtMeetingTo.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblMeetingSubject.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="cmbHandledBy.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="&gt;&gt;lblMeetingMode.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="lblMeetingName.Location" type="System.Drawing.Point, System.Drawing">
+    <value>33, 20</value>
+  </data>
+  <data name="&gt;&gt;$this.Type" xml:space="preserve">
+    <value>atACCFramework.BaseClasses.SearchFormBase2, atACCFramework, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="lblMandatory5.Text" xml:space="preserve">
+    <value>*</value>
+  </data>
+  <data name="&gt;&gt;pnlHeader2.Name" xml:space="preserve">
+    <value>pnlHeader2</value>
+  </data>
+  <data name="btnCreateRegisteredBy.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="txtParty.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="dtMeetingTo.TabIndex" type="System.Int32, mscorlib">
+    <value>8</value>
+  </data>
+  <data name="dtMeetingFrom.CustomFormat" type="System.Resources.ResXNullRef, System.Windows.Forms">
+    <value />
+  </data>
+  <data name="lblParticipants.TabIndex" type="System.Int32, mscorlib">
+    <value>393</value>
+  </data>
+  <data name="&gt;&gt;btnCreateRegisteredBy.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="txtOutcomePoints.Location" type="System.Drawing.Point, System.Drawing">
+    <value>613, 198</value>
+  </data>
+  <data name="lblMandatory4.Text" xml:space="preserve">
+    <value>*</value>
+  </data>
+  <data name="txtMeetingLocations.Location" type="System.Drawing.Point, System.Drawing">
+    <value>141, 160</value>
+  </data>
+  <data name="lblMandatory5.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="&gt;&gt;txtOutcomePoints.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.TextBoxExt, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="btnCreateHandledBy.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;lblOutComePoints.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="txtRelatedTo.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="&gt;&gt;txtRemarks.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.TextBoxExt, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="lblMandatory7.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblMandatory3.Text" xml:space="preserve">
+    <value>*</value>
+  </data>
+  <data name="$this.Text" xml:space="preserve">
+    <value>Meeting</value>
+  </data>
+  <data name="lblMandatory4.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="&gt;&gt;lblMandatory6.ZOrder" xml:space="preserve">
+    <value>24</value>
+  </data>
+  <data name="lblMeetingFrom.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="cmbStatus.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblStatus.Size" type="System.Drawing.Size, System.Drawing">
+    <value>52, 18</value>
+  </data>
+  <data name="&gt;&gt;txtMeetingLocations.Name" xml:space="preserve">
+    <value>txtMeetingLocations</value>
+  </data>
+  <data name="lblRelatedTo.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblHandledBy.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="cmbHandledBy.TabIndex" type="System.Int32, mscorlib">
+    <value>10</value>
+  </data>
+  <data name="&gt;&gt;btnNewStatus.Name" xml:space="preserve">
+    <value>btnNewStatus</value>
+  </data>
+  <data name="lblStatus.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="&gt;&gt;lblRelatedTo.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="&gt;&gt;lblRelatedTo.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="lblVoucherNo.Location" type="System.Drawing.Point, System.Drawing">
+    <value>183, 9</value>
+  </data>
+  <data name="txtMeetingLocations.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblMandatory3.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblMeetingName.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblStatus.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;lblParticipants.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;lblMandatory1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="dtMeetingTo.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="&gt;&gt;lblRegisteredBy.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="panel1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>950, 43</value>
+  </data>
+  <data name="txtParty.WaterMark" type="System.Resources.ResXNullRef, System.Windows.Forms">
+    <value />
+  </data>
+  <data name="&gt;&gt;lblCustomer.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="cmbHandledBy.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="&gt;&gt;lblMandatory7.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="lblMeetingFrom.Size" type="System.Drawing.Size, System.Drawing">
+    <value>98, 18</value>
+  </data>
+  <data name="lblMeetingTo.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;pnlMain.Name" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="lblStatus.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblParticipants.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;cmbMeetingMode.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.ComboBoxExt, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;txtMeetingLocations.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.TextBoxExt, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="lblParticipants.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="dtMeetingFrom.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblMeetingMode.Size" type="System.Drawing.Size, System.Drawing">
+    <value>101, 18</value>
+  </data>
+  <data name="&gt;&gt;lblMandatory3.Name" xml:space="preserve">
+    <value>lblMandatory3</value>
+  </data>
+  <data name="&gt;&gt;txtOutcomePoints.ZOrder" xml:space="preserve">
+    <value>9</value>
+  </data>
+  <data name="lblMeetingMode.Text" xml:space="preserve">
+    <value>Meeting Mode :</value>
+  </data>
+  <data name="txtParty.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="&gt;&gt;txtMeetingSubject.ZOrder" xml:space="preserve">
+    <value>33</value>
+  </data>
+  <data name="lblMandatory7.Text" xml:space="preserve">
+    <value>*</value>
+  </data>
+  <data name="lblParty.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="btnNewStatus.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="&gt;&gt;lblMeetingName.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="txtRemarks.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="txtRemarks.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="btnCreateRegisteredBy.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="cmbMeetingMode.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblMandatory7.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="&gt;&gt;label1.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="lblRelatedTo.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="&gt;&gt;lblVoucherDate.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="lblOutComePoints.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="lblMeetingPoints.TabIndex" type="System.Int32, mscorlib">
+    <value>389</value>
+  </data>
+  <data name="&gt;&gt;cmbRegisteredBy.Name" xml:space="preserve">
+    <value>cmbRegisteredBy</value>
+  </data>
+  <data name="lblOutComePoints.TabIndex" type="System.Int32, mscorlib">
+    <value>391</value>
+  </data>
+  <data name="pnlMain.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblMeetingName.Text" xml:space="preserve">
+    <value>Meeting Name :</value>
+  </data>
+  <data name="&gt;&gt;txtMeetingLocations.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="lblHandledBy.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblCustomer.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="txtVoucherNo.Size" type="System.Drawing.Size, System.Drawing">
+    <value>150, 25</value>
+  </data>
+  <data name="&gt;&gt;lblMeetingSubject.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="btnCreateHandledBy.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="&gt;&gt;lblMeetingTo.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="lblCancelStatus.TabIndex" type="System.Int32, mscorlib">
+    <value>396</value>
+  </data>
+  <data name="&gt;&gt;dtMeetingTo.Name" xml:space="preserve">
+    <value>dtMeetingTo</value>
+  </data>
+  <data name="pnlHeader2.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="cmbMeetingMode.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="txtVoucherNo.Location" type="System.Drawing.Point, System.Drawing">
+    <value>274, 4</value>
+  </data>
+  <data name="lblCancelStatus.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="&gt;&gt;txtRemarks.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="lblVoucherDate.Text" xml:space="preserve">
+    <value>Voucher Date :</value>
+  </data>
+  <data name="txtRemarks.WaterMark" type="System.Resources.ResXNullRef, System.Windows.Forms">
+    <value />
+  </data>
+  <data name="&gt;&gt;lblCustomer.ZOrder" xml:space="preserve">
+    <value>34</value>
+  </data>
+  <data name="$this.ClientSize" type="System.Drawing.Size, System.Drawing">
+    <value>950, 450</value>
+  </data>
+  <data name="&gt;&gt;panel1.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="txtParticipants.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="cmbStatus.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="txtMeetingSubject.Location" type="System.Drawing.Point, System.Drawing">
+    <value>141, 104</value>
+  </data>
+  <data name="txtCustomer.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblMeetingTo.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblRelatedTo.Text" xml:space="preserve">
+    <value>Related To :</value>
+  </data>
+  <data name="&gt;&gt;lblMandatory2.Name" xml:space="preserve">
+    <value>lblMandatory2</value>
+  </data>
+  <data name="lblCancelStatus.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="cmbMeetingMode.Location" type="System.Drawing.Point, System.Drawing">
+    <value>141, 183</value>
+  </data>
+  <data name="&gt;&gt;lblMandatory7.Name" xml:space="preserve">
+    <value>lblMandatory7</value>
+  </data>
+  <data name="lblMandatory1.TabIndex" type="System.Int32, mscorlib">
+    <value>396</value>
+  </data>
+  <data name="&gt;&gt;btnCreateMeetingMode.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="btnNewStatus.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblRegisteredBy.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="txtMeetingName.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;lblMeetingPoints.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="lblMandatory3.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="cmbRegisteredBy.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="lblMandatory7.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="txtMeetingLocations.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="pnlMain.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="label1.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="txtVoucherNo.TabIndex" type="System.Int32, mscorlib">
+    <value>20</value>
+  </data>
+  <data name="lblRegisteredBy.Size" type="System.Drawing.Size, System.Drawing">
+    <value>95, 18</value>
+  </data>
+  <data name="pnlMain.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="txtOutcomePoints.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="&gt;&gt;lblMeetingFrom.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="txtOutcomePoints.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="lblHandledBy.Size" type="System.Drawing.Size, System.Drawing">
+    <value>83, 18</value>
+  </data>
+  <data name="lblMandatory6.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblMeetingPoints.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="&gt;&gt;cmbRegisteredBy.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="&gt;&gt;lblRemarks.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="label1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>15, 18</value>
+  </data>
+  <data name="lblHandledBy.TabIndex" type="System.Int32, mscorlib">
+    <value>383</value>
+  </data>
+  <data name="&gt;&gt;txtRelatedTo.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="&gt;&gt;lblRemarks.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="lblVoucherDate.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblMeetingName.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblMandatory4.Location" type="System.Drawing.Point, System.Drawing">
+    <value>27, 217</value>
+  </data>
+  <data name="lblMandatory6.Location" type="System.Drawing.Point, System.Drawing">
+    <value>31, 276</value>
+  </data>
+  <data name="&gt;&gt;label1.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="cmbRegisteredBy.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="&gt;&gt;dtVoucherDate.Name" xml:space="preserve">
+    <value>dtVoucherDate</value>
+  </data>
+  <data name="cmbMeetingMode.Size" type="System.Drawing.Size, System.Drawing">
+    <value>300, 26</value>
+  </data>
+  <data name="&gt;&gt;lblMeetingPoints.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="cmbMeetingMode.TabIndex" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
+  <data name="txtMeetingPoints.TabIndex" type="System.Int32, mscorlib">
+    <value>13</value>
+  </data>
+  <data name="&gt;&gt;txtRelatedTo.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.TextBoxExt, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;txtVoucherNo.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atUpDown, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;lblMeetingPoints.ZOrder" xml:space="preserve">
+    <value>11</value>
+  </data>
+  <data name="txtMeetingPoints.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="&gt;&gt;cmbStatus.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="txtParticipants.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;txtRelatedTo.Name" xml:space="preserve">
+    <value>txtRelatedTo</value>
+  </data>
+  <data name="lblOutComePoints.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="cmbStatus.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="pnlMain.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="&gt;&gt;lblMeetingFrom.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;cmbHandledBy.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="&gt;&gt;lblMandatory7.ZOrder" xml:space="preserve">
+    <value>41</value>
+  </data>
+  <data name="&gt;&gt;lblMandatory5.ZOrder" xml:space="preserve">
+    <value>40</value>
+  </data>
+  <data name="lblMeetingPoints.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblMeetingTo.Location" type="System.Drawing.Point, System.Drawing">
+    <value>53, 246</value>
+  </data>
+  <data name="&gt;&gt;txtMeetingLocations.ZOrder" xml:space="preserve">
+    <value>29</value>
+  </data>
+  <data name="dtMeetingFrom.TabIndex" type="System.Int32, mscorlib">
+    <value>7</value>
+  </data>
+  <data name="txtMeetingName.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblCancelStatus.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="cmbStatus.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="&gt;&gt;lblMeetingSubject.ZOrder" xml:space="preserve">
+    <value>32</value>
+  </data>
+  <data name="lblMandatory4.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="label1.Text" xml:space="preserve">
+    <value>*</value>
+  </data>
+  <data name="&gt;&gt;lblCancelStatus.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="lblParty.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="cmbHandledBy.IntegralHeight" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="lblMandatory1.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblCancelStatus.Text" xml:space="preserve">
+    <value>--</value>
+  </data>
+  <data name="txtRelatedTo.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="&gt;&gt;pnlHeader2.ZOrder" xml:space="preserve">
+    <value>7</value>
+  </data>
+  <data name="lblVoucherNo.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="txtRelatedTo.Size" type="System.Drawing.Size, System.Drawing">
+    <value>300, 18</value>
+  </data>
+  <data name="btnCreateRegisteredBy.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblMeetingName.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblRegisteredBy.TabIndex" type="System.Int32, mscorlib">
+    <value>382</value>
+  </data>
+  <data name="lblParty.Location" type="System.Drawing.Point, System.Drawing">
+    <value>89, 48</value>
+  </data>
+  <data name="&gt;&gt;lblStatus.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="lblRemarks.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="&gt;&gt;btnCreateRegisteredBy.ZOrder" xml:space="preserve">
+    <value>13</value>
+  </data>
+  <data name="cmbStatus.TabIndex" type="System.Int32, mscorlib">
+    <value>11</value>
+  </data>
+  <data name="&gt;&gt;lblVoucherDate.Name" xml:space="preserve">
+    <value>lblVoucherDate</value>
+  </data>
+  <data name="txtMeetingLocations.TabIndex" type="System.Int32, mscorlib">
+    <value>5</value>
+  </data>
+  <data name="cmbStatus.Location" type="System.Drawing.Point, System.Drawing">
+    <value>613, 17</value>
+  </data>
+  <data name="&gt;&gt;lblMandatory2.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="lblMandatory2.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="dtMeetingTo.CustomFormat" type="System.Resources.ResXNullRef, System.Windows.Forms">
+    <value />
+  </data>
+  <data name="lblMeetingLocations.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="pnlMain.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Bottom, Left, Right</value>
+  </data>
+  <data name="lblRegisteredBy.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;dtVoucherDate.Parent" xml:space="preserve">
+    <value>pnlHeader2</value>
+  </data>
+  <data name="btnCreateMeetingMode.Location" type="System.Drawing.Point, System.Drawing">
+    <value>456, 185</value>
+  </data>
+  <data name="cmbRegisteredBy.TabIndex" type="System.Int32, mscorlib">
+    <value>9</value>
+  </data>
+  <data name="&gt;&gt;txtCustomer.ZOrder" xml:space="preserve">
+    <value>35</value>
+  </data>
+  <data name="&gt;&gt;lblMandatory4.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="lblCancelStatus.Location" type="System.Drawing.Point, System.Drawing">
+    <value>679, 8</value>
+  </data>
+  <data name="txtMeetingPoints.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblCustomer.Text" xml:space="preserve">
+    <value>Customer :</value>
+  </data>
+  <data name="txtRelatedTo.WaterMark" type="System.Resources.ResXNullRef, System.Windows.Forms">
+    <value />
+  </data>
+  <data name="lblMandatory1.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;btnNewStatus.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="&gt;&gt;lblMandatory5.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="lblMandatory2.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="&gt;&gt;lblCancelStatus.Parent" xml:space="preserve">
+    <value>panel1</value>
+  </data>
+  <data name="txtRemarks.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="&gt;&gt;dtMeetingFrom.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atDateTimePicker, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;lblOutComePoints.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="&gt;&gt;txtMeetingName.ZOrder" xml:space="preserve">
+    <value>37</value>
+  </data>
+  <data name="&gt;&gt;lblOutComePoints.ZOrder" xml:space="preserve">
+    <value>8</value>
+  </data>
+  <data name="lblRemarks.TabIndex" type="System.Int32, mscorlib">
+    <value>395</value>
+  </data>
+  <data name="&gt;&gt;txtCustomer.Name" xml:space="preserve">
+    <value>txtCustomer</value>
+  </data>
+  <data name="lblMeetingSubject.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblMeetingSubject.Location" type="System.Drawing.Point, System.Drawing">
+    <value>77, 104</value>
+  </data>
+  <data name="lblMandatory1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>23, 20</value>
+  </data>
+  <data name="cmbRegisteredBy.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblParty.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="&gt;&gt;cmbStatus.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="lblRelatedTo.TabIndex" type="System.Int32, mscorlib">
+    <value>379</value>
+  </data>
+  <data name="&gt;&gt;txtRemarks.ZOrder" xml:space="preserve">
+    <value>5</value>
+  </data>
+  <data name="lblVoucherNo.Text" xml:space="preserve">
+    <value>Voucher No :</value>
+  </data>
+  <data name="lblRelatedTo.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="cmbHandledBy.Size" type="System.Drawing.Size, System.Drawing">
+    <value>300, 26</value>
+  </data>
+  <data name="txtMeetingLocations.Size" type="System.Drawing.Size, System.Drawing">
+    <value>300, 18</value>
+  </data>
+  <data name="cmbHandledBy.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="txtParticipants.Location" type="System.Drawing.Point, System.Drawing">
+    <value>613, 52</value>
+  </data>
+  <data name="&gt;&gt;lblParticipants.Name" xml:space="preserve">
+    <value>lblParticipants</value>
+  </data>
+  <data name="lblMeetingFrom.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;btnCreateHandledBy.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="dtVoucherDate.Location" type="System.Drawing.Point, System.Drawing">
+    <value>547, 4</value>
+  </data>
+  <data name="lblMeetingName.Size" type="System.Drawing.Size, System.Drawing">
+    <value>102, 18</value>
+  </data>
+  <data name="txtVoucherNo.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>3, 4, 3, 4</value>
+  </data>
+  <data name="lblMeetingTo.Text" xml:space="preserve">
+    <value>Meeting To :</value>
+  </data>
+  <data name="btnCreateHandledBy.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="btnCreateHandledBy.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Century Gothic, 11.25pt, style=Bold</value>
+  </data>
+  <data name="lblOutComePoints.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblVoucherDate.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="&gt;&gt;txtVoucherNo.Name" xml:space="preserve">
+    <value>txtVoucherNo</value>
+  </data>
+  <data name="&gt;&gt;lblOutComePoints.Name" xml:space="preserve">
+    <value>lblOutComePoints</value>
+  </data>
+  <data name="&gt;&gt;lblMeetingTo.ZOrder" xml:space="preserve">
+    <value>22</value>
+  </data>
+  <data name="lblMeetingTo.TabIndex" type="System.Int32, mscorlib">
+    <value>375</value>
+  </data>
+  <data name="btnCreateMeetingMode.Size" type="System.Drawing.Size, System.Drawing">
+    <value>24, 24</value>
+  </data>
+  <data name="lblMandatory5.TabIndex" type="System.Int32, mscorlib">
+    <value>376</value>
+  </data>
+  <data name="lblMandatory5.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="dtMeetingTo.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="dtMeetingFrom.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="&gt;&gt;cmbHandledBy.ZOrder" xml:space="preserve">
+    <value>14</value>
+  </data>
+  <data name="lblMandatory3.Size" type="System.Drawing.Size, System.Drawing">
+    <value>15, 18</value>
+  </data>
+  <data name="btnNewStatus.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="&gt;&gt;lblMandatory7.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lblMeetingMode.Name" xml:space="preserve">
+    <value>lblMeetingMode</value>
+  </data>
+  <data name="&gt;&gt;lblMeetingSubject.Name" xml:space="preserve">
+    <value>lblMeetingSubject</value>
+  </data>
+  <data name="&gt;&gt;lblParty.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="panel1.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="btnCreateMeetingMode.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="cmbMeetingMode.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblMeetingPoints.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="&gt;&gt;lblRegisteredBy.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;dtMeetingFrom.Name" xml:space="preserve">
+    <value>dtMeetingFrom</value>
+  </data>
+  <data name="btnNewStatus.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblMeetingLocations.Location" type="System.Drawing.Point, System.Drawing">
+    <value>17, 160</value>
+  </data>
+  <data name="&gt;&gt;lblHandledBy.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="txtOutcomePoints.WaterMark" type="System.Resources.ResXNullRef, System.Windows.Forms">
+    <value />
+  </data>
+  <data name="&gt;&gt;txtParty.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="&gt;&gt;lblVoucherDate.Parent" xml:space="preserve">
+    <value>pnlHeader2</value>
+  </data>
+  <data name="txtParticipants.Multiline" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="txtMeetingName.Size" type="System.Drawing.Size, System.Drawing">
+    <value>300, 18</value>
+  </data>
+  <data name="btnCreateHandledBy.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="&gt;&gt;lblMeetingLocations.ZOrder" xml:space="preserve">
+    <value>28</value>
+  </data>
+  <data name="dtVoucherDate.Size" type="System.Drawing.Size, System.Drawing">
+    <value>155, 27</value>
+  </data>
+  <data name="lblVoucherNo.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="txtMeetingPoints.Size" type="System.Drawing.Size, System.Drawing">
+    <value>280, 63</value>
+  </data>
+  <data name="cmbStatus.IntegralHeight" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="lblMeetingMode.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="txtParty.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="btnCreateMeetingMode.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="&gt;&gt;lblMeetingTo.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;dtMeetingTo.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="lblMeetingName.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="dtMeetingFrom.Location" type="System.Drawing.Point, System.Drawing">
+    <value>141, 211</value>
+  </data>
+  <data name="&gt;&gt;lblVoucherNo.Name" xml:space="preserve">
+    <value>lblVoucherNo</value>
+  </data>
+  <data name="txtRelatedTo.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="btnCreateHandledBy.TabIndex" type="System.Int32, mscorlib">
+    <value>387</value>
+  </data>
+  <data name="&gt;&gt;lblVoucherDate.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="lblMandatory7.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="cmbMeetingMode.IntegralHeight" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="lblStatus.Text" xml:space="preserve">
+    <value>Status :</value>
+  </data>
+  <data name="lblRegisteredBy.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="&gt;&gt;txtParticipants.ZOrder" xml:space="preserve">
+    <value>7</value>
+  </data>
+  <data name="&gt;&gt;lblParty.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;lblMandatory5.Name" xml:space="preserve">
+    <value>lblMandatory5</value>
+  </data>
+  <data name="&gt;&gt;lblMeetingTo.Name" xml:space="preserve">
+    <value>lblMeetingTo</value>
+  </data>
+  <data name="&gt;&gt;lblVoucherNo.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="txtMeetingSubject.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="txtRelatedTo.Location" type="System.Drawing.Point, System.Drawing">
+    <value>141, 132</value>
+  </data>
+  <data name="lblCustomer.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="&gt;&gt;btnNewStatus.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="lblParticipants.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblMandatory5.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="&gt;&gt;lblMandatory4.ZOrder" xml:space="preserve">
+    <value>43</value>
+  </data>
+  <data name="pnlHeader2.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;lblParty.ZOrder" xml:space="preserve">
+    <value>31</value>
+  </data>
+  <data name="lblMeetingLocations.TabIndex" type="System.Int32, mscorlib">
+    <value>367</value>
+  </data>
+  <data name="lblMeetingLocations.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblMandatory2.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblVoucherDate.TabIndex" type="System.Int32, mscorlib">
+    <value>23</value>
+  </data>
+  <data name="btnCreateHandledBy.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblMeetingPoints.Text" xml:space="preserve">
+    <value>Meeting Points :</value>
+  </data>
+  <data name="&gt;&gt;lblMandatory3.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="&gt;&gt;lblRelatedTo.ZOrder" xml:space="preserve">
+    <value>18</value>
+  </data>
+  <data name="lblRemarks.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="btnCreateMeetingMode.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="cmbHandledBy.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;btnCreateRegisteredBy.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atButton, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;btnCreateMeetingMode.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atButton, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="lblVoucherNo.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="&gt;&gt;lblStatus.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="lblMandatory2.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="&gt;&gt;dtVoucherDate.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="lblRemarks.Size" type="System.Drawing.Size, System.Drawing">
+    <value>66, 18</value>
+  </data>
+  <data name="txtRemarks.Location" type="System.Drawing.Point, System.Drawing">
+    <value>613, 271</value>
+  </data>
+  <data name="&gt;&gt;dtMeetingTo.ZOrder" xml:space="preserve">
+    <value>20</value>
+  </data>
+  <data name="cmbHandledBy.Location" type="System.Drawing.Point, System.Drawing">
+    <value>141, 302</value>
+  </data>
+  <data name="&gt;&gt;txtMeetingName.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.TextBoxExt, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;label1.Name" xml:space="preserve">
+    <value>label1</value>
+  </data>
+  <data name="btnCreateHandledBy.Text" xml:space="preserve">
+    <value>+</value>
+  </data>
+  <data name="lblMandatory3.TabIndex" type="System.Int32, mscorlib">
+    <value>384</value>
+  </data>
+  <data name="txtRelatedTo.TabIndex" type="System.Int32, mscorlib">
+    <value>4</value>
+  </data>
+  <data name="lblParty.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;lblRemarks.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="&gt;&gt;lblMeetingName.ZOrder" xml:space="preserve">
+    <value>36</value>
+  </data>
+  <data name="lblMandatory7.Size" type="System.Drawing.Size, System.Drawing">
+    <value>15, 18</value>
+  </data>
+  <data name="&gt;&gt;lblMeetingMode.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="&gt;&gt;btnCreateMeetingMode.ZOrder" xml:space="preserve">
+    <value>25</value>
+  </data>
+  <data name="txtMeetingLocations.WaterMark" type="System.Resources.ResXNullRef, System.Windows.Forms">
+    <value />
+  </data>
+  <data name="lblHandledBy.Text" xml:space="preserve">
+    <value>Handled By :</value>
+  </data>
+  <data name="lblParticipants.Text" xml:space="preserve">
+    <value>Participants :</value>
+  </data>
+  <data name="&gt;&gt;lblRelatedTo.Name" xml:space="preserve">
+    <value>lblRelatedTo</value>
+  </data>
+  <data name="txtMeetingLocations.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblParticipants.Size" type="System.Drawing.Size, System.Drawing">
+    <value>85, 18</value>
+  </data>
+  <data name="txtMeetingName.WaterMark" type="System.Resources.ResXNullRef, System.Windows.Forms">
+    <value />
+  </data>
+  <data name="lblHandledBy.Location" type="System.Drawing.Point, System.Drawing">
+    <value>52, 307</value>
+  </data>
+  <data name="txtOutcomePoints.Multiline" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblMandatory3.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="txtMeetingSubject.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="&gt;&gt;lblMeetingPoints.Name" xml:space="preserve">
+    <value>lblMeetingPoints</value>
+  </data>
+  <data name="txtParty.Size" type="System.Drawing.Size, System.Drawing">
+    <value>300, 18</value>
+  </data>
+  <data name="&gt;&gt;lblHandledBy.Name" xml:space="preserve">
+    <value>lblHandledBy</value>
+  </data>
+  <data name="lblStatus.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="lblMandatory4.Size" type="System.Drawing.Size, System.Drawing">
+    <value>15, 18</value>
+  </data>
+  <data name="label1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>546, 20</value>
+  </data>
+  <data name="&gt;&gt;label1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;dtMeetingTo.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atDateTimePicker, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="txtOutcomePoints.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;lblRegisteredBy.Name" xml:space="preserve">
+    <value>lblRegisteredBy</value>
+  </data>
+  <data name="lblMeetingMode.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="pnlHeader2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>732, 35</value>
+  </data>
+  <data name="&gt;&gt;lblMeetingSubject.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="&gt;&gt;txtVoucherNo.Parent" xml:space="preserve">
+    <value>pnlHeader2</value>
+  </data>
+  <data name="&gt;&gt;cmbRegisteredBy.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.ComboBoxExt, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;lblMeetingName.Name" xml:space="preserve">
+    <value>lblMeetingName</value>
+  </data>
+  <data name="&gt;&gt;lblMeetingName.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="pnlHeader2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>40, 3</value>
+  </data>
+  <data name="lblRemarks.Location" type="System.Drawing.Point, System.Drawing">
+    <value>541, 271</value>
+  </data>
+  <data name="dtMeetingFrom.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>3, 33, 3, 33</value>
+  </data>
+  <data name="lblRegisteredBy.Text" xml:space="preserve">
+    <value>Registered By :</value>
+  </data>
+  <data name="btnCreateRegisteredBy.Size" type="System.Drawing.Size, System.Drawing">
+    <value>24, 24</value>
+  </data>
+  <data name="pnlMain.Location" type="System.Drawing.Point, System.Drawing">
+    <value>3, 40</value>
+  </data>
+  <data name="&gt;&gt;lblMeetingMode.ZOrder" xml:space="preserve">
+    <value>26</value>
+  </data>
+  <data name="&gt;&gt;pnlMain.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atPanel, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="lblCancelStatus.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="txtRemarks.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblMeetingSubject.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="txtMeetingName.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="&gt;&gt;btnCreateHandledBy.Name" xml:space="preserve">
+    <value>btnCreateHandledBy</value>
+  </data>
+  <data name="lblOutComePoints.Location" type="System.Drawing.Point, System.Drawing">
+    <value>496, 198</value>
+  </data>
+  <data name="btnCreateHandledBy.Size" type="System.Drawing.Size, System.Drawing">
+    <value>24, 24</value>
+  </data>
+  <data name="btnCreateMeetingMode.Text" xml:space="preserve">
+    <value>+</value>
+  </data>
+  <data name="lblVoucherNo.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblVoucherNo.TabIndex" type="System.Int32, mscorlib">
+    <value>22</value>
+  </data>
+  <data name="lblStatus.Location" type="System.Drawing.Point, System.Drawing">
+    <value>555, 21</value>
+  </data>
+  <data name="lblVoucherNo.Size" type="System.Drawing.Size, System.Drawing">
+    <value>85, 18</value>
+  </data>
+  <data name="cmbRegisteredBy.Location" type="System.Drawing.Point, System.Drawing">
+    <value>141, 272</value>
+  </data>
+  <data name="lblCancelStatus.Size" type="System.Drawing.Size, System.Drawing">
+    <value>24, 26</value>
+  </data>
+  <data name="lblMandatory5.Location" type="System.Drawing.Point, System.Drawing">
+    <value>43, 246</value>
+  </data>
+  <data name="btnCreateHandledBy.Location" type="System.Drawing.Point, System.Drawing">
+    <value>456, 304</value>
+  </data>
+  <data name="&gt;&gt;lblParticipants.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="btnCreateMeetingMode.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Century Gothic, 11.25pt, style=Bold</value>
+  </data>
+  <data name="&gt;&gt;txtParticipants.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="&gt;&gt;lblMandatory1.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="label1.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblVoucherDate.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="txtCustomer.WaterMark" type="System.Resources.ResXNullRef, System.Windows.Forms">
+    <value />
+  </data>
+  <data name="&gt;&gt;lblMandatory1.Name" xml:space="preserve">
+    <value>lblMandatory1</value>
+  </data>
+  <data name="lblMandatory2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>15, 18</value>
+  </data>
+  <data name="lblMandatory1.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="&gt;&gt;panel1.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="txtParticipants.Size" type="System.Drawing.Size, System.Drawing">
+    <value>280, 63</value>
+  </data>
+  <data name="lblRemarks.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblHandledBy.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblMandatory1.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="label1.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="txtMeetingSubject.WaterMark" type="System.Resources.ResXNullRef, System.Windows.Forms">
+    <value />
+  </data>
+  <data name="lblMeetingTo.Size" type="System.Drawing.Size, System.Drawing">
+    <value>81, 18</value>
+  </data>
+  <data name="&gt;&gt;lblMandatory2.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="lblVoucherNo.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblMandatory1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>15, 18</value>
+  </data>
+  <data name="cmbHandledBy.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="txtParticipants.WaterMark" type="System.Resources.ResXNullRef, System.Windows.Forms">
+    <value />
+  </data>
+  <data name="lblMandatory5.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblCustomer.Location" type="System.Drawing.Point, System.Drawing">
+    <value>62, 76</value>
+  </data>
+  <data name="&gt;&gt;pnlHeader2.Parent" xml:space="preserve">
+    <value>pnlHeader</value>
+  </data>
+  <data name="&gt;&gt;txtCustomer.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.TextBoxExt, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="lblMeetingSubject.Size" type="System.Drawing.Size, System.Drawing">
+    <value>58, 18</value>
+  </data>
+  <data name="lblMandatory3.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="dtVoucherDate.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="txtMeetingName.Location" type="System.Drawing.Point, System.Drawing">
+    <value>141, 20</value>
+  </data>
+  <data name="lblVoucherDate.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblRemarks.Text" xml:space="preserve">
+    <value>Remarks :</value>
+  </data>
+  <data name="dtVoucherDate.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="txtCustomer.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="lblMandatory4.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="btnCreateRegisteredBy.Location" type="System.Drawing.Point, System.Drawing">
+    <value>456, 273</value>
+  </data>
+  <data name="dtMeetingFrom.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="&gt;&gt;txtMeetingSubject.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.TextBoxExt, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="txtMeetingPoints.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="panel1.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblMeetingLocations.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;txtParty.ZOrder" xml:space="preserve">
+    <value>30</value>
+  </data>
+  <data name="btnNewStatus.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="txtOutcomePoints.Size" type="System.Drawing.Size, System.Drawing">
+    <value>280, 63</value>
+  </data>
+  <data name="txtMeetingPoints.Multiline" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="&gt;&gt;lblMandatory3.ZOrder" xml:space="preserve">
+    <value>42</value>
+  </data>
+  <data name="label1.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="pnlHeader2.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="btnNewStatus.TabIndex" type="System.Int32, mscorlib">
+    <value>411</value>
+  </data>
+  <data name="lblMeetingTo.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="cmbStatus.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="&gt;&gt;btnCreateHandledBy.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atButton, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="lblHandledBy.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblMandatory6.Size" type="System.Drawing.Size, System.Drawing">
+    <value>15, 18</value>
+  </data>
+  <data name="btnCreateRegisteredBy.Text" xml:space="preserve">
+    <value>+</value>
+  </data>
+  <data name="lblMandatory2.TabIndex" type="System.Int32, mscorlib">
+    <value>370</value>
+  </data>
+  <data name="lblMeetingFrom.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblMandatory7.Location" type="System.Drawing.Point, System.Drawing">
+    <value>42, 307</value>
+  </data>
+  <data name="&gt;&gt;cmbHandledBy.Name" xml:space="preserve">
+    <value>cmbHandledBy</value>
+  </data>
+  <data name="lblMandatory6.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="&gt;&gt;txtMeetingPoints.Name" xml:space="preserve">
+    <value>txtMeetingPoints</value>
+  </data>
+  <data name="lblOutComePoints.Size" type="System.Drawing.Size, System.Drawing">
+    <value>111, 18</value>
+  </data>
+  <data name="lblVoucherDate.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="&gt;&gt;txtMeetingName.Name" xml:space="preserve">
+    <value>txtMeetingName</value>
+  </data>
+  <data name="lblMandatory3.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblMandatory5.Size" type="System.Drawing.Size, System.Drawing">
+    <value>15, 18</value>
+  </data>
+  <data name="&gt;&gt;txtVoucherNo.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="lblVoucherDate.Size" type="System.Drawing.Size, System.Drawing">
+    <value>95, 18</value>
+  </data>
+  <data name="lblMeetingSubject.TabIndex" type="System.Int32, mscorlib">
+    <value>363</value>
+  </data>
+  <data name="pnlMain.Size" type="System.Drawing.Size, System.Drawing">
+    <value>944, 365</value>
+  </data>
+  <data name="lblCustomer.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblRemarks.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblVoucherDate.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="&gt;&gt;lblStatus.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="txtCustomer.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblMandatory3.Location" type="System.Drawing.Point, System.Drawing">
+    <value>23, 188</value>
+  </data>
+  <data name="&gt;&gt;txtRelatedTo.ZOrder" xml:space="preserve">
+    <value>19</value>
+  </data>
+  <data name="lblMandatory4.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="cmbRegisteredBy.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="btnCreateRegisteredBy.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="cmbStatus.Size" type="System.Drawing.Size, System.Drawing">
+    <value>280, 26</value>
+  </data>
+  <data name="panel1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 407</value>
+  </data>
+  <data name="lblMeetingMode.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="txtMeetingSubject.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="&gt;&gt;cmbMeetingMode.ZOrder" xml:space="preserve">
+    <value>27</value>
+  </data>
+  <data name="&gt;&gt;btnCreateMeetingMode.Name" xml:space="preserve">
+    <value>btnCreateMeetingMode</value>
+  </data>
+  <data name="&gt;&gt;lblHandledBy.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;lblStatus.Name" xml:space="preserve">
+    <value>lblStatus</value>
+  </data>
+  <data name="cmbRegisteredBy.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblMandatory5.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="&gt;&gt;cmbMeetingMode.Name" xml:space="preserve">
+    <value>cmbMeetingMode</value>
+  </data>
+  <data name="dtMeetingTo.Location" type="System.Drawing.Point, System.Drawing">
+    <value>141, 242</value>
+  </data>
+  <data name="&gt;&gt;btnCreateRegisteredBy.Name" xml:space="preserve">
+    <value>btnCreateRegisteredBy</value>
+  </data>
+  <data name="btnNewStatus.Location" type="System.Drawing.Point, System.Drawing">
+    <value>909, 19</value>
+  </data>
+  <data name="txtMeetingName.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblCancelStatus.Visible" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="cmbMeetingMode.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="dtVoucherDate.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="cmbRegisteredBy.Size" type="System.Drawing.Size, System.Drawing">
+    <value>300, 26</value>
+  </data>
+  <metadata name="$this.Localizable" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="errProvider.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>17, 17</value>
+  </metadata>
+</root>

@@ -1,0 +1,501 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{521B20DF-FCA8-43E6-A4BB-8028A5537B1F}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>atACCFramework.UserControls</RootNamespace>
+    <AssemblyName>ERPFramework.UserControls</AssemblyName>
+    <TargetFrameworkVersion>v4.5.2</TargetFrameworkVersion>
+    <TargetFrameworkProfile>
+    </TargetFrameworkProfile>
+    <FileAlignment>512</FileAlignment>
+    <SccProjectName>
+    </SccProjectName>
+    <SccLocalPath>
+    </SccLocalPath>
+    <SccAuxPath>
+    </SccAuxPath>
+    <SccProvider>
+    </SccProvider>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>.\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>none</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>X:\</OutputPath>
+    <DefineConstants>
+    </DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="CommonExtensions, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\ERP_COMMON\CommonExtensions\obj\Debug\CommonExtensions.dll</HintPath>
+    </Reference>
+    <Reference Include="Emgu.CV.UI, Version=4.1.0.3420, Culture=neutral, PublicKeyToken=7281126722ab4438, processorArchitecture=MSIL">
+      <HintPath>..\packages\EMGU.CV.4.1.0.3420\lib\net35\Emgu.CV.UI.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Emgu.CV.World, Version=4.1.0.3420, Culture=neutral, PublicKeyToken=7281126722ab4438, processorArchitecture=MSIL">
+      <HintPath>..\packages\EMGU.CV.4.1.0.3420\lib\net35\Emgu.CV.World.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="EntityFramework, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\packages\EntityFramework.6.2.0\lib\net45\EntityFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="EntityFramework.SqlServer, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\packages\EntityFramework.6.2.0\lib\net45\EntityFramework.SqlServer.dll</HintPath>
+    </Reference>
+    <Reference Include="ERP.CommonMessages, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\ERP_COMMON\CommonMessages.cs\ERP.CommonMessages.dll</HintPath>
+    </Reference>
+    <Reference Include="ERPORM, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\ERP_ORM\ERPORM\ERPORM.dll</HintPath>
+    </Reference>
+    <Reference Include="Interop.WIA, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+      <HintPath>..\..\Other_extensions\Interop.WIA.dll</HintPath>
+    </Reference>
+    <Reference Include="PresentationCore" />
+    <Reference Include="System" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.Entity" />
+    <Reference Include="System.ServiceModel" />
+    <Reference Include="System.Xaml" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="WindowsBase" />
+    <Reference Include="ZedGraph, Version=5.1.7.430, Culture=neutral, PublicKeyToken=02a83cbd123fcd60, processorArchitecture=MSIL">
+      <HintPath>..\packages\ZedGraph.5.1.7\lib\net35-Client\ZedGraph.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Classes\AccountSearch.cs" />
+    <Compile Include="Classes\OtherExtentions.cs" />
+    <Compile Include="Classes\UpDownData.cs" />
+    <Compile Include="Classes\WIAScanner.cs" />
+    <Compile Include="Forms\AccountSearchView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AccountSearchView.Designer.cs">
+      <DependentUpon>AccountSearchView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\frmListComboItems.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\frmListComboItems.Designer.cs">
+      <DependentUpon>frmListComboItems.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\GridSearchView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\GridSearchView.Designer.cs">
+      <DependentUpon>GridSearchView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\ImageViewer.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\ImageViewer.Designer.cs">
+      <DependentUpon>ImageViewer.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\ItemNoteView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\ItemNoteView.Designer.cs">
+      <DependentUpon>ItemNoteView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\ScannerView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\ScannerView.Designer.cs">
+      <DependentUpon>ScannerView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\TaxDetailsView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\TaxDetailsView.Designer.cs">
+      <DependentUpon>TaxDetailsView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\WebCamView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\WebCamView.Designer.cs">
+      <DependentUpon>WebCamView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+      <DependentUpon>Settings.settings</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\atCheckBox2.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="UserControls\atGradientPanel.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="UserControls\atGradientPanel.Designer.cs">
+      <DependentUpon>atGradientPanel.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\atListView.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="UserControls\atListView.Designer.cs">
+      <DependentUpon>atListView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\atRoundPictureBox.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="UserControls\atRoundPictureBox.Designer.cs">
+      <DependentUpon>atRoundPictureBox.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\atTreeView.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="UserControls\atTreeView.Designer.cs">
+      <DependentUpon>atTreeView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\CloseButton.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="UserControls\DataGridViewComboBoxEditingControlExt.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="UserControls\gfDataGridViewSetting.cs" />
+    <Compile Include="UserControls\NumKeyBoardPOS.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\NumKeyBoardPOS.Designer.cs">
+      <DependentUpon>NumKeyBoardPOS.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\FlatDateTimePicker.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="UserControls\PaggedPannel.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\PaggedPannel.designer.cs">
+      <DependentUpon>PaggedPannel.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\TaxLabel.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="UserControls\ComboboxNormal.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="UserControls\TextBoxItemSearch.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="UserControls\TextBoxNormal.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="UserControls\atButton.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="UserControls\atCheckBox.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="UserControls\atDateTimePicker1.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="UserControls\atDateTimePicker.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\atDateTimePicker.Designer.cs">
+      <DependentUpon>atDateTimePicker.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\atExButton.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="UserControls\atFlowLayoutPanel.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="UserControls\atGridView.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="UserControls\atGroupBox.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="UserControls\atGroupCheckBox.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="UserControls\atImageFrame.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\atImageFrame.Designer.cs">
+      <DependentUpon>atImageFrame.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\atLabel.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="UserControls\atListBox.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="UserControls\atNumericLabel.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="UserControls\atPanel.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="UserControls\atPanel2.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="UserControls\atPartyorSupplierDetails.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\atPartyorSupplierDetails.Designer.cs">
+      <DependentUpon>atPartyorSupplierDetails.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\atPOSButton.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="UserControls\atPOSItem.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\atPOSItem.Designer.cs">
+      <DependentUpon>atPOSItem.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\atPOSItemList.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\atPOSItemList.Designer.cs">
+      <DependentUpon>atPOSItemList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\atProductDetails.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\atProductDetails.Designer.cs">
+      <DependentUpon>atProductDetails.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\atRadioButton.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="UserControls\atSplitContainer.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="UserControls\atTabControl.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="UserControls\atUpDown.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\atUpDown.Designer.cs">
+      <DependentUpon>atUpDown.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\atUpDownInherited.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="UserControls\atUpDownNormal.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="UserControls\CalenderColumnClasses.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="UserControls\CheckBoxTouch.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="UserControls\CircularProgressBar.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="UserControls\Classes\Delegates.cs" />
+    <Compile Include="UserControls\Classes\EventArguments.cs" />
+    <Compile Include="UserControls\ComboBoxExt.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="UserControls\atPOSButton2.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="UserControls\CustomButton.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="UserControls\GlassButton.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="UserControls\NumKeyBoard.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\NumKeyBoard.Designer.cs">
+      <DependentUpon>NumKeyBoard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\atAttachFrame.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\atAttachFrame.Designer.cs">
+      <DependentUpon>atAttachFrame.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\TextAreaExt.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="UserControls\TextBoxExt.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="UserControls\TouchableFlowLayoutPanel.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="UserControls\ucReportCriteria.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\ucReportCriteria.Designer.cs">
+      <DependentUpon>ucReportCriteria.cs</DependentUpon>
+    </Compile>
+    <Service Include="{94E38DFF-614B-4cbd-B67C-F211BB35CE8B}" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Forms\AccountSearchView.resx">
+      <DependentUpon>AccountSearchView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmListComboItems.resx">
+      <DependentUpon>frmListComboItems.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\GridSearchView.resx">
+      <DependentUpon>GridSearchView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ImageViewer.resx">
+      <DependentUpon>ImageViewer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ItemNoteView.resx">
+      <DependentUpon>ItemNoteView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ScannerView.resx">
+      <DependentUpon>ScannerView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\TaxDetailsView.resx">
+      <DependentUpon>TaxDetailsView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\WebCamView.resx">
+      <DependentUpon>WebCamView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\atDateTimePicker.resx">
+      <DependentUpon>atDateTimePicker.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\atImageFrame.resx">
+      <DependentUpon>atImageFrame.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\atListView.resx">
+      <DependentUpon>atListView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\atPartyorSupplierDetails.ar-QA.resx">
+      <DependentUpon>atPartyorSupplierDetails.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\atPartyorSupplierDetails.resx">
+      <DependentUpon>atPartyorSupplierDetails.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\atPOSItem.resx">
+      <DependentUpon>atPOSItem.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\atPOSItemList.resx">
+      <DependentUpon>atPOSItemList.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\atProductDetails.ar-QA.resx">
+      <DependentUpon>atProductDetails.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\atProductDetails.resx">
+      <DependentUpon>atProductDetails.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\atUpDown.resx">
+      <DependentUpon>atUpDown.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\ComboBoxExt.resx">
+      <DependentUpon>ComboBoxExt.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\NumKeyBoardPOS.ar-QA.resx">
+      <DependentUpon>NumKeyBoardPOS.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\NumKeyBoardPOS.resx">
+      <DependentUpon>NumKeyBoardPOS.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\NumKeyBoard.resx">
+      <DependentUpon>NumKeyBoard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\atAttachFrame.resx">
+      <DependentUpon>atAttachFrame.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\PaggedPannel.resx">
+      <DependentUpon>PaggedPannel.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\ucReportCriteria.ar-QA.resx">
+      <DependentUpon>ucReportCriteria.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\ucReportCriteria.fr-FR.resx">
+      <DependentUpon>ucReportCriteria.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\ucReportCriteria.resx">
+      <DependentUpon>ucReportCriteria.cs</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Unlock.png" />
+    <None Include="Resources\Lock1.png" />
+    <None Include="Resources\imgunlock1.png" />
+    <None Include="Resources\imglock.png" />
+    <None Include="Resources\imgunlock.png" />
+    <None Include="Resources\Lock.png" />
+    <None Include="Resources\unlock.jpg" />
+    <None Include="Resources\lock.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\ERPFramework\ERPFramework.csproj">
+      <Project>{2a003c04-1045-44c5-8168-b93582767e4e}</Project>
+      <Name>ERPFramework</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <Import Project="..\packages\EMGU.CV.4.1.0.3420\build\EMGU.CV.targets" Condition="Exists('..\packages\EMGU.CV.4.1.0.3420\build\EMGU.CV.targets')" />
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>This project references NuGet package(s) that are missing on this computer. Enable NuGet Package Restore to download them.  For more information, see http://go.microsoft.com/fwlink/?LinkID=322105. The missing file is {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\packages\EMGU.CV.4.1.0.3420\build\EMGU.CV.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\EMGU.CV.4.1.0.3420\build\EMGU.CV.targets'))" />
+  </Target>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

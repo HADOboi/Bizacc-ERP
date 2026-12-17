@@ -1,0 +1,1236 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="lblHeading.Error" xml:space="preserve">
+    <value />
+  </data>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="lblHeading.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <assembly alias="mscorlib" name="mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="lblHeading.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="lblHeading.Location" type="System.Drawing.Point, System.Drawing">
+    <value>899, 6</value>
+  </data>
+  <data name="lblHeading.Size" type="System.Drawing.Size, System.Drawing">
+    <value>124, 20</value>
+  </data>
+  <data name="lblHeading.Text" xml:space="preserve">
+    <value>تقرير استلام المواد</value>
+  </data>
+  <data name="pnlHead.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="pnlHead.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="pnlHead.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="rbtAllForSanctionedOrNot.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="rbtAllForSanctionedOrNot.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="rbtAllForSanctionedOrNot.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="rbtAllForSanctionedOrNot.Location" type="System.Drawing.Point, System.Drawing">
+    <value>79, 6</value>
+  </data>
+  <data name="rbtAllForSanctionedOrNot.Size" type="System.Drawing.Size, System.Drawing">
+    <value>42, 19</value>
+  </data>
+  <data name="rbtAllForSanctionedOrNot.Text" xml:space="preserve">
+    <value>الكل</value>
+  </data>
+  <data name="rbtNonSactioned.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="rbtNonSactioned.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="rbtNonSactioned.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="rbtNonSactioned.Location" type="System.Drawing.Point, System.Drawing">
+    <value>35, 56</value>
+  </data>
+  <data name="rbtNonSactioned.Size" type="System.Drawing.Size, System.Drawing">
+    <value>86, 19</value>
+  </data>
+  <data name="rbtNonSactioned.Text" xml:space="preserve">
+    <value>غير معترف بها</value>
+  </data>
+  <data name="rbtSanctioned.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="rbtSanctioned.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="rbtSanctioned.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="rbtSanctioned.Location" type="System.Drawing.Point, System.Drawing">
+    <value>75, 31</value>
+  </data>
+  <data name="rbtSanctioned.Size" type="System.Drawing.Size, System.Drawing">
+    <value>46, 19</value>
+  </data>
+  <data name="rbtSanctioned.Text" xml:space="preserve">
+    <value>تقرها</value>
+  </data>
+  <data name="pnlSanctionStatus.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="pnlSanctionStatus.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="pnlSanctionStatus.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="rbtVoucherNowise.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="rbtVoucherNowise.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="rbtVoucherNowise.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="rbtVoucherNowise.Location" type="System.Drawing.Point, System.Drawing">
+    <value>50, 31</value>
+  </data>
+  <data name="rbtVoucherNowise.Size" type="System.Drawing.Size, System.Drawing">
+    <value>71, 19</value>
+  </data>
+  <data name="rbtVoucherNowise.Text" xml:space="preserve">
+    <value>رقم القسيمة</value>
+  </data>
+  <data name="rbtProductwise.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="rbtProductwise.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="rbtProductwise.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="rbtProductwise.Location" type="System.Drawing.Point, System.Drawing">
+    <value>44, 6</value>
+  </data>
+  <data name="rbtProductwise.Size" type="System.Drawing.Size, System.Drawing">
+    <value>77, 19</value>
+  </data>
+  <data name="rbtProductwise.Text" xml:space="preserve">
+    <value>المنتج الحكيم</value>
+  </data>
+  <data name="pnlSearchByAdvanced.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="pnlSearchByAdvanced.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="pnlSearchByAdvanced.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="rbtSummarised.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="rbtSummarised.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="rbtSummarised.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="rbtSummarised.Location" type="System.Drawing.Point, System.Drawing">
+    <value>68, 6</value>
+  </data>
+  <data name="rbtSummarised.Size" type="System.Drawing.Size, System.Drawing">
+    <value>53, 19</value>
+  </data>
+  <data name="rbtSummarised.Text" xml:space="preserve">
+    <value>ملخص</value>
+  </data>
+  <data name="rbtDetailed.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="rbtDetailed.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="rbtDetailed.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="rbtDetailed.Location" type="System.Drawing.Point, System.Drawing">
+    <value>69, 31</value>
+  </data>
+  <data name="rbtDetailed.Size" type="System.Drawing.Size, System.Drawing">
+    <value>52, 19</value>
+  </data>
+  <data name="rbtDetailed.Text" xml:space="preserve">
+    <value>مفصلة</value>
+  </data>
+  <data name="pnlFormatslist.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="pnlFormatslist.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="pnlFormatslist.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="rbtAll.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="rbtAll.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="rbtAll.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="rbtAll.Location" type="System.Drawing.Point, System.Drawing">
+    <value>79, 6</value>
+  </data>
+  <data name="rbtAll.Size" type="System.Drawing.Size, System.Drawing">
+    <value>42, 19</value>
+  </data>
+  <data name="rbtAll.Text" xml:space="preserve">
+    <value>الكل</value>
+  </data>
+  <data name="rbtCashPurchase.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="rbtCashPurchase.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="rbtCashPurchase.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="rbtCashPurchase.Location" type="System.Drawing.Point, System.Drawing">
+    <value>58, 56</value>
+  </data>
+  <data name="rbtCashPurchase.Size" type="System.Drawing.Size, System.Drawing">
+    <value>63, 19</value>
+  </data>
+  <data name="rbtCashPurchase.Text" xml:space="preserve">
+    <value>شراء نقدا</value>
+  </data>
+  <data name="rbtCreditPurchase.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="rbtCreditPurchase.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="rbtCreditPurchase.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="rbtCreditPurchase.Location" type="System.Drawing.Point, System.Drawing">
+    <value>42, 31</value>
+  </data>
+  <data name="rbtCreditPurchase.Size" type="System.Drawing.Size, System.Drawing">
+    <value>79, 19</value>
+  </data>
+  <data name="rbtCreditPurchase.Text" xml:space="preserve">
+    <value>شراء الائتمان</value>
+  </data>
+  <data name="pnlSearchByCommon.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="pnlSearchByCommon.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="pnlSearchByCommon.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblSearchBy.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblSearchBy.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblSearchBy.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblSearchBy.Location" type="System.Drawing.Point, System.Drawing">
+    <value>40, 5</value>
+  </data>
+  <data name="lblSearchBy.Size" type="System.Drawing.Size, System.Drawing">
+    <value>87, 15</value>
+  </data>
+  <data name="lblSearchBy.Text" xml:space="preserve">
+    <value>البحث عن طريق</value>
+  </data>
+  <data name="pnlSearchBy.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="pnlSearchBy.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="pnlSearchBy.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblReportFormat.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblReportFormat.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblReportFormat.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblReportFormat.Location" type="System.Drawing.Point, System.Drawing">
+    <value>60, 5</value>
+  </data>
+  <data name="lblReportFormat.Size" type="System.Drawing.Size, System.Drawing">
+    <value>67, 15</value>
+  </data>
+  <data name="lblReportFormat.Text" xml:space="preserve">
+    <value>شكل التقرير</value>
+  </data>
+  <data name="pnlReportFormat.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="pnlReportFormat.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="pnlReportFormat.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="pnlReportFormat.Size" type="System.Drawing.Size, System.Drawing">
+    <value>135, 28</value>
+  </data>
+  <data name="pnlOptionalBar.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="pnlOptionalBar.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="pnlOptionalBar.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="ChkPartysVoucherDate.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ChkPartysVoucherDate.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="ChkPartysVoucherDate.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="ChkPartysVoucherDate.Location" type="System.Drawing.Point, System.Drawing">
+    <value>317, 97</value>
+  </data>
+  <data name="ChkPartysVoucherDate.Size" type="System.Drawing.Size, System.Drawing">
+    <value>81, 19</value>
+  </data>
+  <data name="ChkPartysVoucherDate.Text" xml:space="preserve">
+    <value>تاريخ القسيمة</value>
+  </data>
+  <data name="dtpPartysVoucherDate.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="dtpPartysVoucherDate.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="dtpPartysVoucherDate.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="dtpPartysVoucherDate.Location" type="System.Drawing.Point, System.Drawing">
+    <value>16, 96</value>
+  </data>
+  <data name="lblPartysVoucherNumber.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblPartysVoucherNumber.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblPartysVoucherNumber.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblPartysVoucherNumber.Location" type="System.Drawing.Point, System.Drawing">
+    <value>314, 118</value>
+  </data>
+  <data name="lblPartysVoucherNumber.Size" type="System.Drawing.Size, System.Drawing">
+    <value>84, 15</value>
+  </data>
+  <data name="lblPartysVoucherNumber.Text" xml:space="preserve">
+    <value>رقم القسيمة للحزب</value>
+  </data>
+  <data name="txtPartysVoucherNumber.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="txtPartysVoucherNumber.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="txtPartysVoucherNumber.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="txtPartysVoucherNumber.Location" type="System.Drawing.Point, System.Drawing">
+    <value>16, 116</value>
+  </data>
+  <data name="txtPartysVoucherNumber.Size" type="System.Drawing.Size, System.Drawing">
+    <value>278, 21</value>
+  </data>
+  <data name="lblBranchName.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblBranchName.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblBranchName.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblBranchName.Location" type="System.Drawing.Point, System.Drawing">
+    <value>351, 159</value>
+  </data>
+  <data name="lblBranchName.Size" type="System.Drawing.Size, System.Drawing">
+    <value>47, 15</value>
+  </data>
+  <data name="lblBranchName.Text" xml:space="preserve">
+    <value>اسم الفرع</value>
+  </data>
+  <data name="lblAnalysisType.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblAnalysisType.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblAnalysisType.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblAnalysisType.Location" type="System.Drawing.Point, System.Drawing">
+    <value>345, 225</value>
+  </data>
+  <data name="lblAnalysisType.Size" type="System.Drawing.Size, System.Drawing">
+    <value>53, 15</value>
+  </data>
+  <data name="lblAnalysisType.Text" xml:space="preserve">
+    <value>نوع التحليل</value>
+  </data>
+  <data name="CmbAnalysisType.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="CmbAnalysisType.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="CmbAnalysisType.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="CmbAnalysisType.Location" type="System.Drawing.Point, System.Drawing">
+    <value>16, 222</value>
+  </data>
+  <data name="CmbAnalysisType.Size" type="System.Drawing.Size, System.Drawing">
+    <value>278, 23</value>
+  </data>
+  <data name="lblTo.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblTo.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblTo.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblTo.Location" type="System.Drawing.Point, System.Drawing">
+    <value>159, 29</value>
+  </data>
+  <data name="lblTo.Size" type="System.Drawing.Size, System.Drawing">
+    <value>20, 15</value>
+  </data>
+  <data name="lblTo.Text" xml:space="preserve">
+    <value>إلى</value>
+  </data>
+  <data name="lblFrom.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblFrom.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblFrom.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblFrom.Location" type="System.Drawing.Point, System.Drawing">
+    <value>356, 29</value>
+  </data>
+  <data name="lblFrom.Size" type="System.Drawing.Size, System.Drawing">
+    <value>35, 15</value>
+  </data>
+  <data name="lblFrom.Text" xml:space="preserve">
+    <value>من عند</value>
+  </data>
+  <data name="txtAmountTo.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="txtAmountTo.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="txtAmountTo.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="txtAmountTo.Location" type="System.Drawing.Point, System.Drawing">
+    <value>24, 27</value>
+  </data>
+  <data name="txtAmountFrom.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="txtAmountFrom.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="txtAmountFrom.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="txtAmountFrom.Location" type="System.Drawing.Point, System.Drawing">
+    <value>200, 27</value>
+  </data>
+  <data name="GrpAmountwise.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="GrpAmountwise.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="GrpAmountwise.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="GrpAmountwise.Text" xml:space="preserve">
+    <value>المبلغ الحكيم</value>
+  </data>
+  <data name="CmbBranchName.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="CmbBranchName.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="CmbBranchName.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="CmbBranchName.Location" type="System.Drawing.Point, System.Drawing">
+    <value>16, 156</value>
+  </data>
+  <data name="CmbBranchName.Size" type="System.Drawing.Size, System.Drawing">
+    <value>278, 23</value>
+  </data>
+  <data name="lblPurchaseType.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblPurchaseType.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblPurchaseType.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblPurchaseType.Location" type="System.Drawing.Point, System.Drawing">
+    <value>346, 203</value>
+  </data>
+  <data name="lblPurchaseType.Size" type="System.Drawing.Size, System.Drawing">
+    <value>52, 15</value>
+  </data>
+  <data name="lblPurchaseType.Text" xml:space="preserve">
+    <value>نوع الشراء</value>
+  </data>
+  <data name="lblRemarks.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblRemarks.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblRemarks.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblRemarks.Location" type="System.Drawing.Point, System.Drawing">
+    <value>353, 138</value>
+  </data>
+  <data name="lblRemarks.Size" type="System.Drawing.Size, System.Drawing">
+    <value>45, 15</value>
+  </data>
+  <data name="lblRemarks.Text" xml:space="preserve">
+    <value>ملاحظات</value>
+  </data>
+  <data name="txtRemarks.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="txtRemarks.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="txtRemarks.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="txtRemarks.Location" type="System.Drawing.Point, System.Drawing">
+    <value>16, 136</value>
+  </data>
+  <data name="txtRemarks.Size" type="System.Drawing.Size, System.Drawing">
+    <value>278, 21</value>
+  </data>
+  <data name="CmbPurchaseType.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="CmbPurchaseType.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="CmbPurchaseType.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="CmbPurchaseType.Location" type="System.Drawing.Point, System.Drawing">
+    <value>16, 200</value>
+  </data>
+  <data name="CmbPurchaseType.Size" type="System.Drawing.Size, System.Drawing">
+    <value>278, 23</value>
+  </data>
+  <data name="lblPurchaseAccount.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblPurchaseAccount.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblPurchaseAccount.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblPurchaseAccount.Location" type="System.Drawing.Point, System.Drawing">
+    <value>335, 181</value>
+  </data>
+  <data name="lblPurchaseAccount.Size" type="System.Drawing.Size, System.Drawing">
+    <value>63, 15</value>
+  </data>
+  <data name="lblPurchaseAccount.Text" xml:space="preserve">
+    <value>حساب الشراء</value>
+  </data>
+  <data name="ChkSupplierGroup.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ChkSupplierGroup.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="ChkSupplierGroup.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="ChkSupplierGroup.Location" type="System.Drawing.Point, System.Drawing">
+    <value>300, 43</value>
+  </data>
+  <data name="ChkSupplierGroup.Size" type="System.Drawing.Size, System.Drawing">
+    <value>98, 19</value>
+  </data>
+  <data name="ChkSupplierGroup.Text" xml:space="preserve">
+    <value>مجموعة الموردين</value>
+  </data>
+  <data name="txtSupplier.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="txtSupplier.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="txtSupplier.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="txtSupplier.Location" type="System.Drawing.Point, System.Drawing">
+    <value>10, 21</value>
+  </data>
+  <data name="txtSupplier.Size" type="System.Drawing.Size, System.Drawing">
+    <value>279, 21</value>
+  </data>
+  <data name="lblSupplier.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblSupplier.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblSupplier.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblSupplier.Location" type="System.Drawing.Point, System.Drawing">
+    <value>365, 24</value>
+  </data>
+  <data name="lblSupplier.Size" type="System.Drawing.Size, System.Drawing">
+    <value>33, 15</value>
+  </data>
+  <data name="lblSupplier.Text" xml:space="preserve">
+    <value>المورد</value>
+  </data>
+  <data name="CmbSupplierGroup.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="CmbSupplierGroup.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="CmbSupplierGroup.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="CmbSupplierGroup.Location" type="System.Drawing.Point, System.Drawing">
+    <value>10, 41</value>
+  </data>
+  <data name="CmbSupplierGroup.Size" type="System.Drawing.Size, System.Drawing">
+    <value>279, 23</value>
+  </data>
+  <data name="lblPartyandSupplier.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblPartyandSupplier.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblPartyandSupplier.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblPartyandSupplier.Location" type="System.Drawing.Point, System.Drawing">
+    <value>329, 23</value>
+  </data>
+  <data name="lblPartyandSupplier.Size" type="System.Drawing.Size, System.Drawing">
+    <value>69, 15</value>
+  </data>
+  <data name="lblPartyandSupplier.Text" xml:space="preserve">
+    <value>الطرف والمورد</value>
+  </data>
+  <data name="GrpPartywise.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="GrpPartywise.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="GrpPartywise.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="GrpPartywise.Size" type="System.Drawing.Size, System.Drawing">
+    <value>414, 78</value>
+  </data>
+  <data name="GrpPartywise.Text" xml:space="preserve">
+    <value>حزب الحكمة</value>
+  </data>
+  <data name="CmbPurchaseAccount.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="CmbPurchaseAccount.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="CmbPurchaseAccount.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="CmbPurchaseAccount.Location" type="System.Drawing.Point, System.Drawing">
+    <value>16, 178</value>
+  </data>
+  <data name="CmbPurchaseAccount.Size" type="System.Drawing.Size, System.Drawing">
+    <value>278, 23</value>
+  </data>
+  <data name="pnlMain.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="pnlMain.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="pnlMain.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblUserType4.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblUserType4.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblUserType4.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblUserType4.Location" type="System.Drawing.Point, System.Drawing">
+    <value>316, 83</value>
+  </data>
+  <data name="lblUserType4.Size" type="System.Drawing.Size, System.Drawing">
+    <value>71, 15</value>
+  </data>
+  <data name="lblUserType4.Text" xml:space="preserve">
+    <value>نوع المستخدم ٤</value>
+  </data>
+  <data name="lblUserType2.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblUserType2.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblUserType2.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblUserType2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>316, 43</value>
+  </data>
+  <data name="lblUserType2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>71, 15</value>
+  </data>
+  <data name="lblUserType2.Text" xml:space="preserve">
+    <value>نوع المستخدم ٢</value>
+  </data>
+  <data name="lblUserType3.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblUserType3.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblUserType3.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblUserType3.Location" type="System.Drawing.Point, System.Drawing">
+    <value>316, 63</value>
+  </data>
+  <data name="lblUserType3.Size" type="System.Drawing.Size, System.Drawing">
+    <value>71, 15</value>
+  </data>
+  <data name="lblUserType3.Text" xml:space="preserve">
+    <value>نوع المستخدم ٣</value>
+  </data>
+  <data name="txtUserType4.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="txtUserType4.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="txtUserType4.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="txtUserType4.Location" type="System.Drawing.Point, System.Drawing">
+    <value>12, 81</value>
+  </data>
+  <data name="txtUserType4.Size" type="System.Drawing.Size, System.Drawing">
+    <value>280, 21</value>
+  </data>
+  <data name="txtUserType2.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="txtUserType2.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="txtUserType2.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="txtUserType2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>12, 41</value>
+  </data>
+  <data name="txtUserType2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>280, 21</value>
+  </data>
+  <data name="txtUserType3.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="txtUserType3.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="txtUserType3.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="txtUserType3.Location" type="System.Drawing.Point, System.Drawing">
+    <value>12, 61</value>
+  </data>
+  <data name="txtUserType3.Size" type="System.Drawing.Size, System.Drawing">
+    <value>280, 21</value>
+  </data>
+  <data name="txtUserType1.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="txtUserType1.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="txtUserType1.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="txtUserType1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>12, 21</value>
+  </data>
+  <data name="txtUserType1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>280, 21</value>
+  </data>
+  <data name="lblUserType1.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblUserType1.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblUserType1.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblUserType1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>316, 23</value>
+  </data>
+  <data name="lblUserType1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>71, 15</value>
+  </data>
+  <data name="lblUserType1.Text" xml:space="preserve">
+    <value>نوع المستخدم ١</value>
+  </data>
+  <data name="GrpUserTypewise.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="GrpUserTypewise.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="GrpUserTypewise.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="GrpUserTypewise.Size" type="System.Drawing.Size, System.Drawing">
+    <value>411, 117</value>
+  </data>
+  <data name="GrpUserTypewise.Text" xml:space="preserve">
+    <value>نوع المستخدم الحكيم</value>
+  </data>
+  <data name="txtVoucherNumber.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="txtVoucherNumber.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="txtVoucherNumber.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="txtVoucherNumber.Location" type="System.Drawing.Point, System.Drawing">
+    <value>12, 33</value>
+  </data>
+  <data name="txtVoucherNumber.Size" type="System.Drawing.Size, System.Drawing">
+    <value>280, 21</value>
+  </data>
+  <data name="lblVoucherNumber.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblVoucherNumber.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblVoucherNumber.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblVoucherNumber.Location" type="System.Drawing.Point, System.Drawing">
+    <value>334, 37</value>
+  </data>
+  <data name="lblVoucherNumber.Size" type="System.Drawing.Size, System.Drawing">
+    <value>53, 15</value>
+  </data>
+  <data name="lblVoucherNumber.Text" xml:space="preserve">
+    <value>رقم القسيمة</value>
+  </data>
+  <data name="GrpVoucherNumberwise.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="GrpVoucherNumberwise.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="GrpVoucherNumberwise.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="GrpVoucherNumberwise.Size" type="System.Drawing.Size, System.Drawing">
+    <value>411, 73</value>
+  </data>
+  <data name="GrpVoucherNumberwise.Text" xml:space="preserve">
+    <value>رقم القسيمة</value>
+  </data>
+  <data name="txtProductName.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="txtProductName.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="txtProductName.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="txtProductName.Location" type="System.Drawing.Point, System.Drawing">
+    <value>6, 1</value>
+  </data>
+  <data name="txtProductName.Size" type="System.Drawing.Size, System.Drawing">
+    <value>280, 21</value>
+  </data>
+  <data name="lblProductName.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblProductName.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblProductName.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblProductName.Location" type="System.Drawing.Point, System.Drawing">
+    <value>339, 4</value>
+  </data>
+  <data name="lblProductName.Size" type="System.Drawing.Size, System.Drawing">
+    <value>48, 15</value>
+  </data>
+  <data name="lblProductName.Text" xml:space="preserve">
+    <value>اسم المنتج</value>
+  </data>
+  <data name="ChkIMEI.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ChkIMEI.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="ChkIMEI.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="ChkIMEI.Location" type="System.Drawing.Point, System.Drawing">
+    <value>343, 45</value>
+  </data>
+  <data name="ChkIMEI.Size" type="System.Drawing.Size, System.Drawing">
+    <value>42, 19</value>
+  </data>
+  <data name="ChkIMEI.Text" xml:space="preserve">
+    <value>أنا م</value>
+  </data>
+  <data name="lblBatchName.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblBatchName.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblBatchName.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblBatchName.Location" type="System.Drawing.Point, System.Drawing">
+    <value>346, 25</value>
+  </data>
+  <data name="lblBatchName.Size" type="System.Drawing.Size, System.Drawing">
+    <value>41, 15</value>
+  </data>
+  <data name="lblBatchName.Text" xml:space="preserve">
+    <value>اسم دفعة</value>
+  </data>
+  <data name="txtIMEI.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="txtIMEI.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="txtIMEI.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="txtIMEI.Location" type="System.Drawing.Point, System.Drawing">
+    <value>6, 43</value>
+  </data>
+  <data name="txtIMEI.Size" type="System.Drawing.Size, System.Drawing">
+    <value>280, 21</value>
+  </data>
+  <data name="CmbBatchName.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="CmbBatchName.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="CmbBatchName.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="CmbBatchName.Location" type="System.Drawing.Point, System.Drawing">
+    <value>6, 21</value>
+  </data>
+  <data name="CmbBatchName.Size" type="System.Drawing.Size, System.Drawing">
+    <value>280, 23</value>
+  </data>
+  <data name="pnlProduct.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="pnlProduct.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="pnlProduct.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="pnlProduct.Location" type="System.Drawing.Point, System.Drawing">
+    <value>6, 19</value>
+  </data>
+  <data name="pnlProduct.Size" type="System.Drawing.Size, System.Drawing">
+    <value>399, 65</value>
+  </data>
+  <data name="chkProductGroup.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="chkProductGroup.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="chkProductGroup.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="chkProductGroup.Location" type="System.Drawing.Point, System.Drawing">
+    <value>303, 90</value>
+  </data>
+  <data name="chkProductGroup.Size" type="System.Drawing.Size, System.Drawing">
+    <value>87, 19</value>
+  </data>
+  <data name="chkProductGroup.Text" xml:space="preserve">
+    <value>مجموعة المنتج</value>
+  </data>
+  <data name="CmbProductGroup.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="CmbProductGroup.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="CmbProductGroup.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="CmbProductGroup.Location" type="System.Drawing.Point, System.Drawing">
+    <value>12, 87</value>
+  </data>
+  <data name="CmbProductGroup.Size" type="System.Drawing.Size, System.Drawing">
+    <value>280, 23</value>
+  </data>
+  <data name="GrpProductwise.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="GrpProductwise.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="GrpProductwise.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="GrpProductwise.Size" type="System.Drawing.Size, System.Drawing">
+    <value>411, 120</value>
+  </data>
+  <data name="GrpProductwise.Text" xml:space="preserve">
+    <value>المنتج الحكيم</value>
+  </data>
+  <data name="pnlForDetail.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="pnlForDetail.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="pnlForDetail.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="ucrDatePicker.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ucrDatePicker.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="ucrDatePicker.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="ucrDatePicker.Size" type="System.Drawing.Size, System.Drawing">
+    <value>521, 76</value>
+  </data>
+  <data name="pnlPeriod.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="pnlPeriod.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="pnlPeriod.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="$this.RightToLeft" type="System.Windows.Forms.RightToLeft, System.Windows.Forms">
+    <value>Yes</value>
+  </data>
+  <data name="$this.RightToLeftLayout" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="$this.Text" xml:space="preserve">
+    <value>تقرير استلام المواد</value>
+  </data>
+</root>

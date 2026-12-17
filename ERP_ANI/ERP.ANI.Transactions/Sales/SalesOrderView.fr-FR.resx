@@ -1,0 +1,962 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="lblStatus.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="atlblTot.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="atlblTot.Location" type="System.Drawing.Point, System.Drawing">
+    <value>630, 20</value>
+  </data>
+  <data name="atlblTot.Size" type="System.Drawing.Size, System.Drawing">
+    <value>116, 18</value>
+  </data>
+  <data name="atlblTot.Text" xml:space="preserve">
+    <value>Somme Finale</value>
+  </data>
+  <data name="lblGrandTotal.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="usrPartyDetails.Location" type="System.Drawing.Point, System.Drawing">
+    <value>355, 14</value>
+  </data>
+  <data name="btnAgainstSE.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="btnAgainstSE.Location" type="System.Drawing.Point, System.Drawing">
+    <value>765, 93</value>
+  </data>
+  <data name="btnAgainstSE.Size" type="System.Drawing.Size, System.Drawing">
+    <value>75, 21</value>
+  </data>
+  <data name="btnNewParty.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="btnNewParty.Location" type="System.Drawing.Point, System.Drawing">
+    <value>351, 51</value>
+  </data>
+  <data name="btnNewDoctor.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="btnNewDoctor.Location" type="System.Drawing.Point, System.Drawing">
+    <value>632, 73</value>
+  </data>
+  <data name="btnNewAgent.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="btnNewAgent.Location" type="System.Drawing.Point, System.Drawing">
+    <value>632, 51</value>
+  </data>
+  <data name="btnNewSalesMan.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="btnNewSalesMan.Location" type="System.Drawing.Point, System.Drawing">
+    <value>632, 29</value>
+  </data>
+  <data name="txtCardNo.Location" type="System.Drawing.Point, System.Drawing">
+    <value>757, 66</value>
+  </data>
+  <data name="txtCardNo.Size" type="System.Drawing.Size, System.Drawing">
+    <value>240, 21</value>
+  </data>
+  <data name="lblCardNumber.Location" type="System.Drawing.Point, System.Drawing">
+    <value>669, 68</value>
+  </data>
+  <data name="lblCardNumber.Size" type="System.Drawing.Size, System.Drawing">
+    <value>82, 15</value>
+  </data>
+  <data name="lblCardNumber.Text" xml:space="preserve">
+    <value>Numéro carte</value>
+  </data>
+  <data name="txtMobile.Location" type="System.Drawing.Point, System.Drawing">
+    <value>428, 94</value>
+  </data>
+  <data name="lblMobile.Location" type="System.Drawing.Point, System.Drawing">
+    <value>377, 97</value>
+  </data>
+  <data name="cmbDoctor.Location" type="System.Drawing.Point, System.Drawing">
+    <value>428, 72</value>
+  </data>
+  <data name="lblDoctor.Location" type="System.Drawing.Point, System.Drawing">
+    <value>367, 77</value>
+  </data>
+  <data name="lblDoctor.Size" type="System.Drawing.Size, System.Drawing">
+    <value>55, 15</value>
+  </data>
+  <data name="lblDoctor.Text" xml:space="preserve">
+    <value>Médecin</value>
+  </data>
+  <data name="cmbAgent.Location" type="System.Drawing.Point, System.Drawing">
+    <value>428, 50</value>
+  </data>
+  <data name="lblAgentCap.Location" type="System.Drawing.Point, System.Drawing">
+    <value>384, 54</value>
+  </data>
+  <data name="lblSalesTypeCap.Location" type="System.Drawing.Point, System.Drawing">
+    <value>357, 9</value>
+  </data>
+  <data name="lblSalesTypeCap.Size" type="System.Drawing.Size, System.Drawing">
+    <value>65, 15</value>
+  </data>
+  <data name="lblSalesTypeCap.Text" xml:space="preserve">
+    <value>Type vente</value>
+  </data>
+  <data name="cmbSalesMan.Location" type="System.Drawing.Point, System.Drawing">
+    <value>428, 28</value>
+  </data>
+  <data name="lblSalesManCap.Location" type="System.Drawing.Point, System.Drawing">
+    <value>369, 32</value>
+  </data>
+  <data name="lblSalesManCap.Size" type="System.Drawing.Size, System.Drawing">
+    <value>53, 15</value>
+  </data>
+  <data name="lblSalesManCap.Text" xml:space="preserve">
+    <value>Vendeur</value>
+  </data>
+  <data name="btnAnalysis.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="btnAnalysis.Location" type="System.Drawing.Point, System.Drawing">
+    <value>921, 93</value>
+  </data>
+  <data name="btnAnalysis.Size" type="System.Drawing.Size, System.Drawing">
+    <value>75, 21</value>
+  </data>
+  <data name="btnAnalysis.Text" xml:space="preserve">
+    <value>Analyse [F5]</value>
+  </data>
+  <data name="cmbSalesType.Location" type="System.Drawing.Point, System.Drawing">
+    <value>428, 6</value>
+  </data>
+  <data name="btnAdditional.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="btnAdditional.Location" type="System.Drawing.Point, System.Drawing">
+    <value>843, 93</value>
+  </data>
+  <data name="btnAdditional.Size" type="System.Drawing.Size, System.Drawing">
+    <value>75, 21</value>
+  </data>
+  <data name="btnAdditional.Text" xml:space="preserve">
+    <value>Divers [F3]</value>
+  </data>
+  <data name="txtPartyName.Location" type="System.Drawing.Point, System.Drawing">
+    <value>757, 46</value>
+  </data>
+  <data name="txtPartyName.Size" type="System.Drawing.Size, System.Drawing">
+    <value>240, 21</value>
+  </data>
+  <data name="lblPartyNameCap.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblPartyNameCap.Location" type="System.Drawing.Point, System.Drawing">
+    <value>673, 48</value>
+  </data>
+  <data name="lblPartyNameCap.Size" type="System.Drawing.Size, System.Drawing">
+    <value>78, 15</value>
+  </data>
+  <data name="lblPartyNameCap.Text" xml:space="preserve">
+    <value>Nom du parti</value>
+  </data>
+  <data name="txtDueDays.Location" type="System.Drawing.Point, System.Drawing">
+    <value>757, 27</value>
+  </data>
+  <data name="txtDueDays.Size" type="System.Drawing.Size, System.Drawing">
+    <value>240, 20</value>
+  </data>
+  <data name="lblDueDaysCap.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblDueDaysCap.Location" type="System.Drawing.Point, System.Drawing">
+    <value>689, 30</value>
+  </data>
+  <data name="lblDueDaysCap.Size" type="System.Drawing.Size, System.Drawing">
+    <value>62, 15</value>
+  </data>
+  <data name="lblDueDaysCap.Text" xml:space="preserve">
+    <value>Échéance</value>
+  </data>
+  <data name="txtExRate.Location" type="System.Drawing.Point, System.Drawing">
+    <value>299, 93</value>
+  </data>
+  <data name="txtExRate.Size" type="System.Drawing.Size, System.Drawing">
+    <value>50, 20</value>
+  </data>
+  <data name="cmbCurrency.Location" type="System.Drawing.Point, System.Drawing">
+    <value>109, 93</value>
+  </data>
+  <data name="cmbCurrency.Size" type="System.Drawing.Size, System.Drawing">
+    <value>104, 23</value>
+  </data>
+  <data name="lblCurrencyCap.Location" type="System.Drawing.Point, System.Drawing">
+    <value>59, 97</value>
+  </data>
+  <data name="lblCurrencyCap.Size" type="System.Drawing.Size, System.Drawing">
+    <value>44, 15</value>
+  </data>
+  <data name="lblCurrencyCap.Text" xml:space="preserve">
+    <value>Devise</value>
+  </data>
+  <data name="cmbSalesAccount.Location" type="System.Drawing.Point, System.Drawing">
+    <value>109, 71</value>
+  </data>
+  <data name="cmbSalesAccount.Size" type="System.Drawing.Size, System.Drawing">
+    <value>240, 23</value>
+  </data>
+  <data name="atLabel4.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="atLabel4.Location" type="System.Drawing.Point, System.Drawing">
+    <value>4, 74</value>
+  </data>
+  <data name="atLabel4.Size" type="System.Drawing.Size, System.Drawing">
+    <value>99, 15</value>
+  </data>
+  <data name="atLabel4.Text" xml:space="preserve">
+    <value>Compte de vente</value>
+  </data>
+  <data name="cmbParty.Location" type="System.Drawing.Point, System.Drawing">
+    <value>109, 49</value>
+  </data>
+  <data name="cmbParty.Size" type="System.Drawing.Size, System.Drawing">
+    <value>240, 23</value>
+  </data>
+  <data name="atLabel2.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="atLabel2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>38, 54</value>
+  </data>
+  <data name="atLabel2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>71, 15</value>
+  </data>
+  <data name="atLabel2.Text" xml:space="preserve">
+    <value>Cash / Party</value>
+  </data>
+  <data name="atlblVDate.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="atlblVDate.Location" type="System.Drawing.Point, System.Drawing">
+    <value>638, 9</value>
+  </data>
+  <data name="atlblVDate.Size" type="System.Drawing.Size, System.Drawing">
+    <value>117, 15</value>
+  </data>
+  <data name="atlblVDate.Text" xml:space="preserve">
+    <value>Date du bon d'achat</value>
+  </data>
+  <data name="CmbDepo.Location" type="System.Drawing.Point, System.Drawing">
+    <value>109, 27</value>
+  </data>
+  <data name="CmbDepo.Size" type="System.Drawing.Size, System.Drawing">
+    <value>240, 23</value>
+  </data>
+  <data name="dtVoucherDate.Location" type="System.Drawing.Point, System.Drawing">
+    <value>757, 6</value>
+  </data>
+  <data name="dtVoucherDate.Size" type="System.Drawing.Size, System.Drawing">
+    <value>240, 22</value>
+  </data>
+  <data name="atlblsubbranch.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="atlblsubbranch.Location" type="System.Drawing.Point, System.Drawing">
+    <value>69, 31</value>
+  </data>
+  <data name="atlblsubbranch.Text" xml:space="preserve">
+    <value>Dépôt</value>
+  </data>
+  <data name="atlblVNo.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="atlblVNo.Location" type="System.Drawing.Point, System.Drawing">
+    <value>16, 10</value>
+  </data>
+  <data name="atlblVNo.Size" type="System.Drawing.Size, System.Drawing">
+    <value>93, 15</value>
+  </data>
+  <data name="atlblVNo.Text" xml:space="preserve">
+    <value>Numéro de bon</value>
+  </data>
+  <data name="lblExRateCap.Location" type="System.Drawing.Point, System.Drawing">
+    <value>214, 96</value>
+  </data>
+  <data name="lblExRateCap.Size" type="System.Drawing.Size, System.Drawing">
+    <value>85, 13</value>
+  </data>
+  <data name="lblExRateCap.Text" xml:space="preserve">
+    <value>Taux de change</value>
+  </data>
+  <data name="txtVoucherNo.Location" type="System.Drawing.Point, System.Drawing">
+    <value>109, 8</value>
+  </data>
+  <data name="txtVoucherNo.Size" type="System.Drawing.Size, System.Drawing">
+    <value>241, 20</value>
+  </data>
+  <data name="pnlPay.Location" type="System.Drawing.Point, System.Drawing">
+    <value>339, 93</value>
+  </data>
+  <data name="atLabel16.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="atLabel15.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="atLabel15.Text" xml:space="preserve">
+    <value>Calculateur de solde</value>
+  </data>
+  <data name="lblBalance.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="atLabel14.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="atLabel14.Location" type="System.Drawing.Point, System.Drawing">
+    <value>52, 69</value>
+  </data>
+  <data name="atLabel14.Size" type="System.Drawing.Size, System.Drawing">
+    <value>73, 18</value>
+  </data>
+  <data name="atLabel14.Text" xml:space="preserve">
+    <value>Équilibre</value>
+  </data>
+  <data name="atLabel13.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="atLabel13.Location" type="System.Drawing.Point, System.Drawing">
+    <value>17, 28</value>
+  </data>
+  <data name="atLabel13.Size" type="System.Drawing.Size, System.Drawing">
+    <value>109, 18</value>
+  </data>
+  <data name="atLabel13.Text" xml:space="preserve">
+    <value>Montant payé</value>
+  </data>
+  <data name="col_slno.HeaderText" xml:space="preserve">
+    <value>Numéro de série</value>
+  </data>
+  <data name="col_BCode.HeaderText" xml:space="preserve">
+    <value>code à barre</value>
+  </data>
+  <data name="col_Product.HeaderText" xml:space="preserve">
+    <value>Produit</value>
+  </data>
+  <data name="col_ProductID.HeaderText" xml:space="preserve">
+    <value>Produit ID</value>
+  </data>
+  <data name="col_Batch.HeaderText" xml:space="preserve">
+    <value>Lot</value>
+  </data>
+  <data name="col_Unit.HeaderText" xml:space="preserve">
+    <value>Unité</value>
+  </data>
+  <data name="col_UserType1.HeaderText" xml:space="preserve">
+    <value>Information libre 1</value>
+  </data>
+  <data name="col_UserType2.HeaderText" xml:space="preserve">
+    <value>Information libre 2</value>
+  </data>
+  <data name="col_UserType3.HeaderText" xml:space="preserve">
+    <value>Information libre 3</value>
+  </data>
+  <data name="col_UserType4.HeaderText" xml:space="preserve">
+    <value>Information libre 4</value>
+  </data>
+  <data name="col_ItemNote.HeaderText" xml:space="preserve">
+    <value>Note d'article</value>
+  </data>
+  <data name="col_Qty.HeaderText" xml:space="preserve">
+    <value>Qté</value>
+  </data>
+  <data name="col_FreeQty.HeaderText" xml:space="preserve">
+    <value>Qté gratuite</value>
+  </data>
+  <data name="col_Rate.HeaderText" xml:space="preserve">
+    <value>Taux</value>
+  </data>
+  <data name="col_InclusiveRate.HeaderText" xml:space="preserve">
+    <value>Tarif Inclusif</value>
+  </data>
+  <data name="col_Amount.HeaderText" xml:space="preserve">
+    <value>Montant</value>
+  </data>
+  <data name="col_SalesRate.HeaderText" xml:space="preserve">
+    <value>Prix de vente</value>
+  </data>
+  <data name="col_SlabDiscPerc.HeaderText" xml:space="preserve">
+    <value>Réduction de dalle%</value>
+  </data>
+  <data name="col_SlabDiscount.HeaderText" xml:space="preserve">
+    <value>Réduction de dalle</value>
+  </data>
+  <data name="col_SpcialDiscountPerc.HeaderText" xml:space="preserve">
+    <value>Remise %</value>
+  </data>
+  <data name="col_SpcialDiscount.HeaderText" xml:space="preserve">
+    <value>Remise</value>
+  </data>
+  <data name="col_AddnlDiscount.HeaderText" xml:space="preserve">
+    <value>Remise additionnelle</value>
+  </data>
+  <data name="col_AddnlDiscPerc.HeaderText" xml:space="preserve">
+    <value>Remise additionnelle %</value>
+  </data>
+  <data name="col_SalesMan.HeaderText" xml:space="preserve">
+    <value>Vendeur</value>
+  </data>
+  <data name="col_TaxableAmount.HeaderText" xml:space="preserve">
+    <value>Montant imposable</value>
+  </data>
+  <data name="col_VATPerc.HeaderText" xml:space="preserve">
+    <value>TVA%</value>
+  </data>
+  <data name="col_VATAmount.HeaderText" xml:space="preserve">
+    <value>Montant de la TVA</value>
+  </data>
+  <data name="col_ExcisePerc.HeaderText" xml:space="preserve">
+    <value>Accise%</value>
+  </data>
+  <data name="col_ExciseAmount.HeaderText" xml:space="preserve">
+    <value>Montant de l'accise</value>
+  </data>
+  <data name="col_Tax1Perc.HeaderText" xml:space="preserve">
+    <value>Taxe 1%</value>
+  </data>
+  <data name="col_Tax1Amount.HeaderText" xml:space="preserve">
+    <value>Montant de la taxe 1</value>
+  </data>
+  <data name="col_Tax2Perc.HeaderText" xml:space="preserve">
+    <value>Taxe 2</value>
+  </data>
+  <data name="col_Tax2Amount.HeaderText" xml:space="preserve">
+    <value>Montant de la taxe 2</value>
+  </data>
+  <data name="col_Tax3Perc.HeaderText" xml:space="preserve">
+    <value>Taxe 3</value>
+  </data>
+  <data name="col_Tax3Amount.HeaderText" xml:space="preserve">
+    <value>Montant de la taxe 3</value>
+  </data>
+  <data name="col_AddnlTaxPerc.HeaderText" xml:space="preserve">
+    <value>Taxe additionnelle%</value>
+  </data>
+  <data name="col_AddnlTaxAmount.HeaderText" xml:space="preserve">
+    <value>Montant de taxe supplémentaire</value>
+  </data>
+  <data name="col_NetAmount.HeaderText" xml:space="preserve">
+    <value>Montant net</value>
+  </data>
+  <data name="txtAdnlRoundoff.Location" type="System.Drawing.Point, System.Drawing">
+    <value>900, 49</value>
+  </data>
+  <data name="lblAdnlRoundoff.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblAdnlRoundoff.Location" type="System.Drawing.Point, System.Drawing">
+    <value>812, 49</value>
+  </data>
+  <data name="lblAdnlRoundoff.Size" type="System.Drawing.Size, System.Drawing">
+    <value>82, 26</value>
+  </data>
+  <data name="lblAdnlRoundoff.Text" xml:space="preserve">
+    <value>Arrondi 
+Complémentaire</value>
+  </data>
+  <data name="lblAdnlRoundoff.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>TopRight</value>
+  </data>
+  <data name="lblRoundoff.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblRoundoff.Location" type="System.Drawing.Point, System.Drawing">
+    <value>900, 29</value>
+  </data>
+  <data name="lblroundoffcap.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblroundoffcap.Location" type="System.Drawing.Point, System.Drawing">
+    <value>840, 33</value>
+  </data>
+  <data name="lblroundoffcap.Text" xml:space="preserve">
+    <value>Compléter</value>
+  </data>
+  <data name="lblNetTot.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblNetTot.Location" type="System.Drawing.Point, System.Drawing">
+    <value>900, 9</value>
+  </data>
+  <data name="nettotcap.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="nettotcap.Location" type="System.Drawing.Point, System.Drawing">
+    <value>845, 13</value>
+  </data>
+  <data name="nettotcap.Size" type="System.Drawing.Size, System.Drawing">
+    <value>49, 13</value>
+  </data>
+  <data name="nettotcap.Text" xml:space="preserve">
+    <value>Total net</value>
+  </data>
+  <data name="lblTotQty.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblTotQty.Location" type="System.Drawing.Point, System.Drawing">
+    <value>394, 9</value>
+  </data>
+  <data name="lblTotQty.Size" type="System.Drawing.Size, System.Drawing">
+    <value>95, 21</value>
+  </data>
+  <data name="totqtycap.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="totqtycap.Location" type="System.Drawing.Point, System.Drawing">
+    <value>316, 13</value>
+  </data>
+  <data name="totqtycap.Size" type="System.Drawing.Size, System.Drawing">
+    <value>76, 13</value>
+  </data>
+  <data name="totqtycap.Text" xml:space="preserve">
+    <value>Quantité totale</value>
+  </data>
+  <data name="lblGross.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblGross.Location" type="System.Drawing.Point, System.Drawing">
+    <value>394, 29</value>
+  </data>
+  <data name="lblGross.Size" type="System.Drawing.Size, System.Drawing">
+    <value>95, 21</value>
+  </data>
+  <data name="grosscap.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="grosscap.Location" type="System.Drawing.Point, System.Drawing">
+    <value>366, 33</value>
+  </data>
+  <data name="grosscap.Size" type="System.Drawing.Size, System.Drawing">
+    <value>26, 13</value>
+  </data>
+  <data name="grosscap.Text" xml:space="preserve">
+    <value>Brut</value>
+  </data>
+  <data name="lblIGST.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblIGST.Location" type="System.Drawing.Point, System.Drawing">
+    <value>710, 69</value>
+  </data>
+  <data name="lblIGST.Size" type="System.Drawing.Size, System.Drawing">
+    <value>92, 21</value>
+  </data>
+  <data name="igstcap.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="igstcap.Location" type="System.Drawing.Point, System.Drawing">
+    <value>672, 73</value>
+  </data>
+  <data name="lblSGST.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblSGST.Location" type="System.Drawing.Point, System.Drawing">
+    <value>710, 49</value>
+  </data>
+  <data name="lblSGST.Size" type="System.Drawing.Size, System.Drawing">
+    <value>92, 21</value>
+  </data>
+  <data name="sgstcap.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="sgstcap.Location" type="System.Drawing.Point, System.Drawing">
+    <value>668, 53</value>
+  </data>
+  <data name="lblCGST.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblCGST.Location" type="System.Drawing.Point, System.Drawing">
+    <value>710, 29</value>
+  </data>
+  <data name="lblCGST.Size" type="System.Drawing.Size, System.Drawing">
+    <value>92, 21</value>
+  </data>
+  <data name="cgstcap.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="cgstcap.Location" type="System.Drawing.Point, System.Drawing">
+    <value>668, 33</value>
+  </data>
+  <data name="lblVAT.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblVAT.Location" type="System.Drawing.Point, System.Drawing">
+    <value>710, 9</value>
+  </data>
+  <data name="lblVAT.Size" type="System.Drawing.Size, System.Drawing">
+    <value>92, 21</value>
+  </data>
+  <data name="vatCap.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="vatCap.Location" type="System.Drawing.Point, System.Drawing">
+    <value>667, 13</value>
+  </data>
+  <data name="vatCap.Size" type="System.Drawing.Size, System.Drawing">
+    <value>37, 13</value>
+  </data>
+  <data name="vatCap.Text" xml:space="preserve">
+    <value>T.V.A.</value>
+  </data>
+  <data name="lblExciseDuty.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblExciseDuty.Location" type="System.Drawing.Point, System.Drawing">
+    <value>394, 69</value>
+  </data>
+  <data name="lblExciseDuty.Size" type="System.Drawing.Size, System.Drawing">
+    <value>95, 21</value>
+  </data>
+  <data name="exiseDutyCap.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="exiseDutyCap.Location" type="System.Drawing.Point, System.Drawing">
+    <value>321, 73</value>
+  </data>
+  <data name="exiseDutyCap.Size" type="System.Drawing.Size, System.Drawing">
+    <value>71, 13</value>
+  </data>
+  <data name="exiseDutyCap.Text" xml:space="preserve">
+    <value>Droit d'accise</value>
+  </data>
+  <data name="lblAddnlTax.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblAddnlTax.Location" type="System.Drawing.Point, System.Drawing">
+    <value>560, 69</value>
+  </data>
+  <data name="lblAddnlTax.Size" type="System.Drawing.Size, System.Drawing">
+    <value>95, 21</value>
+  </data>
+  <data name="addnlTaxCap.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="addnlTaxCap.Location" type="System.Drawing.Point, System.Drawing">
+    <value>488, 71</value>
+  </data>
+  <data name="addnlTaxCap.Size" type="System.Drawing.Size, System.Drawing">
+    <value>69, 26</value>
+  </data>
+  <data name="addnlTaxCap.Text" xml:space="preserve">
+    <value>Taxe
+ additionnelle</value>
+  </data>
+  <data name="addnlTaxCap.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>TopRight</value>
+  </data>
+  <data name="lblTax3.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblTax3.Location" type="System.Drawing.Point, System.Drawing">
+    <value>560, 49</value>
+  </data>
+  <data name="lblTax3.Size" type="System.Drawing.Size, System.Drawing">
+    <value>95, 21</value>
+  </data>
+  <data name="tax3Cap.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="tax3Cap.Location" type="System.Drawing.Point, System.Drawing">
+    <value>517, 53</value>
+  </data>
+  <data name="tax3Cap.Size" type="System.Drawing.Size, System.Drawing">
+    <value>37, 13</value>
+  </data>
+  <data name="tax3Cap.Text" xml:space="preserve">
+    <value>Taxe3</value>
+  </data>
+  <data name="lblTax2.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblTax2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>560, 29</value>
+  </data>
+  <data name="lblTax2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>95, 21</value>
+  </data>
+  <data name="tax2Cap.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="tax2Cap.Location" type="System.Drawing.Point, System.Drawing">
+    <value>517, 33</value>
+  </data>
+  <data name="tax2Cap.Size" type="System.Drawing.Size, System.Drawing">
+    <value>37, 13</value>
+  </data>
+  <data name="tax2Cap.Text" xml:space="preserve">
+    <value>Taxe2</value>
+  </data>
+  <data name="lblTax1.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblTax1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>560, 9</value>
+  </data>
+  <data name="lblTax1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>95, 21</value>
+  </data>
+  <data name="tax1Cap.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="tax1Cap.Location" type="System.Drawing.Point, System.Drawing">
+    <value>517, 13</value>
+  </data>
+  <data name="tax1Cap.Size" type="System.Drawing.Size, System.Drawing">
+    <value>37, 13</value>
+  </data>
+  <data name="tax1Cap.Text" xml:space="preserve">
+    <value>Taxe1</value>
+  </data>
+  <data name="lblTotDiscount.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblTotDiscount.Location" type="System.Drawing.Point, System.Drawing">
+    <value>394, 49</value>
+  </data>
+  <data name="lblTotDiscount.Size" type="System.Drawing.Size, System.Drawing">
+    <value>95, 21</value>
+  </data>
+  <data name="totDiscCap.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="totDiscCap.Location" type="System.Drawing.Point, System.Drawing">
+    <value>321, 54</value>
+  </data>
+  <data name="totDiscCap.Size" type="System.Drawing.Size, System.Drawing">
+    <value>71, 13</value>
+  </data>
+  <data name="totDiscCap.Text" xml:space="preserve">
+    <value>Remise totale</value>
+  </data>
+  <data name="atGrpSetSalesRate.Location" type="System.Drawing.Point, System.Drawing">
+    <value>5, 7</value>
+  </data>
+  <data name="atGrpSetSalesRate.Size" type="System.Drawing.Size, System.Drawing">
+    <value>304, 82</value>
+  </data>
+  <data name="txtAdjustment.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="txtAdjustment.Location" type="System.Drawing.Point, System.Drawing">
+    <value>88, 45</value>
+  </data>
+  <data name="txtAdjustment.Size" type="System.Drawing.Size, System.Drawing">
+    <value>174, 21</value>
+  </data>
+  <data name="btnAdjustment.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="btnAdjustment.Location" type="System.Drawing.Point, System.Drawing">
+    <value>266, 45</value>
+  </data>
+  <data name="atLabel27.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="atLabel27.Location" type="System.Drawing.Point, System.Drawing">
+    <value>18, 49</value>
+  </data>
+  <data name="atLabel27.Text" xml:space="preserve">
+    <value>Ajustements</value>
+  </data>
+  <data name="txtAddDiscAmount.Location" type="System.Drawing.Point, System.Drawing">
+    <value>204, 14</value>
+  </data>
+  <data name="lblAddDiscCap2.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblAddDiscCap2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>152, 16</value>
+  </data>
+  <data name="lblAddDiscCap2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>46, 13</value>
+  </data>
+  <data name="lblAddDiscCap2.Text" xml:space="preserve">
+    <value>Montant</value>
+  </data>
+  <data name="txtAddDiscPerc.Location" type="System.Drawing.Point, System.Drawing">
+    <value>88, 14</value>
+  </data>
+  <data name="lblAddDiscCap1.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblAddDiscCap1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>5, 16</value>
+  </data>
+  <data name="lblAddDiscCap1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>77, 26</value>
+  </data>
+  <data name="lblAddDiscCap1.Text" xml:space="preserve">
+    <value>Remise 
+additionnelle %</value>
+  </data>
+  <data name="lblAddDiscCap1.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>TopRight</value>
+  </data>
+  <data name="col_his_vno.HeaderText" xml:space="preserve">
+    <value>Numéro de bon</value>
+  </data>
+  <data name="col_his_Date.HeaderText" xml:space="preserve">
+    <value>Rendez-vous amoureux</value>
+  </data>
+  <data name="col_his_bacth.HeaderText" xml:space="preserve">
+    <value>Lot</value>
+  </data>
+  <data name="col_his_unit.HeaderText" xml:space="preserve">
+    <value>Unité</value>
+  </data>
+  <data name="col_his_usertype1.HeaderText" xml:space="preserve">
+    <value>Information libre 1</value>
+  </data>
+  <data name="col_his_usertype2.HeaderText" xml:space="preserve">
+    <value>Information libre 2</value>
+  </data>
+  <data name="col_his_usertype3.HeaderText" xml:space="preserve">
+    <value>Information libre 3</value>
+  </data>
+  <data name="col_his_usertype4.HeaderText" xml:space="preserve">
+    <value>Information libre 4</value>
+  </data>
+  <data name="col_his_qty.HeaderText" xml:space="preserve">
+    <value>Qté</value>
+  </data>
+  <data name="col_his_srate.HeaderText" xml:space="preserve">
+    <value>Prix de vente</value>
+  </data>
+  <data name="atLabel1.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="atLabel1.Text" xml:space="preserve">
+    <value>Histoire des ventes</value>
+  </data>
+  <data name="$this.Text" xml:space="preserve">
+    <value>Commande client</value>
+  </data>
+</root>

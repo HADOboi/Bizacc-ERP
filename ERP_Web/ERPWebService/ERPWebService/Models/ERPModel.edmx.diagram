@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="1778558664d04b21991818ab04d8d626" Name="Diagram1" ZoomLevel="86">
+        <EntityTypeShape EntityType="ERPModel.Branch" Width="1.5" PointX="1.5" PointY="32.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="ERPModel.Company" Width="1.5" PointX="11.75" PointY="0.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="ERPModel.Party" Width="1.5" PointX="6.75" PointY="41.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="ERPModel.Product" Width="1.5" PointX="0.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="ERPModel.ProductBatch" Width="1.5" PointX="3.75" PointY="19.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="ERPModel.ProductGroup" Width="1.5" PointX="1.5" PointY="17" IsExpanded="true" />
+        <EntityTypeShape EntityType="ERPModel.ProductRates" Width="1.5" PointX="9" PointY="17.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="ERPModel.ProductSlab" Width="1.5" PointX="3" PointY="10.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="ERPModel.ProductUnit" Width="1.5" PointX="3.75" PointY="24.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="ERPModel.ProductVRL" Width="1.5" PointX="9" PointY="6.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="ERPModel.Slab" Width="1.5" PointX="0.75" PointY="8.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="ERPModel.Supplier" Width="1.5" PointX="3.75" PointY="47.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="ERPModel.AccountGroup" Width="1.5" PointX="1.5" PointY="46.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="ERPModel.AccountLedger" Width="1.5" PointX="1.5" PointY="38" IsExpanded="true" />
+        <EntityTypeShape EntityType="ERPModel.Inventory" Width="1.5" PointX="2.75" PointY="0.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="ERPModel.SalesDTL" Width="1.5" PointX="6" PointY="4.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="ERPModel.SalesHDR" Width="1.5" PointX="3.75" PointY="30.875" IsExpanded="true" />
+        <AssociationConnector Association="ERPModel.FK__TB_ANI_Sa__FK_De__1BDDFBCD" ManuallyRouted="false" />
+        <AssociationConnector Association="ERPModel.TB_ADM_ProductRates_TB_ADM_Branch" ManuallyRouted="false" />
+        <AssociationConnector Association="ERPModel.FK__TB_ADM_Pa__FK_Ac__06D7F1EF" ManuallyRouted="false" />
+        <AssociationConnector Association="ERPModel.FK__TB_ADM_Pa__FK_Ac__12E98E70" ManuallyRouted="false" />
+        <AssociationConnector Association="ERPModel.FK__TB_ADM_Pr__FK_Fa__16A510BB" ManuallyRouted="false" />
+        <AssociationConnector Association="ERPModel.FK__TB_ADM_Pr__FK_Pr__00EA0E6F" ManuallyRouted="false" />
+        <AssociationConnector Association="ERPModel.FK__TB_ADM_Pr__FK_Pr__28F7FFC9" ManuallyRouted="false" />
+        <AssociationConnector Association="ERPModel.FK__TB_ADM_Pr__FK_Pr__477C86E9" ManuallyRouted="false" />
+        <AssociationConnector Association="ERPModel.FK__TB_ADM_Pr__FK_Pr__5BB889C0" ManuallyRouted="false" />
+        <AssociationConnector Association="ERPModel.FK__TB_ADM_Pr__FK_Pr__5E5FEC41" ManuallyRouted="false" />
+        <AssociationConnector Association="ERPModel.FK__TB_ADM_Pr__FK_Pr__6AFACD50" ManuallyRouted="false" />
+        <AssociationConnector Association="ERPModel.FK_TB_ANI_SalesDTL_TB_ADM_Product" ManuallyRouted="false" />
+        <AssociationConnector Association="ERPModel.FK__TB_ADM_Pr__FK_Ba__7854C86E" ManuallyRouted="false" />
+        <AssociationConnector Association="ERPModel.FK_TB_ANI_SalesDTL_TB_ADM_ProductBatch" ManuallyRouted="false" />
+        <AssociationConnector Association="ERPModel.FK_ProductGroupFkey" ManuallyRouted="false" />
+        <AssociationConnector Association="ERPModel.FK__TB_ADM_Pr__FK_Un__0F382DC6" ManuallyRouted="false" />
+        <AssociationConnector Association="ERPModel.FK__TB_ADM_Pr__FK_Sl__30992191" ManuallyRouted="false" />
+        <AssociationConnector Association="ERPModel.FK__TB_ADM_Pr__FK_De__4F1DA8B1" ManuallyRouted="false" />
+        <AssociationConnector Association="ERPModel.FK__TB_ADM_Pr__FK_De__5011CCEA" ManuallyRouted="false" />
+        <AssociationConnector Association="ERPModel.FK__TB_ADM_Pr__FK_Re__66010E09" ManuallyRouted="false" />
+        <AssociationConnector Association="ERPModel.FK__TB_ADM_Pr__FK_Re__66F53242" ManuallyRouted="false" />
+        <AssociationConnector Association="ERPModel.FK_OtherUnit2_TB_ADM_ProductVRL_TB_ADM_ProductUnits" ManuallyRouted="false" />
+        <AssociationConnector Association="ERPModel.FK_TB_ADM_ProductVRL_TB_ADM_ProductUnits" ManuallyRouted="false" />
+        <AssociationConnector Association="ERPModel.FK_TB_ANI_SalesDTL_TB_ADM_ProductUnits" ManuallyRouted="false" />
+        <AssociationConnector Association="ERPModel.FK_TB_ANI_SalesDTL_TB_ADMExcise_Slab2" ManuallyRouted="false" />
+        <AssociationConnector Association="ERPModel.FK_TB_ANI_SalesDTL_TB_ADMGST_Slab1" ManuallyRouted="false" />
+        <AssociationConnector Association="ERPModel.FK_TB_ANI_SalesDTL_TBTAX3_ADM_Slab" ManuallyRouted="false" />
+        <AssociationConnector Association="ERPModel.FK_TB_ANI_SalesDTL_TBVAT_ADM_Slab1" ManuallyRouted="false" />
+        <AssociationConnector Association="ERPModel.FK_TB_ANI_SalesDTLAddnlTax_TB_ADM_Slab2" ManuallyRouted="false" />
+        <AssociationConnector Association="ERPModel.FK_TB_ANI_SalesDTLDiscount_TB_ADM_Slab" ManuallyRouted="false" />
+        <AssociationConnector Association="ERPModel.FK_TB_ANI_SalesDTLTax1_TB_ADM_Slab" ManuallyRouted="false" />
+        <AssociationConnector Association="ERPModel.FK_TB_ANI_SalesDTLTax2_TB_ADM_Slab" ManuallyRouted="false" />
+        <AssociationConnector Association="ERPModel.FK__TB_ADM_Su__FK_Ac__0A3E6E7F" ManuallyRouted="false" />
+        <AssociationConnector Association="ERPModel.FK__TB_ADM_Su__FK_Ac__13DDB2A9" ManuallyRouted="false" />
+        <AssociationConnector Association="ERPModel.FK__TB_ANI_Ac__FK_Ac__5F1F0650" ManuallyRouted="false" />
+        <AssociationConnector Association="ERPModel.FK__TB_ANI_Sa__FK_Ca__0C9BB83D" ManuallyRouted="false" />
+        <AssociationConnector Association="ERPModel.FK__TB_ANI_Sa__FK_Sa__247341CE" ManuallyRouted="false" />
+        <AssociationConnector Association="ERPModel.FK_SalesHdrid_SalesHdr_id" ManuallyRouted="false" />
+        <EntityTypeShape EntityType="ERPModel.VoucherDTL" Width="1.5" PointX="8.25" PointY="35.875" />
+        <EntityTypeShape EntityType="ERPModel.VoucherHDR" Width="1.5" PointX="0.75" PointY="39" />
+        <AssociationConnector Association="ERPModel.FK_TB_ADM_Party_TB_ANI_VoucherHDR" />
+        <AssociationConnector Association="ERPModel.FK_TB_ADM_Supplier_TB_ANI_VoucherHDR" />
+        <AssociationConnector Association="ERPModel.FK_TB_ANI_AccountLedger_TB_ANI_VoucherHDR" />
+        <AssociationConnector Association="ERPModel.FK_TB_ANI_VoucherDTL_TB_ANI_AccountLedger" />
+        <AssociationConnector Association="ERPModel.FK__TB_ANI_Sa__FK_Ag__04F074D4" />
+        <AssociationConnector Association="ERPModel.FK__TB_ANI_Sa__FK_Ag__232AE331" />
+        <AssociationConnector Association="ERPModel.FK__TB_ANI_Sa__FK_Pa__237F1D95" />
+        <AssociationConnector Association="ERPModel.FK__TB_ANI_Sa__FK_Sa__05E4990D" />
+        <AssociationConnector Association="ERPModel.FK_TB_ANI_SalesHDR_TB_ANI_VoucherHDR" />
+        <AssociationConnector Association="ERPModel.FK_TB_ANI_VoucherDTL_TB_ANI_VoucherHDR" />
+        <EntityTypeShape EntityType="ERPModel.SalesPayment" Width="1.5" PointX="6" PointY="35.75" />
+        <AssociationConnector Association="ERPModel.FK__TB_ANI_Sa__FK_Ac__691D71D6" />
+        <AssociationConnector Association="ERPModel.FK_TB_ANI_SalesPayment_TB_ANI_SalesHDR" />
+        <EntityTypeShape EntityType="ERPModel.Employee" Width="1.5" PointX="10.75" PointY="33.625" />
+        <EntityTypeShape EntityType="ERPModel.FinanPeriod" Width="1.5" PointX="0.75" PointY="28.125" />
+        <EntityTypeShape EntityType="ERPModel.LoginUser" Width="1.5" PointX="13" PointY="37" />
+        <AssociationConnector Association="ERPModel.FK__TB_ADM_Em__FK_Br__0BD1B136" />
+        <AssociationConnector Association="ERPModel.FK__TB_ADM_Em__FK_De__5EFFD616" />
+        <AssociationConnector Association="ERPModel.FK__TB_ADM_Em__FK_Ac__04308F6E" />
+        <AssociationConnector Association="ERPModel.FK__TB_ADM_Em__FK_Ba__5D178DA4" />
+        <AssociationConnector Association="ERPModel.FK__TB_ADM_Em__FK_Ca__5C23696B" />
+        <AssociationConnector Association="ERPModel.FK__TB_ADM_Em__FK_Co__5DD6A7B3" />
+        <AssociationConnector Association="ERPModel.FK__TB_ADM_Em__Previ__041C4C2C" />
+        <AssociationConnector Association="ERPModel.FK__TB_ADM_Lo__FK_Em__5DD5DC5C" />
+        <AssociationConnector Association="ERPModel.FK_TB_ANI_SalesDTL_TB_ADM_Employee" />
+        <AssociationConnector Association="ERPModel.FK_TB_ANI_SalesHDR_TB_ADM_Employee" />
+        <AssociationConnector Association="ERPModel.FK_TB_ANI_SalesHDR_TB_ADM_Employee1" />
+        <AssociationConnector Association="ERPModel.FK_TB_ANI_VoucherHDR_TB_ADM_FinanPeriod" />
+        <EntityTypeShape EntityType="ERPModel.Session" Width="1.5" PointX="15.25" PointY="36.75" />
+        <AssociationConnector Association="ERPModel.FK_TB_ADM_Session_TB_ADM_LoginUser" />
+        <AssociationConnector Association="ERPModel.FK_TB_ADM_Session_TB_ADM_LoginUser1" />
+        <AssociationConnector Association="ERPModel.FK__TB_ANI_Vo__FK_Se__50DBD3F1" />
+        <AssociationConnector Association="ERPModel.FK__TB_ANI_Vo__FK_Se__53B8409C" />
+        <EntityTypeShape EntityType="ERPModel.SlabAccountSetting" Width="1.5" PointX="3.75" PointY="54.25" />
+        <AssociationConnector Association="ERPModel.FK_TB_ANI_SlabAccountMapping_TB_ANI_AccountLedger" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

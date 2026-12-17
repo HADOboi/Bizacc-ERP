@@ -1,0 +1,576 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <assembly alias="mscorlib" name="mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="btnCloseAdnlDisc.TabIndex" type="System.Int32, mscorlib">
+    <value>161</value>
+  </data>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="numKeyBoardPOS1.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 10pt</value>
+  </data>
+  <data name="lblperc.TabIndex" type="System.Int32, mscorlib">
+    <value>156</value>
+  </data>
+  <data name="&gt;&gt;btnCloseAdnlDisc.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lblperc.Name" xml:space="preserve">
+    <value>lblperc</value>
+  </data>
+  <data name="&gt;&gt;lblperc.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="btnGetPercentage.Size" type="System.Drawing.Size, System.Drawing">
+    <value>220, 51</value>
+  </data>
+  <data name="&gt;&gt;lblAddnlDiscountPercCap.Name" xml:space="preserve">
+    <value>lblAddnlDiscountPercCap</value>
+  </data>
+  <data name="lblperc.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleRight</value>
+  </data>
+  <data name="&gt;&gt;lblamount.Name" xml:space="preserve">
+    <value>lblamount</value>
+  </data>
+  <data name="txtAmount.Size" type="System.Drawing.Size, System.Drawing">
+    <value>136, 48</value>
+  </data>
+  <data name="&gt;&gt;lblperc.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="&gt;&gt;panel1.Name" xml:space="preserve">
+    <value>panel1</value>
+  </data>
+  <data name="&gt;&gt;lblamount.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="skyPanel1.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;$this.Name" xml:space="preserve">
+    <value>AdditionalChargeView</value>
+  </data>
+  <data name="txtAmount.Text" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="btnGetPercentage.Text" xml:space="preserve">
+    <value>&amp;Get Percentage</value>
+  </data>
+  <data name="&gt;&gt;numKeyBoardPOS1.Parent" xml:space="preserve">
+    <value>skyPanel1</value>
+  </data>
+  <data name="btnCloseAdnlDisc.Text" xml:space="preserve">
+    <value>x</value>
+  </data>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="lblhead.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Top</value>
+  </data>
+  <data name="&gt;&gt;lblAddnlDiscountPercCap.Parent" xml:space="preserve">
+    <value>skyPanel1</value>
+  </data>
+  <data name="txtAmount.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 26.25pt, style=Bold</value>
+  </data>
+  <data name="lblamount.Location" type="System.Drawing.Point, System.Drawing">
+    <value>8, 167</value>
+  </data>
+  <data name="&gt;&gt;numKeyBoardPOS1.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;numKeyBoardPOS1.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.NumKeyBoardPOS, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="btnOK.Size" type="System.Drawing.Size, System.Drawing">
+    <value>120, 51</value>
+  </data>
+  <data name="lblAddnlDiscountPercCap.Location" type="System.Drawing.Point, System.Drawing">
+    <value>302, 106</value>
+  </data>
+  <data name="btnGetPercentage.ImageAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleLeft</value>
+  </data>
+  <data name="btnOK.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABGdBTUEAALGPC/xhBQAAAvJJREFUWEfV
+        l01vTVEYhS9tQisigvoH1Y6ooZC2mNAWiT9A8RsMipkIMTHQSklbFSFiUEmZGLXMTBqCEInPBEFigIGP
+        XM86llvnnt5z9j09Bl3Jk9y99vvu87X3u/ctLSiVy+VG2ApH4RLcgAn/ltcNjQ4vTgzaDmPwCX7CDEzC
+        BaPf8tT3EUahzen5xSAtMAw/YAr2wxp3J6Q+6IdpUM45aHF3fSJxI7yGB7DTdrDI6YGH8Ao6bIeJhD74
+        Cpdhqe26RW4TXIEv0Gs7XQTqyXXx47DIdm5pDDgBuon0N0GAvrleu5583hf/K40FV+El1JxDCtSE0zdv
+        slWYGLMZHsGQrbjo0FLTzK17wlWLMZbALjcrwtPc0jWSSxRT63zKzXmJcU7DO1hsqyK8OzDi5h9hqMKp
+        gOyzlVuMsQlUkPbaign/AKigzVZMGttASbUnSIDIXwZPYdxWQvRpoutaXbYi8xjMuJlbjHEW3sBKW3OK
+        /vtwxM3IuAiTbuYS+dvhF+ywVVPE3IQxNyNDu9p5NxOirxeeQautmPBXgNb4sK1UEacNbMLNoBvQt70N
+        7yFRzfBG4Dkst5Uq4hI3kPkJ6Nfavg6fYYtt+VrbevXdtjJF7C0YdTMydJjInITENIDu/htot1sFb+GM
+        Q4JEvCbhgJuRoZOMlkbm3k2M6vop+A734Ak0uztTxK4FvbFOW5Un+wD9tjJF7GHQTW+2FSTiD4GKXvzo
+        hqFj1LSbQSJ+vX8Gi5y7EC/FEmYr6LWGHRxyiLH3gDajdltx0aEznI5R/2M71lJ+DIO2kqJTdVoFRceo
+        og8k1+AFrLY9twjoAB2fdIwq6kh20mNusJ0uAlV6laBjVPASq5ZyQU+usXpsh4kEvQl9Dh2j+mwHi5zd
+        oG+u1x725NUiUX80hkAzVycZHSZqFiv6VGQOgpaaVtQgpH/zEDFIG6hOqICoiqmU/vvXTNurPPUpRpvT
+        OqcXJwZVxeyCARgH/TEV2szkdUKDwxeCSqXfYhCxZnNTtbcAAAAASUVORK5CYII=
+</value>
+  </data>
+  <data name="lblhead.Size" type="System.Drawing.Size, System.Drawing">
+    <value>582, 31</value>
+  </data>
+  <data name="&gt;&gt;btnGetPercentage.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="numKeyBoardPOS1.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 4, 4, 4</value>
+  </data>
+  <data name="panel1.TabIndex" type="System.Int32, mscorlib">
+    <value>160</value>
+  </data>
+  <data name="$this.StartPosition" type="System.Windows.Forms.FormStartPosition, System.Windows.Forms">
+    <value>CenterScreen</value>
+  </data>
+  <data name="lblamount.Text" xml:space="preserve">
+    <value>Disc.Amt :</value>
+  </data>
+  <data name="&gt;&gt;btnGetPercentage.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="lblAddnlDiscountPercCap.Size" type="System.Drawing.Size, System.Drawing">
+    <value>31, 28</value>
+  </data>
+  <data name="numKeyBoardPOS1.TabIndex" type="System.Int32, mscorlib">
+    <value>158</value>
+  </data>
+  <data name="&gt;&gt;btnGetPercentage.Parent" xml:space="preserve">
+    <value>skyPanel1</value>
+  </data>
+  <data name="txtperc.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 26.25pt, style=Bold</value>
+  </data>
+  <data name="lblamount.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblhead.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans SemiBold, 12pt, style=Bold</value>
+  </data>
+  <data name="txtAmount.Location" type="System.Drawing.Point, System.Drawing">
+    <value>149, 151</value>
+  </data>
+  <data name="txtperc.TextAlign" type="System.Windows.Forms.HorizontalAlignment, System.Windows.Forms">
+    <value>Right</value>
+  </data>
+  <data name="&gt;&gt;lblamount.Parent" xml:space="preserve">
+    <value>skyPanel1</value>
+  </data>
+  <data name="btnGetPercentage.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="btnGetPercentage.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="numKeyBoardPOS1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>231, 248</value>
+  </data>
+  <data name="panel1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>582, 60</value>
+  </data>
+  <data name="lblhead.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 5, 5, 5</value>
+  </data>
+  <data name="lblhead.TabIndex" type="System.Int32, mscorlib">
+    <value>144</value>
+  </data>
+  <data name="lblhead.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
+  </data>
+  <data name="&gt;&gt;txtperc.ZOrder" xml:space="preserve">
+    <value>6</value>
+  </data>
+  <data name="btnCloseAdnlDisc.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="btnCloseAdnlDisc.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Century Gothic, 15.75pt</value>
+  </data>
+  <data name="&gt;&gt;skyPanel1.Type" xml:space="preserve">
+    <value>RMS.Controls.SkyPanel, RMS, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;btnCloseAdnlDisc.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="txtAmount.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="btnOK.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Bottom, Right</value>
+  </data>
+  <data name="lblAddnlDiscountPercCap.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="&gt;&gt;lblhead.Name" xml:space="preserve">
+    <value>lblhead</value>
+  </data>
+  <data name="btnGetPercentage.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 13pt</value>
+  </data>
+  <data name="btnOK.ImageAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleLeft</value>
+  </data>
+  <data name="&gt;&gt;skyPanel1.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="lblAddnlDiscountPercCap.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblperc.Size" type="System.Drawing.Size, System.Drawing">
+    <value>109, 22</value>
+  </data>
+  <data name="lblperc.Location" type="System.Drawing.Point, System.Drawing">
+    <value>29, 113</value>
+  </data>
+  <data name="lblperc.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 12pt, style=Bold</value>
+  </data>
+  <data name="btnCloseAdnlDisc.Size" type="System.Drawing.Size, System.Drawing">
+    <value>36, 29</value>
+  </data>
+  <data name="&gt;&gt;txtperc.Parent" xml:space="preserve">
+    <value>skyPanel1</value>
+  </data>
+  <data name="btnOK.Location" type="System.Drawing.Point, System.Drawing">
+    <value>459, 3</value>
+  </data>
+  <data name="&gt;&gt;btnOK.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lblAddnlDiscountPercCap.ZOrder" xml:space="preserve">
+    <value>5</value>
+  </data>
+  <data name="&gt;&gt;lblamount.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="numKeyBoardPOS1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>346, 4</value>
+  </data>
+  <data name="panel1.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Bottom</value>
+  </data>
+  <data name="skyPanel1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 31</value>
+  </data>
+  <data name="btnGetPercentage.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Bottom, Right</value>
+  </data>
+  <data name="btnCloseAdnlDisc.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="&gt;&gt;txtAmount.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="btnGetPercentage.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABGdBTUEAALGPC/xhBQAAAvJJREFUWEfV
+        l01vTVEYhS9tQisigvoH1Y6ooZC2mNAWiT9A8RsMipkIMTHQSklbFSFiUEmZGLXMTBqCEInPBEFigIGP
+        XM86llvnnt5z9j09Bl3Jk9y99vvu87X3u/ctLSiVy+VG2ApH4RLcgAn/ltcNjQ4vTgzaDmPwCX7CDEzC
+        BaPf8tT3EUahzen5xSAtMAw/YAr2wxp3J6Q+6IdpUM45aHF3fSJxI7yGB7DTdrDI6YGH8Ao6bIeJhD74
+        Cpdhqe26RW4TXIEv0Gs7XQTqyXXx47DIdm5pDDgBuon0N0GAvrleu5583hf/K40FV+El1JxDCtSE0zdv
+        slWYGLMZHsGQrbjo0FLTzK17wlWLMZbALjcrwtPc0jWSSxRT63zKzXmJcU7DO1hsqyK8OzDi5h9hqMKp
+        gOyzlVuMsQlUkPbaign/AKigzVZMGttASbUnSIDIXwZPYdxWQvRpoutaXbYi8xjMuJlbjHEW3sBKW3OK
+        /vtwxM3IuAiTbuYS+dvhF+ywVVPE3IQxNyNDu9p5NxOirxeeQautmPBXgNb4sK1UEacNbMLNoBvQt70N
+        7yFRzfBG4Dkst5Uq4hI3kPkJ6Nfavg6fYYtt+VrbevXdtjJF7C0YdTMydJjInITENIDu/htot1sFb+GM
+        Q4JEvCbhgJuRoZOMlkbm3k2M6vop+A734Ak0uztTxK4FvbFOW5Un+wD9tjJF7GHQTW+2FSTiD4GKXvzo
+        hqFj1LSbQSJ+vX8Gi5y7EC/FEmYr6LWGHRxyiLH3gDajdltx0aEznI5R/2M71lJ+DIO2kqJTdVoFRceo
+        og8k1+AFrLY9twjoAB2fdIwq6kh20mNusJ0uAlV6laBjVPASq5ZyQU+usXpsh4kEvQl9Dh2j+mwHi5zd
+        oG+u1x725NUiUX80hkAzVycZHSZqFiv6VGQOgpaaVtQgpH/zEDFIG6hOqICoiqmU/vvXTNurPPUpRpvT
+        OqcXJwZVxeyCARgH/TEV2szkdUKDwxeCSqXfYhCxZnNTtbcAAAAASUVORK5CYII=
+</value>
+  </data>
+  <data name="&gt;&gt;txtAmount.Name" xml:space="preserve">
+    <value>txtAmount</value>
+  </data>
+  <data name="&gt;&gt;panel1.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="skyPanel1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>582, 316</value>
+  </data>
+  <data name="&gt;&gt;lblhead.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="lblperc.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="btnOK.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 13pt</value>
+  </data>
+  <data name="&gt;&gt;txtperc.Name" xml:space="preserve">
+    <value>txtperc</value>
+  </data>
+  <data name="txtperc.WaterMark" type="System.Resources.ResXNullRef, System.Windows.Forms">
+    <value />
+  </data>
+  <data name="&gt;&gt;btnCloseAdnlDisc.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;lblhead.Type" xml:space="preserve">
+    <value>RMS.Controls.SkyLabel, RMS, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;panel1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="txtperc.Text" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;btnGetPercentage.Name" xml:space="preserve">
+    <value>btnGetPercentage</value>
+  </data>
+  <data name="&gt;&gt;txtperc.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.TextBoxExt, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="lblAddnlDiscountPercCap.TabIndex" type="System.Int32, mscorlib">
+    <value>155</value>
+  </data>
+  <data name="txtperc.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;numKeyBoardPOS1.Name" xml:space="preserve">
+    <value>numKeyBoardPOS1</value>
+  </data>
+  <data name="lblAddnlDiscountPercCap.Text" xml:space="preserve">
+    <value>%</value>
+  </data>
+  <data name="txtperc.Size" type="System.Drawing.Size, System.Drawing">
+    <value>136, 48</value>
+  </data>
+  <data name="btnOK.Text" xml:space="preserve">
+    <value>&amp;OK</value>
+  </data>
+  <data name="btnOK.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="&gt;&gt;btnCloseAdnlDisc.Name" xml:space="preserve">
+    <value>btnCloseAdnlDisc</value>
+  </data>
+  <data name="btnCloseAdnlDisc.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="lblhead.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="&gt;&gt;txtAmount.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.TextBoxExt, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;lblperc.Parent" xml:space="preserve">
+    <value>skyPanel1</value>
+  </data>
+  <data name="lblamount.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 12pt, style=Bold</value>
+  </data>
+  <data name="btnGetPercentage.Location" type="System.Drawing.Point, System.Drawing">
+    <value>78, 21</value>
+  </data>
+  <data name="&gt;&gt;panel1.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="lblAddnlDiscountPercCap.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 15.75pt, style=Bold</value>
+  </data>
+  <data name="txtAmount.WaterMark" type="System.Resources.ResXNullRef, System.Windows.Forms">
+    <value />
+  </data>
+  <data name="&gt;&gt;lblAddnlDiscountPercCap.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="lblamount.Size" type="System.Drawing.Size, System.Drawing">
+    <value>130, 22</value>
+  </data>
+  <data name="btnCloseAdnlDisc.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>TopCenter</value>
+  </data>
+  <data name="btnGetPercentage.TabIndex" type="System.Int32, mscorlib">
+    <value>159</value>
+  </data>
+  <data name="panel1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 287</value>
+  </data>
+  <data name="&gt;&gt;btnOK.Parent" xml:space="preserve">
+    <value>panel1</value>
+  </data>
+  <data name="lblamount.TabIndex" type="System.Int32, mscorlib">
+    <value>157</value>
+  </data>
+  <data name="lblperc.Text" xml:space="preserve">
+    <value>Disc % :</value>
+  </data>
+  <data name="$this.Text" xml:space="preserve">
+    <value>Additional ChargeView</value>
+  </data>
+  <data name="txtAmount.TextAlign" type="System.Windows.Forms.HorizontalAlignment, System.Windows.Forms">
+    <value>Right</value>
+  </data>
+  <data name="&gt;&gt;btnOK.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="btnOK.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;lblhead.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="panel1.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>3, 4, 3, 4</value>
+  </data>
+  <data name="btnOK.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="btnCloseAdnlDisc.Location" type="System.Drawing.Point, System.Drawing">
+    <value>545, -2</value>
+  </data>
+  <data name="$this.ClientSize" type="System.Drawing.Size, System.Drawing">
+    <value>582, 347</value>
+  </data>
+  <data name="&gt;&gt;$this.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Form, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="lblamount.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="&gt;&gt;txtAmount.Parent" xml:space="preserve">
+    <value>skyPanel1</value>
+  </data>
+  <data name="&gt;&gt;skyPanel1.Name" xml:space="preserve">
+    <value>skyPanel1</value>
+  </data>
+  <data name="txtperc.Location" type="System.Drawing.Point, System.Drawing">
+    <value>149, 95</value>
+  </data>
+  <data name="&gt;&gt;btnOK.Name" xml:space="preserve">
+    <value>btnOK</value>
+  </data>
+  <data name="&gt;&gt;skyPanel1.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="lblhead.Text" xml:space="preserve">
+    <value>Additional Discount</value>
+  </data>
+  <data name="$this.AutoScaleDimensions" type="System.Drawing.SizeF, System.Drawing">
+    <value>6, 13</value>
+  </data>
+  <data name="skyPanel1.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Fill</value>
+  </data>
+  <metadata name="$this.Localizable" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+</root>

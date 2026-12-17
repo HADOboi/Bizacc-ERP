@@ -1,0 +1,963 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{83B67132-0BEA-4E2E-9962-AB08AC0391D8}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>atACC.Payroll</RootNamespace>
+    <AssemblyName>ERP.Payroll</AssemblyName>
+    <TargetFrameworkVersion>v4.5.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>X:\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DocumentationFile>
+    </DocumentationFile>
+    <RegisterForComInterop>false</RegisterForComInterop>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <RunPostBuildEvent>OnBuildSuccess</RunPostBuildEvent>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="CommonExtensions">
+      <HintPath>Z:\\CommonExtensions.dll</HintPath>
+    </Reference>
+    <Reference Include="ERP.Common, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>X:\ERP.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="ERP.CommonMessages, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>X:\ERP.CommonMessages.dll</HintPath>
+    </Reference>
+    <Reference Include="ERP.Framework.NepaliDateConversion, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>X:\ERP.Framework.NepaliDateConversion.dll</HintPath>
+    </Reference>
+    <Reference Include="ERPFramework, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>X:\ERPFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>X:\ERPFramework.UserControls.dll</HintPath>
+    </Reference>
+    <Reference Include="ERPORM, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>X:\ERPORM.dll</HintPath>
+    </Reference>
+    <Reference Include="LocalORM">
+      <HintPath>Z:\LocalORM.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.WinForms, Version=10.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>C:\Program Files (x86)\Microsoft Visual Studio 10.0\ReportViewer\Microsoft.ReportViewer.WinForms.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.Entity" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Classes\EmployeeSearchClass.cs" />
+    <Compile Include="PRS.PrintFormats\DataSets\DataSetPrintAdvance.Designer.cs" />
+    <Compile Include="PRS.PrintFormats\DataSets\DataSetPrintLoan.Designer.cs" />
+    <Compile Include="PRS.Reports\DataSets\DataSetDocumentList.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetDocumentList.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="PRS.Reports\DataSets\DataSetSalaryComponentReport.cs">
+      <DependentUpon>DataSetSalaryComponentReport.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="PRS.Reports\DataSets\DataSetSalaryComponentReport.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetSalaryComponentReport.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="PRS.PrintFormats\DataSets\DataSetPrintPayrollRelieve.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetPrintPayrollRelieve.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="PRS.Reports\DataSets\DataSetRelieveReport.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetRelieveReport.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="PRS.Reports\DataSets\DataSetSalarySlipReportDTL.cs">
+      <DependentUpon>DataSetSalarySlipReportDTL.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="PRS.Reports\DataSets\DataSetSalarySlipReportDTL.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetSalarySlipReportDTL.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="PRS.Reports\DataSets\DataSetSalarySlipReportHDR.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetSalarySlipReportHDR.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="PRS.PrintFormats\DataSets\DataSetPrintPayrollSalaryPayment.cs">
+      <DependentUpon>DataSetPrintPayrollSalaryPayment.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="PRS.PrintFormats\DataSets\DataSetPrintPayrollSalaryPayment.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetPrintPayrollSalaryPayment.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="PRS.PrintFormats\DataSets\DataSetSPPRSPrint_SalaryProcessingReport.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetSPPRSPrint_SalaryProcessingReport.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="PRS.Reports\DataSets\DataSetSalaryPaymentReport.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetSalaryPaymentReport.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Process\SalaryPaymentView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Process\SalaryPaymentView.Designer.cs">
+      <DependentUpon>SalaryPaymentView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Process\SubForms\ProcessingPaymentMappingView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Process\SubForms\ProcessingPaymentMappingView.Designer.cs">
+      <DependentUpon>ProcessingPaymentMappingView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PRS.Reports\DataSets\DataSetAttendanceReport.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetAttendanceReport.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="PRS.Reports\DataSets\DataSetLeaveOpeningReport.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetLeaveOpeningReport.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="PRS.Reports\DataSets\DataSetLeaveReport.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetLeaveReport.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="PRS.Reports\DataSets\DataSetLoanReport.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetLoanReport.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="PRS.Reports\DataSets\DataSetAdvanceReport.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetAdvanceReport.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="PRS.Reports\DataSets\DataSetEmployeeReport.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetEmployeeReport.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Masters\EmployeeSalaryView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Masters\EmployeeSalaryView.Designer.cs">
+      <DependentUpon>EmployeeSalaryView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Masters\CategorySalaryView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Masters\CategorySalaryView.Designer.cs">
+      <DependentUpon>CategorySalaryView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Masters\CategoryView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Masters\CategoryView.Designer.cs">
+      <DependentUpon>CategoryView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Masters\DepartmentView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Masters\DepartmentView.Designer.cs">
+      <DependentUpon>DepartmentView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Masters\DesignationView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Masters\DesignationView.Designer.cs">
+      <DependentUpon>DesignationView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Masters\EmployeeView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Masters\EmployeeView.Designer.cs">
+      <DependentUpon>EmployeeView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Masters\ExpressionBuilderView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Masters\ExpressionBuilderView.Designer.cs">
+      <DependentUpon>ExpressionBuilderView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Masters\HolidayView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Masters\HolidayView.Designer.cs">
+      <DependentUpon>HolidayView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Masters\SalaryComponentView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Masters\SalaryComponentView.Designer.cs">
+      <DependentUpon>SalaryComponentView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Masters\SalaryPeriodView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Masters\SalaryPeriodView.Designer.cs">
+      <DependentUpon>SalaryPeriodView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Masters\WorkShiftView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Masters\WorkShiftView.Designer.cs">
+      <DependentUpon>WorkShiftView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Process\SalaryProcessingView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Process\SalaryProcessingView.Designer.cs">
+      <DependentUpon>SalaryProcessingView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="PRS.Reports\DataSets\DataSetSalaryProcessingReport.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetSalaryProcessingReport.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="PRS.Reports\ReportInterface\frmAdvanceReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PRS.Reports\ReportInterface\frmAdvanceReport.Designer.cs">
+      <DependentUpon>frmAdvanceReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PRS.Reports\ReportInterface\frmAttendanceReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PRS.Reports\ReportInterface\frmAttendanceReport.Designer.cs">
+      <DependentUpon>frmAttendanceReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PRS.Reports\ReportInterface\frmDocumentList.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PRS.Reports\ReportInterface\frmDocumentList.Designer.cs">
+      <DependentUpon>frmDocumentList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PRS.Reports\ReportInterface\frmEmployeeReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PRS.Reports\ReportInterface\frmEmployeeReport.Designer.cs">
+      <DependentUpon>frmEmployeeReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PRS.Reports\ReportInterface\frmLeaveOpeningReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PRS.Reports\ReportInterface\frmLeaveOpeningReport.Designer.cs">
+      <DependentUpon>frmLeaveOpeningReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PRS.Reports\ReportInterface\frmLeaveReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PRS.Reports\ReportInterface\frmLeaveReport.Designer.cs">
+      <DependentUpon>frmLeaveReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PRS.Reports\ReportInterface\frmLoanReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PRS.Reports\ReportInterface\frmLoanReport.Designer.cs">
+      <DependentUpon>frmLoanReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+      <DependentUpon>Settings.settings</DependentUpon>
+    </Compile>
+    <Compile Include="PRS.PrintFormats\DataSets\DataSetPrintPayrollAttendance.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetPrintPayrollAttendance.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="PRS.PrintFormats\DataSets\DataSetPrintPayrollLeave.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetPrintPayrollLeave.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="PRS.PrintFormats\DataSets\DataSetPrintPayrollLeaveOpening..Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetPrintPayrollLeaveOpening..xsd</DependentUpon>
+    </Compile>
+    <Compile Include="PRS.Reports\ReportInterface\frmRelieveReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PRS.Reports\ReportInterface\frmRelieveReport.Designer.cs">
+      <DependentUpon>frmRelieveReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PRS.Reports\ReportInterface\frmSalaryComponentSettings.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PRS.Reports\ReportInterface\frmSalaryComponentSettings.Designer.cs">
+      <DependentUpon>frmSalaryComponentSettings.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PRS.Reports\ReportInterface\frmSalaryPaymentReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PRS.Reports\ReportInterface\frmSalaryPaymentReport.Designer.cs">
+      <DependentUpon>frmSalaryPaymentReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PRS.Reports\ReportInterface\frmSalaryProcessingReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PRS.Reports\ReportInterface\frmSalaryProcessingReport.Designer.cs">
+      <DependentUpon>frmSalaryProcessingReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PRS.Reports\ReportInterface\frmSalarySlip.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PRS.Reports\ReportInterface\frmSalarySlip.Designer.cs">
+      <DependentUpon>frmSalarySlip.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SubForms\EmployeeSearchView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SubForms\EmployeeSearchView.Designer.cs">
+      <DependentUpon>EmployeeSearchView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Transactions\AdvanceView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Transactions\AdvanceView.Designer.cs">
+      <DependentUpon>AdvanceView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Transactions\AttendanceView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Transactions\AttendanceView.Designer.cs">
+      <DependentUpon>AttendanceView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Transactions\LeaveAprovalView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Transactions\LeaveAprovalView.Designer.cs">
+      <DependentUpon>LeaveAprovalView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Transactions\LeaveOpeningView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Transactions\LeaveOpeningView.Designer.cs">
+      <DependentUpon>LeaveOpeningView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Transactions\LeaveRequestView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Transactions\LeaveRequestView.Designer.cs">
+      <DependentUpon>LeaveRequestView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Transactions\LoanView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Transactions\LoanView.Designer.cs">
+      <DependentUpon>LoanView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Transactions\RelieveApprovalView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Transactions\RelieveApprovalView.Designer.cs">
+      <DependentUpon>RelieveApprovalView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Transactions\RelieveRequestView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Transactions\RelieveRequestView.Designer.cs">
+      <DependentUpon>RelieveRequestView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Transactions\SubForms\LeaveRequestAttendanceMappingView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Transactions\SubForms\LeaveRequestAttendanceMappingView.Designer.cs">
+      <DependentUpon>LeaveRequestAttendanceMappingView.cs</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Service References\" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Masters\CategorySalaryView.ar-QA.resx">
+      <DependentUpon>CategorySalaryView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Masters\CategoryView.ar-QA.resx">
+      <DependentUpon>CategoryView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Masters\DepartmentView.ar-QA.resx">
+      <DependentUpon>DepartmentView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Masters\DesignationView.ar-QA.resx">
+      <DependentUpon>DesignationView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Masters\EmployeeSalaryView.ar-QA.resx">
+      <DependentUpon>EmployeeSalaryView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Masters\EmployeeSalaryView.resx">
+      <DependentUpon>EmployeeSalaryView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Masters\CategorySalaryView.resx">
+      <DependentUpon>CategorySalaryView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Masters\CategoryView.resx">
+      <DependentUpon>CategoryView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Masters\DepartmentView.resx">
+      <DependentUpon>DepartmentView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Masters\DesignationView.resx">
+      <DependentUpon>DesignationView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Masters\EmployeeView.ar-QA.resx">
+      <DependentUpon>EmployeeView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Masters\EmployeeView.resx">
+      <DependentUpon>EmployeeView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Masters\ExpressionBuilderView.ar-QA.resx">
+      <DependentUpon>ExpressionBuilderView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Masters\ExpressionBuilderView.resx">
+      <DependentUpon>ExpressionBuilderView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Masters\HolidayView.ar-QA.resx">
+      <DependentUpon>HolidayView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Masters\HolidayView.resx">
+      <DependentUpon>HolidayView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Masters\SalaryComponentView.ar-QA.resx">
+      <DependentUpon>SalaryComponentView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Masters\SalaryComponentView.resx">
+      <DependentUpon>SalaryComponentView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Masters\SalaryPeriodView.ar-QA.resx">
+      <DependentUpon>SalaryPeriodView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Masters\SalaryPeriodView.resx">
+      <DependentUpon>SalaryPeriodView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Masters\WorkShiftView.ar-QA.resx">
+      <DependentUpon>WorkShiftView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Masters\WorkShiftView.resx">
+      <DependentUpon>WorkShiftView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Process\SalaryPaymentView.ar-QA.resx">
+      <DependentUpon>SalaryPaymentView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Process\SalaryPaymentView.resx">
+      <DependentUpon>SalaryPaymentView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Process\SalaryProcessingView.ar-QA.resx">
+      <DependentUpon>SalaryProcessingView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Process\SalaryProcessingView.resx">
+      <DependentUpon>SalaryProcessingView.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="PRS.PrintFormats\DataSets\DataSetPrintAdvance.xsc">
+      <DependentUpon>DataSetPrintAdvance.xsd</DependentUpon>
+    </None>
+    <None Include="PRS.PrintFormats\DataSets\DataSetPrintAdvance.xsd" />
+    <None Include="PRS.PrintFormats\DataSets\DataSetPrintAdvance.xss">
+      <DependentUpon>DataSetPrintAdvance.xsd</DependentUpon>
+    </None>
+    <None Include="PRS.PrintFormats\DataSets\DataSetPrintLoan.xsc">
+      <DependentUpon>DataSetPrintLoan.xsd</DependentUpon>
+    </None>
+    <None Include="PRS.PrintFormats\DataSets\DataSetPrintLoan.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetPrintLoan1.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="PRS.PrintFormats\DataSets\DataSetPrintLoan.xss">
+      <DependentUpon>DataSetPrintLoan.xsd</DependentUpon>
+    </None>
+    <None Include="PRS.Reports\DataSets\DataSetDocumentList.xsc">
+      <DependentUpon>DataSetDocumentList.xsd</DependentUpon>
+    </None>
+    <None Include="PRS.Reports\DataSets\DataSetDocumentList.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetDocumentList.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="PRS.Reports\DataSets\DataSetDocumentList.xss">
+      <DependentUpon>DataSetDocumentList.xsd</DependentUpon>
+    </None>
+    <None Include="PRS.Reports\rptSalaryComponentReport.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <EmbeddedResource Include="PRS.Reports\ReportInterface\frmDocumentList.ar-QA.resx">
+      <DependentUpon>frmDocumentList.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PRS.Reports\ReportInterface\frmDocumentList.resx">
+      <DependentUpon>frmDocumentList.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PRS.Reports\ReportInterface\frmRelieveReport.ar-QA.resx">
+      <DependentUpon>frmRelieveReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PRS.Reports\ReportInterface\frmSalaryComponentSettings.ar-QA.resx">
+      <DependentUpon>frmSalaryComponentSettings.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PRS.Reports\ReportInterface\frmSalarySlip.ar-QA.resx">
+      <DependentUpon>frmSalarySlip.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="PRS.Reports\rptDocumentList.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="PRS.Reports\rptAttendanceReportEmployeewise.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <EmbeddedResource Include="SubForms\EmployeeSearchView.ar-QA.resx">
+      <DependentUpon>EmployeeSearchView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transactions\AdvanceView.ar-QA.resx">
+      <DependentUpon>AdvanceView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transactions\AttendanceView.ar-QA.resx">
+      <DependentUpon>AttendanceView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transactions\LeaveAprovalView.ar-QA.resx">
+      <DependentUpon>LeaveAprovalView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transactions\LeaveOpeningView.ar-QA.resx">
+      <DependentUpon>LeaveOpeningView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transactions\LeaveRequestView.ar-QA.resx">
+      <DependentUpon>LeaveRequestView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transactions\LoanView.ar-QA.resx">
+      <DependentUpon>LoanView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transactions\RelieveApprovalView.ar-QA.resx">
+      <DependentUpon>RelieveApprovalView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transactions\RelieveApprovalView.resx">
+      <DependentUpon>RelieveApprovalView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transactions\RelieveRequestView.ar-QA.resx">
+      <DependentUpon>RelieveRequestView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transactions\RelieveRequestView.resx">
+      <DependentUpon>RelieveRequestView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transactions\SubForms\LeaveRequestAttendanceMappingView.ar-QA.resx">
+      <DependentUpon>LeaveRequestAttendanceMappingView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transactions\SubForms\LeaveRequestAttendanceMappingView.fr-FR.resx">
+      <DependentUpon>LeaveRequestAttendanceMappingView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transactions\SubForms\LeaveRequestAttendanceMappingView.resx">
+      <DependentUpon>LeaveRequestAttendanceMappingView.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="PRS.Reports\DataSets\DataSetSalaryComponentReport.xsc">
+      <DependentUpon>DataSetSalaryComponentReport.xsd</DependentUpon>
+    </None>
+    <None Include="PRS.Reports\DataSets\DataSetSalaryComponentReport.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetSalaryComponentReport.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="PRS.Reports\DataSets\DataSetSalaryComponentReport.xss">
+      <DependentUpon>DataSetSalaryComponentReport.xsd</DependentUpon>
+    </None>
+    <None Include="PRS.PrintFormats\DataSets\DataSetPrintPayrollRelieve.xsc">
+      <DependentUpon>DataSetPrintPayrollRelieve.xsd</DependentUpon>
+    </None>
+    <None Include="PRS.PrintFormats\DataSets\DataSetPrintPayrollRelieve.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetPrintPayrollRelieve.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="PRS.PrintFormats\DataSets\DataSetPrintPayrollRelieve.xss">
+      <DependentUpon>DataSetPrintPayrollRelieve.xsd</DependentUpon>
+    </None>
+    <None Include="PRS.Reports\DataSets\DataSetRelieveReport.xsc">
+      <DependentUpon>DataSetRelieveReport.xsd</DependentUpon>
+    </None>
+    <None Include="PRS.Reports\DataSets\DataSetRelieveReport.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetRelieveReport.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="PRS.Reports\DataSets\DataSetRelieveReport.xss">
+      <DependentUpon>DataSetRelieveReport.xsd</DependentUpon>
+    </None>
+    <None Include="PRS.Reports\DataSets\DataSetSalarySlipReportDTL.xsc">
+      <DependentUpon>DataSetSalarySlipReportDTL.xsd</DependentUpon>
+    </None>
+    <None Include="PRS.Reports\DataSets\DataSetSalarySlipReportDTL.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetSalarySlipReportDTL.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="PRS.Reports\DataSets\DataSetSalarySlipReportDTL.xss">
+      <DependentUpon>DataSetSalarySlipReportDTL.xsd</DependentUpon>
+    </None>
+    <None Include="PRS.Reports\DataSets\DataSetSalarySlipReportHDR.xsc">
+      <DependentUpon>DataSetSalarySlipReportHDR.xsd</DependentUpon>
+    </None>
+    <None Include="PRS.Reports\DataSets\DataSetSalarySlipReportHDR.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetSalarySlipReportHDR.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="PRS.Reports\DataSets\DataSetSalarySlipReportHDR.xss">
+      <DependentUpon>DataSetSalarySlipReportHDR.xsd</DependentUpon>
+    </None>
+    <None Include="PRS.PrintFormats\DataSets\DataSetPrintPayrollSalaryPayment.xsc">
+      <DependentUpon>DataSetPrintPayrollSalaryPayment.xsd</DependentUpon>
+    </None>
+    <None Include="PRS.PrintFormats\DataSets\DataSetPrintPayrollSalaryPayment.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetPrintPayrollSalaryPayment.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="PRS.PrintFormats\DataSets\DataSetPrintPayrollSalaryPayment.xss">
+      <DependentUpon>DataSetPrintPayrollSalaryPayment.xsd</DependentUpon>
+    </None>
+    <None Include="PRS.PrintFormats\DataSets\DataSetSPPRSPrint_SalaryProcessingReport.xsc">
+      <DependentUpon>DataSetSPPRSPrint_SalaryProcessingReport.xsd</DependentUpon>
+    </None>
+    <None Include="PRS.PrintFormats\DataSets\DataSetSPPRSPrint_SalaryProcessingReport.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetSPPRSPrint_SalaryProcessingReport.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="PRS.PrintFormats\DataSets\DataSetSPPRSPrint_SalaryProcessingReport.xss">
+      <DependentUpon>DataSetSPPRSPrint_SalaryProcessingReport.xsd</DependentUpon>
+    </None>
+    <None Include="PRS.Reports\DataSets\DataSetSalaryPaymentReport.xsc">
+      <DependentUpon>DataSetSalaryPaymentReport.xsd</DependentUpon>
+    </None>
+    <None Include="PRS.Reports\DataSets\DataSetSalaryPaymentReport.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetSalaryPaymentReport.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="PRS.Reports\DataSets\DataSetSalaryPaymentReport.xss">
+      <DependentUpon>DataSetSalaryPaymentReport.xsd</DependentUpon>
+    </None>
+    <None Include="PRS.Reports\DataSets\DataSetAttendanceReport.xsc">
+      <DependentUpon>DataSetAttendanceReport.xsd</DependentUpon>
+    </None>
+    <None Include="PRS.Reports\DataSets\DataSetAttendanceReport.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetAttendanceReport.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="PRS.Reports\DataSets\DataSetAttendanceReport.xss">
+      <DependentUpon>DataSetAttendanceReport.xsd</DependentUpon>
+    </None>
+    <None Include="PRS.Reports\DataSets\DataSetLeaveOpeningReport.xsc">
+      <DependentUpon>DataSetLeaveOpeningReport.xsd</DependentUpon>
+    </None>
+    <None Include="PRS.Reports\DataSets\DataSetLeaveOpeningReport.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetLeaveOpeningReport.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="PRS.Reports\DataSets\DataSetLeaveOpeningReport.xss">
+      <DependentUpon>DataSetLeaveOpeningReport.xsd</DependentUpon>
+    </None>
+    <None Include="PRS.Reports\DataSets\DataSetLeaveReport.xsc">
+      <DependentUpon>DataSetLeaveReport.xsd</DependentUpon>
+    </None>
+    <None Include="PRS.Reports\DataSets\DataSetLeaveReport.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetLeaveReport.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="PRS.Reports\DataSets\DataSetLeaveReport.xss">
+      <DependentUpon>DataSetLeaveReport.xsd</DependentUpon>
+    </None>
+    <None Include="PRS.Reports\DataSets\DataSetLoanReport.xsc">
+      <DependentUpon>DataSetLoanReport.xsd</DependentUpon>
+    </None>
+    <None Include="PRS.Reports\DataSets\DataSetLoanReport.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetLoanReport.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="PRS.Reports\DataSets\DataSetLoanReport.xss">
+      <DependentUpon>DataSetLoanReport.xsd</DependentUpon>
+    </None>
+    <None Include="PRS.Reports\DataSets\DataSetAdvanceReport.xsc">
+      <DependentUpon>DataSetAdvanceReport.xsd</DependentUpon>
+    </None>
+    <None Include="PRS.Reports\DataSets\DataSetAdvanceReport.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetAdvanceReport.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="PRS.Reports\DataSets\DataSetAdvanceReport.xss">
+      <DependentUpon>DataSetAdvanceReport.xsd</DependentUpon>
+    </None>
+    <None Include="PRS.Reports\DataSets\DataSetSalaryProcessingReport.xsc">
+      <DependentUpon>DataSetSalaryProcessingReport.xsd</DependentUpon>
+    </None>
+    <None Include="PRS.Reports\DataSets\DataSetSalaryProcessingReport.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetSalaryProcessingReport.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="PRS.Reports\DataSets\DataSetSalaryProcessingReport.xss">
+      <DependentUpon>DataSetSalaryProcessingReport.xsd</DependentUpon>
+    </None>
+    <None Include="PRS.Reports\rptEmployeeReport.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="PRS.Reports\rptAdvanceReport.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="PRS.Reports\rptAttendanceReport.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="PRS.Reports\rptLeaveOpeningReport.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="PRS.Reports\rptLeaveReport.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="PRS.Reports\rptLoanReport.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <EmbeddedResource Include="Process\SubForms\ProcessingPaymentMappingView.ar-QA.resx">
+      <DependentUpon>ProcessingPaymentMappingView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Process\SubForms\ProcessingPaymentMappingView.fr-FR.resx">
+      <DependentUpon>ProcessingPaymentMappingView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Process\SubForms\ProcessingPaymentMappingView.resx">
+      <DependentUpon>ProcessingPaymentMappingView.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="PRS.PrintFormats\PrintPayrollSalaryProcessing.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="PRS.PrintFormats\PrintPayrollSalaryPayment.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="PRS.PrintFormats\PrintPayrollRelieveRequest.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="PRS.PrintFormats\PrintPayrollRelieveApproval.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <EmbeddedResource Include="PRS.Reports\ReportInterface\frmAdvanceReport.ar-QA.resx">
+      <DependentUpon>frmAdvanceReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PRS.Reports\ReportInterface\frmAdvanceReport.resx">
+      <DependentUpon>frmAdvanceReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PRS.Reports\ReportInterface\frmAttendanceReport.ar-QA.resx">
+      <DependentUpon>frmAttendanceReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PRS.Reports\ReportInterface\frmAttendanceReport.resx">
+      <DependentUpon>frmAttendanceReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PRS.Reports\ReportInterface\frmEmployeeReport.ar-QA.resx">
+      <DependentUpon>frmEmployeeReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PRS.Reports\ReportInterface\frmEmployeeReport.resx">
+      <DependentUpon>frmEmployeeReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PRS.Reports\ReportInterface\frmLeaveOpeningReport.ar-QA.resx">
+      <DependentUpon>frmLeaveOpeningReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PRS.Reports\ReportInterface\frmLeaveOpeningReport.resx">
+      <DependentUpon>frmLeaveOpeningReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PRS.Reports\ReportInterface\frmLeaveReport.ar-QA.resx">
+      <DependentUpon>frmLeaveReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PRS.Reports\ReportInterface\frmLeaveReport.resx">
+      <DependentUpon>frmLeaveReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PRS.Reports\ReportInterface\frmLoanReport.ar-QA.resx">
+      <DependentUpon>frmLoanReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PRS.Reports\ReportInterface\frmLoanReport.resx">
+      <DependentUpon>frmLoanReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="PRS.PrintFormats\DataSets\DataSetPrintPayrollAttendance.xsc">
+      <DependentUpon>DataSetPrintPayrollAttendance.xsd</DependentUpon>
+    </None>
+    <None Include="PRS.PrintFormats\DataSets\DataSetPrintPayrollAttendance.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetPrintPayrollAttendance.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="PRS.PrintFormats\DataSets\DataSetPrintPayrollAttendance.xss">
+      <DependentUpon>DataSetPrintPayrollAttendance.xsd</DependentUpon>
+    </None>
+    <None Include="PRS.PrintFormats\DataSets\DataSetPrintPayrollLeave.xsc">
+      <DependentUpon>DataSetPrintPayrollLeave.xsd</DependentUpon>
+    </None>
+    <None Include="PRS.PrintFormats\DataSets\DataSetPrintPayrollLeave.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetPrintPayrollLeave.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="PRS.PrintFormats\DataSets\DataSetPrintPayrollLeave.xss">
+      <DependentUpon>DataSetPrintPayrollLeave.xsd</DependentUpon>
+    </None>
+    <None Include="PRS.PrintFormats\DataSets\DataSetPrintPayrollLeaveOpening..xsc">
+      <DependentUpon>DataSetPrintPayrollLeaveOpening..xsd</DependentUpon>
+    </None>
+    <None Include="PRS.PrintFormats\DataSets\DataSetPrintPayrollLeaveOpening..xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetPrintPayrollLeaveOpening..Designer.cs</LastGenOutput>
+    </None>
+    <None Include="PRS.PrintFormats\DataSets\DataSetPrintPayrollLeaveOpening..xss">
+      <DependentUpon>DataSetPrintPayrollLeaveOpening..xsd</DependentUpon>
+    </None>
+    <None Include="PRS.PrintFormats\PrintPayrollAdvance.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="PRS.PrintFormats\PrintPayrollLoan.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="PRS.PrintFormats\PrintPayrollAttendance.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="PRS.PrintFormats\PrintPayrollLeaveOpening.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="PRS.PrintFormats\PrintPayrollLeaveApproval.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="PRS.PrintFormats\PrintPayrollLeaveRequest.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="PRS.Reports\rptSalaryProcessingReport.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <EmbeddedResource Include="PRS.Reports\ReportInterface\frmRelieveReport.resx">
+      <DependentUpon>frmRelieveReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PRS.Reports\ReportInterface\frmSalaryComponentSettings.resx">
+      <DependentUpon>frmSalaryComponentSettings.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PRS.Reports\ReportInterface\frmSalaryPaymentReport.ar-QA.resx">
+      <DependentUpon>frmSalaryPaymentReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PRS.Reports\ReportInterface\frmSalaryPaymentReport.resx">
+      <DependentUpon>frmSalaryPaymentReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PRS.Reports\ReportInterface\frmSalaryProcessingReport.ar-QA.resx">
+      <DependentUpon>frmSalaryProcessingReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PRS.Reports\ReportInterface\frmSalaryProcessingReport.resx">
+      <DependentUpon>frmSalaryProcessingReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="PRS.Reports\rptSalaryPaymentReport.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <EmbeddedResource Include="PRS.Reports\ReportInterface\frmSalarySlip.resx">
+      <DependentUpon>frmSalarySlip.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="PRS.Reports\rptRelieveReport.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="PRS.Reports\rptSalarySlipReportDTL.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="PRS.Reports\rptSalarySlipReportHDR.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <EmbeddedResource Include="SubForms\EmployeeSearchView.resx">
+      <DependentUpon>EmployeeSearchView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transactions\AdvanceView.resx">
+      <DependentUpon>AdvanceView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transactions\AttendanceView.resx">
+      <DependentUpon>AttendanceView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transactions\LeaveAprovalView.resx">
+      <DependentUpon>LeaveAprovalView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transactions\LeaveOpeningView.resx">
+      <DependentUpon>LeaveOpeningView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transactions\LeaveRequestView.resx">
+      <DependentUpon>LeaveRequestView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transactions\LoanView.resx">
+      <DependentUpon>LoanView.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config" />
+    <None Include="PRS.Reports\DataSets\DataSetEmployeeReport.xsc">
+      <DependentUpon>DataSetEmployeeReport.xsd</DependentUpon>
+    </None>
+    <None Include="PRS.Reports\DataSets\DataSetEmployeeReport.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetEmployeeReport.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="PRS.Reports\DataSets\DataSetEmployeeReport.xss">
+      <DependentUpon>DataSetEmployeeReport.xsd</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup />
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

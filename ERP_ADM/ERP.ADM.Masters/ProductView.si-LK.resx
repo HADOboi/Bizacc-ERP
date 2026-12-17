@@ -1,0 +1,535 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="GrpStockLevel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>988, 372</value>
+  </data>
+  <data name="GrpStockLevel.Text" xml:space="preserve">
+    <value>තොග මට්ටම</value>
+  </data>
+  <data name="txtMaximumLimit.Location" type="System.Drawing.Point, System.Drawing">
+    <value>814, 27</value>
+  </data>
+  <data name="atLabel7.Location" type="System.Drawing.Point, System.Drawing">
+    <value>763, 29</value>
+  </data>
+  <data name="atLabel7.Size" type="System.Drawing.Size, System.Drawing">
+    <value>45, 15</value>
+  </data>
+  <data name="atLabel7.Text" xml:space="preserve">
+    <value>උපරිම</value>
+  </data>
+  <data name="txtReOrderLimit.Location" type="System.Drawing.Point, System.Drawing">
+    <value>509, 27</value>
+  </data>
+  <data name="atLabel6.Location" type="System.Drawing.Point, System.Drawing">
+    <value>362, 29</value>
+  </data>
+  <data name="atLabel6.Size" type="System.Drawing.Size, System.Drawing">
+    <value>141, 15</value>
+  </data>
+  <data name="atLabel6.Text" xml:space="preserve">
+    <value>නැවත ඇණවුම් කරන්න</value>
+  </data>
+  <data name="txtMinLimit.Location" type="System.Drawing.Point, System.Drawing">
+    <value>143, 27</value>
+  </data>
+  <data name="atLabel5.Location" type="System.Drawing.Point, System.Drawing">
+    <value>103, 29</value>
+  </data>
+  <data name="atLabel5.Size" type="System.Drawing.Size, System.Drawing">
+    <value>34, 15</value>
+  </data>
+  <data name="atLabel5.Text" xml:space="preserve">
+    <value>අවම</value>
+  </data>
+  <data name="grpDefaultUnit.Size" type="System.Drawing.Size, System.Drawing">
+    <value>988, 54</value>
+  </data>
+  <data name="grpDefaultUnit.Text" xml:space="preserve">
+    <value>පෙරනිමි ඒකක</value>
+  </data>
+  <data name="comboBoxExt2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>869, 25</value>
+  </data>
+  <data name="comboBoxExt2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>108, 23</value>
+  </data>
+  <data name="comboBoxExt1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>584, 25</value>
+  </data>
+  <data name="comboBoxExt1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>108, 23</value>
+  </data>
+  <data name="atLabel10.Location" type="System.Drawing.Point, System.Drawing">
+    <value>698, 28</value>
+  </data>
+  <data name="atLabel10.Size" type="System.Drawing.Size, System.Drawing">
+    <value>165, 15</value>
+  </data>
+  <data name="atLabel10.Text" xml:space="preserve">
+    <value>වාර්තාවේ අමතර ඒකකයක්</value>
+  </data>
+  <data name="atLabel9.Location" type="System.Drawing.Point, System.Drawing">
+    <value>467, 28</value>
+  </data>
+  <data name="atLabel9.Size" type="System.Drawing.Size, System.Drawing">
+    <value>111, 15</value>
+  </data>
+  <data name="atLabel9.Text" xml:space="preserve">
+    <value>ඒකකය වාර්තාවේ</value>
+  </data>
+  <data name="cmbSaleUnit.Location" type="System.Drawing.Point, System.Drawing">
+    <value>357, 25</value>
+  </data>
+  <data name="cmbSaleUnit.Size" type="System.Drawing.Size, System.Drawing">
+    <value>108, 23</value>
+  </data>
+  <data name="atLabel34.Location" type="System.Drawing.Point, System.Drawing">
+    <value>251, 28</value>
+  </data>
+  <data name="atLabel34.Size" type="System.Drawing.Size, System.Drawing">
+    <value>100, 15</value>
+  </data>
+  <data name="atLabel34.Text" xml:space="preserve">
+    <value>විකුණුම් ඒකකය</value>
+  </data>
+  <data name="atLabel33.Location" type="System.Drawing.Point, System.Drawing">
+    <value>6, 28</value>
+  </data>
+  <data name="atLabel33.Size" type="System.Drawing.Size, System.Drawing">
+    <value>128, 15</value>
+  </data>
+  <data name="atLabel33.Text" xml:space="preserve">
+    <value>මිලදී ගැනීමේ ඒකකය</value>
+  </data>
+  <data name="cmbPurUnit.Location" type="System.Drawing.Point, System.Drawing">
+    <value>140, 25</value>
+  </data>
+  <data name="cmbPurUnit.Size" type="System.Drawing.Size, System.Drawing">
+    <value>108, 23</value>
+  </data>
+  <data name="grpBatches.Size" type="System.Drawing.Size, System.Drawing">
+    <value>988, 155</value>
+  </data>
+  <data name="grpBatches.Text" xml:space="preserve">
+    <value>කණ්ඩායම</value>
+  </data>
+  <data name="dgBatches.Size" type="System.Drawing.Size, System.Drawing">
+    <value>965, 126</value>
+  </data>
+  <data name="col_BatchName.HeaderText" xml:space="preserve">
+    <value>කණ්ඩායමේ නම</value>
+  </data>
+  <data name="col_Description.HeaderText" xml:space="preserve">
+    <value>විස්තර</value>
+  </data>
+  <data name="col_ManufDate.HeaderText" xml:space="preserve">
+    <value>නිෂ්පාදනය කරයි දිනය</value>
+  </data>
+  <data name="col_ExpiryDate.HeaderText" xml:space="preserve">
+    <value>කල්ඉකුත්වීමේ දිනය</value>
+  </data>
+  <data name="grpUnits.Size" type="System.Drawing.Size, System.Drawing">
+    <value>988, 153</value>
+  </data>
+  <data name="grpUnits.Text" xml:space="preserve">
+    <value>ඒකක</value>
+  </data>
+  <data name="dgUnits.Size" type="System.Drawing.Size, System.Drawing">
+    <value>965, 126</value>
+  </data>
+  <data name="col_UnitShortName.HeaderText" xml:space="preserve">
+    <value>ඒකකය</value>
+  </data>
+  <data name="col_isBaseUnit.HeaderText" xml:space="preserve">
+    <value>මූලික ඒකකය</value>
+  </data>
+  <data name="col_CF.HeaderText" xml:space="preserve">
+    <value>පරිවර්තන සාධකය</value>
+  </data>
+  <data name="col_RevCF.HeaderText" xml:space="preserve">
+    <value>ප්රතිවිකුණුම් පරිවර්තන සාධකය</value>
+  </data>
+  <data name="GrpProductSlab.Size" type="System.Drawing.Size, System.Drawing">
+    <value>988, 364</value>
+  </data>
+  <data name="GrpProductSlab.Text" xml:space="preserve">
+    <value>නිෂ්පාදන ස්ලැබ්</value>
+  </data>
+  <data name="dgProductSlab.Size" type="System.Drawing.Size, System.Drawing">
+    <value>964, 335</value>
+  </data>
+  <data name="col_MVTransactionType.HeaderText" xml:space="preserve">
+    <value>ගනුදෙනු වර්ගය</value>
+  </data>
+  <data name="col_SlabType.HeaderText" xml:space="preserve">
+    <value>ස්ලැබ් වර්ගයකි</value>
+  </data>
+  <data name="col_Slab.HeaderText" xml:space="preserve">
+    <value>ස්ලැබ්</value>
+  </data>
+  <data name="GrpProductRates.Size" type="System.Drawing.Size, System.Drawing">
+    <value>988, 364</value>
+  </data>
+  <data name="GrpProductRates.Text" xml:space="preserve">
+    <value>නිෂ්පාදන අනුපාත</value>
+  </data>
+  <data name="dgProductRates.Size" type="System.Drawing.Size, System.Drawing">
+    <value>964, 335</value>
+  </data>
+  <data name="col_PratesBatchID.HeaderText" xml:space="preserve">
+    <value>කණ්ඩායම</value>
+  </data>
+  <data name="col_PrateUnit.HeaderText" xml:space="preserve">
+    <value>ඒකකය</value>
+  </data>
+  <data name="col_prateMultiRate.HeaderText" xml:space="preserve">
+    <value>මල්ටිරේට්</value>
+  </data>
+  <data name="col_UserType1.HeaderText" xml:space="preserve">
+    <value>පරිශීලක වර්ගය 1</value>
+  </data>
+  <data name="col_UserType2.HeaderText" xml:space="preserve">
+    <value>පරිශීලක වර්ගය 2</value>
+  </data>
+  <data name="col_UserType3.HeaderText" xml:space="preserve">
+    <value>පරිශීලක වර්ගය 3</value>
+  </data>
+  <data name="col_UserType4.HeaderText" xml:space="preserve">
+    <value>පරිශීලක වර්ගය 4</value>
+  </data>
+  <data name="col_PurchaseRate.HeaderText" xml:space="preserve">
+    <value>මිලදී ගැනීමේ අනුපාතිකය</value>
+  </data>
+  <data name="col_SalesRate.HeaderText" xml:space="preserve">
+    <value>විකුණුම් අනුපාතිකය</value>
+  </data>
+  <data name="col_MRPRate.HeaderText" xml:space="preserve">
+    <value>උපරිම සිල්ලර මිල</value>
+  </data>
+  <data name="col_MinimumSalesRate.HeaderText" xml:space="preserve">
+    <value>අවම විකුණුම් අනුපාතිකය</value>
+  </data>
+  <data name="col_BarCode.HeaderText" xml:space="preserve">
+    <value>බාර්කෝඩ්</value>
+  </data>
+  <data name="col_QrCode.HeaderText" xml:space="preserve">
+    <value>ඉක්මන් ප්රතිචාර කේතය</value>
+  </data>
+  <data name="GrpUserFields.Size" type="System.Drawing.Size, System.Drawing">
+    <value>988, 364</value>
+  </data>
+  <data name="GrpUserFields.Text" xml:space="preserve">
+    <value>පරිශීලක ක්ෂේත්රය</value>
+  </data>
+  <data name="txtUserField4.Location" type="System.Drawing.Point, System.Drawing">
+    <value>143, 86</value>
+  </data>
+  <data name="txtUserField4.Size" type="System.Drawing.Size, System.Drawing">
+    <value>828, 21</value>
+  </data>
+  <data name="lblUserField1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>6, 27</value>
+  </data>
+  <data name="lblUserField1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>131, 15</value>
+  </data>
+  <data name="lblUserField1.Text" xml:space="preserve">
+    <value>පරිශීලක ක්ෂේත්රය 1</value>
+  </data>
+  <data name="txtUserField2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>143, 46</value>
+  </data>
+  <data name="txtUserField2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>828, 21</value>
+  </data>
+  <data name="lblAddress3.Location" type="System.Drawing.Point, System.Drawing">
+    <value>6, 90</value>
+  </data>
+  <data name="lblAddress3.Size" type="System.Drawing.Size, System.Drawing">
+    <value>131, 15</value>
+  </data>
+  <data name="lblAddress3.Text" xml:space="preserve">
+    <value>පරිශීලක ක්ෂේත්රය 4</value>
+  </data>
+  <data name="txtUserField3.Location" type="System.Drawing.Point, System.Drawing">
+    <value>143, 66</value>
+  </data>
+  <data name="txtUserField3.Size" type="System.Drawing.Size, System.Drawing">
+    <value>828, 21</value>
+  </data>
+  <data name="lblUserField3.Location" type="System.Drawing.Point, System.Drawing">
+    <value>6, 68</value>
+  </data>
+  <data name="lblUserField3.Size" type="System.Drawing.Size, System.Drawing">
+    <value>131, 15</value>
+  </data>
+  <data name="lblUserField3.Text" xml:space="preserve">
+    <value>පරිශීලක ක්ෂේත්රය 3</value>
+  </data>
+  <data name="txtUserField1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>143, 26</value>
+  </data>
+  <data name="txtUserField1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>828, 21</value>
+  </data>
+  <data name="lblUserField2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>6, 48</value>
+  </data>
+  <data name="lblUserField2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>131, 15</value>
+  </data>
+  <data name="lblUserField2.Text" xml:space="preserve">
+    <value>පරිශීලක ක්ෂේත්රය 2</value>
+  </data>
+  <data name="chkWeighingScale.Location" type="System.Drawing.Point, System.Drawing">
+    <value>315, 108</value>
+  </data>
+  <data name="chkWeighingScale.Size" type="System.Drawing.Size, System.Drawing">
+    <value>146, 19</value>
+  </data>
+  <data name="chkWeighingScale.Text" xml:space="preserve">
+    <value>බර කිරණ පරිමාණය</value>
+  </data>
+  <data name="chkNonStockItem.Location" type="System.Drawing.Point, System.Drawing">
+    <value>143, 108</value>
+  </data>
+  <data name="chkNonStockItem.Size" type="System.Drawing.Size, System.Drawing">
+    <value>164, 19</value>
+  </data>
+  <data name="chkNonStockItem.Text" xml:space="preserve">
+    <value>තොග නොවන අයිතමය</value>
+  </data>
+  <data name="cbProductGroup.Location" type="System.Drawing.Point, System.Drawing">
+    <value>143, 83</value>
+  </data>
+  <data name="cbProductGroup.Size" type="System.Drawing.Size, System.Drawing">
+    <value>828, 23</value>
+  </data>
+  <data name="atLabel4.Location" type="System.Drawing.Point, System.Drawing">
+    <value>43, 86</value>
+  </data>
+  <data name="atLabel4.Size" type="System.Drawing.Size, System.Drawing">
+    <value>94, 15</value>
+  </data>
+  <data name="atLabel4.Text" xml:space="preserve">
+    <value>කණ්ඩායම් නම</value>
+  </data>
+  <data name="txtCode.Location" type="System.Drawing.Point, System.Drawing">
+    <value>143, 23</value>
+  </data>
+  <data name="txtCode.Size" type="System.Drawing.Size, System.Drawing">
+    <value>828, 21</value>
+  </data>
+  <data name="txtDescription.Location" type="System.Drawing.Point, System.Drawing">
+    <value>143, 63</value>
+  </data>
+  <data name="txtDescription.Size" type="System.Drawing.Size, System.Drawing">
+    <value>828, 21</value>
+  </data>
+  <data name="atLabel1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>88, 25</value>
+  </data>
+  <data name="atLabel1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>49, 15</value>
+  </data>
+  <data name="atLabel1.Text" xml:space="preserve">
+    <value>කේතය</value>
+  </data>
+  <data name="atLabel3.Location" type="System.Drawing.Point, System.Drawing">
+    <value>90, 65</value>
+  </data>
+  <data name="atLabel3.Size" type="System.Drawing.Size, System.Drawing">
+    <value>47, 15</value>
+  </data>
+  <data name="atLabel3.Text" xml:space="preserve">
+    <value>විස්තර</value>
+  </data>
+  <data name="atLabel2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>108, 45</value>
+  </data>
+  <data name="atLabel2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>29, 15</value>
+  </data>
+  <data name="atLabel2.Text" xml:space="preserve">
+    <value>නම</value>
+  </data>
+  <data name="txtProductName.Location" type="System.Drawing.Point, System.Drawing">
+    <value>143, 43</value>
+  </data>
+  <data name="txtProductName.Size" type="System.Drawing.Size, System.Drawing">
+    <value>828, 21</value>
+  </data>
+  <data name="btnUserFileds.Size" type="System.Drawing.Size, System.Drawing">
+    <value>136, 30</value>
+  </data>
+  <data name="btnUserFileds.Text" xml:space="preserve">
+    <value>පරිශීලක ක්ෂේත්රය</value>
+  </data>
+  <data name="btnUserFileds.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleLeft</value>
+  </data>
+  <data name="btnProductRates.Text" xml:space="preserve">
+    <value>නිෂ්පාදන අනුපාත</value>
+  </data>
+  <data name="btnProductSlab.Text" xml:space="preserve">
+    <value>නිෂ්පාදන ස්ලැබ්</value>
+  </data>
+  <data name="btnUnitandBatches.Text" xml:space="preserve">
+    <value>ඒකකය සහ පාර්සල්</value>
+  </data>
+  <data name="btnStockLevel.Text" xml:space="preserve">
+    <value>තොග මට්ටම</value>
+  </data>
+  <data name="btnUpload.Location" type="System.Drawing.Point, System.Drawing">
+    <value>18, 116</value>
+  </data>
+  <data name="btnUpload.Size" type="System.Drawing.Size, System.Drawing">
+    <value>98, 23</value>
+  </data>
+  <data name="btnUpload.Text" xml:space="preserve">
+    <value>උඩුගත කරන්න</value>
+  </data>
+  <data name="atLabel8.Size" type="System.Drawing.Size, System.Drawing">
+    <value>141, 20</value>
+  </data>
+  <data name="atLabel8.Text" xml:space="preserve">
+    <value>නිෂ්පාදන නිර්මාණය</value>
+  </data>
+  <data name="GrpProductDetails.Size" type="System.Drawing.Size, System.Drawing">
+    <value>988, 133</value>
+  </data>
+  <data name="GrpProductDetails.Text" xml:space="preserve">
+    <value>නිෂ්පාදන විස්තර</value>
+  </data>
+  <data name="lblMandatory1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>80, 25</value>
+  </data>
+  <data name="lblMandatory2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>100, 45</value>
+  </data>
+  <data name="lblMandatory3.Location" type="System.Drawing.Point, System.Drawing">
+    <value>35, 86</value>
+  </data>
+  <data name="$this.Text" xml:space="preserve">
+    <value>නිෂ්පාදන දැක්ම</value>
+  </data>
+</root>

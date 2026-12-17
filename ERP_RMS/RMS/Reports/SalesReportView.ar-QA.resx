@@ -1,0 +1,556 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="pictureBox1.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAYAAACM/rhtAAAABGdBTUEAALGPC/xhBQAABEdJREFUWEft
+        lt9PW2UYx7thWUcDNjTVjkF2yoAxL7xZNN5JIn/ALvTW7D9YjHFb4k29ciZmRm+mLmGwjXQ7S4fyY9VO
+        diobVFpIOxiUTuaDK9CmiEV+bCa4vD7P27e1KYejvofFC/kk35z3+fXtEw5vWssuu/wDXl47/8JL65+/
+        cXT9y3YSnZvWOlyi/N9yjH1RdXTtQhbFypStZ+f2i7Znz5GVC57WlY4Uiukqd1ERrRY66/bklSrtNc2R
+        5a43Ud82L3dNtix3se1UvqBeT0HkRZ7kLUbkaVrqTjYvXR5oyV4+q6fmpSvnUaw17ftrQTxTjmp6MyTy
+        xPqMGJHncMYHzWnfCRFuoWn5Sk1Txve0MX31FZGytKS7X6Uc1URqC+RJ3iKUp3FBhcPz6rYLEo2L6m3P
+        oqp5Fv2HSNgfwrnvRFkX8iRvEcrjmfeD8shvuCBfLOWPophQhHKirAt5krcI5VHmvgYFeg0X5DC2p/Hh
+        jRYSnUV2W8iTvEUoz6GH/aDMDvz9gv8S8iRvEcrTMBuAhgcBvqACmq3+x0CbGZEH90VP8qazKQ7OBKEh
+        EcwvmAgo9TNBZkbkQV7kSd50NsXBqUFA7fgrJk/yFqE8B+6HwD2h8QVdU5r7wOT3ISPVTWhn+CDy6eP4
+        R59t3LtV1ON4zzk2wr+fyZO8eaMZ3PG74I4N5V9xTHO4Y3e8RqqLDR3ng8jHuRlAsVJ9kkvwV0ye5M0b
+        zfDi+Ai4x8P5BTXN5o6G24xUNzbSygeRD9MAKFam/ILoSd680QyusVFwRSJ8QXc4rLiio8xQkdFOPoh8
+        MLcIKFYqL6T5guRJ3rzRDM4fxsAVHpe6JO8nfwUUK9WZRC6/IHqSN280g3M4Ds7hWP6SRKbczuF7IUON
+        xIuX5NTExk8oVqp3p5/wr0DyJG/eaIbau/fBOTTBF3RoMUftnUmvkbC3eElOjv3x1jvRzbMFnYw+fc/L
+        2F6qkSd580YzOELT4NAS4pKADc9tRnJqyeIlqdWmXyuvkwfV8HyCvHmjGZ4fTIJj8IH4CyYUjJmRam4n
+        i5cE47nyOnlQjTwxNr9gTXAWqoOzUpfECPIkbxHKY/8GoDoAO78gepK3COWxDzwClNSC1X3Qar+ZOmXv
+        //n0Ft1MqeQtWuWp6l0Ae++81II4O46aqupbuLVFlEdv0SrP/q8yYOtJSy1oNEt5qotQnn3+X8Dmz/IP
+        QVNln3+J0bPyRraTpJfjg0hh1qZmPNiTKvRRjfJU541mqFRzYFVz+QV9OQVjxp/Xc50kvRwfRAqz1uu5
+        t/GZsV1babeoKf5zi/JU541msF5dBatvNf+aenKOSt9vXv68tnqcpJsTFGat6sqx53yrp0Waw/NYF6E8
+        Fd0bUNG9LvU/aDRLeaqLUJ69l36HiktPpBY0mqU81UUoz57OzX4Ue0bqEx9jgovMZulgr1s6Ntt3VuhJ
+        3rv8v7FY/gQmLWxzUW2B8gAAAABJRU5ErkJggg==
+</value>
+  </data>
+  <data name="pictureBox1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>822, 4</value>
+  </data>
+  <data name="lbluser.Location" type="System.Drawing.Point, System.Drawing">
+    <value>702, 10</value>
+  </data>
+  <data name="lbluser.Size" type="System.Drawing.Size, System.Drawing">
+    <value>114, 26</value>
+  </data>
+  <data name="lbluser.Text" xml:space="preserve">
+    <value>تقرير المبيعات</value>
+  </data>
+  <data name="btnClose.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 1</value>
+  </data>
+  <data name="btnPreview.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABGdBTUEAALGPC/xhBQAAAvJJREFUWEfV
+        l01vTVEYhS9tQisigvoH1Y6ooZC2mNAWiT9A8RsMipkIMTHQSklbFSFiUEmZGLXMTBqCEInPBEFigIGP
+        XM86llvnnt5z9j09Bl3Jk9y99vvu87X3u/ctLSiVy+VG2ApH4RLcgAn/ltcNjQ4vTgzaDmPwCX7CDEzC
+        BaPf8tT3EUahzen5xSAtMAw/YAr2wxp3J6Q+6IdpUM45aHF3fSJxI7yGB7DTdrDI6YGH8Ao6bIeJhD74
+        Cpdhqe26RW4TXIEv0Gs7XQTqyXXx47DIdm5pDDgBuon0N0GAvrleu5583hf/K40FV+El1JxDCtSE0zdv
+        slWYGLMZHsGQrbjo0FLTzK17wlWLMZbALjcrwtPc0jWSSxRT63zKzXmJcU7DO1hsqyK8OzDi5h9hqMKp
+        gOyzlVuMsQlUkPbaign/AKigzVZMGttASbUnSIDIXwZPYdxWQvRpoutaXbYi8xjMuJlbjHEW3sBKW3OK
+        /vtwxM3IuAiTbuYS+dvhF+ywVVPE3IQxNyNDu9p5NxOirxeeQautmPBXgNb4sK1UEacNbMLNoBvQt70N
+        7yFRzfBG4Dkst5Uq4hI3kPkJ6Nfavg6fYYtt+VrbevXdtjJF7C0YdTMydJjInITENIDu/htot1sFb+GM
+        Q4JEvCbhgJuRoZOMlkbm3k2M6vop+A734Ak0uztTxK4FvbFOW5Un+wD9tjJF7GHQTW+2FSTiD4GKXvzo
+        hqFj1LSbQSJ+vX8Gi5y7EC/FEmYr6LWGHRxyiLH3gDajdltx0aEznI5R/2M71lJ+DIO2kqJTdVoFRceo
+        og8k1+AFrLY9twjoAB2fdIwq6kh20mNusJ0uAlV6laBjVPASq5ZyQU+usXpsh4kEvQl9Dh2j+mwHi5zd
+        oG+u1x725NUiUX80hkAzVycZHSZqFiv6VGQOgpaaVtQgpH/zEDFIG6hOqICoiqmU/vvXTNurPPUpRpvT
+        OqcXJwZVxeyCARgH/TEV2szkdUKDwxeCSqXfYhCxZnNTtbcAAAAASUVORK5CYII=
+</value>
+  </data>
+  <data name="btnPreview.Location" type="System.Drawing.Point, System.Drawing">
+    <value>143, 6</value>
+  </data>
+  <data name="btnPreview.Text" xml:space="preserve">
+    <value>&amp;معاينة</value>
+  </data>
+  <data name="btnCancel.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABGdBTUEAALGPC/xhBQAAArhJREFUWEfV
+        l81OFEEUhYfAAnAr8AYCrhgfQFFXCgQfQUAXRl+A350xvgAQNYAagnGFCboHeQCiUbeCS3GnG4UM32nO
+        MDPUdE/P0BA8yZdMnXurqn+qqu/k/isVCoUWuAHT8Brewap/y7sOLU7PTgzaC0vwC/ZgC9bghdFveYrt
+        wiL0uHvjYpBOeAb/YB1GoMPhQIrBKGyA+sxDp8P1iY5X4Ad8htu2U4s+A/AFdiBvO53oMAR/YBlabdct
+        +rbBCvyGQdvJIlF3rskfQ5PthqUx4AnoIpKfBAl653rsuvMTT16UxoI3sA2xa0iJWnB65222MhNjtsNX
+        mLNVKQLdoJV7y1bmYmytLW3Vy7ZKwtQ+X3czELFxuOtmrMjRVh13MxCxj7Dg5qEwdMLpkBmxFYjYGOzD
+        A1uBFHPOqK1AxDSODqvSiUnjJujRxC8QRPweaIJHto6Ed9+xh7aqirgWuubqtxWZM7DlZqLIK97l0ZOo
+        5iWJvE8w5WZkvIQ1N2tKE0E0Yflvh2uK3Pew5GZk6Kv23M1U0oSgieuaXCJfH7BVN8/HBZz1K/gAi25G
+        hoqJs16Ek25GhioZDdBlq6qIx241vNgtWi7i2obKu2orMnUQ6XCodYAk3qVizhmzFYiYLvQnNNs6FIbK
+        qA03AxGbgNgLLIocXeiEm4GIbULlUSxhXoK/kK5waECMfQf0weu1VSkCquFURp3G5/gCfINZW6EIaoGo
+        aFAZlXVB8ha+w0Xb1UVCHlQ+qYzKqiR76jH7bCeLxEF3UBnVbrtuqS/ozjXWgO10ooOehF6Hyqgh26lF
+        n2HQO9djT3fnx0VH/dGYA61cVTLaYrF/NIh1gfa5tpp21Cwkv/M0YpAe0Dmhw0oHjY7S8r9m+rzKU0w5
+        C9Dt7tmJQZuhHybhFeiPqdDHTN41qDzhzrdyuQPgTNsDeQ2TqwAAAABJRU5ErkJggg==
+</value>
+  </data>
+  <data name="btnCancel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>13, 6</value>
+  </data>
+  <data name="btnCancel.Text" xml:space="preserve">
+    <value>&amp;يغلق</value>
+  </data>
+  <data name="lblcomplimentary.Size" type="System.Drawing.Size, System.Drawing">
+    <value>47, 18</value>
+  </data>
+  <data name="lblcomplimentary.Text" xml:space="preserve">
+    <value>مجامله
+</value>
+  </data>
+  <data name="label1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>35, 22</value>
+  </data>
+  <data name="label1.Text" xml:space="preserve">
+    <value>وقت</value>
+  </data>
+  <data name="btnClearDepot.Location" type="System.Drawing.Point, System.Drawing">
+    <value>13, 149</value>
+  </data>
+  <data name="btnFindDepot.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABoAAAAaCAYAAACpSkzOAAAABGdBTUEAALGPC/xhBQAAAk9JREFUSEvN
+        ljtoFEEYx09FRRF8go2VhQgRRFLIkd3JimI4b2ZIikUsbQ4fCIqoUXeWKRQbO8HaQlARn5DGR2NpEUFB
+        FLGSdIKlepiL/5n9ny4me7erp/iDj7v7z/eYx36zV/tviJTdEKhEBtq0ApkeDJvpWBTbVRz+c0alqYfS
+        PA6V+Qab+8U+hyq5GeyzW+henTiOlwQqvZxL2oFNw+4JZR7i8w11Z21M5hBDq4GZXmOS2VClV6OG3cSh
+        H0RNuw3j9+k3F8rkFIfKEShzhMFtnMcE5UJCbU7Tf3ZUp7so92ZPfGY1Aj66QCGTo5T74lbNYtM1axdT
+        LsY9VQx4WSqABM3JtYj55GO1GaFcDA71gXeuut+ge67Y+kuUioHja+cs9HlBqTShTg5zRbcpFQPHGT8r
+        abZTKg3a4YAvpMwTSsUInbxwzkIleymVBnHH/SSVuUWpGCz/Omd1kVJpEON7Cg09SamYQKcxC80MK7uS
+        cl+Cpt2MmK+wzogyQ5SLGW61luIw3/pi0lyh3JPsujKPOMEpyv1x54MAf4kKlV6AtCgbmU89PrECE7rB
+        Ih3c8ls5VA4EuYN1F6lL8Bw9Mu6Sctg3qH9dKPOePt6wsjtuV+hWDiHT/QjOuj2zNrb1Az5dC+RfG19y
+        33+v2O6Js+vd9iHBu3yyLGHyCu1wMhq3a/D75y0OE9rcrVysy059biMS7HBWH7PrKHuGYrtsoMV64Z9Y
+        vBjzxWBTjcax5XQZHP+02ALb+LRK81eiuzK8354N9N/SQriV/bWV9KZW+w71bU6w6QGPZwAAAABJRU5E
+        rkJggg==
+</value>
+  </data>
+  <data name="btnFindDepot.Location" type="System.Drawing.Point, System.Drawing">
+    <value>57, 149</value>
+  </data>
+  <data name="lblDepot.Location" type="System.Drawing.Point, System.Drawing">
+    <value>326, 155</value>
+  </data>
+  <data name="lblDepot.Size" type="System.Drawing.Size, System.Drawing">
+    <value>55, 22</value>
+  </data>
+  <data name="lblDepot.Text" xml:space="preserve">
+    <value>مستودع</value>
+  </data>
+  <data name="btnClearServiceProvider.Location" type="System.Drawing.Point, System.Drawing">
+    <value>458, 108</value>
+  </data>
+  <data name="btnFindServiceProvider.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABoAAAAaCAYAAACpSkzOAAAABGdBTUEAALGPC/xhBQAAAk9JREFUSEvN
+        ljtoFEEYx09FRRF8go2VhQgRRFLIkd3JimI4b2ZIikUsbQ4fCIqoUXeWKRQbO8HaQlARn5DGR2NpEUFB
+        FLGSdIKlepiL/5n9ny4me7erp/iDj7v7z/eYx36zV/tviJTdEKhEBtq0ApkeDJvpWBTbVRz+c0alqYfS
+        PA6V+Qab+8U+hyq5GeyzW+henTiOlwQqvZxL2oFNw+4JZR7i8w11Z21M5hBDq4GZXmOS2VClV6OG3cSh
+        H0RNuw3j9+k3F8rkFIfKEShzhMFtnMcE5UJCbU7Tf3ZUp7so92ZPfGY1Aj66QCGTo5T74lbNYtM1axdT
+        LsY9VQx4WSqABM3JtYj55GO1GaFcDA71gXeuut+ge67Y+kuUioHja+cs9HlBqTShTg5zRbcpFQPHGT8r
+        abZTKg3a4YAvpMwTSsUInbxwzkIleymVBnHH/SSVuUWpGCz/Omd1kVJpEON7Cg09SamYQKcxC80MK7uS
+        cl+Cpt2MmK+wzogyQ5SLGW61luIw3/pi0lyh3JPsujKPOMEpyv1x54MAf4kKlV6AtCgbmU89PrECE7rB
+        Ih3c8ls5VA4EuYN1F6lL8Bw9Mu6Sctg3qH9dKPOePt6wsjtuV+hWDiHT/QjOuj2zNrb1Az5dC+RfG19y
+        33+v2O6Js+vd9iHBu3yyLGHyCu1wMhq3a/D75y0OE9rcrVysy059biMS7HBWH7PrKHuGYrtsoMV64Z9Y
+        vBjzxWBTjcax5XQZHP+02ALb+LRK81eiuzK8354N9N/SQriV/bWV9KZW+w71bU6w6QGPZwAAAABJRU5E
+        rkJggg==
+</value>
+  </data>
+  <data name="btnFindServiceProvider.Location" type="System.Drawing.Point, System.Drawing">
+    <value>497, 108</value>
+  </data>
+  <data name="btnClearFloor.Location" type="System.Drawing.Point, System.Drawing">
+    <value>458, 65</value>
+  </data>
+  <data name="btnFindFloor.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABoAAAAaCAYAAACpSkzOAAAABGdBTUEAALGPC/xhBQAAAk9JREFUSEvN
+        ljtoFEEYx09FRRF8go2VhQgRRFLIkd3JimI4b2ZIikUsbQ4fCIqoUXeWKRQbO8HaQlARn5DGR2NpEUFB
+        FLGSdIKlepiL/5n9ny4me7erp/iDj7v7z/eYx36zV/tviJTdEKhEBtq0ApkeDJvpWBTbVRz+c0alqYfS
+        PA6V+Qab+8U+hyq5GeyzW+henTiOlwQqvZxL2oFNw+4JZR7i8w11Z21M5hBDq4GZXmOS2VClV6OG3cSh
+        H0RNuw3j9+k3F8rkFIfKEShzhMFtnMcE5UJCbU7Tf3ZUp7so92ZPfGY1Aj66QCGTo5T74lbNYtM1axdT
+        LsY9VQx4WSqABM3JtYj55GO1GaFcDA71gXeuut+ge67Y+kuUioHja+cs9HlBqTShTg5zRbcpFQPHGT8r
+        abZTKg3a4YAvpMwTSsUInbxwzkIleymVBnHH/SSVuUWpGCz/Omd1kVJpEON7Cg09SamYQKcxC80MK7uS
+        cl+Cpt2MmK+wzogyQ5SLGW61luIw3/pi0lyh3JPsujKPOMEpyv1x54MAf4kKlV6AtCgbmU89PrECE7rB
+        Ih3c8ls5VA4EuYN1F6lL8Bw9Mu6Sctg3qH9dKPOePt6wsjtuV+hWDiHT/QjOuj2zNrb1Az5dC+RfG19y
+        33+v2O6Js+vd9iHBu3yyLGHyCu1wMhq3a/D75y0OE9rcrVysy059biMS7HBWH7PrKHuGYrtsoMV64Z9Y
+        vBjzxWBTjcax5XQZHP+02ALb+LRK81eiuzK8354N9N/SQriV/bWV9KZW+w71bU6w6QGPZwAAAABJRU5E
+        rkJggg==
+</value>
+  </data>
+  <data name="btnFindFloor.Location" type="System.Drawing.Point, System.Drawing">
+    <value>497, 65</value>
+  </data>
+  <data name="btnClearDeliveryMan.Location" type="System.Drawing.Point, System.Drawing">
+    <value>458, 17</value>
+  </data>
+  <data name="btnFindDeliveryMan.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABoAAAAaCAYAAACpSkzOAAAABGdBTUEAALGPC/xhBQAAAk9JREFUSEvN
+        ljtoFEEYx09FRRF8go2VhQgRRFLIkd3JimI4b2ZIikUsbQ4fCIqoUXeWKRQbO8HaQlARn5DGR2NpEUFB
+        FLGSdIKlepiL/5n9ny4me7erp/iDj7v7z/eYx36zV/tviJTdEKhEBtq0ApkeDJvpWBTbVRz+c0alqYfS
+        PA6V+Qab+8U+hyq5GeyzW+henTiOlwQqvZxL2oFNw+4JZR7i8w11Z21M5hBDq4GZXmOS2VClV6OG3cSh
+        H0RNuw3j9+k3F8rkFIfKEShzhMFtnMcE5UJCbU7Tf3ZUp7so92ZPfGY1Aj66QCGTo5T74lbNYtM1axdT
+        LsY9VQx4WSqABM3JtYj55GO1GaFcDA71gXeuut+ge67Y+kuUioHja+cs9HlBqTShTg5zRbcpFQPHGT8r
+        abZTKg3a4YAvpMwTSsUInbxwzkIleymVBnHH/SSVuUWpGCz/Omd1kVJpEON7Cg09SamYQKcxC80MK7uS
+        cl+Cpt2MmK+wzogyQ5SLGW61luIw3/pi0lyh3JPsujKPOMEpyv1x54MAf4kKlV6AtCgbmU89PrECE7rB
+        Ih3c8ls5VA4EuYN1F6lL8Bw9Mu6Sctg3qH9dKPOePt6wsjtuV+hWDiHT/QjOuj2zNrb1Az5dC+RfG19y
+        33+v2O6Js+vd9iHBu3yyLGHyCu1wMhq3a/D75y0OE9rcrVysy059biMS7HBWH7PrKHuGYrtsoMV64Z9Y
+        vBjzxWBTjcax5XQZHP+02ALb+LRK81eiuzK8354N9N/SQriV/bWV9KZW+w71bU6w6QGPZwAAAABJRU5E
+        rkJggg==
+</value>
+  </data>
+  <data name="btnFindDeliveryMan.Location" type="System.Drawing.Point, System.Drawing">
+    <value>497, 17</value>
+  </data>
+  <data name="lblServiceProvider.Location" type="System.Drawing.Point, System.Drawing">
+    <value>770, 114</value>
+  </data>
+  <data name="lblServiceProvider.Size" type="System.Drawing.Size, System.Drawing">
+    <value>77, 22</value>
+  </data>
+  <data name="lblServiceProvider.Text" xml:space="preserve">
+    <value>مقدم الخدمة</value>
+  </data>
+  <data name="lblFloor.Location" type="System.Drawing.Point, System.Drawing">
+    <value>795, 71</value>
+  </data>
+  <data name="lblFloor.Size" type="System.Drawing.Size, System.Drawing">
+    <value>52, 22</value>
+  </data>
+  <data name="lblFloor.Text" xml:space="preserve">
+    <value>أرضية</value>
+  </data>
+  <data name="lblDeliveryMan.Location" type="System.Drawing.Point, System.Drawing">
+    <value>754, 23</value>
+  </data>
+  <data name="lblDeliveryMan.Size" type="System.Drawing.Size, System.Drawing">
+    <value>93, 22</value>
+  </data>
+  <data name="lblDeliveryMan.Text" xml:space="preserve">
+    <value>رجل التوصيل</value>
+  </data>
+  <data name="txtServiceProvider.Location" type="System.Drawing.Point, System.Drawing">
+    <value>559, 108</value>
+  </data>
+  <data name="txtFloor.Location" type="System.Drawing.Point, System.Drawing">
+    <value>559, 65</value>
+  </data>
+  <data name="txtDeliveryMan.Location" type="System.Drawing.Point, System.Drawing">
+    <value>559, 17</value>
+  </data>
+  <data name="txtwaiter.Location" type="System.Drawing.Point, System.Drawing">
+    <value>113, 17</value>
+  </data>
+  <data name="lblBilled.Location" type="System.Drawing.Point, System.Drawing">
+    <value>218, 250</value>
+  </data>
+  <data name="lblBilled.Size" type="System.Drawing.Size, System.Drawing">
+    <value>48, 22</value>
+  </data>
+  <data name="lblBilled.Text" xml:space="preserve">
+    <value>فاتورة</value>
+  </data>
+  <data name="btnFindWaiter.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABoAAAAaCAYAAACpSkzOAAAABGdBTUEAALGPC/xhBQAAAk9JREFUSEvN
+        ljtoFEEYx09FRRF8go2VhQgRRFLIkd3JimI4b2ZIikUsbQ4fCIqoUXeWKRQbO8HaQlARn5DGR2NpEUFB
+        FLGSdIKlepiL/5n9ny4me7erp/iDj7v7z/eYx36zV/tviJTdEKhEBtq0ApkeDJvpWBTbVRz+c0alqYfS
+        PA6V+Qab+8U+hyq5GeyzW+henTiOlwQqvZxL2oFNw+4JZR7i8w11Z21M5hBDq4GZXmOS2VClV6OG3cSh
+        H0RNuw3j9+k3F8rkFIfKEShzhMFtnMcE5UJCbU7Tf3ZUp7so92ZPfGY1Aj66QCGTo5T74lbNYtM1axdT
+        LsY9VQx4WSqABM3JtYj55GO1GaFcDA71gXeuut+ge67Y+kuUioHja+cs9HlBqTShTg5zRbcpFQPHGT8r
+        abZTKg3a4YAvpMwTSsUInbxwzkIleymVBnHH/SSVuUWpGCz/Omd1kVJpEON7Cg09SamYQKcxC80MK7uS
+        cl+Cpt2MmK+wzogyQ5SLGW61luIw3/pi0lyh3JPsujKPOMEpyv1x54MAf4kKlV6AtCgbmU89PrECE7rB
+        Ih3c8ls5VA4EuYN1F6lL8Bw9Mu6Sctg3qH9dKPOePt6wsjtuV+hWDiHT/QjOuj2zNrb1Az5dC+RfG19y
+        33+v2O6Js+vd9iHBu3yyLGHyCu1wMhq3a/D75y0OE9rcrVysy059biMS7HBWH7PrKHuGYrtsoMV64Z9Y
+        vBjzxWBTjcax5XQZHP+02ALb+LRK81eiuzK8354N9N/SQriV/bWV9KZW+w71bU6w6QGPZwAAAABJRU5E
+        rkJggg==
+</value>
+  </data>
+  <data name="btnFindWaiter.Location" type="System.Drawing.Point, System.Drawing">
+    <value>57, 22</value>
+  </data>
+  <data name="chkbilled.Location" type="System.Drawing.Point, System.Drawing">
+    <value>180, 243</value>
+  </data>
+  <data name="chkbilled.Size" type="System.Drawing.Size, System.Drawing">
+    <value>92, 33</value>
+  </data>
+  <data name="lblHourly.Location" type="System.Drawing.Point, System.Drawing">
+    <value>15, 24</value>
+  </data>
+  <data name="lblHourly.Size" type="System.Drawing.Size, System.Drawing">
+    <value>44, 22</value>
+  </data>
+  <data name="lblHourly.Text" xml:space="preserve">
+    <value>ساعيا</value>
+  </data>
+  <data name="rbtHourly.Location" type="System.Drawing.Point, System.Drawing">
+    <value>65, 16</value>
+  </data>
+  <data name="lblConsolidated.Location" type="System.Drawing.Point, System.Drawing">
+    <value>121, 23</value>
+  </data>
+  <data name="lblConsolidated.Size" type="System.Drawing.Size, System.Drawing">
+    <value>39, 22</value>
+  </data>
+  <data name="lblConsolidated.Text" xml:space="preserve">
+    <value>موحّد</value>
+  </data>
+  <data name="rbtConsolidated.Location" type="System.Drawing.Point, System.Drawing">
+    <value>166, 16</value>
+  </data>
+  <data name="lblDeatail.Location" type="System.Drawing.Point, System.Drawing">
+    <value>224, 24</value>
+  </data>
+  <data name="lblDeatail.Size" type="System.Drawing.Size, System.Drawing">
+    <value>64, 22</value>
+  </data>
+  <data name="lblDeatail.Text" xml:space="preserve">
+    <value>التفاصيل</value>
+  </data>
+  <data name="radDetail.Location" type="System.Drawing.Point, System.Drawing">
+    <value>293, 17</value>
+  </data>
+  <data name="lblSummary.Location" type="System.Drawing.Point, System.Drawing">
+    <value>337, 23</value>
+  </data>
+  <data name="lblSummary.Size" type="System.Drawing.Size, System.Drawing">
+    <value>47, 22</value>
+  </data>
+  <data name="lblSummary.Text" xml:space="preserve">
+    <value>ملخص</value>
+  </data>
+  <data name="radSummary.Location" type="System.Drawing.Point, System.Drawing">
+    <value>390, 17</value>
+  </data>
+  <data name="grpSummaryDetail.Location" type="System.Drawing.Point, System.Drawing">
+    <value>313, 226</value>
+  </data>
+  <data name="grpSummaryDetail.Size" type="System.Drawing.Size, System.Drawing">
+    <value>455, 63</value>
+  </data>
+  <data name="btnclearwaiter.Location" type="System.Drawing.Point, System.Drawing">
+    <value>13, 21</value>
+  </data>
+  <data name="button1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>13, 108</value>
+  </data>
+  <data name="dtfrom.Location" type="System.Drawing.Point, System.Drawing">
+    <value>458, 194</value>
+  </data>
+  <data name="dtfrom.Size" type="System.Drawing.Size, System.Drawing">
+    <value>310, 29</value>
+  </data>
+  <data name="btnKottype.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABoAAAAaCAYAAACpSkzOAAAABGdBTUEAALGPC/xhBQAAAk9JREFUSEvN
+        ljtoFEEYx09FRRF8go2VhQgRRFLIkd3JimI4b2ZIikUsbQ4fCIqoUXeWKRQbO8HaQlARn5DGR2NpEUFB
+        FLGSdIKlepiL/5n9ny4me7erp/iDj7v7z/eYx36zV/tviJTdEKhEBtq0ApkeDJvpWBTbVRz+c0alqYfS
+        PA6V+Qab+8U+hyq5GeyzW+henTiOlwQqvZxL2oFNw+4JZR7i8w11Z21M5hBDq4GZXmOS2VClV6OG3cSh
+        H0RNuw3j9+k3F8rkFIfKEShzhMFtnMcE5UJCbU7Tf3ZUp7so92ZPfGY1Aj66QCGTo5T74lbNYtM1axdT
+        LsY9VQx4WSqABM3JtYj55GO1GaFcDA71gXeuut+ge67Y+kuUioHja+cs9HlBqTShTg5zRbcpFQPHGT8r
+        abZTKg3a4YAvpMwTSsUInbxwzkIleymVBnHH/SSVuUWpGCz/Omd1kVJpEON7Cg09SamYQKcxC80MK7uS
+        cl+Cpt2MmK+wzogyQ5SLGW61luIw3/pi0lyh3JPsujKPOMEpyv1x54MAf4kKlV6AtCgbmU89PrECE7rB
+        Ih3c8ls5VA4EuYN1F6lL8Bw9Mu6Sctg3qH9dKPOePt6wsjtuV+hWDiHT/QjOuj2zNrb1Az5dC+RfG19y
+        33+v2O6Js+vd9iHBu3yyLGHyCu1wMhq3a/D75y0OE9rcrVysy059biMS7HBWH7PrKHuGYrtsoMV64Z9Y
+        vBjzxWBTjcax5XQZHP+02ALb+LRK81eiuzK8354N9N/SQriV/bWV9KZW+w71bU6w6QGPZwAAAABJRU5E
+        rkJggg==
+</value>
+  </data>
+  <data name="btnKottype.Location" type="System.Drawing.Point, System.Drawing">
+    <value>57, 109</value>
+  </data>
+  <data name="dtto.Location" type="System.Drawing.Point, System.Drawing">
+    <value>25, 194</value>
+  </data>
+  <data name="dtto.Size" type="System.Drawing.Size, System.Drawing">
+    <value>332, 29</value>
+  </data>
+  <data name="btnclearbranch.Location" type="System.Drawing.Point, System.Drawing">
+    <value>13, 65</value>
+  </data>
+  <data name="btnbranchsearch.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABoAAAAaCAYAAACpSkzOAAAABGdBTUEAALGPC/xhBQAAAk9JREFUSEvN
+        ljtoFEEYx09FRRF8go2VhQgRRFLIkd3JimI4b2ZIikUsbQ4fCIqoUXeWKRQbO8HaQlARn5DGR2NpEUFB
+        FLGSdIKlepiL/5n9ny4me7erp/iDj7v7z/eYx36zV/tviJTdEKhEBtq0ApkeDJvpWBTbVRz+c0alqYfS
+        PA6V+Qab+8U+hyq5GeyzW+henTiOlwQqvZxL2oFNw+4JZR7i8w11Z21M5hBDq4GZXmOS2VClV6OG3cSh
+        H0RNuw3j9+k3F8rkFIfKEShzhMFtnMcE5UJCbU7Tf3ZUp7so92ZPfGY1Aj66QCGTo5T74lbNYtM1axdT
+        LsY9VQx4WSqABM3JtYj55GO1GaFcDA71gXeuut+ge67Y+kuUioHja+cs9HlBqTShTg5zRbcpFQPHGT8r
+        abZTKg3a4YAvpMwTSsUInbxwzkIleymVBnHH/SSVuUWpGCz/Omd1kVJpEON7Cg09SamYQKcxC80MK7uS
+        cl+Cpt2MmK+wzogyQ5SLGW61luIw3/pi0lyh3JPsujKPOMEpyv1x54MAf4kKlV6AtCgbmU89PrECE7rB
+        Ih3c8ls5VA4EuYN1F6lL8Bw9Mu6Sctg3qH9dKPOePt6wsjtuV+hWDiHT/QjOuj2zNrb1Az5dC+RfG19y
+        33+v2O6Js+vd9iHBu3yyLGHyCu1wMhq3a/D75y0OE9rcrVysy059biMS7HBWH7PrKHuGYrtsoMV64Z9Y
+        vBjzxWBTjcax5XQZHP+02ALb+LRK81eiuzK8354N9N/SQriV/bWV9KZW+w71bU6w6QGPZwAAAABJRU5E
+        rkJggg==
+</value>
+  </data>
+  <data name="btnbranchsearch.Location" type="System.Drawing.Point, System.Drawing">
+    <value>57, 66</value>
+  </data>
+  <data name="lblWaiter.Location" type="System.Drawing.Point, System.Drawing">
+    <value>346, 22</value>
+  </data>
+  <data name="lblWaiter.Size" type="System.Drawing.Size, System.Drawing">
+    <value>35, 22</value>
+  </data>
+  <data name="lblWaiter.Text" xml:space="preserve">
+    <value>نادل</value>
+  </data>
+  <data name="lblFromDate.Location" type="System.Drawing.Point, System.Drawing">
+    <value>774, 197</value>
+  </data>
+  <data name="lblFromDate.Size" type="System.Drawing.Size, System.Drawing">
+    <value>73, 22</value>
+  </data>
+  <data name="lblFromDate.Text" xml:space="preserve">
+    <value>من التاريخ</value>
+  </data>
+  <data name="lblKOTType.Location" type="System.Drawing.Point, System.Drawing">
+    <value>310, 113</value>
+  </data>
+  <data name="lblKOTType.Size" type="System.Drawing.Size, System.Drawing">
+    <value>71, 22</value>
+  </data>
+  <data name="lblKOTType.Text" xml:space="preserve">
+    <value>نوع KOT</value>
+  </data>
+  <data name="lblToDate.Location" type="System.Drawing.Point, System.Drawing">
+    <value>379, 197</value>
+  </data>
+  <data name="lblToDate.Size" type="System.Drawing.Size, System.Drawing">
+    <value>63, 22</value>
+  </data>
+  <data name="lblToDate.Text" xml:space="preserve">
+    <value>حتى الآن</value>
+  </data>
+  <data name="lblBranch.Location" type="System.Drawing.Point, System.Drawing">
+    <value>347, 70</value>
+  </data>
+  <data name="lblBranch.Size" type="System.Drawing.Size, System.Drawing">
+    <value>34, 22</value>
+  </data>
+  <data name="lblBranch.Text" xml:space="preserve">
+    <value>فرع</value>
+  </data>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="$this.RightToLeft" type="System.Windows.Forms.RightToLeft, System.Windows.Forms">
+    <value>Yes</value>
+  </data>
+  <assembly alias="mscorlib" name="mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="$this.RightToLeftLayout" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+</root>

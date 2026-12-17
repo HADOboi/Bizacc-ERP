@@ -1,0 +1,76 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="DataSetCheckListBundleComponents" targetNamespace="http://tempuri.org/DataSetCheckListBundleComponents.xsd" xmlns:mstns="http://tempuri.org/DataSetCheckListBundleComponents.xsd" xmlns="http://tempuri.org/DataSetCheckListBundleComponents.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections>
+          <Connection ConnectionStringObject="Data Source=HP\SQLEXPRESS_2014;Initial Catalog=company;Integrated Security=True;Encrypt=False" IsAppSettingsProperty="false" Modifier="Assembly" Name="hp\sqlexpress_2014.company.dbo" ParameterPrefix="@" Provider="System.Data.SqlClient" />
+        </Connections>
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="DataSetCheckListBundleComponents" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_UserDSName="DataSetCheckListBundleComponents" msprop:Generator_DataSetName="DataSetCheckListBundleComponents">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="dsCheckListBundleComponents" msprop:Generator_RowEvHandlerName="dsCheckListBundleComponentsRowChangeEventHandler" msprop:Generator_RowDeletedName="dsCheckListBundleComponentsRowDeleted" msprop:Generator_RowDeletingName="dsCheckListBundleComponentsRowDeleting" msprop:Generator_RowEvArgName="dsCheckListBundleComponentsRowChangeEvent" msprop:Generator_TablePropName="dsCheckListBundleComponents" msprop:Generator_RowChangedName="dsCheckListBundleComponentsRowChanged" msprop:Generator_RowChangingName="dsCheckListBundleComponentsRowChanging" msprop:Generator_TableClassName="dsCheckListBundleComponentsDataTable" msprop:Generator_RowClassName="dsCheckListBundleComponentsRow" msprop:Generator_TableVarName="tabledsCheckListBundleComponents" msprop:Generator_UserTableName="dsCheckListBundleComponents">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="BundleCode" msprop:Generator_ColumnPropNameInRow="BundleCode" msprop:Generator_ColumnPropNameInTable="BundleCodeColumn" msprop:Generator_ColumnVarNameInTable="columnBundleCode" msprop:Generator_UserColumnName="BundleCode" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="BundleName" msprop:Generator_ColumnPropNameInRow="BundleName" msprop:Generator_ColumnPropNameInTable="BundleNameColumn" msprop:Generator_ColumnVarNameInTable="columnBundleName" msprop:Generator_UserColumnName="BundleName" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="BundleUnit" msdata:ReadOnly="true" msprop:Generator_ColumnPropNameInRow="BundleUnit" msprop:Generator_ColumnPropNameInTable="BundleUnitColumn" msprop:Generator_ColumnVarNameInTable="columnBundleUnit" msprop:Generator_UserColumnName="BundleUnit" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="BundleQty" msprop:Generator_ColumnPropNameInRow="BundleQty" msprop:Generator_ColumnPropNameInTable="BundleQtyColumn" msprop:Generator_ColumnVarNameInTable="columnBundleQty" msprop:Generator_UserColumnName="BundleQty" type="xs:decimal" minOccurs="0" />
+              <xs:element name="BundlePurchaseRate" msprop:Generator_ColumnPropNameInRow="BundlePurchaseRate" msprop:Generator_ColumnPropNameInTable="BundlePurchaseRateColumn" msprop:Generator_ColumnVarNameInTable="columnBundlePurchaseRate" msprop:Generator_UserColumnName="BundlePurchaseRate" type="xs:decimal" minOccurs="0" />
+              <xs:element name="BundleSalesRate" msprop:Generator_ColumnPropNameInRow="BundleSalesRate" msprop:Generator_ColumnPropNameInTable="BundleSalesRateColumn" msprop:Generator_ColumnVarNameInTable="columnBundleSalesRate" msprop:Generator_UserColumnName="BundleSalesRate" type="xs:decimal" minOccurs="0" />
+              <xs:element name="SlNo" msprop:Generator_ColumnPropNameInRow="SlNo" msprop:Generator_ColumnPropNameInTable="SlNoColumn" msprop:Generator_ColumnVarNameInTable="columnSlNo" msprop:Generator_UserColumnName="SlNo" type="xs:int" minOccurs="0" />
+              <xs:element name="Code" msprop:Generator_ColumnPropNameInRow="Code" msprop:Generator_ColumnPropNameInTable="CodeColumn" msprop:Generator_ColumnVarNameInTable="columnCode" msprop:Generator_UserColumnName="Code" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Name" msprop:Generator_ColumnPropNameInRow="Name" msprop:Generator_ColumnPropNameInTable="NameColumn" msprop:Generator_ColumnVarNameInTable="columnName" msprop:Generator_UserColumnName="Name" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Unit" msdata:ReadOnly="true" msprop:Generator_ColumnPropNameInRow="Unit" msprop:Generator_ColumnPropNameInTable="UnitColumn" msprop:Generator_ColumnVarNameInTable="columnUnit" msprop:Generator_UserColumnName="Unit" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Qty" msprop:Generator_ColumnPropNameInRow="Qty" msprop:Generator_ColumnPropNameInTable="QtyColumn" msprop:Generator_ColumnVarNameInTable="columnQty" msprop:Generator_UserColumnName="Qty" type="xs:decimal" minOccurs="0" />
+              <xs:element name="Rate" msprop:Generator_ColumnPropNameInRow="Rate" msprop:Generator_ColumnPropNameInTable="RateColumn" msprop:Generator_ColumnVarNameInTable="columnRate" msprop:Generator_UserColumnName="Rate" type="xs:decimal" minOccurs="0" />
+              <xs:element name="PurchaseRate" msprop:Generator_ColumnPropNameInRow="PurchaseRate" msprop:Generator_ColumnPropNameInTable="PurchaseRateColumn" msprop:Generator_ColumnVarNameInTable="columnPurchaseRate" msprop:Generator_UserColumnName="PurchaseRate" type="xs:decimal" minOccurs="0" />
+              <xs:element name="SalesRate" msprop:Generator_ColumnPropNameInRow="SalesRate" msprop:Generator_ColumnPropNameInTable="SalesRateColumn" msprop:Generator_ColumnVarNameInTable="columnSalesRate" msprop:Generator_UserColumnName="SalesRate" type="xs:decimal" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

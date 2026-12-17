@@ -1,0 +1,205 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="2.0" xmlns:edmx="http://schemas.microsoft.com/ado/2008/10/edmx">
+  <!-- EF Runtime content -->
+  <edmx:Runtime>
+    <!-- SSDL content -->
+    <edmx:StorageModels>
+      <Schema Namespace="atACCNetProjectModel.Store" Alias="Self" Provider="System.Data.SqlClient" ProviderManifestToken="2008" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns="http://schemas.microsoft.com/ado/2009/02/edm/ssdl">
+        <EntityContainer Name="atACCNetProjectModelStoreContainer">
+          <EntitySet Name="TB_AFK_DefaultMenu" EntityType="atACCNetProjectModel.Store.TB_AFK_DefaultMenu" store:Type="Tables" Schema="dbo" />
+          <EntitySet Name="TB_AFK_MenuDetails" EntityType="atACCNetProjectModel.Store.TB_AFK_MenuDetails" store:Type="Tables" Schema="dbo" />
+          <EntitySet Name="TB_AFK_Modules" EntityType="atACCNetProjectModel.Store.TB_AFK_Modules" store:Type="Tables" Schema="dbo" />
+          <AssociationSet Name="FK_TB_AFK_MenuDetails_TB_AFK_Modules" Association="atACCNetProjectModel.Store.FK_TB_AFK_MenuDetails_TB_AFK_Modules">
+            <End Role="TB_AFK_Modules" EntitySet="TB_AFK_Modules" />
+            <End Role="TB_AFK_MenuDetails" EntitySet="TB_AFK_MenuDetails" />
+          </AssociationSet>
+        </EntityContainer>
+        <EntityType Name="TB_AFK_DefaultMenu">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="int" Nullable="false" StoreGeneratedPattern="Identity" />
+          <Property Name="MenuName" Type="nvarchar" MaxLength="50" />
+          <Property Name="parentid" Type="int" />
+        </EntityType>
+        <EntityType Name="TB_AFK_MenuDetails">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="int" Nullable="false" StoreGeneratedPattern="Identity" />
+          <Property Name="MenuName" Type="nvarchar" MaxLength="50" />
+          <Property Name="Parentid" Type="int" />
+          <Property Name="AssemblyName" Type="varchar" MaxLength="255" />
+          <Property Name="ClassName" Type="varchar" MaxLength="255" />
+          <Property Name="isForm" Type="bit" />
+          <Property Name="Icon" Type="image" />
+          <Property Name="FK_ModuleID" Type="int" />
+          <Property Name="MenuCaption" Type="nvarchar" MaxLength="50" />
+          <Property Name="isDialog" Type="bit" />
+          <Property Name="status" Type="bit" />
+          <Property Name="DisplayPosition" Type="int" />
+          <Property Name="isCrudMenu" Type="bit" />
+        </EntityType>
+        <EntityType Name="TB_AFK_Modules">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="int" Nullable="false" StoreGeneratedPattern="Identity" />
+          <Property Name="ModuleName" Type="nvarchar" MaxLength="50" />
+          <Property Name="status" Type="bit" />
+          <Property Name="Description" Type="nvarchar" MaxLength="50" />
+          <Property Name="ShortName" Type="nvarchar" MaxLength="5" />
+        </EntityType>
+        <Association Name="FK_TB_AFK_MenuDetails_TB_AFK_Modules">
+          <End Role="TB_AFK_Modules" Type="atACCNetProjectModel.Store.TB_AFK_Modules" Multiplicity="0..1" />
+          <End Role="TB_AFK_MenuDetails" Type="atACCNetProjectModel.Store.TB_AFK_MenuDetails" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TB_AFK_Modules">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="TB_AFK_MenuDetails">
+              <PropertyRef Name="FK_ModuleID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+      </Schema>
+    </edmx:StorageModels>
+    <!-- CSDL content -->
+    <edmx:ConceptualModels>
+      <Schema Namespace="atACCNetProjectModel" Alias="Self" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns="http://schemas.microsoft.com/ado/2008/09/edm">
+        <EntityContainer Name="atACCNetProjectEntities" annotation:LazyLoadingEnabled="true">
+          <EntitySet Name="DefaultMenus" EntityType="atACCNetProjectModel.DefaultMenu" />
+          <EntitySet Name="MenuDetails" EntityType="atACCNetProjectModel.MenuDetails" />
+          <EntitySet Name="Modules" EntityType="atACCNetProjectModel.Modules" />
+          <AssociationSet Name="FK_TB_AFK_MenuDetails_TB_AFK_Modules" Association="atACCNetProjectModel.FK_TB_AFK_MenuDetails_TB_AFK_Modules">
+            <End Role="TB_AFK_Modules" EntitySet="Modules" />
+            <End Role="TB_AFK_MenuDetails" EntitySet="MenuDetails" />
+          </AssociationSet>
+        </EntityContainer>
+        <EntityType Name="DefaultMenu">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="MenuName" Type="String" MaxLength="50" Unicode="true" FixedLength="false" />
+          <Property Name="parentid" Type="Int32" />
+        </EntityType>
+        <EntityType Name="MenuDetails">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="MenuName" Type="String" MaxLength="50" Unicode="true" FixedLength="false" />
+          <Property Name="Parentid" Type="Int32" />
+          <Property Name="AssemblyName" Type="String" MaxLength="255" Unicode="false" FixedLength="false" />
+          <Property Name="ClassName" Type="String" MaxLength="255" Unicode="false" FixedLength="false" />
+          <Property Name="isForm" Type="Boolean" />
+          <Property Name="Icon" Type="Binary" MaxLength="Max" FixedLength="false" />
+          <Property Name="FK_ModuleID" Type="Int32" />
+          <Property Name="MenuCaption" Type="String" MaxLength="50" Unicode="true" FixedLength="false" />
+          <Property Name="isDialog" Type="Boolean" />
+          <Property Name="status" Type="Boolean" />
+          <Property Name="DisplayPosition" Type="Int32" />
+          <Property Name="isCrudMenu" Type="Boolean" />
+          <NavigationProperty Name="TB_AFK_Modules" Relationship="atACCNetProjectModel.FK_TB_AFK_MenuDetails_TB_AFK_Modules" FromRole="TB_AFK_MenuDetails" ToRole="TB_AFK_Modules" />
+        </EntityType>
+        <EntityType Name="Modules">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="ModuleName" Type="String" MaxLength="50" Unicode="true" FixedLength="false" />
+          <Property Name="status" Type="Boolean" />
+          <Property Name="Description" Type="String" MaxLength="50" Unicode="true" FixedLength="false" />
+          <Property Name="ShortName" Type="String" MaxLength="5" Unicode="true" FixedLength="false" />
+          <NavigationProperty Name="TB_AFK_MenuDetails" Relationship="atACCNetProjectModel.FK_TB_AFK_MenuDetails_TB_AFK_Modules" FromRole="TB_AFK_Modules" ToRole="TB_AFK_MenuDetails" />
+        </EntityType>
+        <Association Name="FK_TB_AFK_MenuDetails_TB_AFK_Modules">
+          <End Role="TB_AFK_Modules" Type="atACCNetProjectModel.Modules" Multiplicity="0..1" />
+          <End Role="TB_AFK_MenuDetails" Type="atACCNetProjectModel.MenuDetails" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TB_AFK_Modules">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="TB_AFK_MenuDetails">
+              <PropertyRef Name="FK_ModuleID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+      </Schema>
+    </edmx:ConceptualModels>
+    <!-- C-S mapping content -->
+    <edmx:Mappings>
+      <Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2008/09/mapping/cs">
+        <EntityContainerMapping StorageEntityContainer="atACCNetProjectModelStoreContainer" CdmEntityContainer="atACCNetProjectEntities">
+          <EntitySetMapping Name="DefaultMenus">
+            <EntityTypeMapping TypeName="atACCNetProjectModel.DefaultMenu">
+              <MappingFragment StoreEntitySet="TB_AFK_DefaultMenu">
+                <ScalarProperty Name="id" ColumnName="id" />
+                <ScalarProperty Name="MenuName" ColumnName="MenuName" />
+                <ScalarProperty Name="parentid" ColumnName="parentid" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="MenuDetails">
+            <EntityTypeMapping TypeName="atACCNetProjectModel.MenuDetails">
+              <MappingFragment StoreEntitySet="TB_AFK_MenuDetails">
+                <ScalarProperty Name="id" ColumnName="id" />
+                <ScalarProperty Name="MenuName" ColumnName="MenuName" />
+                <ScalarProperty Name="Parentid" ColumnName="Parentid" />
+                <ScalarProperty Name="AssemblyName" ColumnName="AssemblyName" />
+                <ScalarProperty Name="ClassName" ColumnName="ClassName" />
+                <ScalarProperty Name="isForm" ColumnName="isForm" />
+                <ScalarProperty Name="Icon" ColumnName="Icon" />
+                <ScalarProperty Name="FK_ModuleID" ColumnName="FK_ModuleID" />
+                <ScalarProperty Name="MenuCaption" ColumnName="MenuCaption" />
+                <ScalarProperty Name="isDialog" ColumnName="isDialog" />
+                <ScalarProperty Name="status" ColumnName="status" />
+                <ScalarProperty Name="DisplayPosition" ColumnName="DisplayPosition" />
+                <ScalarProperty Name="isCrudMenu" ColumnName="isCrudMenu" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="Modules">
+            <EntityTypeMapping TypeName="atACCNetProjectModel.Modules">
+              <MappingFragment StoreEntitySet="TB_AFK_Modules">
+                <ScalarProperty Name="id" ColumnName="id" />
+                <ScalarProperty Name="ModuleName" ColumnName="ModuleName" />
+                <ScalarProperty Name="status" ColumnName="status" />
+                <ScalarProperty Name="Description" ColumnName="Description" />
+                <ScalarProperty Name="ShortName" ColumnName="ShortName" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+        </EntityContainerMapping>
+      </Mapping>
+    </edmx:Mappings>
+  </edmx:Runtime>
+  <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <Designer xmlns="http://schemas.microsoft.com/ado/2008/10/edmx">
+    <Connection>
+      <DesignerInfoPropertySet>
+        <DesignerProperty Name="MetadataArtifactProcessing" Value="EmbedInOutputAssembly" />
+      </DesignerInfoPropertySet>
+    </Connection>
+    <Options>
+      <DesignerInfoPropertySet>
+        <DesignerProperty Name="ValidateOnBuild" Value="true" />
+        <DesignerProperty Name="EnablePluralization" Value="True" />
+        <DesignerProperty Name="IncludeForeignKeysInModel" Value="True" />
+      </DesignerInfoPropertySet>
+    </Options>
+    <!-- Diagram content (shape and connector positions) -->
+    <Diagrams>
+      <Diagram Name="MenuModel">
+        <EntityTypeShape EntityType="atACCNetProjectModel.DefaultMenu" Width="1.5" PointX="5" PointY="0.875" Height="1.5956835937499998" IsExpanded="true" />
+        <EntityTypeShape EntityType="atACCNetProjectModel.MenuDetails" Width="1.5" PointX="3" PointY="1" Height="3.7109993489583313" IsExpanded="true" />
+        <EntityTypeShape EntityType="atACCNetProjectModel.Modules" Width="1.5" PointX="0.75" PointY="1.75" Height="2.1725878906249996" IsExpanded="true" />
+        <AssociationConnector Association="atACCNetProjectModel.FK_TB_AFK_MenuDetails_TB_AFK_Modules" ManuallyRouted="false">
+          <ConnectorPoint PointX="2.25" PointY="2.8362939453125" />
+          <ConnectorPoint PointX="3" PointY="2.8362939453125" />
+        </AssociationConnector>
+      </Diagram>
+    </Diagrams>
+  </Designer>
+</edmx:Edmx>

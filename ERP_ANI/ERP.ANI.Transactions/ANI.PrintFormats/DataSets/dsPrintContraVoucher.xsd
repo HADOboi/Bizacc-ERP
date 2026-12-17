@@ -1,0 +1,110 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="dsPrintContraVoucher" targetNamespace="http://tempuri.org/dsPrintContraVoucher.xsd" xmlns:mstns="http://tempuri.org/dsPrintContraVoucher.xsd" xmlns="http://tempuri.org/dsPrintContraVoucher.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="dsPrintContraVoucher" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="dsPrintContraVoucher" msprop:Generator_UserDSName="dsPrintContraVoucher">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="HeaderAndFooter" msprop:Generator_TableClassName="HeaderAndFooterDataTable" msprop:Generator_TableVarName="tableHeaderAndFooter" msprop:Generator_TablePropName="HeaderAndFooter" msprop:Generator_RowDeletingName="HeaderAndFooterRowDeleting" msprop:Generator_RowChangingName="HeaderAndFooterRowChanging" msprop:Generator_RowEvHandlerName="HeaderAndFooterRowChangeEventHandler" msprop:Generator_RowDeletedName="HeaderAndFooterRowDeleted" msprop:Generator_UserTableName="HeaderAndFooter" msprop:Generator_RowChangedName="HeaderAndFooterRowChanged" msprop:Generator_RowEvArgName="HeaderAndFooterRowChangeEvent" msprop:Generator_RowClassName="HeaderAndFooterRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="HVoucherNo" msprop:Generator_ColumnVarNameInTable="columnHVoucherNo" msprop:Generator_ColumnPropNameInRow="HVoucherNo" msprop:Generator_ColumnPropNameInTable="HVoucherNoColumn" msprop:Generator_UserColumnName="HVoucherNo" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="HVoucherDate" msprop:Generator_ColumnVarNameInTable="columnHVoucherDate" msprop:Generator_ColumnPropNameInRow="HVoucherDate" msprop:Generator_ColumnPropNameInTable="HVoucherDateColumn" msprop:Generator_UserColumnName="HVoucherDate" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="HFromAccountName" msdata:Caption="HLedgerName" msprop:Generator_ColumnVarNameInTable="columnHFromAccountName" msprop:Generator_ColumnPropNameInRow="HFromAccountName" msprop:Generator_ColumnPropNameInTable="HFromAccountNameColumn" msprop:Generator_UserColumnName="HFromAccountName" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="HFromAccountCode" msdata:Caption="HLedgerCode" msprop:Generator_ColumnVarNameInTable="columnHFromAccountCode" msprop:Generator_ColumnPropNameInRow="HFromAccountCode" msprop:Generator_ColumnPropNameInTable="HFromAccountCodeColumn" msprop:Generator_UserColumnName="HFromAccountCode" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="HToAccountName" msdata:Caption="HBranch" msprop:Generator_ColumnVarNameInTable="columnHToAccountName" msprop:Generator_ColumnPropNameInRow="HToAccountName" msprop:Generator_ColumnPropNameInTable="HToAccountNameColumn" msprop:Generator_UserColumnName="HToAccountName" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="HToAccountCode" msdata:Caption="HCashier" msprop:Generator_ColumnVarNameInTable="columnHToAccountCode" msprop:Generator_ColumnPropNameInRow="HToAccountCode" msprop:Generator_ColumnPropNameInTable="HToAccountCodeColumn" msprop:Generator_UserColumnName="HToAccountCode" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="HBranch" msdata:Caption="HReceiptType" msprop:Generator_ColumnVarNameInTable="columnHBranch" msprop:Generator_ColumnPropNameInRow="HBranch" msprop:Generator_ColumnPropNameInTable="HBranchColumn" msprop:Generator_UserColumnName="HBranch" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="HFromBranch" msdata:Caption="HComments" msprop:Generator_ColumnVarNameInTable="columnHFromBranch" msprop:Generator_ColumnPropNameInRow="HFromBranch" msprop:Generator_ColumnPropNameInTable="HFromBranchColumn" msprop:Generator_UserColumnName="HFromBranch" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="HToBranch" msdata:Caption="HCurrency" msprop:Generator_ColumnVarNameInTable="columnHToBranch" msprop:Generator_ColumnPropNameInRow="HToBranch" msprop:Generator_ColumnPropNameInTable="HToBranchColumn" msprop:Generator_UserColumnName="HToBranch" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="HExRate" msprop:Generator_ColumnVarNameInTable="columnHExRate" msprop:Generator_ColumnPropNameInRow="HExRate" msprop:Generator_ColumnPropNameInTable="HExRateColumn" msprop:Generator_UserColumnName="HExRate" type="xs:decimal" minOccurs="0" />
+              <xs:element name="HSanctioned" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnHSanctioned" msprop:Generator_ColumnPropNameInRow="HSanctioned" msprop:Generator_ColumnPropNameInTable="HSanctionedColumn" msprop:Generator_UserColumnName="HSanctioned" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="12" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="HCancelled" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnHCancelled" msprop:Generator_ColumnPropNameInRow="HCancelled" msprop:Generator_ColumnPropNameInTable="HCancelledColumn" msprop:Generator_UserColumnName="HCancelled" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="9" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="HLoginUser" msprop:Generator_ColumnVarNameInTable="columnHLoginUser" msprop:Generator_ColumnPropNameInRow="HLoginUser" msprop:Generator_ColumnPropNameInTable="HLoginUserColumn" msprop:Generator_UserColumnName="HLoginUser" type="xs:string" minOccurs="0" />
+              <xs:element name="FGrandTotal" msprop:Generator_ColumnVarNameInTable="columnFGrandTotal" msprop:Generator_ColumnPropNameInRow="FGrandTotal" msprop:Generator_ColumnPropNameInTable="FGrandTotalColumn" msprop:Generator_UserColumnName="FGrandTotal" type="xs:decimal" minOccurs="0" />
+              <xs:element name="FAmountInWords" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnFAmountInWords" msprop:Generator_ColumnPropNameInRow="FAmountInWords" msprop:Generator_ColumnPropNameInTable="FAmountInWordsColumn" msprop:Generator_UserColumnName="FAmountInWords" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="5000" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="HCashier" msprop:Generator_ColumnVarNameInTable="columnHCashier" msprop:Generator_ColumnPropNameInRow="HCashier" msprop:Generator_ColumnPropNameInTable="HCashierColumn" msprop:Generator_UserColumnName="HCashier" type="xs:string" minOccurs="0" />
+              <xs:element name="HRemarks" msprop:Generator_ColumnVarNameInTable="columnHRemarks" msprop:Generator_ColumnPropNameInRow="HRemarks" msprop:Generator_ColumnPropNameInTable="HRemarksColumn" msprop:Generator_UserColumnName="HRemarks" type="xs:string" minOccurs="0" />
+              <xs:element name="HCurrency" msprop:Generator_ColumnVarNameInTable="columnHCurrency" msprop:Generator_ColumnPropNameInRow="HCurrency" msprop:Generator_ColumnPropNameInTable="HCurrencyColumn" msprop:Generator_UserColumnName="HCurrency" type="xs:string" minOccurs="0" />
+              <xs:element name="HInstrumentNo" msprop:Generator_ColumnVarNameInTable="columnHInstrumentNo" msprop:Generator_ColumnPropNameInRow="HInstrumentNo" msprop:Generator_ColumnPropNameInTable="HInstrumentNoColumn" msprop:Generator_UserColumnName="HInstrumentNo" type="xs:string" minOccurs="0" />
+              <xs:element name="HInstrumentDate" msprop:Generator_ColumnVarNameInTable="columnHInstrumentDate" msprop:Generator_ColumnPropNameInRow="HInstrumentDate" msprop:Generator_ColumnPropNameInTable="HInstrumentDateColumn" msprop:Generator_UserColumnName="HInstrumentDate" type="xs:dateTime" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

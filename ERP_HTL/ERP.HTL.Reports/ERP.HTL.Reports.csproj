@@ -1,0 +1,951 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{8FF22508-65E2-41B3-8844-DBDE0D5F0498}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>atACC.HTL.Reports</RootNamespace>
+    <AssemblyName>ERP.HTL.Reports</AssemblyName>
+    <TargetFrameworkVersion>v4.5.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>X:\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="ERP.ADM.Masters, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>X:\ERP.ADM.Masters.dll</HintPath>
+    </Reference>
+    <Reference Include="ERP.Common">
+      <HintPath>X:\ERP.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="ERP.CommonMessages">
+      <HintPath>X:\ERP.CommonMessages.dll</HintPath>
+    </Reference>
+    <Reference Include="ERP.Framework.NepaliDateConversion, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>X:\ERP.Framework.NepaliDateConversion.dll</HintPath>
+    </Reference>
+    <Reference Include="ERP.HTL.Masters, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>X:\ERP.HTL.Masters.dll</HintPath>
+    </Reference>
+    <Reference Include="ERP.HTL.ORM">
+      <HintPath>X:\ERP.HTL.ORM.dll</HintPath>
+    </Reference>
+    <Reference Include="ERP.HTL.UI, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>X:\ERP.HTL.UI.exe</HintPath>
+    </Reference>
+    <Reference Include="ERPFramework">
+      <HintPath>X:\ERPFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="ERPFramework.UserControls">
+      <HintPath>X:\ERPFramework.UserControls.dll</HintPath>
+    </Reference>
+    <Reference Include="ERPORM">
+      <HintPath>X:\ERPORM.dll</HintPath>
+    </Reference>
+    <Reference Include="CommonExtensions, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>X:\CommonExtensions.dll</HintPath>
+    </Reference>
+    <Reference Include="LocalORM, Version=1.0.2.1, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>X:\LocalORM.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.WinForms, Version=10.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL" />
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.Entity" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Classes\DateTimeExt.cs" />
+    <Compile Include="Classes\SessionClass.cs" />
+    <Compile Include="DataSets\DataSetCheckInAdultDetails.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetCheckInAdultDetails.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSets\DataSetCheckInGuestActivityReport.cs">
+      <DependentUpon>DataSetCheckInGuestActivityReport.xsd</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="DataSets\DataSetCheckInGuestActivityReport.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetCheckInGuestActivityReport.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSets\DataSetCheckInReport.cs">
+      <DependentUpon>DataSetCheckInReport.xsd</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="DataSets\DataSetContactBookReport.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetContactBookReport.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSets\DataSetDailyCollectionReport.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetDailyCollectionReport.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSets\DataSetGuestDetailsReport.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetGuestDetailsReport.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSets\DataSetRoomShiftReport.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetRoomShiftReport.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSets\DataSetDailyConsolidatedReport.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetDailyConsolidatedReport.xsd</DependentUpon>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Compile>
+    <Compile Include="DataSets\DataSetAmenitiesUsedReport.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetAmenitiesUsedReport.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSets\DataSetExtrasUsedReport.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetExtrasUsedReport.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSets\DataSetCheckOutReportTransactionSub.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetCheckOutReportTransactionSub.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSets\DataSetCheckOutReport.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetCheckOutReport.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSets\DataSetComplaintRegisterReport.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetComplaintRegisterReport.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSets\DataSetHallListReport.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetHallListReport.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSets\DataSetRoomListReport.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetRoomListReport.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSets\DataSetLaundryReportHDR.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetLaundryReportHDR.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSets\DataSetLaundryReportSub.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetLaundryReportSub.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSets\DataSetOutOfOrderReport.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetOutOfOrderReport.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSets\DataSetEnquiryReport.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetEnquiryReport.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSets\DataSetCheckInReport.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetCheckInReport.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSets\DataSetAvailabilityReport.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetAvailabilityReport.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSets\DataSetBookingReport.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetBookingReport.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSets\DataSetCheckListHallView1.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetCheckListHallView.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSets\DataSetCheckListRoomView.cs">
+      <DependentUpon>DataSetCheckListRoomView.xsd</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="DataSets\DataSetCheckListRoomView.Designer.cs">
+      <DependentUpon>DataSetCheckListRoomView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DataSets\DataSetCheckListRoomView1.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetCheckListRoomView.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSets\DataSetSessionClose.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetSessionClose.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSets\DataSetTaskRecordingReportHouseKeeping.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetTaskRecordingReportHouseKeeping.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSets\DataSetTaskRecordingReportRoomServiceHDR.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetTaskRecordingReportRoomServiceHDR.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSets\DataSetTaskRecordingReportRoomServiceSub.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetTaskRecordingReportRoomServiceSub.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\frmAvailabilityReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\frmAvailabilityReport.Designer.cs">
+      <DependentUpon>frmAvailabilityReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\frmBookingReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\frmBookingReport.Designer.cs">
+      <DependentUpon>frmBookingReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\frmCheckInAdultDetailsReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\frmCheckInAdultDetailsReport.Designer.cs">
+      <DependentUpon>frmCheckInAdultDetailsReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\frmCheckInReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\frmCheckInReport.Designer.cs">
+      <DependentUpon>frmCheckInReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\frmContactBookReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\frmContactBookReport.Designer.cs">
+      <DependentUpon>frmContactBookReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\frmCheckInGuestActivityReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\frmCheckInGuestActivityReport.Designer.cs">
+      <DependentUpon>frmCheckInGuestActivityReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\frmDailyCollectionReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\frmDailyCollectionReport.Designer.cs">
+      <DependentUpon>frmDailyCollectionReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\frmGuestDetailsReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\frmGuestDetailsReport.Designer.cs">
+      <DependentUpon>frmGuestDetailsReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\frmHallListReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\frmHallListReport.Designer.cs">
+      <DependentUpon>frmHallListReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\frmCheckListRoom.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\frmCheckListRoom.Designer.cs">
+      <DependentUpon>frmCheckListRoom.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\frmRoomListReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\frmRoomListReport.Designer.cs">
+      <DependentUpon>frmRoomListReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\frmCheckOutReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\frmCheckOutReport.Designer.cs">
+      <DependentUpon>frmCheckOutReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\frmCloseCashReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\frmCloseCashReport.Designer.cs">
+      <DependentUpon>frmCloseCashReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\frmComplaintRegisterReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\frmComplaintRegisterReport.Designer.cs">
+      <DependentUpon>frmComplaintRegisterReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\frmDailyConsolidatedReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\frmDailyConsolidatedReport.Designer.cs">
+      <DependentUpon>frmDailyConsolidatedReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\frmEnquiryReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\frmEnquiryReport.Designer.cs">
+      <DependentUpon>frmEnquiryReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\frmExtrasUsedReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\frmExtrasUsedReport.Designer.cs">
+      <DependentUpon>frmExtrasUsedReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\frmLaundryReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\frmLaundryReport.Designer.cs">
+      <DependentUpon>frmLaundryReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\frmOutOfOrderReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\frmOutOfOrderReport.Designer.cs">
+      <DependentUpon>frmOutOfOrderReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\frmRoomShiftReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\frmRoomShiftReport.Designer.cs">
+      <DependentUpon>frmRoomShiftReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\frmSessionClose.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\frmSessionClose.Designer.cs">
+      <DependentUpon>frmSessionClose.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\frmSessionListView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\frmSessionListView.Designer.cs">
+      <DependentUpon>frmSessionListView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\frmTaskRecordingReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\frmTaskRecordingReport.Designer.cs">
+      <DependentUpon>frmTaskRecordingReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+      <DependentUpon>Settings.settings</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <EmbeddedResource Include="Forms\frmAvailabilityReport.ar-QA.resx">
+      <DependentUpon>frmAvailabilityReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmAvailabilityReport.resx">
+      <DependentUpon>frmAvailabilityReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmBookingReport.ar-QA.resx">
+      <DependentUpon>frmBookingReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmBookingReport.resx">
+      <DependentUpon>frmBookingReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmCheckInAdultDetailsReport.ar-QA.resx">
+      <DependentUpon>frmCheckInAdultDetailsReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmCheckInAdultDetailsReport.resx">
+      <DependentUpon>frmCheckInAdultDetailsReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmCheckInGuestActivityReport.ar-QA.resx">
+      <DependentUpon>frmCheckInGuestActivityReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmCheckInGuestActivityReport.resx">
+      <DependentUpon>frmCheckInGuestActivityReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmCheckInReport.ar-QA.resx">
+      <DependentUpon>frmCheckInReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmCheckInReport.resx">
+      <DependentUpon>frmCheckInReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmCheckOutReport.ar-QA.resx">
+      <DependentUpon>frmCheckOutReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmCloseCashReport.ar-QA.resx">
+      <DependentUpon>frmCloseCashReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmComplaintRegisterReport.ar-QA.resx">
+      <DependentUpon>frmComplaintRegisterReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmContactBookReport.ar-QA.resx">
+      <DependentUpon>frmContactBookReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmContactBookReport.resx">
+      <DependentUpon>frmContactBookReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmDailyCollectionReport.ar-QA.resx">
+      <DependentUpon>frmDailyCollectionReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmDailyCollectionReport.resx">
+      <DependentUpon>frmDailyCollectionReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmDailyConsolidatedReport.ar-QA.resx">
+      <DependentUpon>frmDailyConsolidatedReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmEnquiryReport.ar-QA.resx">
+      <DependentUpon>frmEnquiryReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmExtrasUsedReport.ar-QA.resx">
+      <DependentUpon>frmExtrasUsedReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmGuestDetailsReport.ar-QA.resx">
+      <DependentUpon>frmGuestDetailsReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmGuestDetailsReport.resx">
+      <DependentUpon>frmGuestDetailsReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmHallListReport.ar-QA.resx">
+      <DependentUpon>frmHallListReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmHallListReport.resx">
+      <DependentUpon>frmHallListReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmCheckListRoom.resx">
+      <DependentUpon>frmCheckListRoom.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmLaundryReport.ar-QA.resx">
+      <DependentUpon>frmLaundryReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmOutOfOrderReport.ar-QA.resx">
+      <DependentUpon>frmOutOfOrderReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmRoomListReport.ar-QA.resx">
+      <DependentUpon>frmRoomListReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmRoomListReport.resx">
+      <DependentUpon>frmRoomListReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmCheckOutReport.resx">
+      <DependentUpon>frmCheckOutReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmCloseCashReport.resx">
+      <DependentUpon>frmCloseCashReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmComplaintRegisterReport.resx">
+      <DependentUpon>frmComplaintRegisterReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmDailyConsolidatedReport.resx">
+      <DependentUpon>frmDailyConsolidatedReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmEnquiryReport.resx">
+      <DependentUpon>frmEnquiryReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmExtrasUsedReport.resx">
+      <DependentUpon>frmExtrasUsedReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmLaundryReport.resx">
+      <DependentUpon>frmLaundryReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmOutOfOrderReport.resx">
+      <DependentUpon>frmOutOfOrderReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmRoomShiftReport.ar-QA.resx">
+      <DependentUpon>frmRoomShiftReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmRoomShiftReport.resx">
+      <DependentUpon>frmRoomShiftReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmSessionClose.resx">
+      <DependentUpon>frmSessionClose.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmSessionListView.resx">
+      <DependentUpon>frmSessionListView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmTaskRecordingReport.ar-QA.resx">
+      <DependentUpon>frmTaskRecordingReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmTaskRecordingReport.resx">
+      <DependentUpon>frmTaskRecordingReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="HTL.Reports\rptDailyCollectionReport.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="DataSets\DataSetDailyCollectionReport.xsc">
+      <DependentUpon>DataSetDailyCollectionReport.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\DataSetDailyCollectionReport.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetDailyCollectionReport.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSets\DataSetDailyCollectionReport.xss">
+      <DependentUpon>DataSetDailyCollectionReport.xsd</DependentUpon>
+    </None>
+    <None Include="HTL.Reports\rptCheckInGuestActivityReportDateWise.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="HTL.Reports\rptCheckInGuestActivityReportDateWiseSub.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="HTL.Reports\rptCheckInGuestActivityReport.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="DataSets\DataSetCheckInGuestActivityReport.xsc">
+      <DependentUpon>DataSetCheckInGuestActivityReport.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\DataSetCheckInGuestActivityReport.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetCheckInGuestActivityReport.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSets\DataSetCheckInGuestActivityReport.xss">
+      <DependentUpon>DataSetCheckInGuestActivityReport.xsd</DependentUpon>
+    </None>
+    <None Include="HTL.Reports\rptCheckInRMSSub.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="HTL.Reports\rptCheckInLaundryDetailSub.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="HTL.Reports\rptCheckInRoomServiceDetailSub.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="HTL.Reports\rptCheckOutRefund.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="HTL.Reports\rptCheckOutPayment.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="HTL.Reports\rptCheckInPayment.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="HTL.Reports\rptCheckInBookingAdvance.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="HTL.Reports\rptCheckOutReportDetail.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="HTL.Reports\rptCheckOutReportDetailSub.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="HTL.Reports\rptCheckInReportDetailSub.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="HTL.Reports\rptCheckInReportDetail.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="HTL.Reports\rptCheckInAdultDetails.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="DataSets\DataSetCheckInAdultDetails.xsc">
+      <DependentUpon>DataSetCheckInAdultDetails.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\DataSetCheckInAdultDetails.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetCheckInAdultDetails.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSets\DataSetCheckInAdultDetails.xss">
+      <DependentUpon>DataSetCheckInAdultDetails.xsd</DependentUpon>
+    </None>
+    <None Include="HTL.Reports\rptCloseSession.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="DataSets\DataSetSessionClose.xsc">
+      <DependentUpon>DataSetSessionClose.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\DataSetSessionClose.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetSessionClose.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSets\DataSetSessionClose.xss">
+      <DependentUpon>DataSetSessionClose.xsd</DependentUpon>
+    </None>
+    <None Include="HTL.Reports\rptContactBookReport.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="app.config" />
+    <None Include="DataSets\DataSetContactBookReport.xsc">
+      <DependentUpon>DataSetContactBookReport.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\DataSetContactBookReport.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetContactBookReport.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSets\DataSetContactBookReport.xss">
+      <DependentUpon>DataSetContactBookReport.xsd</DependentUpon>
+    </None>
+    <None Include="HTL.Reports\rptGuestDetailsReport.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="HTL.Reports\rptRoomShiftReport.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="DataSets\DataSetGuestDetailsReport.xsc">
+      <DependentUpon>DataSetGuestDetailsReport.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\DataSetGuestDetailsReport.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetGuestDetailsReport.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DataSets\DataSetGuestDetailsReport.xss">
+      <DependentUpon>DataSetGuestDetailsReport.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\DataSetRoomShiftReport.xsc">
+      <DependentUpon>DataSetRoomShiftReport.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\DataSetRoomShiftReport.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetRoomShiftReport.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DataSets\DataSetRoomShiftReport.xss">
+      <DependentUpon>DataSetRoomShiftReport.xsd</DependentUpon>
+    </None>
+    <None Include="HTL.Reports\rptAmenitiesUsedReport.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="HTL.Reports\rptAvailabilityReport.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="HTL.Reports\rptBookingReport.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="HTL.Reports\rptCheckInReport.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="HTL.Reports\rptCheckOutReport.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="HTL.Reports\rptCheckOutReportTransactionSub.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="HTL.Reports\rptComplaintRegisterReport.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="HTL.Reports\rptDailyConsolidatedReport.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="HTL.Reports\rptEnquiryReport.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="HTL.Reports\rptExtrasUsedReport.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="HTL.Reports\rptHallListReport.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="HTL.Reports\rptLaundryReportHDR.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="HTL.Reports\rptLaundryReportSub.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="HTL.Reports\rptOutOfOrderReport.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="HTL.Reports\rptRoomListReport.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="HTL.Reports\rptTaskRecordingReportHouseKeeping.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="HTL.Reports\rptTaskRecordingReportRoomServiceHDR.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="HTL.Reports\rptTaskRecordingReportRoomServiceSub.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="DataSets\DataSetDailyConsolidatedReport.xsc">
+      <DependentUpon>DataSetDailyConsolidatedReport.xsd</DependentUpon>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="DataSets\DataSetDailyConsolidatedReport.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetDailyConsolidatedReport.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="DataSets\DataSetDailyConsolidatedReport.xss">
+      <DependentUpon>DataSetDailyConsolidatedReport.xsd</DependentUpon>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="DataSets\DataSetAmenitiesUsedReport.xsc">
+      <DependentUpon>DataSetAmenitiesUsedReport.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\DataSetAmenitiesUsedReport.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetAmenitiesUsedReport.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DataSets\DataSetAmenitiesUsedReport.xss">
+      <DependentUpon>DataSetAmenitiesUsedReport.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\DataSetExtrasUsedReport.xsc">
+      <DependentUpon>DataSetExtrasUsedReport.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\DataSetExtrasUsedReport.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetExtrasUsedReport.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DataSets\DataSetExtrasUsedReport.xss">
+      <DependentUpon>DataSetExtrasUsedReport.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\DataSetCheckOutReportTransactionSub.xsc">
+      <DependentUpon>DataSetCheckOutReportTransactionSub.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\DataSetCheckOutReportTransactionSub.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetCheckOutReportTransactionSub.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DataSets\DataSetCheckOutReportTransactionSub.xss">
+      <DependentUpon>DataSetCheckOutReportTransactionSub.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\DataSetCheckOutReport.xsc">
+      <DependentUpon>DataSetCheckOutReport.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\DataSetCheckOutReport.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetCheckOutReport.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DataSets\DataSetCheckOutReport.xss">
+      <DependentUpon>DataSetCheckOutReport.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\DataSetComplaintRegisterReport.xsc">
+      <DependentUpon>DataSetComplaintRegisterReport.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\DataSetComplaintRegisterReport.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetComplaintRegisterReport.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DataSets\DataSetComplaintRegisterReport.xss">
+      <DependentUpon>DataSetComplaintRegisterReport.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\DataSetHallListReport.xsc">
+      <DependentUpon>DataSetHallListReport.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\DataSetHallListReport.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetHallListReport.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DataSets\DataSetHallListReport.xss">
+      <DependentUpon>DataSetHallListReport.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\DataSetRoomListReport.xsc">
+      <DependentUpon>DataSetRoomListReport.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\DataSetRoomListReport.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetRoomListReport.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DataSets\DataSetRoomListReport.xss">
+      <DependentUpon>DataSetRoomListReport.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\DataSetLaundryReportHDR.xsc">
+      <DependentUpon>DataSetLaundryReportHDR.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\DataSetLaundryReportHDR.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetLaundryReportHDR.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DataSets\DataSetLaundryReportHDR.xss">
+      <DependentUpon>DataSetLaundryReportHDR.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\DataSetLaundryReportSub.xsc">
+      <DependentUpon>DataSetLaundryReportSub.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\DataSetLaundryReportSub.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetLaundryReportSub.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DataSets\DataSetLaundryReportSub.xss">
+      <DependentUpon>DataSetLaundryReportSub.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\DataSetOutOfOrderReport.xsc">
+      <DependentUpon>DataSetOutOfOrderReport.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\DataSetOutOfOrderReport.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetOutOfOrderReport.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DataSets\DataSetOutOfOrderReport.xss">
+      <DependentUpon>DataSetOutOfOrderReport.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\DataSetEnquiryReport.xsc">
+      <DependentUpon>DataSetEnquiryReport.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\DataSetEnquiryReport.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetEnquiryReport.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DataSets\DataSetEnquiryReport.xss">
+      <DependentUpon>DataSetEnquiryReport.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\DataSetCheckInReport.xsc">
+      <DependentUpon>DataSetCheckInReport.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\DataSetCheckInReport.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetCheckInReport.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DataSets\DataSetCheckInReport.xss">
+      <DependentUpon>DataSetCheckInReport.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\DataSetAvailabilityReport.xsc">
+      <DependentUpon>DataSetAvailabilityReport.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\DataSetAvailabilityReport.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetAvailabilityReport.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DataSets\DataSetAvailabilityReport.xss">
+      <DependentUpon>DataSetAvailabilityReport.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\DataSetBookingReport.xsc">
+      <DependentUpon>DataSetBookingReport.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\DataSetBookingReport.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetBookingReport.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DataSets\DataSetBookingReport.xss">
+      <DependentUpon>DataSetBookingReport.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\DataSetCheckListHallView.xsc">
+      <DependentUpon>DataSetCheckListHallView.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\DataSetCheckListHallView.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetCheckListHallView1.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DataSets\DataSetCheckListHallView.xss">
+      <DependentUpon>DataSetCheckListHallView.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\DataSetCheckListRoomView.xsc">
+      <DependentUpon>DataSetCheckListRoomView.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\DataSetCheckListRoomView.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetCheckListRoomView1.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DataSets\DataSetCheckListRoomView.xss">
+      <DependentUpon>DataSetCheckListRoomView.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\DataSetTaskRecordingReportHouseKeeping.xsc">
+      <DependentUpon>DataSetTaskRecordingReportHouseKeeping.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\DataSetTaskRecordingReportHouseKeeping.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetTaskRecordingReportHouseKeeping.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DataSets\DataSetTaskRecordingReportHouseKeeping.xss">
+      <DependentUpon>DataSetTaskRecordingReportHouseKeeping.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\DataSetTaskRecordingReportRoomServiceHDR.xsc">
+      <DependentUpon>DataSetTaskRecordingReportRoomServiceHDR.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\DataSetTaskRecordingReportRoomServiceHDR.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetTaskRecordingReportRoomServiceHDR.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DataSets\DataSetTaskRecordingReportRoomServiceHDR.xss">
+      <DependentUpon>DataSetTaskRecordingReportRoomServiceHDR.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\DataSetTaskRecordingReportRoomServiceSub.xsc">
+      <DependentUpon>DataSetTaskRecordingReportRoomServiceSub.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\DataSetTaskRecordingReportRoomServiceSub.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetTaskRecordingReportRoomServiceSub.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DataSets\DataSetTaskRecordingReportRoomServiceSub.xss">
+      <DependentUpon>DataSetTaskRecordingReportRoomServiceSub.xsd</DependentUpon>
+    </None>
+    <None Include="HTL.Reports\rptCheckListHallView.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="HTL.Reports\rptCheckListRoomView.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

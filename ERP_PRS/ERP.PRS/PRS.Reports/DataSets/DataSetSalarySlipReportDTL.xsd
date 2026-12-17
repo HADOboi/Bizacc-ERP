@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="DataSetSalarySlipReportDTL" targetNamespace="http://tempuri.org/DataSetSalarySlipReportDTL.xsd" xmlns:mstns="http://tempuri.org/DataSetSalarySlipReportDTL.xsd" xmlns="http://tempuri.org/DataSetSalarySlipReportDTL.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections>
+          <Connection ConnectionStringObject="Data Source=ACER-PC;Initial Catalog=ashibak;Integrated Security=True" IsAppSettingsProperty="false" Modifier="Assembly" Name="acer-pc.ashibak.dbo" ParameterPrefix="@" Provider="System.Data.SqlClient" />
+        </Connections>
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="DataSetSalarySlipReportDTL" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="DataSetSalarySlipReportDTL" msprop:Generator_UserDSName="DataSetSalarySlipReportDTL">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="SPPRS_SalarySlipReportDTL" msprop:Generator_TableClassName="SPPRS_SalarySlipReportDTLDataTable" msprop:Generator_TableVarName="tableSPPRS_SalarySlipReportDTL" msprop:Generator_TablePropName="SPPRS_SalarySlipReportDTL" msprop:Generator_RowDeletingName="SPPRS_SalarySlipReportDTLRowDeleting" msprop:Generator_RowChangingName="SPPRS_SalarySlipReportDTLRowChanging" msprop:Generator_RowEvHandlerName="SPPRS_SalarySlipReportDTLRowChangeEventHandler" msprop:Generator_RowDeletedName="SPPRS_SalarySlipReportDTLRowDeleted" msprop:Generator_UserTableName="SPPRS_SalarySlipReportDTL" msprop:Generator_RowChangedName="SPPRS_SalarySlipReportDTLRowChanged" msprop:Generator_RowEvArgName="SPPRS_SalarySlipReportDTLRowChangeEvent" msprop:Generator_RowClassName="SPPRS_SalarySlipReportDTLRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="ComponentName" msprop:Generator_ColumnVarNameInTable="columnComponentName" msprop:Generator_ColumnPropNameInRow="ComponentName" msprop:Generator_ColumnPropNameInTable="ComponentNameColumn" msprop:Generator_UserColumnName="ComponentName" type="xs:decimal" minOccurs="0" />
+              <xs:element name="Value" msprop:Generator_ColumnVarNameInTable="columnValue" msprop:Generator_ColumnPropNameInRow="Value" msprop:Generator_ColumnPropNameInTable="ValueColumn" msprop:Generator_UserColumnName="Value" type="xs:decimal" minOccurs="0" />
+              <xs:element name="ComponentType" msprop:Generator_ColumnVarNameInTable="columnComponentType" msprop:Generator_ColumnPropNameInRow="ComponentType" msprop:Generator_ColumnPropNameInTable="ComponentTypeColumn" msprop:Generator_UserColumnName="ComponentType" type="xs:decimal" minOccurs="0" />
+              <xs:element name="NetAmount" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnNetAmount" msprop:Generator_ColumnPropNameInRow="NetAmount" msprop:Generator_ColumnPropNameInTable="NetAmountColumn" msprop:Generator_UserColumnName="NetAmount" type="xs:decimal" minOccurs="0" />
+              <xs:element name="PaymentAmount" msprop:Generator_ColumnVarNameInTable="columnPaymentAmount" msprop:Generator_ColumnPropNameInRow="PaymentAmount" msprop:Generator_ColumnPropNameInTable="PaymentAmountColumn" msprop:Generator_UserColumnName="PaymentAmount" type="xs:decimal" minOccurs="0" />
+              <xs:element name="Balance" msprop:Generator_ColumnVarNameInTable="columnBalance" msprop:Generator_ColumnPropNameInRow="Balance" msprop:Generator_ColumnPropNameInTable="BalanceColumn" msprop:Generator_UserColumnName="Balance" type="xs:string" minOccurs="0" />
+              <xs:element name="AmountInWords" msprop:Generator_ColumnVarNameInTable="columnAmountInWords" msprop:Generator_ColumnPropNameInRow="AmountInWords" msprop:Generator_ColumnPropNameInTable="AmountInWordsColumn" msprop:Generator_UserColumnName="AmountInWords" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

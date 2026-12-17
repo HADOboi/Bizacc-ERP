@@ -1,0 +1,425 @@
+﻿<#@ template debug="false" hostspecific="false" language="C#" #>
+<#@ output extension=".cs" #>
+<#@ assembly name="System.Data.dll" #>
+<#@ assembly name="System.Xml.dll" #>
+<#@ assembly name="X:\System.Data.SqlServerCe.dll" #>
+<#@ import namespace="System.Data.SqlClient" #>
+<#@ import namespace="System.Data" #>
+<#@ import namespace="System.Xml" #>
+<#@ import namespace="System.Data.SqlServerCe" #>
+
+<# 
+	SqlConnection conn;
+	SqlDataAdapter dad;
+	string connStr = "Data Source=HP\\SQLEXPRESS_2014;Initial Catalog=development;User ID=atUser;Password=at123";
+	//Mastertypes
+	conn = new SqlConnection(connStr);
+	dad = new SqlDataAdapter("select Replace(Name,' ','') as Name,id from [TB_ADM_MasterType] where Name!='' ", conn);
+	DataTable dtMTypes=new DataTable();
+	dad.Fill(dtMTypes);
+
+	//Mastervalues
+	conn = new SqlConnection(connStr);
+	dad = new SqlDataAdapter("select Replace(Replace(Replace(Replace(Replace(Replace(Replace(Replace(Replace(Replace(Name,' ',''),'´',''),'.',''),')',''),'(',''),'-',''),'&',''),',',''),']',''),'[','') as Name,id,FK_MasterTypeID from [TB_ADM_MasterValue] where isnull(isUserDefined,0)=0 and Name!='' and id!=152 and id!=280", conn);
+	DataTable dtMValues=new DataTable();
+	dad.Fill(dtMValues);
+
+	//ANISettings
+	conn = new SqlConnection(connStr);
+	dad = new SqlDataAdapter("SELECT [id] ,Replace([SettingsName],' ','') as SettingsName  FROM [TB_ANI_ANISetings]", conn);
+	DataTable dtANISettings=new DataTable();
+	dad.Fill(dtANISettings);
+
+
+	//ANIVariables
+	conn = new SqlConnection(connStr);
+	dad = new SqlDataAdapter("SELECT [id] ,Replace([settingsName],' ','') as SettingsName  FROM [TB_ANI_ANIVariables]", conn);
+	DataTable dtANIVariables=new DataTable();
+	dad.Fill(dtANIVariables);
+
+	//Menu
+	conn = new SqlConnection(connStr);
+	dad = new SqlDataAdapter(@"SELECT [TB_AFK_MenuDetails].id, concat(TB_AFK_Modules.ShortName,'_',
+	Replace([TB_AFK_MenuDetails].MenuName,' ','')) as MenuName
+  FROM [TB_AFK_MenuDetails] JOIN TB_AFK_Modules on (TB_AFK_Modules.id=[TB_AFK_MenuDetails].FK_ModuleID)", conn);
+	DataTable dtContextIDs=new DataTable();
+	dad.Fill(dtContextIDs);
+
+	//LoginSettings
+	conn = new SqlConnection(connStr);
+	dad = new SqlDataAdapter("SELECT [id],replace(replace([SettingsName],' ',''),'<','LessThan') As SettingsName FROM [TB_ADM_LoginSetting]", conn);
+	DataTable dtLogInSettings=new DataTable();
+	dad.Fill(dtLogInSettings);
+
+	 // Local Setting
+    SqlCeConnection connLocal;
+    SqlCeDataAdapter dadLocal;
+    connLocal = new SqlCeConnection("Data Source=X:\\SettingsDb.sdf;Password=atl@123;Persist Security Info=True");
+    connLocal.Open();
+    dadLocal = new SqlCeDataAdapter("select id,SettingsName,SettingsCaption,Value from tblLocalSetting", connLocal);
+    DataTable dtLocalSettings = new DataTable();
+    dadLocal.Fill(dtLocalSettings);
+
+	 // Local Variable
+	dadLocal = new SqlCeDataAdapter("select id,VariableName,LocalValue from tblLocalVariable", connLocal);
+    DataTable dtLocalVariable = new DataTable();
+    dadLocal.Fill(dtLocalVariable);
+
+	// Calendars
+	dadLocal = new SqlCeDataAdapter("select id,Replace(Name,' ','') as Name,Status from tblCalendar", connLocal);
+    DataTable dtCalendars = new DataTable();
+    dadLocal.Fill(dtCalendars);
+	// Registration Modes
+	dadLocal = new SqlCeDataAdapter("select id,Replace(Name,' ','') as Name from tblRegistrationMode ", connLocal);
+    DataTable dtRegistrationModes = new DataTable();
+    dadLocal.Fill(dtRegistrationModes);
+	// Editions
+	dadLocal = new SqlCeDataAdapter("select id,Replace(Name,' ','') as Name from tblEdition ", connLocal);
+    DataTable dtEditions = new DataTable();
+    dadLocal.Fill(dtEditions);
+
+	//OtherSettings
+	conn = new SqlConnection(connStr);
+	dad = new SqlDataAdapter("SELECT [id] ,Replace([settingsName],' ','') as SettingsName  FROM [TB_ADM_OtherSetting]", conn);
+	DataTable dtOtherSettings=new DataTable();
+	dad.Fill(dtOtherSettings);
+
+	//Built-In Account Groups
+	conn = new SqlConnection(connStr);
+	dad = new SqlDataAdapter("SELECT [id] ,Replace(Replace(Replace(Replace(Replace(Replace(Replace(Replace(Replace(GroupName,' ',''),'´',''),'.',''),')',''),'(',''),'-',''),'&',''),',',''),'/','') as GroupName  FROM [TB_ANI_AccountGroup] WHERE [BuiltIn]=1", conn);
+	DataTable dtAccountGroup=new DataTable();
+	dad.Fill(dtAccountGroup);
+
+	//Built-In Account Ledgers
+	conn = new SqlConnection(connStr);
+	dad = new SqlDataAdapter("SELECT [id] ,Replace(Replace(Replace(Replace(Replace(Replace(Replace(Replace(Replace(LedgerName + '_' + convert(varchar(20),id),' ',''),'´',''),'.',''),')',''),'(',''),'-',''),'&',''),',',''),'/','') as LedgerName  FROM [TB_ANI_AccountLedger] WHERE [BuiltIn]=1", conn);
+	DataTable dtAccountLedgers=new DataTable();
+	dad.Fill(dtAccountLedgers);
+
+	
+#>
+			
+
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+
+namespace atACC.CommonExtensions
+{
+	public class EnumsT4
+    {
+        public static string Company { get { return "Company"; } }
+        public static string CompanyAddress { get { return "CompanyAddress"; } }
+        public static string LoginLocation { get { return "LoginLocation"; } }
+        public static string LoginUserName { get { return "LoginUserName"; } }
+        
+
+    }
+  // Ani Variables
+  public enum ENAniVariables
+    {
+<#	for(int i=0; i< dtANIVariables.Rows.Count; i++)		
+	{												
+		if (i==dtANIVariables.Rows.Count-1)					
+		{											
+#>
+		<#=dtANIVariables.Rows[i]["SettingsName"].ToString()	#> = <#=dtANIVariables.Rows[i]["id"].ToString()#>
+<#		}											
+		else											
+		{											
+#>
+		<#=dtANIVariables.Rows[i]["SettingsName"].ToString()	#> = <#=dtANIVariables.Rows[i]["id"].ToString()#>,
+<#		
+		}											
+	}												
+#>
+	}
+  //Master Types
+    public enum ENMasterTypeT4
+    {
+<#	for(int i=0; i< dtMTypes.Rows.Count; i++)		
+	{												
+		if (i==dtMTypes.Rows.Count-1)					
+		{											
+#>
+		<#=dtMTypes.Rows[i]["Name"].ToString()	#> = <#=dtMTypes.Rows[i]["id"].ToString()#>
+<#		}											
+		else											
+		{											
+#>
+		<#=dtMTypes.Rows[i]["Name"].ToString()	#> = <#=dtMTypes.Rows[i]["id"].ToString()#>,
+<#		
+		}											
+	}												
+#>
+	}
+
+	//Master Values
+<#	
+	DataView dv=dtMValues.DefaultView;
+	for(int i=0; i< dtMTypes.Rows.Count; i++)		
+	{												
+#>
+	public enum ENMV<#=dtMTypes.Rows[i]["Name"].ToString()	#>
+	{
+<# 	
+		dv.RowFilter="FK_MasterTypeID = " + dtMTypes.Rows[i]["id"].ToString();
+		for(int j=0; j < dv.Count; j++)
+		{
+#>
+		<#=dv[j]["Name"].ToString()	#> = <#=dv[j]["id"].ToString()#><#
+			if(j!=dv.Count - 1)
+			{
+#>,
+<#
+			}
+			else
+			{
+#>
+
+<#
+			}
+#>
+<#
+		}
+#>
+	}
+<#	
+	}												
+#>
+
+//ANI Settings
+    public enum ENANISettings
+    {
+<#	
+	for(int i=0; i< dtANISettings.Rows.Count; i++)		
+	{
+#>		<#=dtANISettings.Rows[i]["SettingsName"].ToString()	#> = <#=dtANISettings.Rows[i]["id"].ToString()#><#
+		if (i!=dtANISettings.Rows.Count-1)					
+		{											
+#>,	
+<#
+		}
+		else
+			{
+#>
+
+<#
+			}																						
+	}												
+#>
+	}
+ //Local Settings
+    public enum ENLocalSettings
+    {
+<#	
+	for(int i=0; i< dtLocalSettings.Rows.Count; i++)		
+	{
+#>		<#=dtLocalSettings.Rows[i]["SettingsName"].ToString()	#> = <#=dtLocalSettings.Rows[i]["id"].ToString()#><#
+		if (i!=dtLocalSettings.Rows.Count-1)					
+		{											
+#>,	
+<#
+		}
+		else
+			{
+#>
+
+<#
+			}																						
+	}												
+#>
+	}
+	//Local Variables
+    public enum ENLocalVariable
+    {
+<#	
+	for(int i=0; i< dtLocalVariable.Rows.Count; i++)		
+	{
+#>		<#=dtLocalVariable.Rows[i]["VariableName"].ToString()	#> = <#=dtLocalVariable.Rows[i]["id"].ToString()#><#
+		if (i!=dtLocalSettings.Rows.Count-1)					
+		{											
+#>,	
+<#
+		}
+		else
+			{
+#>
+
+<#
+			}																						
+	}												
+#>
+	}
+	 //Calendar List
+    public enum ENCalendars
+    {
+<#	
+	for(int i=0; i< dtCalendars.Rows.Count; i++)		
+	{
+#>		<#=dtCalendars.Rows[i]["Name"].ToString()	#> = <#=dtCalendars.Rows[i]["id"].ToString()#><#
+		if (i!=dtCalendars.Rows.Count-1)					
+		{											
+#>,	
+<#
+		}
+		else
+			{
+#>
+
+<#
+			}																						
+	}												
+#>
+	}
+	 //Registration Modes
+    public enum ENRegistrationModes
+    {
+<#	
+	for(int i=0; i< dtRegistrationModes.Rows.Count; i++)		
+	{
+#>		<#=dtRegistrationModes.Rows[i]["Name"].ToString()	#> = <#=dtRegistrationModes.Rows[i]["id"].ToString()#><#
+		if (i!=dtRegistrationModes.Rows.Count-1)					
+		{											
+#>,	
+<#
+		}
+		else
+			{
+#>
+
+<#
+			}																						
+	}												
+#>
+	}
+	 //Editions
+    public enum ENEditions
+    {
+<#	
+	for(int i=0; i< dtEditions.Rows.Count; i++)		
+	{
+#>		<#=dtEditions.Rows[i]["Name"].ToString()	#> = <#=dtEditions.Rows[i]["id"].ToString()#><#
+		if (i!=dtEditions.Rows.Count-1)					
+		{											
+#>,	
+<#
+		}
+		else
+			{
+#>
+
+<#
+			}																						
+	}												
+#>
+	}
+ //ContextIds
+    public enum EnContextID
+    {
+<#	
+	for(int i=0; i< dtContextIDs.Rows.Count; i++)		
+	{
+#>		<#=dtContextIDs.Rows[i]["MenuName"].ToString()	#> = <#=dtContextIDs.Rows[i]["id"].ToString()#><#
+		if (i!=dtContextIDs.Rows.Count-1)					
+		{											
+#>,	
+<#
+		}
+		else
+			{
+#>
+
+<#
+			}																						
+	}												
+#>
+	}
+
+	// Log In Settings
+  public enum ENLogInSettings
+    {
+<#	for(int i=0; i< dtLogInSettings.Rows.Count; i++)		
+	{												
+		if (i==dtLogInSettings.Rows.Count-1)					
+		{											
+#>
+		<#=dtLogInSettings.Rows[i]["SettingsName"].ToString()	#> = <#=dtLogInSettings.Rows[i]["id"].ToString()#>
+<#		}											
+		else											
+		{											
+#>
+		<#=dtLogInSettings.Rows[i]["SettingsName"].ToString()	#> = <#=dtLogInSettings.Rows[i]["id"].ToString()#>,
+<#		
+		}											
+	}												
+#>
+	}
+
+	//OtherSettings
+    public enum ENOtherSettings
+    {
+<#	
+	for(int i=0; i< dtOtherSettings.Rows.Count; i++)		
+	{
+#>		<#=dtOtherSettings.Rows[i]["SettingsName"].ToString()	#> = <#=dtOtherSettings.Rows[i]["id"].ToString()#><#
+		if (i!=dtOtherSettings.Rows.Count-1)					
+		{											
+#>,	
+<#
+		}
+		else
+			{
+#>
+
+<#
+			}																						
+	}												
+#>
+	}
+
+ //AccountGroups
+    public enum ENAccountGroups
+    {
+<#	
+	for(int i=0; i< dtAccountGroup.Rows.Count; i++)		
+	{
+#>		<#=dtAccountGroup.Rows[i]["GroupName"].ToString()	#> = <#=dtAccountGroup.Rows[i]["id"].ToString()#><#
+		if (i!=dtAccountGroup.Rows.Count-1)					
+		{											
+#>,	
+<#
+		}
+		else
+			{
+#>
+
+<#
+			}																						
+	}						
+	#>
+	}
+	 //AccountLedgers
+    public enum ENAccountLedgers
+    {
+<#	
+	for(int i=0; i< dtAccountLedgers.Rows.Count; i++)		
+	{
+#>		<#=dtAccountLedgers.Rows[i]["LedgerName"].ToString()	#> = <#=dtAccountLedgers.Rows[i]["id"].ToString()#><#
+		if (i!=dtAccountLedgers.Rows.Count-1)					
+		{											
+#>,	
+<#
+		}
+		else
+			{
+#>
+
+<#
+			}																						
+	}									
+#>
+	}
+
+}

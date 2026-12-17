@@ -1,0 +1,27 @@
+<cac:InvoiceLine>
+        <cbc:ID>{ID}</cbc:ID>
+        <cbc:InvoicedQuantity>{QTY}</cbc:InvoicedQuantity>
+        <cbc:LineExtensionAmount currencyID="SAR">{LINEEXTENSIONAMOUNT}</cbc:LineExtensionAmount>
+        <cac:TaxTotal>
+            <cbc:TaxAmount currencyID="SAR">{TAXTOTAL}</cbc:TaxAmount>
+            <cbc:RoundingAmount currencyID="SAR">{ROUNDAMOUNT}</cbc:RoundingAmount>
+        </cac:TaxTotal>
+        <cac:Item>
+            <cbc:Name>{ITEMNAME}</cbc:Name>
+            <cac:ClassifiedTaxCategory>
+                <cbc:ID>{TAXCODE}</cbc:ID>
+                <cbc:Percent>{TAXPERC}</cbc:Percent>
+                <cac:TaxScheme>
+                    <cbc:ID>VAT</cbc:ID>
+                </cac:TaxScheme>
+            </cac:ClassifiedTaxCategory>
+        </cac:Item>
+        <cac:Price>
+            <cbc:PriceAmount currencyID="SAR">{PRICEAMOUNT}</cbc:PriceAmount>
+            <cac:AllowanceCharge>
+                <cbc:ChargeIndicator>false</cbc:ChargeIndicator>
+                <cbc:AllowanceChargeReason>discount</cbc:AllowanceChargeReason>
+                <cbc:Amount currencyID="SAR">{ITEMDISCOUNT}</cbc:Amount>
+            </cac:AllowanceCharge>
+        </cac:Price>
+    </cac:InvoiceLine>

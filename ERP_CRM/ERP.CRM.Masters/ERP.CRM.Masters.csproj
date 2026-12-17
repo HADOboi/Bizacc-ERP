@@ -1,0 +1,252 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{04B8BC40-405F-4D5A-B344-2A739DC667B8}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>atACC.CRM.Masters</RootNamespace>
+    <AssemblyName>ERP.CRM.Masters</AssemblyName>
+    <TargetFrameworkVersion>v4.5.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>X:\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="ERP.Common">
+      <HintPath>X:\\ERP.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="ERP.CommonMessages">
+      <HintPath>X:\\ERP.CommonMessages.dll</HintPath>
+    </Reference>
+    <Reference Include="ERP.CRM.ORM">
+      <HintPath>X:\\ERP.CRM.ORM.dll</HintPath>
+    </Reference>
+    <Reference Include="ERPFramework">
+      <HintPath>X:\\ERPFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="ERPFramework.UserControls">
+      <HintPath>X:\\ERPFramework.UserControls.dll</HintPath>
+    </Reference>
+    <Reference Include="CommonExtensions, Version=1.0.0.0, Culture=neutral, processorArchitecture=x86">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>X:\CommonExtensions.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.Entity" />
+    <Reference Include="System.Data.Linq" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Classes\atListBoxItem.cs" />
+    <Compile Include="Classes\CurrencyClass.cs" />
+    <Compile Include="Classes\GetAccounts.cs" />
+    <Compile Include="Classes\SearchDealClass.cs" />
+    <Compile Include="Classes\SearchLeadClass.cs" />
+    <Compile Include="Classes\SearchSupportClass.cs" />
+    <Compile Include="Classes\ServiceSearchClass.cs" />
+    <Compile Include="Forms\FormBase2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\FormBase2.Designer.cs">
+      <DependentUpon>FormBase2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\SearchSupportView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\SearchSupportView.Designer.cs">
+      <DependentUpon>SearchSupportView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\StageView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\StageView.Designer.cs">
+      <DependentUpon>StageView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\ProductSearchView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\ProductSearchView.Designer.cs">
+      <DependentUpon>ProductSearchView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\MasterValueView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\MasterValueView.Designer.cs">
+      <DependentUpon>MasterValueView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\PartyView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\PartyView.Designer.cs">
+      <DependentUpon>PartyView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\SearchDealView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\SearchDealView.Designer.cs">
+      <DependentUpon>SearchDealView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\SearchLeadView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\SearchLeadView.Designer.cs">
+      <DependentUpon>SearchLeadView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\ServiceSearchView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\ServiceSearchView.Designer.cs">
+      <DependentUpon>ServiceSearchView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\SupportStageView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\SupportStageView.Designer.cs">
+      <DependentUpon>SupportStageView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Settings\frmDefaultSettings.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Settings\frmDefaultSettings.Designer.cs">
+      <DependentUpon>frmDefaultSettings.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Settings\MessageTemplateView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Settings\MessageTemplateView.Designer.cs">
+      <DependentUpon>MessageTemplateView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Settings\UserwiseSettingsView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Settings\UserwiseSettingsView.Designer.cs">
+      <DependentUpon>UserwiseSettingsView.cs</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Forms\FormBase2.ar-QA.resx">
+      <DependentUpon>FormBase2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\FormBase2.resx">
+      <DependentUpon>FormBase2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\SearchSupportView.ar-QA.resx">
+      <DependentUpon>SearchSupportView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\SearchSupportView.resx">
+      <DependentUpon>SearchSupportView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\StageView.ar-QA.resx">
+      <DependentUpon>StageView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\StageView.resx">
+      <DependentUpon>StageView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ProductSearchView.ar-QA.resx">
+      <DependentUpon>ProductSearchView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ProductSearchView.fr-FR.resx">
+      <DependentUpon>ProductSearchView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ProductSearchView.resx">
+      <DependentUpon>ProductSearchView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\MasterValueView.ar-QA.resx">
+      <DependentUpon>MasterValueView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\MasterValueView.resx">
+      <DependentUpon>MasterValueView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\PartyView.ar-QA.resx">
+      <DependentUpon>PartyView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\PartyView.resx">
+      <DependentUpon>PartyView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\SearchDealView.ar-QA.resx">
+      <DependentUpon>SearchDealView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\SearchDealView.resx">
+      <DependentUpon>SearchDealView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\SearchLeadView.ar-QA.resx">
+      <DependentUpon>SearchLeadView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\SearchLeadView.resx">
+      <DependentUpon>SearchLeadView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ServiceSearchView.ar-QA.resx">
+      <DependentUpon>ServiceSearchView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ServiceSearchView.fr-FR.resx">
+      <DependentUpon>ServiceSearchView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ServiceSearchView.resx">
+      <DependentUpon>ServiceSearchView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\SupportStageView.ar-QA.resx">
+      <DependentUpon>SupportStageView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\SupportStageView.resx">
+      <DependentUpon>SupportStageView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Settings\frmDefaultSettings.resx">
+      <DependentUpon>frmDefaultSettings.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Settings\MessageTemplateView.resx">
+      <DependentUpon>MessageTemplateView.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Settings\UserwiseSettingsView.resx">
+      <DependentUpon>UserwiseSettingsView.cs</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

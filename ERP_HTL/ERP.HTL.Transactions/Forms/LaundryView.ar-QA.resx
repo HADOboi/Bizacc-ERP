@@ -1,0 +1,663 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="atlblTot.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Bottom, Left</value>
+  </data>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="atlblTot.Location" type="System.Drawing.Point, System.Drawing">
+    <value>207, 9</value>
+  </data>
+  <data name="atlblTot.Size" type="System.Drawing.Size, System.Drawing">
+    <value>112, 22</value>
+  </data>
+  <data name="atlblTot.Text" xml:space="preserve">
+    <value>المجموع الإجمالي</value>
+  </data>
+  <data name="lblGrandTotal.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Bottom, Left</value>
+  </data>
+  <data name="lblGrandTotal.Location" type="System.Drawing.Point, System.Drawing">
+    <value>4, 3</value>
+  </data>
+  <data name="btnPayment.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Bottom, Right</value>
+  </data>
+  <data name="btnPayment.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAABGdBTUEAALGPC/xhBQAAAV9JREFUOE/d
+        0z8oRWEYx/ETqYuSfyXjLSwMFoOuDNem7sJgMVhIKQOLkmyUzb/8Ld2FYmI12E0GciOL1UDIQBzf332f
+        e9Ipt3vOYPCrT+f0vO/z3Hvfc4/3/+L7fjfm0Wml+GFIEi/I4hkNthQvDOjCG2agdNhStNCYxgTa0YJL
+        bNhytNC4BOUVHxiwpeihuQafuEIPlAtbjh6aG92MfFJ2zdlyvDDg0M3xc3adtKXiYWMdpnCCI/RavQLj
+        WEHGak1oRiVaVQtCQU9tDTr0cLZRbVu1tx6reIf+h/dQdnCKWW06U6VIbjCCWugchzCHR4RzrIEZd19S
+        HqCzXMe0CpYvbKJKA8twjXD0ii1jAVs/aFg/DqDcIW2n4kJhLL/k/nNP7jbIOXZRGLgHvSnaqw8MzjgI
+        xQT20YZyDEJNv0U/O2XtpYUGHcUwblGInu4iErYtemjWN+7DKJJW/qt43jcuRXJCdHVaFgAAAABJRU5E
+        rkJggg==
+</value>
+  </data>
+  <data name="btnPayment.Location" type="System.Drawing.Point, System.Drawing">
+    <value>325, 2</value>
+  </data>
+  <data name="btnPayment.Text" xml:space="preserve">
+    <value>يتقدم</value>
+  </data>
+  <data name="txtVoucherNo.Location" type="System.Drawing.Point, System.Drawing">
+    <value>431, 7</value>
+  </data>
+  <data name="dtVoucherDate.Location" type="System.Drawing.Point, System.Drawing">
+    <value>175, 8</value>
+  </data>
+  <data name="lblVoucherNo.Location" type="System.Drawing.Point, System.Drawing">
+    <value>587, 12</value>
+  </data>
+  <data name="lblVoucherNo.Size" type="System.Drawing.Size, System.Drawing">
+    <value>63, 18</value>
+  </data>
+  <data name="lblVoucherNo.Text" xml:space="preserve">
+    <value>رقم القسيمة</value>
+  </data>
+  <data name="lblVoucherDate.Location" type="System.Drawing.Point, System.Drawing">
+    <value>336, 12</value>
+  </data>
+  <data name="lblVoucherDate.Size" type="System.Drawing.Size, System.Drawing">
+    <value>74, 18</value>
+  </data>
+  <data name="lblVoucherDate.Text" xml:space="preserve">
+    <value>تاريخ القسيمة</value>
+  </data>
+  <data name="cmbGuest.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="cmbGuest.Location" type="System.Drawing.Point, System.Drawing">
+    <value>584, 40</value>
+  </data>
+  <data name="lblGuest.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="lblGuest.Location" type="System.Drawing.Point, System.Drawing">
+    <value>949, 40</value>
+  </data>
+  <data name="lblGuest.Size" type="System.Drawing.Size, System.Drawing">
+    <value>27, 18</value>
+  </data>
+  <data name="lblGuest.Text" xml:space="preserve">
+    <value>زائر</value>
+  </data>
+  <data name="txtAdd1.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="txtAdd1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>584, 75</value>
+  </data>
+  <data name="lblAddress1.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="lblAddress1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>926, 69</value>
+  </data>
+  <data name="lblAddress1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>50, 18</value>
+  </data>
+  <data name="lblAddress1.Text" xml:space="preserve">
+    <value>العنوان 1</value>
+  </data>
+  <data name="txtMobile.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="txtMobile.Location" type="System.Drawing.Point, System.Drawing">
+    <value>744, 103</value>
+  </data>
+  <data name="lblMobileNumber.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="lblMobileNumber.Location" type="System.Drawing.Point, System.Drawing">
+    <value>895, 98</value>
+  </data>
+  <data name="lblMobileNumber.Size" type="System.Drawing.Size, System.Drawing">
+    <value>81, 18</value>
+  </data>
+  <data name="lblMobileNumber.Text" xml:space="preserve">
+    <value>المحمول الهاتف</value>
+  </data>
+  <data name="lblCurrencyCap.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="lblCurrencyCap.Location" type="System.Drawing.Point, System.Drawing">
+    <value>947, 126</value>
+  </data>
+  <data name="lblCurrencyCap.Size" type="System.Drawing.Size, System.Drawing">
+    <value>29, 18</value>
+  </data>
+  <data name="lblCurrencyCap.Text" xml:space="preserve">
+    <value>عملة</value>
+  </data>
+  <data name="txtExRate.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="txtExRate.Location" type="System.Drawing.Point, System.Drawing">
+    <value>584, 132</value>
+  </data>
+  <data name="lblExRateCap.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="lblExRateCap.Location" type="System.Drawing.Point, System.Drawing">
+    <value>663, 129</value>
+  </data>
+  <data name="lblExRateCap.Size" type="System.Drawing.Size, System.Drawing">
+    <value>64, 18</value>
+  </data>
+  <data name="lblExRateCap.Text" xml:space="preserve">
+    <value>سعر الصرف</value>
+  </data>
+  <data name="txtTelephone.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="txtTelephone.Location" type="System.Drawing.Point, System.Drawing">
+    <value>584, 103</value>
+  </data>
+  <data name="txtDeductionPerc.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="txtDeductionPerc.Location" type="System.Drawing.Point, System.Drawing">
+    <value>25, 129</value>
+  </data>
+  <data name="lblDeductionPerc.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="lblDeductionPerc.Location" type="System.Drawing.Point, System.Drawing">
+    <value>345, 126</value>
+  </data>
+  <data name="lblDeductionPerc.Size" type="System.Drawing.Size, System.Drawing">
+    <value>63, 18</value>
+  </data>
+  <data name="lblDeductionPerc.Text" xml:space="preserve">
+    <value>المستقطع ٪</value>
+  </data>
+  <data name="cmbEmployee.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="cmbEmployee.Location" type="System.Drawing.Point, System.Drawing">
+    <value>25, 67</value>
+  </data>
+  <data name="txtRemarks.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="txtRemarks.Location" type="System.Drawing.Point, System.Drawing">
+    <value>25, 102</value>
+  </data>
+  <data name="lblEmployee.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="lblEmployee.Location" type="System.Drawing.Point, System.Drawing">
+    <value>365, 72</value>
+  </data>
+  <data name="lblEmployee.Size" type="System.Drawing.Size, System.Drawing">
+    <value>43, 18</value>
+  </data>
+  <data name="lblEmployee.Text" xml:space="preserve">
+    <value>الموظف</value>
+  </data>
+  <data name="lblRemarks.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="lblRemarks.Location" type="System.Drawing.Point, System.Drawing">
+    <value>357, 100</value>
+  </data>
+  <data name="lblRemarks.Size" type="System.Drawing.Size, System.Drawing">
+    <value>51, 18</value>
+  </data>
+  <data name="lblRemarks.Text" xml:space="preserve">
+    <value>ملاحظات</value>
+  </data>
+  <data name="dtpDepartureDate.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="dtpDepartureDate.Location" type="System.Drawing.Point, System.Drawing">
+    <value>25, 37</value>
+  </data>
+  <data name="lblDepartureDate.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="lblDepartureDate.Location" type="System.Drawing.Point, System.Drawing">
+    <value>329, 42</value>
+  </data>
+  <data name="lblDepartureDate.Size" type="System.Drawing.Size, System.Drawing">
+    <value>79, 18</value>
+  </data>
+  <data name="lblDepartureDate.Text" xml:space="preserve">
+    <value>تاريخ المغادرة</value>
+  </data>
+  <data name="dtpArrivalDate.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="dtpArrivalDate.Location" type="System.Drawing.Point, System.Drawing">
+    <value>25, 7</value>
+  </data>
+  <data name="lblArrivalDate.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="lblArrivalDate.Location" type="System.Drawing.Point, System.Drawing">
+    <value>334, 11</value>
+  </data>
+  <data name="lblArrivalDate.Size" type="System.Drawing.Size, System.Drawing">
+    <value>74, 18</value>
+  </data>
+  <data name="lblArrivalDate.Text" xml:space="preserve">
+    <value>تاريخ الوصول</value>
+  </data>
+  <data name="lblRoom.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="lblRoom.Location" type="System.Drawing.Point, System.Drawing">
+    <value>944, 11</value>
+  </data>
+  <data name="lblRoom.Size" type="System.Drawing.Size, System.Drawing">
+    <value>32, 18</value>
+  </data>
+  <data name="lblRoom.Text" xml:space="preserve">
+    <value>غرفة</value>
+  </data>
+  <data name="cmbRoom.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="cmbRoom.Location" type="System.Drawing.Point, System.Drawing">
+    <value>584, 10</value>
+  </data>
+  <data name="label1.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="label1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>975, 40</value>
+  </data>
+  <data name="label4.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="label4.Location" type="System.Drawing.Point, System.Drawing">
+    <value>975, 11</value>
+  </data>
+  <data name="cmbCurrency.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="cmbCurrency.Location" type="System.Drawing.Point, System.Drawing">
+    <value>744, 126</value>
+  </data>
+  <data name="lblMandatory3.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="lblMandatory3.Location" type="System.Drawing.Point, System.Drawing">
+    <value>404, 70</value>
+  </data>
+  <data name="txtGross.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Bottom, Left</value>
+  </data>
+  <data name="txtGross.Location" type="System.Drawing.Point, System.Drawing">
+    <value>428, 37</value>
+  </data>
+  <data name="lblNetAmount.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Bottom, Left</value>
+  </data>
+  <data name="lblNetAmount.Location" type="System.Drawing.Point, System.Drawing">
+    <value>554, 40</value>
+  </data>
+  <data name="lblNetAmount.Size" type="System.Drawing.Size, System.Drawing">
+    <value>80, 18</value>
+  </data>
+  <data name="lblNetAmount.Text" xml:space="preserve">
+    <value>المبلغ الإجمالي</value>
+  </data>
+  <data name="cmbVoucherDiscount.Location" type="System.Drawing.Point, System.Drawing">
+    <value>23, 22</value>
+  </data>
+  <data name="lblVoucherDiscountPerc.Location" type="System.Drawing.Point, System.Drawing">
+    <value>245, 57</value>
+  </data>
+  <data name="lblVoucherDiscountPerc.Size" type="System.Drawing.Size, System.Drawing">
+    <value>31, 18</value>
+  </data>
+  <data name="lblVoucherDiscountPerc.Text" xml:space="preserve">
+    <value>خصم</value>
+  </data>
+  <data name="lblVoucherDiscountAccount.Location" type="System.Drawing.Point, System.Drawing">
+    <value>235, 25</value>
+  </data>
+  <data name="lblVoucherDiscountAccount.Size" type="System.Drawing.Size, System.Drawing">
+    <value>39, 18</value>
+  </data>
+  <data name="lblVoucherDiscountAccount.Text" xml:space="preserve">
+    <value>حساب</value>
+  </data>
+  <data name="lblTotQty.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Bottom, Left</value>
+  </data>
+  <data name="lblTotQty.Location" type="System.Drawing.Point, System.Drawing">
+    <value>428, 7</value>
+  </data>
+  <data name="totqtycap.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Bottom, Left</value>
+  </data>
+  <data name="totqtycap.Location" type="System.Drawing.Point, System.Drawing">
+    <value>558, 10</value>
+  </data>
+  <data name="totqtycap.Size" type="System.Drawing.Size, System.Drawing">
+    <value>76, 18</value>
+  </data>
+  <data name="totqtycap.Text" xml:space="preserve">
+    <value>إجمالي الكمية</value>
+  </data>
+  <data name="txtBalance.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Bottom, Left</value>
+  </data>
+  <data name="txtBalance.Location" type="System.Drawing.Point, System.Drawing">
+    <value>17, 69</value>
+  </data>
+  <data name="txtPayment.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Bottom, Left</value>
+  </data>
+  <data name="txtPayment.Location" type="System.Drawing.Point, System.Drawing">
+    <value>17, 39</value>
+  </data>
+  <data name="lblBalance.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Bottom, Left</value>
+  </data>
+  <data name="lblBalance.Location" type="System.Drawing.Point, System.Drawing">
+    <value>169, 71</value>
+  </data>
+  <data name="lblBalance.Size" type="System.Drawing.Size, System.Drawing">
+    <value>34, 18</value>
+  </data>
+  <data name="lblBalance.Text" xml:space="preserve">
+    <value>توازن</value>
+  </data>
+  <data name="txtNetTotal.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Bottom, Left</value>
+  </data>
+  <data name="txtNetTotal.Location" type="System.Drawing.Point, System.Drawing">
+    <value>17, 9</value>
+  </data>
+  <data name="lblNetTotal.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Bottom, Left</value>
+  </data>
+  <data name="lblNetTotal.Location" type="System.Drawing.Point, System.Drawing">
+    <value>119, 12</value>
+  </data>
+  <data name="lblNetTotal.Size" type="System.Drawing.Size, System.Drawing">
+    <value>84, 18</value>
+  </data>
+  <data name="lblNetTotal.Text" xml:space="preserve">
+    <value>صافي الإجمالي</value>
+  </data>
+  <data name="col_slno.HeaderText" xml:space="preserve">
+    <value>الرقم التسلسلي</value>
+  </data>
+  <data name="col_Code.HeaderText" xml:space="preserve">
+    <value>شفرة</value>
+  </data>
+  <data name="col_Service.HeaderText" xml:space="preserve">
+    <value>خدمة</value>
+  </data>
+  <data name="col_Qty.HeaderText" xml:space="preserve">
+    <value>الكمية</value>
+  </data>
+  <data name="col_Rate.HeaderText" xml:space="preserve">
+    <value>معدل</value>
+  </data>
+  <data name="col_Amount.HeaderText" xml:space="preserve">
+    <value>كمية</value>
+  </data>
+  <data name="col_DeductionPerc.HeaderText" xml:space="preserve">
+    <value>المستقطع ٪</value>
+  </data>
+  <data name="col_DeductionAmount.HeaderText" xml:space="preserve">
+    <value>المستقطع</value>
+  </data>
+  <data name="col_TotalTax.HeaderText" xml:space="preserve">
+    <value>مجموع الضريبة</value>
+  </data>
+  <data name="col_SlabDiscountPerc.HeaderText" xml:space="preserve">
+    <value>خصم ٪</value>
+  </data>
+  <data name="col_SlabDiscount.HeaderText" xml:space="preserve">
+    <value>خصم</value>
+  </data>
+  <data name="col_TotalDiscount.HeaderText" xml:space="preserve">
+    <value>إجمالي الخصم</value>
+  </data>
+  <data name="col_TaxableAmount.HeaderText" xml:space="preserve">
+    <value>المبلغ الخاضع للضريبة</value>
+  </data>
+  <data name="col_ExciseAmount.HeaderText" xml:space="preserve">
+    <value>مبلغ الضريبة</value>
+  </data>
+  <data name="col_Tax1Perc.HeaderText" xml:space="preserve">
+    <value>الضريبة 1٪</value>
+  </data>
+  <data name="col_Tax1Amount.HeaderText" xml:space="preserve">
+    <value>مبلغ الضريبة 1</value>
+  </data>
+  <data name="col_Tax2Perc.HeaderText" xml:space="preserve">
+    <value>الضريبة 2٪</value>
+  </data>
+  <data name="col_Tax2Amount.HeaderText" xml:space="preserve">
+    <value>مبلغ الضريبة 2</value>
+  </data>
+  <data name="col_Tax3Perc.HeaderText" xml:space="preserve">
+    <value>الضريبة 3٪</value>
+  </data>
+  <data name="col_Tax3Amount.HeaderText" xml:space="preserve">
+    <value>مبلغ الضريبة 3</value>
+  </data>
+  <data name="col_AddnlTaxPerc.HeaderText" xml:space="preserve">
+    <value>إضافة ضريبة٪</value>
+  </data>
+  <data name="col_AddnlTaxAmount.HeaderText" xml:space="preserve">
+    <value>المبلغ الضريبي</value>
+  </data>
+  <data name="col_VATPerc.HeaderText" xml:space="preserve">
+    <value>٪ ضريبة القيمة المضافة</value>
+  </data>
+  <data name="col_VATAmount.HeaderText" xml:space="preserve">
+    <value>قيمة الضريبة</value>
+  </data>
+  <data name="col_InclusiveRate.HeaderText" xml:space="preserve">
+    <value>السعر الشامل</value>
+  </data>
+  <data name="col_NetAmount.HeaderText" xml:space="preserve">
+    <value>كمية الشبكة</value>
+  </data>
+  <assembly alias="mscorlib" name="mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="lblCancelStatus.AutoSize" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="lblCancelStatus.Location" type="System.Drawing.Point, System.Drawing">
+    <value>342, 68</value>
+  </data>
+  <data name="lblCancelStatus.Size" type="System.Drawing.Size, System.Drawing">
+    <value>294, 26</value>
+  </data>
+  <data name="grpDiscountVoucher.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Bottom, Right</value>
+  </data>
+  <data name="grpDiscountVoucher.Location" type="System.Drawing.Point, System.Drawing">
+    <value>713, 5</value>
+  </data>
+  <data name="grpDiscountVoucher.Text" xml:space="preserve">
+    <value>فاتورة</value>
+  </data>
+  <data name="txtVoucherDiscAmount.Location" type="System.Drawing.Point, System.Drawing">
+    <value>23, 57</value>
+  </data>
+  <data name="txtTotalTax.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Bottom, Left</value>
+  </data>
+  <data name="txtTotalTax.Location" type="System.Drawing.Point, System.Drawing">
+    <value>212, 39</value>
+  </data>
+  <data name="lblTotalTax.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Bottom, Left</value>
+  </data>
+  <data name="lblTotalTax.Location" type="System.Drawing.Point, System.Drawing">
+    <value>342, 40</value>
+  </data>
+  <data name="lblTotalTax.Size" type="System.Drawing.Size, System.Drawing">
+    <value>80, 18</value>
+  </data>
+  <data name="lblTotalTax.Text" xml:space="preserve">
+    <value>مجموع الضريبة</value>
+  </data>
+  <data name="lblTotalDisc.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Bottom, Left</value>
+  </data>
+  <data name="lblTotalDisc.Location" type="System.Drawing.Point, System.Drawing">
+    <value>342, 10</value>
+  </data>
+  <data name="lblTotalDisc.Size" type="System.Drawing.Size, System.Drawing">
+    <value>76, 18</value>
+  </data>
+  <data name="lblTotalDisc.Text" xml:space="preserve">
+    <value>إجمالي الخصم</value>
+  </data>
+  <data name="lblPayment.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Bottom, Left</value>
+  </data>
+  <data name="lblPayment.Location" type="System.Drawing.Point, System.Drawing">
+    <value>176, 42</value>
+  </data>
+  <data name="lblPayment.Size" type="System.Drawing.Size, System.Drawing">
+    <value>27, 18</value>
+  </data>
+  <data name="lblPayment.Text" xml:space="preserve">
+    <value>دفع</value>
+  </data>
+  <data name="txtTotalDiscount.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Bottom, Left</value>
+  </data>
+  <data name="txtTotalDiscount.Location" type="System.Drawing.Point, System.Drawing">
+    <value>213, 9</value>
+  </data>
+  <data name="$this.RightToLeft" type="System.Windows.Forms.RightToLeft, System.Windows.Forms">
+    <value>Yes</value>
+  </data>
+  <data name="$this.RightToLeftLayout" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="$this.Text" xml:space="preserve">
+    <value>غسيل ملابس</value>
+  </data>
+</root>

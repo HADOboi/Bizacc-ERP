@@ -1,0 +1,808 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="panel1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>624, 54</value>
+  </data>
+  <data name="rbtInactive.Location" type="System.Drawing.Point, System.Drawing">
+    <value>106, 6</value>
+  </data>
+  <data name="rbtInactive.Text" xml:space="preserve">
+    <value>Inactivo</value>
+  </data>
+  <data name="lblStatus.Size" type="System.Drawing.Size, System.Drawing">
+    <value>47, 15</value>
+  </data>
+  <data name="lblStatus.Text" xml:space="preserve">
+    <value>Estatus</value>
+  </data>
+  <data name="lblAccount.Location" type="System.Drawing.Point, System.Drawing">
+    <value>90, 70</value>
+  </data>
+  <data name="lblAccount.Size" type="System.Drawing.Size, System.Drawing">
+    <value>46, 15</value>
+  </data>
+  <data name="lblAccount.Text" xml:space="preserve">
+    <value>Cuenta</value>
+  </data>
+  <data name="lblName.Location" type="System.Drawing.Point, System.Drawing">
+    <value>84, 50</value>
+  </data>
+  <data name="lblName.Size" type="System.Drawing.Size, System.Drawing">
+    <value>52, 15</value>
+  </data>
+  <data name="lblName.Text" xml:space="preserve">
+    <value>Nombre</value>
+  </data>
+  <data name="lblCode.Location" type="System.Drawing.Point, System.Drawing">
+    <value>90, 30</value>
+  </data>
+  <data name="lblCode.Size" type="System.Drawing.Size, System.Drawing">
+    <value>46, 15</value>
+  </data>
+  <data name="lblCode.Text" xml:space="preserve">
+    <value>Código</value>
+  </data>
+  <data name="txtName.Location" type="System.Drawing.Point, System.Drawing">
+    <value>142, 48</value>
+  </data>
+  <data name="txtName.Size" type="System.Drawing.Size, System.Drawing">
+    <value>312, 21</value>
+  </data>
+  <data name="txtCode.Location" type="System.Drawing.Point, System.Drawing">
+    <value>142, 28</value>
+  </data>
+  <data name="txtCode.Size" type="System.Drawing.Size, System.Drawing">
+    <value>312, 21</value>
+  </data>
+  <data name="GrpSupplier.Size" type="System.Drawing.Size, System.Drawing">
+    <value>471, 159</value>
+  </data>
+  <data name="GrpSupplier.Text" xml:space="preserve">
+    <value>Detalles del proveedor</value>
+  </data>
+  <data name="lblMandatory2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>76, 50</value>
+  </data>
+  <data name="lblMandatory1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>81, 30</value>
+  </data>
+  <data name="lblMandatory4.Location" type="System.Drawing.Point, System.Drawing">
+    <value>75, 91</value>
+  </data>
+  <data name="lblMandatory3.Location" type="System.Drawing.Point, System.Drawing">
+    <value>82, 71</value>
+  </data>
+  <data name="txtAccount.Location" type="System.Drawing.Point, System.Drawing">
+    <value>142, 68</value>
+  </data>
+  <data name="txtAccount.Size" type="System.Drawing.Size, System.Drawing">
+    <value>312, 21</value>
+  </data>
+  <data name="txtExRate.Location" type="System.Drawing.Point, System.Drawing">
+    <value>400, 88</value>
+  </data>
+  <data name="txtExRate.Size" type="System.Drawing.Size, System.Drawing">
+    <value>54, 21</value>
+  </data>
+  <data name="CmbCurrency.Location" type="System.Drawing.Point, System.Drawing">
+    <value>142, 88</value>
+  </data>
+  <data name="CmbCurrency.Size" type="System.Drawing.Size, System.Drawing">
+    <value>170, 23</value>
+  </data>
+  <data name="lblCurrency.Location" type="System.Drawing.Point, System.Drawing">
+    <value>83, 90</value>
+  </data>
+  <data name="lblCurrency.Size" type="System.Drawing.Size, System.Drawing">
+    <value>53, 15</value>
+  </data>
+  <data name="lblCurrency.Text" xml:space="preserve">
+    <value>Moneda</value>
+  </data>
+  <data name="PnlStatus.Location" type="System.Drawing.Point, System.Drawing">
+    <value>142, 117</value>
+  </data>
+  <data name="PnlStatus.Size" type="System.Drawing.Size, System.Drawing">
+    <value>176, 33</value>
+  </data>
+  <data name="rbtActive.Text" xml:space="preserve">
+    <value>Activo</value>
+  </data>
+  <data name="lblExRate.Location" type="System.Drawing.Point, System.Drawing">
+    <value>310, 90</value>
+  </data>
+  <data name="lblExRate.Size" type="System.Drawing.Size, System.Drawing">
+    <value>92, 15</value>
+  </data>
+  <data name="lblExRate.Text" xml:space="preserve">
+    <value>Tipo de cambio</value>
+  </data>
+  <data name="tabSupplierView.Location" type="System.Drawing.Point, System.Drawing">
+    <value>135, 177</value>
+  </data>
+  <data name="tabSupplierView.Size" type="System.Drawing.Size, System.Drawing">
+    <value>493, 320</value>
+  </data>
+  <data name="tabContactDetails.Size" type="System.Drawing.Size, System.Drawing">
+    <value>485, 292</value>
+  </data>
+  <data name="GrpContactDetails.Size" type="System.Drawing.Size, System.Drawing">
+    <value>471, 282</value>
+  </data>
+  <data name="GrpContactDetails.Text" xml:space="preserve">
+    <value>Datos de contacto</value>
+  </data>
+  <data name="lblCountry.Location" type="System.Drawing.Point, System.Drawing">
+    <value>105, 148</value>
+  </data>
+  <data name="lblCountry.Size" type="System.Drawing.Size, System.Drawing">
+    <value>31, 15</value>
+  </data>
+  <data name="lblCountry.Text" xml:space="preserve">
+    <value>País</value>
+  </data>
+  <data name="txtMobile.Location" type="System.Drawing.Point, System.Drawing">
+    <value>142, 207</value>
+  </data>
+  <data name="txtMobile.Size" type="System.Drawing.Size, System.Drawing">
+    <value>312, 21</value>
+  </data>
+  <data name="txtLicenseNo.Location" type="System.Drawing.Point, System.Drawing">
+    <value>142, 247</value>
+  </data>
+  <data name="txtLicenseNo.Size" type="System.Drawing.Size, System.Drawing">
+    <value>312, 21</value>
+  </data>
+  <data name="lblState.Location" type="System.Drawing.Point, System.Drawing">
+    <value>92, 127</value>
+  </data>
+  <data name="lblState.Size" type="System.Drawing.Size, System.Drawing">
+    <value>44, 15</value>
+  </data>
+  <data name="lblState.Text" xml:space="preserve">
+    <value>Estatal</value>
+  </data>
+  <data name="txtAdd3.Location" type="System.Drawing.Point, System.Drawing">
+    <value>142, 85</value>
+  </data>
+  <data name="txtAdd3.Size" type="System.Drawing.Size, System.Drawing">
+    <value>312, 21</value>
+  </data>
+  <data name="lblTelephone.Location" type="System.Drawing.Point, System.Drawing">
+    <value>81, 189</value>
+  </data>
+  <data name="lblTelephone.Size" type="System.Drawing.Size, System.Drawing">
+    <value>55, 15</value>
+  </data>
+  <data name="lblTelephone.Text" xml:space="preserve">
+    <value>Teléfono</value>
+  </data>
+  <data name="lblLicenseNo.Location" type="System.Drawing.Point, System.Drawing">
+    <value>22, 249</value>
+  </data>
+  <data name="lblLicenseNo.Size" type="System.Drawing.Size, System.Drawing">
+    <value>114, 15</value>
+  </data>
+  <data name="lblLicenseNo.Text" xml:space="preserve">
+    <value>Número de licencia</value>
+  </data>
+  <data name="lblPostalCode.Location" type="System.Drawing.Point, System.Drawing">
+    <value>54, 169</value>
+  </data>
+  <data name="lblPostalCode.Size" type="System.Drawing.Size, System.Drawing">
+    <value>82, 15</value>
+  </data>
+  <data name="lblPostalCode.Text" xml:space="preserve">
+    <value>Código postal</value>
+  </data>
+  <data name="txtTelephone.Location" type="System.Drawing.Point, System.Drawing">
+    <value>142, 187</value>
+  </data>
+  <data name="txtTelephone.Size" type="System.Drawing.Size, System.Drawing">
+    <value>312, 21</value>
+  </data>
+  <data name="txtPostalCode.Location" type="System.Drawing.Point, System.Drawing">
+    <value>142, 167</value>
+  </data>
+  <data name="txtPostalCode.Size" type="System.Drawing.Size, System.Drawing">
+    <value>312, 21</value>
+  </data>
+  <data name="txtAdd2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>142, 65</value>
+  </data>
+  <data name="txtAdd2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>312, 21</value>
+  </data>
+  <data name="txtContPerson.Location" type="System.Drawing.Point, System.Drawing">
+    <value>142, 26</value>
+  </data>
+  <data name="txtContPerson.Size" type="System.Drawing.Size, System.Drawing">
+    <value>312, 21</value>
+  </data>
+  <data name="lblAddress3.Location" type="System.Drawing.Point, System.Drawing">
+    <value>67, 87</value>
+  </data>
+  <data name="lblAddress3.Size" type="System.Drawing.Size, System.Drawing">
+    <value>69, 15</value>
+  </data>
+  <data name="lblAddress3.Text" xml:space="preserve">
+    <value>Dirección 3</value>
+  </data>
+  <data name="txtAdd1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>142, 45</value>
+  </data>
+  <data name="txtAdd1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>312, 21</value>
+  </data>
+  <data name="txtEmail.Location" type="System.Drawing.Point, System.Drawing">
+    <value>142, 227</value>
+  </data>
+  <data name="txtEmail.Size" type="System.Drawing.Size, System.Drawing">
+    <value>312, 21</value>
+  </data>
+  <data name="lblEmail.Location" type="System.Drawing.Point, System.Drawing">
+    <value>29, 229</value>
+  </data>
+  <data name="lblEmail.Size" type="System.Drawing.Size, System.Drawing">
+    <value>107, 15</value>
+  </data>
+  <data name="lblEmail.Text" xml:space="preserve">
+    <value>Correo electrónico</value>
+  </data>
+  <data name="lblMobileNumber.Location" type="System.Drawing.Point, System.Drawing">
+    <value>100, 209</value>
+  </data>
+  <data name="lblMobileNumber.Size" type="System.Drawing.Size, System.Drawing">
+    <value>36, 15</value>
+  </data>
+  <data name="lblMobileNumber.Text" xml:space="preserve">
+    <value>Móvil</value>
+  </data>
+  <data name="txtCity.Location" type="System.Drawing.Point, System.Drawing">
+    <value>142, 105</value>
+  </data>
+  <data name="txtCity.Size" type="System.Drawing.Size, System.Drawing">
+    <value>312, 21</value>
+  </data>
+  <data name="lblAddress1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>67, 47</value>
+  </data>
+  <data name="lblAddress1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>69, 15</value>
+  </data>
+  <data name="lblAddress1.Text" xml:space="preserve">
+    <value>Dirección 1</value>
+  </data>
+  <data name="lblCity.Location" type="System.Drawing.Point, System.Drawing">
+    <value>90, 107</value>
+  </data>
+  <data name="lblCity.Size" type="System.Drawing.Size, System.Drawing">
+    <value>46, 15</value>
+  </data>
+  <data name="lblCity.Text" xml:space="preserve">
+    <value>Ciudad</value>
+  </data>
+  <data name="lblAddress2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>67, 67</value>
+  </data>
+  <data name="lblAddress2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>69, 15</value>
+  </data>
+  <data name="lblAddress2.Text" xml:space="preserve">
+    <value>Dirección 2</value>
+  </data>
+  <data name="lblContactPerson.Location" type="System.Drawing.Point, System.Drawing">
+    <value>17, 29</value>
+  </data>
+  <data name="lblContactPerson.Size" type="System.Drawing.Size, System.Drawing">
+    <value>119, 15</value>
+  </data>
+  <data name="lblContactPerson.Text" xml:space="preserve">
+    <value>Persona de contacto</value>
+  </data>
+  <data name="txtState.Location" type="System.Drawing.Point, System.Drawing">
+    <value>142, 125</value>
+  </data>
+  <data name="txtState.Size" type="System.Drawing.Size, System.Drawing">
+    <value>312, 21</value>
+  </data>
+  <data name="CmbCountry.Location" type="System.Drawing.Point, System.Drawing">
+    <value>142, 145</value>
+  </data>
+  <data name="CmbCountry.Size" type="System.Drawing.Size, System.Drawing">
+    <value>312, 23</value>
+  </data>
+  <data name="tabTransactionDetails.Size" type="System.Drawing.Size, System.Drawing">
+    <value>485, 292</value>
+  </data>
+  <data name="GrpTransactionDetails.Size" type="System.Drawing.Size, System.Drawing">
+    <value>471, 282</value>
+  </data>
+  <data name="GrpTransactionDetails.Text" xml:space="preserve">
+    <value>Detalles de transacción</value>
+  </data>
+  <data name="dtOBDate.Location" type="System.Drawing.Point, System.Drawing">
+    <value>333, 26</value>
+  </data>
+  <data name="dtOBDate.Size" type="System.Drawing.Size, System.Drawing">
+    <value>121, 21</value>
+  </data>
+  <data name="CmbCustomerType.Location" type="System.Drawing.Point, System.Drawing">
+    <value>142, 46</value>
+  </data>
+  <data name="CmbCustomerType.Size" type="System.Drawing.Size, System.Drawing">
+    <value>312, 23</value>
+  </data>
+  <data name="CmbOpeningBalanceType.Location" type="System.Drawing.Point, System.Drawing">
+    <value>252, 25</value>
+  </data>
+  <data name="txtMinBalance.Location" type="System.Drawing.Point, System.Drawing">
+    <value>142, 150</value>
+  </data>
+  <data name="txtMinBalance.Size" type="System.Drawing.Size, System.Drawing">
+    <value>312, 21</value>
+  </data>
+  <data name="txtTax2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>142, 210</value>
+  </data>
+  <data name="txtTax2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>312, 21</value>
+  </data>
+  <data name="lblDayLimit.Location" type="System.Drawing.Point, System.Drawing">
+    <value>58, 112</value>
+  </data>
+  <data name="lblDayLimit.Size" type="System.Drawing.Size, System.Drawing">
+    <value>78, 15</value>
+  </data>
+  <data name="lblDayLimit.Text" xml:space="preserve">
+    <value>Límite de día</value>
+  </data>
+  <data name="lblDueDays.Location" type="System.Drawing.Point, System.Drawing">
+    <value>53, 132</value>
+  </data>
+  <data name="lblDueDays.Size" type="System.Drawing.Size, System.Drawing">
+    <value>83, 15</value>
+  </data>
+  <data name="lblDueDays.Text" xml:space="preserve">
+    <value>Días vencidos</value>
+  </data>
+  <data name="txtTax3.Location" type="System.Drawing.Point, System.Drawing">
+    <value>142, 230</value>
+  </data>
+  <data name="txtTax3.Size" type="System.Drawing.Size, System.Drawing">
+    <value>312, 21</value>
+  </data>
+  <data name="lblCreditLimit.Location" type="System.Drawing.Point, System.Drawing">
+    <value>38, 92</value>
+  </data>
+  <data name="lblCreditLimit.Size" type="System.Drawing.Size, System.Drawing">
+    <value>98, 15</value>
+  </data>
+  <data name="lblCreditLimit.Text" xml:space="preserve">
+    <value>Límite de crédito</value>
+  </data>
+  <data name="lblMinimumBalance.Location" type="System.Drawing.Point, System.Drawing">
+    <value>39, 152</value>
+  </data>
+  <data name="lblMinimumBalance.Size" type="System.Drawing.Size, System.Drawing">
+    <value>97, 15</value>
+  </data>
+  <data name="lblMinimumBalance.Text" xml:space="preserve">
+    <value>Balance minimo</value>
+  </data>
+  <data name="txtDiscPerc.Location" type="System.Drawing.Point, System.Drawing">
+    <value>142, 170</value>
+  </data>
+  <data name="txtDiscPerc.Size" type="System.Drawing.Size, System.Drawing">
+    <value>312, 21</value>
+  </data>
+  <data name="CmbMultiRate.Location" type="System.Drawing.Point, System.Drawing">
+    <value>142, 68</value>
+  </data>
+  <data name="CmbMultiRate.Size" type="System.Drawing.Size, System.Drawing">
+    <value>312, 23</value>
+  </data>
+  <data name="lblDiscountPerc.Location" type="System.Drawing.Point, System.Drawing">
+    <value>56, 172</value>
+  </data>
+  <data name="lblDiscountPerc.Size" type="System.Drawing.Size, System.Drawing">
+    <value>80, 15</value>
+  </data>
+  <data name="lblDiscountPerc.Text" xml:space="preserve">
+    <value>Descuento %</value>
+  </data>
+  <data name="txtCreditLimit.Location" type="System.Drawing.Point, System.Drawing">
+    <value>142, 90</value>
+  </data>
+  <data name="txtCreditLimit.Size" type="System.Drawing.Size, System.Drawing">
+    <value>312, 21</value>
+  </data>
+  <data name="lblMultiRate.Location" type="System.Drawing.Point, System.Drawing">
+    <value>55, 71</value>
+  </data>
+  <data name="lblMultiRate.Size" type="System.Drawing.Size, System.Drawing">
+    <value>81, 15</value>
+  </data>
+  <data name="lblMultiRate.Text" xml:space="preserve">
+    <value>Tasa múltiple</value>
+  </data>
+  <data name="lblTax1Number.Location" type="System.Drawing.Point, System.Drawing">
+    <value>3, 192</value>
+  </data>
+  <data name="lblTax1Number.Size" type="System.Drawing.Size, System.Drawing">
+    <value>133, 15</value>
+  </data>
+  <data name="lblTax1Number.Text" xml:space="preserve">
+    <value>Número de impuesto 1</value>
+  </data>
+  <data name="lblTax2Number.Location" type="System.Drawing.Point, System.Drawing">
+    <value>3, 212</value>
+  </data>
+  <data name="lblTax2Number.Size" type="System.Drawing.Size, System.Drawing">
+    <value>133, 15</value>
+  </data>
+  <data name="lblTax2Number.Text" xml:space="preserve">
+    <value>Número de impuesto 2</value>
+  </data>
+  <data name="txtDueDays.Location" type="System.Drawing.Point, System.Drawing">
+    <value>142, 130</value>
+  </data>
+  <data name="txtDueDays.Size" type="System.Drawing.Size, System.Drawing">
+    <value>312, 21</value>
+  </data>
+  <data name="lblCustomerType.Location" type="System.Drawing.Point, System.Drawing">
+    <value>49, 49</value>
+  </data>
+  <data name="lblCustomerType.Size" type="System.Drawing.Size, System.Drawing">
+    <value>87, 15</value>
+  </data>
+  <data name="lblCustomerType.Text" xml:space="preserve">
+    <value>Tipo de cliente</value>
+  </data>
+  <data name="txtDayLimit.Location" type="System.Drawing.Point, System.Drawing">
+    <value>142, 110</value>
+  </data>
+  <data name="txtDayLimit.Size" type="System.Drawing.Size, System.Drawing">
+    <value>312, 21</value>
+  </data>
+  <data name="lblTax3Number.Location" type="System.Drawing.Point, System.Drawing">
+    <value>3, 232</value>
+  </data>
+  <data name="lblTax3Number.Size" type="System.Drawing.Size, System.Drawing">
+    <value>133, 15</value>
+  </data>
+  <data name="lblTax3Number.Text" xml:space="preserve">
+    <value>Número de impuesto 3</value>
+  </data>
+  <data name="lblOpeningBalance.Location" type="System.Drawing.Point, System.Drawing">
+    <value>31, 28</value>
+  </data>
+  <data name="lblOpeningBalance.Size" type="System.Drawing.Size, System.Drawing">
+    <value>105, 15</value>
+  </data>
+  <data name="lblOpeningBalance.Text" xml:space="preserve">
+    <value>Saldo de apertura</value>
+  </data>
+  <data name="txtOpeningBalance.Location" type="System.Drawing.Point, System.Drawing">
+    <value>142, 26</value>
+  </data>
+  <data name="txtOpeningBalance.Size" type="System.Drawing.Size, System.Drawing">
+    <value>111, 21</value>
+  </data>
+  <data name="txtTax1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>142, 190</value>
+  </data>
+  <data name="txtTax1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>312, 21</value>
+  </data>
+  <data name="tabOtherDetails.Size" type="System.Drawing.Size, System.Drawing">
+    <value>485, 292</value>
+  </data>
+  <data name="GrpOtherDetails.Size" type="System.Drawing.Size, System.Drawing">
+    <value>471, 282</value>
+  </data>
+  <data name="GrpOtherDetails.Text" xml:space="preserve">
+    <value>Otros detalles</value>
+  </data>
+  <data name="lblSupplierGroup.Location" type="System.Drawing.Point, System.Drawing">
+    <value>7, 190</value>
+  </data>
+  <data name="lblSupplierGroup.Size" type="System.Drawing.Size, System.Drawing">
+    <value>129, 15</value>
+  </data>
+  <data name="lblSupplierGroup.Text" xml:space="preserve">
+    <value>Grupo de proveedores</value>
+  </data>
+  <data name="CmbSupplierGroup.Location" type="System.Drawing.Point, System.Drawing">
+    <value>142, 187</value>
+  </data>
+  <data name="CmbSupplierGroup.Size" type="System.Drawing.Size, System.Drawing">
+    <value>312, 23</value>
+  </data>
+  <data name="txtUserField3.Location" type="System.Drawing.Point, System.Drawing">
+    <value>142, 147</value>
+  </data>
+  <data name="txtUserField3.Size" type="System.Drawing.Size, System.Drawing">
+    <value>312, 21</value>
+  </data>
+  <data name="txtUserField1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>142, 107</value>
+  </data>
+  <data name="txtUserField1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>312, 21</value>
+  </data>
+  <data name="lblUserFiled1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>18, 109</value>
+  </data>
+  <data name="lblUserFiled1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>118, 15</value>
+  </data>
+  <data name="lblUserFiled1.Text" xml:space="preserve">
+    <value>Campo de usuario 1</value>
+  </data>
+  <data name="txtUserField4.Location" type="System.Drawing.Point, System.Drawing">
+    <value>142, 167</value>
+  </data>
+  <data name="txtUserField4.Size" type="System.Drawing.Size, System.Drawing">
+    <value>312, 21</value>
+  </data>
+  <data name="lblUserFiled2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>18, 129</value>
+  </data>
+  <data name="lblUserFiled2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>118, 15</value>
+  </data>
+  <data name="lblUserFiled2.Text" xml:space="preserve">
+    <value>Campo de usuario 2</value>
+  </data>
+  <data name="lblIFSCCode.Location" type="System.Drawing.Point, System.Drawing">
+    <value>103, 89</value>
+  </data>
+  <data name="lblIFSCCode.Size" type="System.Drawing.Size, System.Drawing">
+    <value>33, 15</value>
+  </data>
+  <data name="lblIFSCCode.Text" xml:space="preserve">
+    <value>IFSC</value>
+  </data>
+  <data name="lblUserFiled3.Location" type="System.Drawing.Point, System.Drawing">
+    <value>18, 149</value>
+  </data>
+  <data name="lblUserFiled3.Size" type="System.Drawing.Size, System.Drawing">
+    <value>118, 15</value>
+  </data>
+  <data name="lblUserFiled3.Text" xml:space="preserve">
+    <value>Campo de usuario 3</value>
+  </data>
+  <data name="txtBankName.Location" type="System.Drawing.Point, System.Drawing">
+    <value>142, 27</value>
+  </data>
+  <data name="txtBankName.Size" type="System.Drawing.Size, System.Drawing">
+    <value>312, 21</value>
+  </data>
+  <data name="lblAccountNumber.Location" type="System.Drawing.Point, System.Drawing">
+    <value>27, 69</value>
+  </data>
+  <data name="lblAccountNumber.Size" type="System.Drawing.Size, System.Drawing">
+    <value>109, 15</value>
+  </data>
+  <data name="lblAccountNumber.Text" xml:space="preserve">
+    <value>Número de cuenta</value>
+  </data>
+  <data name="lblUserFiled4.Location" type="System.Drawing.Point, System.Drawing">
+    <value>18, 169</value>
+  </data>
+  <data name="lblUserFiled4.Size" type="System.Drawing.Size, System.Drawing">
+    <value>118, 15</value>
+  </data>
+  <data name="lblUserFiled4.Text" xml:space="preserve">
+    <value>Campo de usuario 4</value>
+  </data>
+  <data name="txtIFSC.Location" type="System.Drawing.Point, System.Drawing">
+    <value>142, 87</value>
+  </data>
+  <data name="txtIFSC.Size" type="System.Drawing.Size, System.Drawing">
+    <value>312, 21</value>
+  </data>
+  <data name="lblAccountName.Location" type="System.Drawing.Point, System.Drawing">
+    <value>14, 49</value>
+  </data>
+  <data name="lblAccountName.Size" type="System.Drawing.Size, System.Drawing">
+    <value>122, 15</value>
+  </data>
+  <data name="lblAccountName.Text" xml:space="preserve">
+    <value>Nombre de la cuenta</value>
+  </data>
+  <data name="txtUserField2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>142, 127</value>
+  </data>
+  <data name="txtUserField2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>312, 21</value>
+  </data>
+  <data name="txtAccountNo.Location" type="System.Drawing.Point, System.Drawing">
+    <value>142, 67</value>
+  </data>
+  <data name="txtAccountNo.Size" type="System.Drawing.Size, System.Drawing">
+    <value>312, 21</value>
+  </data>
+  <data name="lblBankName.Location" type="System.Drawing.Point, System.Drawing">
+    <value>26, 29</value>
+  </data>
+  <data name="lblBankName.Size" type="System.Drawing.Size, System.Drawing">
+    <value>110, 15</value>
+  </data>
+  <data name="lblBankName.Text" xml:space="preserve">
+    <value>Nombre del Banco</value>
+  </data>
+  <data name="txtBankAccountName.Location" type="System.Drawing.Point, System.Drawing">
+    <value>142, 47</value>
+  </data>
+  <data name="txtBankAccountName.Size" type="System.Drawing.Size, System.Drawing">
+    <value>312, 21</value>
+  </data>
+  <data name="pnlHeading.Size" type="System.Drawing.Size, System.Drawing">
+    <value>624, 35</value>
+  </data>
+  <data name="lblHeading.Size" type="System.Drawing.Size, System.Drawing">
+    <value>209, 20</value>
+  </data>
+  <data name="lblHeading.Text" xml:space="preserve">
+    <value>Creación de proveedores</value>
+  </data>
+  <data name="btnUploadImage.Text" xml:space="preserve">
+    <value>Cargar</value>
+  </data>
+  <data name="pnlOptionBar.Size" type="System.Drawing.Size, System.Drawing">
+    <value>140, 459</value>
+  </data>
+  <data name="btnOtherDetails.Size" type="System.Drawing.Size, System.Drawing">
+    <value>140, 30</value>
+  </data>
+  <data name="btnOtherDetails.Text" xml:space="preserve">
+    <value>Otros detalles</value>
+  </data>
+  <data name="btnTransactionDetails.Location" type="System.Drawing.Point, System.Drawing">
+    <value>-5, 183</value>
+  </data>
+  <data name="btnTransactionDetails.Size" type="System.Drawing.Size, System.Drawing">
+    <value>151, 30</value>
+  </data>
+  <data name="btnTransactionDetails.Text" xml:space="preserve">
+    <value>Detalles de transacción</value>
+  </data>
+  <data name="btnContactDetails.Size" type="System.Drawing.Size, System.Drawing">
+    <value>140, 30</value>
+  </data>
+  <data name="btnContactDetails.Text" xml:space="preserve">
+    <value>Datos de contacto</value>
+  </data>
+  <data name="pnlMain.Location" type="System.Drawing.Point, System.Drawing">
+    <value>139, 34</value>
+  </data>
+  <data name="pnlMain.Size" type="System.Drawing.Size, System.Drawing">
+    <value>485, 168</value>
+  </data>
+  <data name="$this.ClientSize" type="System.Drawing.Size, System.Drawing">
+    <value>624, 547</value>
+  </data>
+  <data name="$this.Text" xml:space="preserve">
+    <value>Vista del proveedor</value>
+  </data>
+</root>

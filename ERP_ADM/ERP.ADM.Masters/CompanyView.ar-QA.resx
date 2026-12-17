@@ -1,0 +1,558 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="pnlMain.Location" type="System.Drawing.Point, System.Drawing">
+    <value>156, 42</value>
+  </data>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="pnlMain.RightToLeft" type="System.Windows.Forms.RightToLeft, System.Windows.Forms">
+    <value>Yes</value>
+  </data>
+  <data name="txtFirebaseCompany.Location" type="System.Drawing.Point, System.Drawing">
+    <value>28, 346</value>
+  </data>
+  <data name="txtFirebasePath.Location" type="System.Drawing.Point, System.Drawing">
+    <value>28, 320</value>
+  </data>
+  <data name="label2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>403, 106</value>
+  </data>
+  <data name="btnSeperator2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>422, 59</value>
+  </data>
+  <data name="txtTax3Number.Location" type="System.Drawing.Point, System.Drawing">
+    <value>28, 186</value>
+  </data>
+  <data name="txtEmailPassword.Location" type="System.Drawing.Point, System.Drawing">
+    <value>437, 346</value>
+  </data>
+  <data name="lblEmailPassword.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="lblEmailPassword.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblEmailPassword.Location" type="System.Drawing.Point, System.Drawing">
+    <value>735, 342</value>
+  </data>
+  <data name="lblEmailPassword.Size" type="System.Drawing.Size, System.Drawing">
+    <value>117, 18</value>
+  </data>
+  <data name="lblEmailPassword.Text" xml:space="preserve">
+    <value>كلمه السر</value>
+  </data>
+  <data name="lblMandatory1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>759, 9</value>
+  </data>
+  <data name="txtNoofDecimalQty.Location" type="System.Drawing.Point, System.Drawing">
+    <value>28, 294</value>
+  </data>
+  <data name="lblNoofDecimalsInQty.Location" type="System.Drawing.Point, System.Drawing">
+    <value>257, 290</value>
+  </data>
+  <data name="lblNoofDecimalsInQty.RightToLeft" type="System.Windows.Forms.RightToLeft, System.Windows.Forms">
+    <value>No</value>
+  </data>
+  <data name="lblNoofDecimalsInQty.Text" xml:space="preserve">
+    <value>عدد الكسور العشرية في الكمية</value>
+  </data>
+  <data name="CmbCountry.Location" type="System.Drawing.Point, System.Drawing">
+    <value>431, 183</value>
+  </data>
+  <data name="txtAccountNumber.Location" type="System.Drawing.Point, System.Drawing">
+    <value>28, 268</value>
+  </data>
+  <data name="lblAccountNumber.Location" type="System.Drawing.Point, System.Drawing">
+    <value>277, 264</value>
+  </data>
+  <data name="lblAccountNumber.RightToLeft" type="System.Windows.Forms.RightToLeft, System.Windows.Forms">
+    <value>No</value>
+  </data>
+  <data name="lblAccountNumber.Text" xml:space="preserve">
+    <value>رقم حساب</value>
+  </data>
+  <data name="lblCompany.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 11.25pt</value>
+  </data>
+  <data name="lblCompany.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblCompany.Location" type="System.Drawing.Point, System.Drawing">
+    <value>696, 25</value>
+  </data>
+  <data name="lblCompany.Size" type="System.Drawing.Size, System.Drawing">
+    <value>129, 23</value>
+  </data>
+  <data name="lblCompany.Text" xml:space="preserve">
+    <value>اسم الشركة</value>
+  </data>
+  <data name="lblCompany.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>TopRight</value>
+  </data>
+  <data name="txtVATNumber.Location" type="System.Drawing.Point, System.Drawing">
+    <value>28, 216</value>
+  </data>
+  <data name="lblFirebasePath.Location" type="System.Drawing.Point, System.Drawing">
+    <value>277, 316</value>
+  </data>
+  <data name="lblFirebasePath.RightToLeft" type="System.Windows.Forms.RightToLeft, System.Windows.Forms">
+    <value>No</value>
+  </data>
+  <data name="lblFirebasePath.Text" xml:space="preserve">
+    <value>مسار Firebase</value>
+  </data>
+  <data name="lblMandatory2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>844, 183</value>
+  </data>
+  <data name="lblVATNumber.Location" type="System.Drawing.Point, System.Drawing">
+    <value>277, 212</value>
+  </data>
+  <data name="lblVATNumber.RightToLeft" type="System.Windows.Forms.RightToLeft, System.Windows.Forms">
+    <value>No</value>
+  </data>
+  <data name="lblVATNumber.Text" xml:space="preserve">
+    <value>ظريبه الشراء</value>
+  </data>
+  <data name="txtCompany.Location" type="System.Drawing.Point, System.Drawing">
+    <value>88, 15</value>
+  </data>
+  <data name="txtGSTNumber.Location" type="System.Drawing.Point, System.Drawing">
+    <value>28, 242</value>
+  </data>
+  <data name="lblFirebaseCompany.Location" type="System.Drawing.Point, System.Drawing">
+    <value>277, 342</value>
+  </data>
+  <data name="lblFirebaseCompany.RightToLeft" type="System.Windows.Forms.RightToLeft, System.Windows.Forms">
+    <value>No</value>
+  </data>
+  <data name="lblFirebaseCompany.Text" xml:space="preserve">
+    <value>شركة Firebase</value>
+  </data>
+  <data name="lbladdress1.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="lbladdress1.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lbladdress1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>735, 56</value>
+  </data>
+  <data name="lbladdress1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>117, 18</value>
+  </data>
+  <data name="lbladdress1.Text" xml:space="preserve">
+    <value>العنوان 1</value>
+  </data>
+  <data name="lblGSTNumber.Location" type="System.Drawing.Point, System.Drawing">
+    <value>277, 238</value>
+  </data>
+  <data name="lblGSTNumber.RightToLeft" type="System.Windows.Forms.RightToLeft, System.Windows.Forms">
+    <value>No</value>
+  </data>
+  <data name="lblGSTNumber.Text" xml:space="preserve">
+    <value>GST عدد</value>
+  </data>
+  <data name="txtaddress1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>431, 56</value>
+  </data>
+  <data name="lbladdress2.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="lbladdress2.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lbladdress2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>735, 82</value>
+  </data>
+  <data name="lbladdress2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>117, 18</value>
+  </data>
+  <data name="lbladdress2.Text" xml:space="preserve">
+    <value>العنوان 2</value>
+  </data>
+  <data name="lblTax3Number.Location" type="System.Drawing.Point, System.Drawing">
+    <value>277, 186</value>
+  </data>
+  <data name="lblTax3Number.RightToLeft" type="System.Windows.Forms.RightToLeft, System.Windows.Forms">
+    <value>No</value>
+  </data>
+  <data name="lblTax3Number.Text" xml:space="preserve">
+    <value>رقم الضريبة 3</value>
+  </data>
+  <data name="txtaddress2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>431, 82</value>
+  </data>
+  <data name="txtTax2Number.Location" type="System.Drawing.Point, System.Drawing">
+    <value>28, 160</value>
+  </data>
+  <data name="lbladdress3.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="lbladdress3.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lbladdress3.Location" type="System.Drawing.Point, System.Drawing">
+    <value>735, 108</value>
+  </data>
+  <data name="lbladdress3.Size" type="System.Drawing.Size, System.Drawing">
+    <value>117, 18</value>
+  </data>
+  <data name="lbladdress3.Text" xml:space="preserve">
+    <value>العنوان 3</value>
+  </data>
+  <data name="lblTax2Number.Location" type="System.Drawing.Point, System.Drawing">
+    <value>277, 160</value>
+  </data>
+  <data name="lblTax2Number.RightToLeft" type="System.Windows.Forms.RightToLeft, System.Windows.Forms">
+    <value>No</value>
+  </data>
+  <data name="lblTax2Number.Text" xml:space="preserve">
+    <value>رقم الضريبة 2</value>
+  </data>
+  <data name="txtaddress3.Location" type="System.Drawing.Point, System.Drawing">
+    <value>431, 108</value>
+  </data>
+  <data name="txtTax1Number.Location" type="System.Drawing.Point, System.Drawing">
+    <value>28, 134</value>
+  </data>
+  <data name="lblcity.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="lblcity.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblcity.Location" type="System.Drawing.Point, System.Drawing">
+    <value>735, 134</value>
+  </data>
+  <data name="lblcity.Size" type="System.Drawing.Size, System.Drawing">
+    <value>117, 18</value>
+  </data>
+  <data name="lblcity.Text" xml:space="preserve">
+    <value>مدينة</value>
+  </data>
+  <data name="lblTax1Number.Location" type="System.Drawing.Point, System.Drawing">
+    <value>277, 134</value>
+  </data>
+  <data name="lblTax1Number.RightToLeft" type="System.Windows.Forms.RightToLeft, System.Windows.Forms">
+    <value>No</value>
+  </data>
+  <data name="lblTax1Number.Text" xml:space="preserve">
+    <value>رقم الضريبة 1</value>
+  </data>
+  <data name="txtcity.Location" type="System.Drawing.Point, System.Drawing">
+    <value>431, 134</value>
+  </data>
+  <data name="txtFractionalUnit.Location" type="System.Drawing.Point, System.Drawing">
+    <value>28, 82</value>
+  </data>
+  <data name="lblstate.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="lblstate.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblstate.Location" type="System.Drawing.Point, System.Drawing">
+    <value>735, 160</value>
+  </data>
+  <data name="lblstate.Size" type="System.Drawing.Size, System.Drawing">
+    <value>117, 18</value>
+  </data>
+  <data name="lblstate.Text" xml:space="preserve">
+    <value>حالة</value>
+  </data>
+  <data name="lblFractionalUnit.Location" type="System.Drawing.Point, System.Drawing">
+    <value>277, 82</value>
+  </data>
+  <data name="lblFractionalUnit.RightToLeft" type="System.Windows.Forms.RightToLeft, System.Windows.Forms">
+    <value>No</value>
+  </data>
+  <data name="lblFractionalUnit.Text" xml:space="preserve">
+    <value>وحدة كسرية</value>
+  </data>
+  <data name="txtstate.Location" type="System.Drawing.Point, System.Drawing">
+    <value>431, 160</value>
+  </data>
+  <data name="txtCurrency.Location" type="System.Drawing.Point, System.Drawing">
+    <value>28, 56</value>
+  </data>
+  <data name="lblpostalcode.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="lblpostalcode.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblpostalcode.Location" type="System.Drawing.Point, System.Drawing">
+    <value>735, 212</value>
+  </data>
+  <data name="lblpostalcode.Size" type="System.Drawing.Size, System.Drawing">
+    <value>117, 18</value>
+  </data>
+  <data name="lblpostalcode.Text" xml:space="preserve">
+    <value>الكود البريدى</value>
+  </data>
+  <data name="txtnoofdecimal.Location" type="System.Drawing.Point, System.Drawing">
+    <value>28, 108</value>
+  </data>
+  <data name="txtpostalcode.Location" type="System.Drawing.Point, System.Drawing">
+    <value>431, 216</value>
+  </data>
+  <data name="lblNoOfDecimals.Location" type="System.Drawing.Point, System.Drawing">
+    <value>277, 108</value>
+  </data>
+  <data name="lblNoOfDecimals.RightToLeft" type="System.Windows.Forms.RightToLeft, System.Windows.Forms">
+    <value>No</value>
+  </data>
+  <data name="lblNoOfDecimals.Text" xml:space="preserve">
+    <value>عدد الكسور العشرية</value>
+  </data>
+  <data name="lbltelephone.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="lbltelephone.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lbltelephone.Location" type="System.Drawing.Point, System.Drawing">
+    <value>735, 238</value>
+  </data>
+  <data name="lbltelephone.Size" type="System.Drawing.Size, System.Drawing">
+    <value>117, 18</value>
+  </data>
+  <data name="lbltelephone.Text" xml:space="preserve">
+    <value>هاتف</value>
+  </data>
+  <data name="lblCurrency.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="lblCurrency.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblCurrency.Location" type="System.Drawing.Point, System.Drawing">
+    <value>277, 56</value>
+  </data>
+  <data name="lblCurrency.RightToLeft" type="System.Windows.Forms.RightToLeft, System.Windows.Forms">
+    <value>No</value>
+  </data>
+  <data name="lblCurrency.Size" type="System.Drawing.Size, System.Drawing">
+    <value>127, 18</value>
+  </data>
+  <data name="lblCurrency.Text" xml:space="preserve">
+    <value>عملة</value>
+  </data>
+  <data name="txttelephone.Location" type="System.Drawing.Point, System.Drawing">
+    <value>431, 242</value>
+  </data>
+  <data name="txtwebsite.Location" type="System.Drawing.Point, System.Drawing">
+    <value>437, 372</value>
+  </data>
+  <data name="lblmobile.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="lblmobile.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblmobile.Location" type="System.Drawing.Point, System.Drawing">
+    <value>735, 264</value>
+  </data>
+  <data name="lblmobile.Size" type="System.Drawing.Size, System.Drawing">
+    <value>117, 18</value>
+  </data>
+  <data name="lblmobile.Text" xml:space="preserve">
+    <value>التليفون المحمول</value>
+  </data>
+  <data name="lblwebsite.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="lblwebsite.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblwebsite.Location" type="System.Drawing.Point, System.Drawing">
+    <value>735, 367</value>
+  </data>
+  <data name="lblwebsite.Size" type="System.Drawing.Size, System.Drawing">
+    <value>117, 18</value>
+  </data>
+  <data name="lblwebsite.Text" xml:space="preserve">
+    <value>موقع الكتروني</value>
+  </data>
+  <data name="txtmobile.Location" type="System.Drawing.Point, System.Drawing">
+    <value>431, 268</value>
+  </data>
+  <data name="txtEmail.Location" type="System.Drawing.Point, System.Drawing">
+    <value>431, 320</value>
+  </data>
+  <data name="lblfax.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="lblfax.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblfax.Location" type="System.Drawing.Point, System.Drawing">
+    <value>735, 290</value>
+  </data>
+  <data name="lblfax.Size" type="System.Drawing.Size, System.Drawing">
+    <value>117, 18</value>
+  </data>
+  <data name="lblfax.Text" xml:space="preserve">
+    <value>فاكس</value>
+  </data>
+  <data name="lblEmail.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="lblEmail.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblEmail.Location" type="System.Drawing.Point, System.Drawing">
+    <value>735, 316</value>
+  </data>
+  <data name="lblEmail.Size" type="System.Drawing.Size, System.Drawing">
+    <value>117, 18</value>
+  </data>
+  <data name="lblEmail.Text" xml:space="preserve">
+    <value>البريد الإلكتروني</value>
+  </data>
+  <data name="txtfax.Location" type="System.Drawing.Point, System.Drawing">
+    <value>431, 294</value>
+  </data>
+  <data name="lblCountry.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="lblCountry.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblCountry.Location" type="System.Drawing.Point, System.Drawing">
+    <value>735, 183</value>
+  </data>
+  <data name="lblCountry.Size" type="System.Drawing.Size, System.Drawing">
+    <value>117, 18</value>
+  </data>
+  <data name="lblCountry.Text" xml:space="preserve">
+    <value>بلد</value>
+  </data>
+  <data name="$this.RightToLeft" type="System.Windows.Forms.RightToLeft, System.Windows.Forms">
+    <value>Yes</value>
+  </data>
+  <assembly alias="mscorlib" name="mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="$this.RightToLeftLayout" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="$this.Text" xml:space="preserve">
+    <value>عرض الشركة</value>
+  </data>
+</root>

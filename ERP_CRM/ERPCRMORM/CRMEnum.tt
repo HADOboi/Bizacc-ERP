@@ -1,0 +1,95 @@
+﻿<#@ template debug="false" hostspecific="false" language="C#" #>
+<#@ output extension=".cs" #>
+<#@ assembly name="System.Data.dll" #>
+<#@ assembly name="System.Xml.dll" #>
+<#@ assembly name="X:\System.Data.SqlServerCe.dll" #>
+<#@ import namespace="System.Data.SqlClient" #>
+<#@ import namespace="System.Data" #>
+<#@ import namespace="System.Xml" #>
+<#@ import namespace="System.Data.SqlServerCe" #>
+
+<# 
+	SqlConnection conn;
+	SqlDataAdapter dad;
+	string connStr = "Data Source=HP\\SQLEXPRESS_2014;Initial Catalog=development;User ID=atUser;Password=at123";
+
+	//Mastertypes
+	conn = new SqlConnection(connStr);
+	dad = new SqlDataAdapter("select Replace(Name,' ','') as Name,id from [TB_ADM_MasterType] where Name!='' and id in(35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58) ", conn);
+	DataTable dtMTypes=new DataTable();
+	dad.Fill(dtMTypes);
+
+	//CRMMastervalues
+	conn = new SqlConnection(connStr);
+	dad = new SqlDataAdapter("select Replace(Replace(Replace(Replace(Replace(Replace(Replace(Replace(Replace(Replace(Name,' ',''),'´',''),'.',''),')',''),'(',''),'-',''),'&',''),',',''),']',''),'[','') as Name,id,FK_MasterTypeID from [TB_CRM_CRMMasterValue] where Name!=''", conn);
+	DataTable dtMValues=new DataTable();
+	dad.Fill(dtMValues);
+#>
+
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+
+namespace atACC.CRM.ORM
+{
+	public class CRMEnum
+    {
+
+	}
+	
+
+	//Master Types
+    public enum ENCRMMasterType
+    {
+<#	for(int i=0; i< dtMTypes.Rows.Count; i++)		
+		{												
+		if (i==dtMTypes.Rows.Count-1)					
+		{											
+#>
+		<#=dtMTypes.Rows[i]["Name"].ToString()#>  = <#=dtMTypes.Rows[i]["id"].ToString()#>
+<#		}											
+		else											
+		{											
+#>
+		<#=dtMTypes.Rows[i]["Name"].ToString()	#> = <#=dtMTypes.Rows[i]["id"].ToString()#>,
+<#		
+		}											
+		}												
+	#>
+	}
+
+	//Master Values
+<#	
+	DataView dv=dtMValues.DefaultView;
+	for(int i=0; i< dtMTypes.Rows.Count; i++)		
+	{												
+#>
+	public enum ENMV<#=dtMTypes.Rows[i]["Name"].ToString()	#>
+	{
+<# 	
+		dv.RowFilter="FK_MasterTypeID = " + dtMTypes.Rows[i]["id"].ToString();
+		for(int j=0; j < dv.Count; j++)
+		{
+#>
+		<#=dv[j]["Name"].ToString()	#> = <#=dv[j]["id"].ToString()#><#
+			if(j!=dv.Count - 1)
+			{
+#>,
+<#
+			}
+			else
+			{
+#>
+
+<#
+			}
+#>
+<#
+		}
+#>
+	}
+<#	
+	}												
+#>
+}

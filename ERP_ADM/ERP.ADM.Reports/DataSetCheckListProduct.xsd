@@ -1,0 +1,276 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="DataSetCheckListProduct" targetNamespace="http://tempuri.org/DataSetCheckListProduct.xsd" xmlns:mstns="http://tempuri.org/DataSetCheckListProduct.xsd" xmlns="http://tempuri.org/DataSetCheckListProduct.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="2" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections>
+          <Connection AppSettingsObjectName="Settings" AppSettingsPropertyName="atACCNetProjectConnectionString2" ConnectionStringObject="" IsAppSettingsProperty="true" Modifier="Assembly" Name="atACCNetProjectConnectionString2 (Settings)" ParameterPrefix="@" PropertyReference="ApplicationSettings.atACC.ADM.Reports.Properties.Settings.GlobalReference.Default.atACCNetProjectConnectionString2" Provider="System.Data.SqlClient" />
+          <Connection AppSettingsObjectName="Settings" AppSettingsPropertyName="DevelopmentDbConnectionString" ConnectionStringObject="" IsAppSettingsProperty="true" Modifier="Assembly" Name="DevelopmentDbConnectionString (Settings)" ParameterPrefix="@" PropertyReference="ApplicationSettings.atACC.ADM.Reports.Properties.Settings.GlobalReference.Default.DevelopmentDbConnectionString" Provider="System.Data.SqlClient" />
+          <Connection AppSettingsObjectName="Settings" AppSettingsPropertyName="DevelopmentDbConnectionString1" ConnectionStringObject="" IsAppSettingsProperty="true" Modifier="Assembly" Name="DevelopmentDbConnectionString1 (Settings)" ParameterPrefix="@" PropertyReference="ApplicationSettings.atACC.ADM.Reports.Properties.Settings.GlobalReference.Default.DevelopmentDbConnectionString1" Provider="System.Data.SqlClient" />
+        </Connections>
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="DataSetCheckListProduct" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="True" msprop:Generator_DataSetName="DataSetCheckListProduct" msprop:Generator_UserDSName="DataSetCheckListProduct">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="SPCheckListProduct" msprop:Generator_TableClassName="SPCheckListProductDataTable" msprop:Generator_TableVarName="tableSPCheckListProduct" msprop:Generator_TablePropName="SPCheckListProduct" msprop:Generator_RowDeletingName="SPCheckListProductRowDeleting" msprop:Generator_RowChangingName="SPCheckListProductRowChanging" msprop:Generator_RowEvHandlerName="SPCheckListProductRowChangeEventHandler" msprop:Generator_RowDeletedName="SPCheckListProductRowDeleted" msprop:Generator_UserTableName="SPCheckListProduct" msprop:Generator_RowChangedName="SPCheckListProductRowChanged" msprop:Generator_RowEvArgName="SPCheckListProductRowChangeEvent" msprop:Generator_RowClassName="SPCheckListProductRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="ProductCode" msprop:Generator_ColumnVarNameInTable="columnProductCode" msprop:Generator_ColumnPropNameInRow="ProductCode" msprop:Generator_ColumnPropNameInTable="ProductCodeColumn" msprop:Generator_UserColumnName="ProductCode" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="InterNationalBarcode" msprop:Generator_ColumnVarNameInTable="columnInterNationalBarcode" msprop:Generator_ColumnPropNameInRow="InterNationalBarcode" msprop:Generator_ColumnPropNameInTable="InterNationalBarcodeColumn" msprop:Generator_UserColumnName="InterNationalBarcode" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="20" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="ProductName" msprop:Generator_ColumnVarNameInTable="columnProductName" msprop:Generator_ColumnPropNameInRow="ProductName" msprop:Generator_ColumnPropNameInTable="ProductNameColumn" msprop:Generator_UserColumnName="ProductName" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="ProductDescription" msprop:Generator_ColumnVarNameInTable="columnProductDescription" msprop:Generator_ColumnPropNameInRow="ProductDescription" msprop:Generator_ColumnPropNameInTable="ProductDescriptionColumn" msprop:Generator_UserColumnName="ProductDescription" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="250" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="ProductGroup" msprop:Generator_ColumnVarNameInTable="columnProductGroup" msprop:Generator_ColumnPropNameInRow="ProductGroup" msprop:Generator_ColumnPropNameInTable="ProductGroupColumn" msprop:Generator_UserColumnName="ProductGroup" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="HSNCode" msprop:Generator_ColumnVarNameInTable="columnHSNCode" msprop:Generator_ColumnPropNameInRow="HSNCode" msprop:Generator_ColumnPropNameInTable="HSNCodeColumn" msprop:Generator_UserColumnName="HSNCode" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Status" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnStatus" msprop:Generator_ColumnPropNameInRow="Status" msprop:Generator_ColumnPropNameInTable="StatusColumn" msprop:Generator_UserColumnName="Status" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="8" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="SerializedOrNot" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnSerializedOrNot" msprop:Generator_ColumnPropNameInRow="SerializedOrNot" msprop:Generator_ColumnPropNameInTable="SerializedOrNotColumn" msprop:Generator_UserColumnName="SerializedOrNot" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="10" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="NonStock" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnNonStock" msprop:Generator_ColumnPropNameInRow="NonStock" msprop:Generator_ColumnPropNameInTable="NonStockColumn" msprop:Generator_UserColumnName="NonStock" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="12" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="WeighingScaleProduct" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnWeighingScaleProduct" msprop:Generator_ColumnPropNameInRow="WeighingScaleProduct" msprop:Generator_ColumnPropNameInTable="WeighingScaleProductColumn" msprop:Generator_UserColumnName="WeighingScaleProduct" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="20" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="WeighScaleReadMode" msprop:Generator_ColumnVarNameInTable="columnWeighScaleReadMode" msprop:Generator_ColumnPropNameInRow="WeighScaleReadMode" msprop:Generator_ColumnPropNameInTable="WeighScaleReadModeColumn" msprop:Generator_UserColumnName="WeighScaleReadMode" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="SenseWeighScale" msprop:Generator_ColumnVarNameInTable="columnSenseWeighScale" msprop:Generator_ColumnPropNameInRow="SenseWeighScale" msprop:Generator_ColumnPropNameInTable="SenseWeighScaleColumn" msprop:Generator_UserColumnName="SenseWeighScale" type="xs:boolean" minOccurs="0" />
+              <xs:element name="PLUNO" msprop:Generator_ColumnVarNameInTable="columnPLUNO" msprop:Generator_ColumnPropNameInRow="PLUNO" msprop:Generator_ColumnPropNameInTable="PLUNOColumn" msprop:Generator_UserColumnName="PLUNO" type="xs:string" minOccurs="0" />
+              <xs:element name="MinLimit" msprop:Generator_ColumnVarNameInTable="columnMinLimit" msprop:Generator_ColumnPropNameInRow="MinLimit" msprop:Generator_ColumnPropNameInTable="MinLimitColumn" msprop:Generator_UserColumnName="MinLimit" type="xs:decimal" minOccurs="0" />
+              <xs:element name="ReorderLimit" msprop:Generator_ColumnVarNameInTable="columnReorderLimit" msprop:Generator_ColumnPropNameInRow="ReorderLimit" msprop:Generator_ColumnPropNameInTable="ReorderLimitColumn" msprop:Generator_UserColumnName="ReorderLimit" type="xs:decimal" minOccurs="0" />
+              <xs:element name="MaxLimit" msprop:Generator_ColumnVarNameInTable="columnMaxLimit" msprop:Generator_ColumnPropNameInRow="MaxLimit" msprop:Generator_ColumnPropNameInTable="MaxLimitColumn" msprop:Generator_UserColumnName="MaxLimit" type="xs:decimal" minOccurs="0" />
+              <xs:element name="Favourite" msprop:Generator_ColumnVarNameInTable="columnFavourite" msprop:Generator_ColumnPropNameInRow="Favourite" msprop:Generator_ColumnPropNameInTable="FavouriteColumn" msprop:Generator_UserColumnName="Favourite" type="xs:string" minOccurs="0" />
+              <xs:element name="PurchaseRate" msprop:Generator_ColumnVarNameInTable="columnPurchaseRate" msprop:Generator_ColumnPropNameInRow="PurchaseRate" msprop:Generator_ColumnPropNameInTable="PurchaseRateColumn" msprop:Generator_UserColumnName="PurchaseRate" type="xs:decimal" minOccurs="0" />
+              <xs:element name="WACCost" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnWACCost" msprop:Generator_ColumnPropNameInRow="WACCost" msprop:Generator_ColumnPropNameInTable="WACCostColumn" msprop:Generator_UserColumnName="WACCost" type="xs:decimal" minOccurs="0" />
+              <xs:element name="SalesRate" msprop:Generator_ColumnVarNameInTable="columnSalesRate" msprop:Generator_ColumnPropNameInRow="SalesRate" msprop:Generator_ColumnPropNameInTable="SalesRateColumn" msprop:Generator_UserColumnName="SalesRate" type="xs:decimal" minOccurs="0" />
+              <xs:element name="MRPRate" msprop:Generator_ColumnVarNameInTable="columnMRPRate" msprop:Generator_ColumnPropNameInRow="MRPRate" msprop:Generator_ColumnPropNameInTable="MRPRateColumn" msprop:Generator_UserColumnName="MRPRate" type="xs:decimal" minOccurs="0" />
+              <xs:element name="MinimumSalesRate" msprop:Generator_ColumnVarNameInTable="columnMinimumSalesRate" msprop:Generator_ColumnPropNameInRow="MinimumSalesRate" msprop:Generator_ColumnPropNameInTable="MinimumSalesRateColumn" msprop:Generator_UserColumnName="MinimumSalesRate" type="xs:decimal" minOccurs="0" />
+              <xs:element name="BaseUnit" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnBaseUnit" msprop:Generator_ColumnPropNameInRow="BaseUnit" msprop:Generator_ColumnPropNameInTable="BaseUnitColumn" msprop:Generator_UserColumnName="BaseUnit" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="AddlUnit1" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnAddlUnit1" msprop:Generator_ColumnPropNameInRow="AddlUnit1" msprop:Generator_ColumnPropNameInTable="AddlUnit1Column" msprop:Generator_UserColumnName="AddlUnit1" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="AddlUnit1CF" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnAddlUnit1CF" msprop:Generator_ColumnPropNameInRow="AddlUnit1CF" msprop:Generator_ColumnPropNameInTable="AddlUnit1CFColumn" msprop:Generator_UserColumnName="AddlUnit1CF" type="xs:decimal" minOccurs="0" />
+              <xs:element name="AddlUnit1RevCF" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnAddlUnit1RevCF" msprop:Generator_ColumnPropNameInRow="AddlUnit1RevCF" msprop:Generator_ColumnPropNameInTable="AddlUnit1RevCFColumn" msprop:Generator_UserColumnName="AddlUnit1RevCF" type="xs:decimal" minOccurs="0" />
+              <xs:element name="AddlUnit1PurchaseRate" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnAddlUnit1PurchaseRate" msprop:Generator_ColumnPropNameInRow="AddlUnit1PurchaseRate" msprop:Generator_ColumnPropNameInTable="AddlUnit1PurchaseRateColumn" msprop:Generator_UserColumnName="AddlUnit1PurchaseRate" type="xs:decimal" minOccurs="0" />
+              <xs:element name="AddlUnit1SalesRate" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnAddlUnit1SalesRate" msprop:Generator_ColumnPropNameInRow="AddlUnit1SalesRate" msprop:Generator_ColumnPropNameInTable="AddlUnit1SalesRateColumn" msprop:Generator_UserColumnName="AddlUnit1SalesRate" type="xs:decimal" minOccurs="0" />
+              <xs:element name="AddlUnit1Barcode" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnAddlUnit1Barcode" msprop:Generator_ColumnPropNameInRow="AddlUnit1Barcode" msprop:Generator_ColumnPropNameInTable="AddlUnit1BarcodeColumn" msprop:Generator_UserColumnName="AddlUnit1Barcode" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="AddlUnit2" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnAddlUnit2" msprop:Generator_ColumnPropNameInRow="AddlUnit2" msprop:Generator_ColumnPropNameInTable="AddlUnit2Column" msprop:Generator_UserColumnName="AddlUnit2" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="AddlUnit2CF" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnAddlUnit2CF" msprop:Generator_ColumnPropNameInRow="AddlUnit2CF" msprop:Generator_ColumnPropNameInTable="AddlUnit2CFColumn" msprop:Generator_UserColumnName="AddlUnit2CF" type="xs:decimal" minOccurs="0" />
+              <xs:element name="AddlUnit2RevCF" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnAddlUnit2RevCF" msprop:Generator_ColumnPropNameInRow="AddlUnit2RevCF" msprop:Generator_ColumnPropNameInTable="AddlUnit2RevCFColumn" msprop:Generator_UserColumnName="AddlUnit2RevCF" type="xs:decimal" minOccurs="0" />
+              <xs:element name="AddlUnit2PurchaseRate" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnAddlUnit2PurchaseRate" msprop:Generator_ColumnPropNameInRow="AddlUnit2PurchaseRate" msprop:Generator_ColumnPropNameInTable="AddlUnit2PurchaseRateColumn" msprop:Generator_UserColumnName="AddlUnit2PurchaseRate" type="xs:decimal" minOccurs="0" />
+              <xs:element name="AddlUnit2SalesRate" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnAddlUnit2SalesRate" msprop:Generator_ColumnPropNameInRow="AddlUnit2SalesRate" msprop:Generator_ColumnPropNameInTable="AddlUnit2SalesRateColumn" msprop:Generator_UserColumnName="AddlUnit2SalesRate" type="xs:decimal" minOccurs="0" />
+              <xs:element name="AddlUnit2Barcode" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnAddlUnit2Barcode" msprop:Generator_ColumnPropNameInRow="AddlUnit2Barcode" msprop:Generator_ColumnPropNameInTable="AddlUnit2BarcodeColumn" msprop:Generator_UserColumnName="AddlUnit2Barcode" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="AddlUnit3" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnAddlUnit3" msprop:Generator_ColumnPropNameInRow="AddlUnit3" msprop:Generator_ColumnPropNameInTable="AddlUnit3Column" msprop:Generator_UserColumnName="AddlUnit3" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="AddlUnit3CF" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnAddlUnit3CF" msprop:Generator_ColumnPropNameInRow="AddlUnit3CF" msprop:Generator_ColumnPropNameInTable="AddlUnit3CFColumn" msprop:Generator_UserColumnName="AddlUnit3CF" type="xs:decimal" minOccurs="0" />
+              <xs:element name="AddlUnit3RevCF" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnAddlUnit3RevCF" msprop:Generator_ColumnPropNameInRow="AddlUnit3RevCF" msprop:Generator_ColumnPropNameInTable="AddlUnit3RevCFColumn" msprop:Generator_UserColumnName="AddlUnit3RevCF" type="xs:decimal" minOccurs="0" />
+              <xs:element name="AddlUnit3PurchaseRate" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnAddlUnit3PurchaseRate" msprop:Generator_ColumnPropNameInRow="AddlUnit3PurchaseRate" msprop:Generator_ColumnPropNameInTable="AddlUnit3PurchaseRateColumn" msprop:Generator_UserColumnName="AddlUnit3PurchaseRate" type="xs:decimal" minOccurs="0" />
+              <xs:element name="AddlUnit3SalesRate" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnAddlUnit3SalesRate" msprop:Generator_ColumnPropNameInRow="AddlUnit3SalesRate" msprop:Generator_ColumnPropNameInTable="AddlUnit3SalesRateColumn" msprop:Generator_UserColumnName="AddlUnit3SalesRate" type="xs:decimal" minOccurs="0" />
+              <xs:element name="AddlUnit3Barcode" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnAddlUnit3Barcode" msprop:Generator_ColumnPropNameInRow="AddlUnit3Barcode" msprop:Generator_ColumnPropNameInTable="AddlUnit3BarcodeColumn" msprop:Generator_UserColumnName="AddlUnit3Barcode" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="AddlUnit4" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnAddlUnit4" msprop:Generator_ColumnPropNameInRow="AddlUnit4" msprop:Generator_ColumnPropNameInTable="AddlUnit4Column" msprop:Generator_UserColumnName="AddlUnit4" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="AddlUnit4CF" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnAddlUnit4CF" msprop:Generator_ColumnPropNameInRow="AddlUnit4CF" msprop:Generator_ColumnPropNameInTable="AddlUnit4CFColumn" msprop:Generator_UserColumnName="AddlUnit4CF" type="xs:decimal" minOccurs="0" />
+              <xs:element name="AddlUnit4RevCF" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnAddlUnit4RevCF" msprop:Generator_ColumnPropNameInRow="AddlUnit4RevCF" msprop:Generator_ColumnPropNameInTable="AddlUnit4RevCFColumn" msprop:Generator_UserColumnName="AddlUnit4RevCF" type="xs:decimal" minOccurs="0" />
+              <xs:element name="AddlUnit4PurchaseRate" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnAddlUnit4PurchaseRate" msprop:Generator_ColumnPropNameInRow="AddlUnit4PurchaseRate" msprop:Generator_ColumnPropNameInTable="AddlUnit4PurchaseRateColumn" msprop:Generator_UserColumnName="AddlUnit4PurchaseRate" type="xs:decimal" minOccurs="0" />
+              <xs:element name="AddlUnit4SalesRate" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnAddlUnit4SalesRate" msprop:Generator_ColumnPropNameInRow="AddlUnit4SalesRate" msprop:Generator_ColumnPropNameInTable="AddlUnit4SalesRateColumn" msprop:Generator_UserColumnName="AddlUnit4SalesRate" type="xs:decimal" minOccurs="0" />
+              <xs:element name="AddlUnit4Barcode" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnAddlUnit4Barcode" msprop:Generator_ColumnPropNameInRow="AddlUnit4Barcode" msprop:Generator_ColumnPropNameInTable="AddlUnit4BarcodeColumn" msprop:Generator_UserColumnName="AddlUnit4Barcode" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="PurchaseMultiRate1" msprop:Generator_ColumnVarNameInTable="columnPurchaseMultiRate1" msprop:Generator_ColumnPropNameInRow="PurchaseMultiRate1" msprop:Generator_ColumnPropNameInTable="PurchaseMultiRate1Column" msprop:Generator_UserColumnName="PurchaseMultiRate1" type="xs:decimal" minOccurs="0" />
+              <xs:element name="SalesMultirate1" msprop:Generator_ColumnVarNameInTable="columnSalesMultirate1" msprop:Generator_ColumnPropNameInRow="SalesMultirate1" msprop:Generator_ColumnPropNameInTable="SalesMultirate1Column" msprop:Generator_UserColumnName="SalesMultirate1" type="xs:decimal" minOccurs="0" />
+              <xs:element name="PurchaseMultiRate2" msprop:Generator_ColumnVarNameInTable="columnPurchaseMultiRate2" msprop:Generator_ColumnPropNameInRow="PurchaseMultiRate2" msprop:Generator_ColumnPropNameInTable="PurchaseMultiRate2Column" msprop:Generator_UserColumnName="PurchaseMultiRate2" type="xs:decimal" minOccurs="0" />
+              <xs:element name="SalesMultirate2" msprop:Generator_ColumnVarNameInTable="columnSalesMultirate2" msprop:Generator_ColumnPropNameInRow="SalesMultirate2" msprop:Generator_ColumnPropNameInTable="SalesMultirate2Column" msprop:Generator_UserColumnName="SalesMultirate2" type="xs:decimal" minOccurs="0" />
+              <xs:element name="PurchaseMultiRate3" msprop:Generator_ColumnVarNameInTable="columnPurchaseMultiRate3" msprop:Generator_ColumnPropNameInRow="PurchaseMultiRate3" msprop:Generator_ColumnPropNameInTable="PurchaseMultiRate3Column" msprop:Generator_UserColumnName="PurchaseMultiRate3" type="xs:decimal" minOccurs="0" />
+              <xs:element name="SalesMultirate3" msprop:Generator_ColumnVarNameInTable="columnSalesMultirate3" msprop:Generator_ColumnPropNameInRow="SalesMultirate3" msprop:Generator_ColumnPropNameInTable="SalesMultirate3Column" msprop:Generator_UserColumnName="SalesMultirate3" type="xs:decimal" minOccurs="0" />
+              <xs:element name="PurchaseMultiRate4" msprop:Generator_ColumnVarNameInTable="columnPurchaseMultiRate4" msprop:Generator_ColumnPropNameInRow="PurchaseMultiRate4" msprop:Generator_ColumnPropNameInTable="PurchaseMultiRate4Column" msprop:Generator_UserColumnName="PurchaseMultiRate4" type="xs:decimal" minOccurs="0" />
+              <xs:element name="SalesMultirate4" msprop:Generator_ColumnVarNameInTable="columnSalesMultirate4" msprop:Generator_ColumnPropNameInRow="SalesMultirate4" msprop:Generator_ColumnPropNameInTable="SalesMultirate4Column" msprop:Generator_UserColumnName="SalesMultirate4" type="xs:decimal" minOccurs="0" />
+              <xs:element name="PurchaseMultiRate5" msprop:Generator_ColumnVarNameInTable="columnPurchaseMultiRate5" msprop:Generator_ColumnPropNameInRow="PurchaseMultiRate5" msprop:Generator_ColumnPropNameInTable="PurchaseMultiRate5Column" msprop:Generator_UserColumnName="PurchaseMultiRate5" type="xs:string" minOccurs="0" />
+              <xs:element name="SalesMultirate5" msprop:Generator_ColumnVarNameInTable="columnSalesMultirate5" msprop:Generator_ColumnPropNameInRow="SalesMultirate5" msprop:Generator_ColumnPropNameInTable="SalesMultirate5Column" msprop:Generator_UserColumnName="SalesMultirate5" type="xs:string" minOccurs="0" />
+              <xs:element name="UserField1" msprop:Generator_ColumnVarNameInTable="columnUserField1" msprop:Generator_ColumnPropNameInRow="UserField1" msprop:Generator_ColumnPropNameInTable="UserField1Column" msprop:Generator_UserColumnName="UserField1" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="UserField2" msprop:Generator_ColumnVarNameInTable="columnUserField2" msprop:Generator_ColumnPropNameInRow="UserField2" msprop:Generator_ColumnPropNameInTable="UserField2Column" msprop:Generator_UserColumnName="UserField2" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="UserField3" msprop:Generator_ColumnVarNameInTable="columnUserField3" msprop:Generator_ColumnPropNameInRow="UserField3" msprop:Generator_ColumnPropNameInTable="UserField3Column" msprop:Generator_UserColumnName="UserField3" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="UserField4" msprop:Generator_ColumnVarNameInTable="columnUserField4" msprop:Generator_ColumnPropNameInRow="UserField4" msprop:Generator_ColumnPropNameInTable="UserField4Column" msprop:Generator_UserColumnName="UserField4" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="UserField5" msprop:Generator_ColumnVarNameInTable="columnUserField5" msprop:Generator_ColumnPropNameInRow="UserField5" msprop:Generator_ColumnPropNameInTable="UserField5Column" msprop:Generator_UserColumnName="UserField5" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="UserField6" msprop:Generator_ColumnVarNameInTable="columnUserField6" msprop:Generator_ColumnPropNameInRow="UserField6" msprop:Generator_ColumnPropNameInTable="UserField6Column" msprop:Generator_UserColumnName="UserField6" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="UserField7" msprop:Generator_ColumnVarNameInTable="columnUserField7" msprop:Generator_ColumnPropNameInRow="UserField7" msprop:Generator_ColumnPropNameInTable="UserField7Column" msprop:Generator_UserColumnName="UserField7" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="UserField8" msprop:Generator_ColumnVarNameInTable="columnUserField8" msprop:Generator_ColumnPropNameInRow="UserField8" msprop:Generator_ColumnPropNameInTable="UserField8Column" msprop:Generator_UserColumnName="UserField8" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="UserField9" msprop:Generator_ColumnVarNameInTable="columnUserField9" msprop:Generator_ColumnPropNameInRow="UserField9" msprop:Generator_ColumnPropNameInTable="UserField9Column" msprop:Generator_UserColumnName="UserField9" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="UserField10" msprop:Generator_ColumnVarNameInTable="columnUserField10" msprop:Generator_ColumnPropNameInRow="UserField10" msprop:Generator_ColumnPropNameInTable="UserField10Column" msprop:Generator_UserColumnName="UserField10" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="ProductImage" msprop:Generator_ColumnVarNameInTable="columnProductImage" msprop:Generator_ColumnPropNameInRow="ProductImage" msprop:Generator_ColumnPropNameInTable="ProductImageColumn" msprop:Generator_UserColumnName="ProductImage" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

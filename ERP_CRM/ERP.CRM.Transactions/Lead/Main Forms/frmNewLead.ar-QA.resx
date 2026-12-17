@@ -1,0 +1,884 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="lblCancelStatus.Location" type="System.Drawing.Point, System.Drawing">
+    <value>100, 8</value>
+  </data>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="pnlCustomerType.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="pnlCustomerType.Location" type="System.Drawing.Point, System.Drawing">
+    <value>745, 45</value>
+  </data>
+  <data name="pnlCustomerType.Size" type="System.Drawing.Size, System.Drawing">
+    <value>147, 26</value>
+  </data>
+  <data name="radNewCustomer.Location" type="System.Drawing.Point, System.Drawing">
+    <value>66, 1</value>
+  </data>
+  <data name="radNewCustomer.Size" type="System.Drawing.Size, System.Drawing">
+    <value>75, 22</value>
+  </data>
+  <data name="radNewCustomer.Text" xml:space="preserve">
+    <value>عميل جديد</value>
+  </data>
+  <data name="radExisting.Location" type="System.Drawing.Point, System.Drawing">
+    <value>3, 2</value>
+  </data>
+  <data name="radExisting.Size" type="System.Drawing.Size, System.Drawing">
+    <value>57, 22</value>
+  </data>
+  <data name="radExisting.Text" xml:space="preserve">
+    <value>موجود</value>
+  </data>
+  <data name="lblHandledOrClosedBy.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="lblHandledOrClosedBy.Location" type="System.Drawing.Point, System.Drawing">
+    <value>17, 449</value>
+  </data>
+  <data name="txtParty.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="txtParty.Location" type="System.Drawing.Point, System.Drawing">
+    <value>60, 203</value>
+  </data>
+  <data name="lblMandatory6.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="lblMandatory6.Location" type="System.Drawing.Point, System.Drawing">
+    <value>445, 225</value>
+  </data>
+  <data name="btnNewReportTo.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="btnNewReportTo.Location" type="System.Drawing.Point, System.Drawing">
+    <value>11, 287</value>
+  </data>
+  <data name="btnNewRegisteredBy.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="btnNewRegisteredBy.Location" type="System.Drawing.Point, System.Drawing">
+    <value>11, 258</value>
+  </data>
+  <data name="btnNewStatus.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="btnNewStatus.Location" type="System.Drawing.Point, System.Drawing">
+    <value>11, 229</value>
+  </data>
+  <data name="btnNewParty.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="btnNewParty.Location" type="System.Drawing.Point, System.Drawing">
+    <value>11, 200</value>
+  </data>
+  <data name="btnNewAgent.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="btnNewAgent.Location" type="System.Drawing.Point, System.Drawing">
+    <value>11, 171</value>
+  </data>
+  <data name="btnNewPurposeofLead.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="btnNewPurposeofLead.Location" type="System.Drawing.Point, System.Drawing">
+    <value>11, 108</value>
+  </data>
+  <data name="btnNewIndustryType.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="btnNewIndustryType.Location" type="System.Drawing.Point, System.Drawing">
+    <value>11, 79</value>
+  </data>
+  <data name="btnNewLeadMode.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="btnNewLeadMode.Location" type="System.Drawing.Point, System.Drawing">
+    <value>11, 50</value>
+  </data>
+  <data name="btnNewLeadSource.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="btnNewLeadSource.Location" type="System.Drawing.Point, System.Drawing">
+    <value>11, 21</value>
+  </data>
+  <data name="radNone.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="radNone.Location" type="System.Drawing.Point, System.Drawing">
+    <value>301, 138</value>
+  </data>
+  <data name="radNone.Size" type="System.Drawing.Size, System.Drawing">
+    <value>39, 22</value>
+  </data>
+  <data name="radNone.Text" xml:space="preserve">
+    <value>اي</value>
+  </data>
+  <data name="lblProductOrService.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="lblProductOrService.Location" type="System.Drawing.Point, System.Drawing">
+    <value>17, 424</value>
+  </data>
+  <data name="btnAddProductOrService.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAABGdBTUEAALGPC/xhBQAABOtJREFUeF7t
+        mN9PU2cYx7nYdMlctrldeeEu1f0Ji5nRu8VEhFmmLiAGLMqmW0AKtcCOoJRCoRZHMpMluzDZhYvLXJwx
+        omuA876nTfwRk5EpbChssJBlIcNkt8/eB7/nZMGW9tRz2rKcT/K5+D7v87zvUwKNsczDw8PDw8PDw2MF
+        ExO+dQvGnshCsnxeSSXm3EKqvJd3xLrO80eqonc+WUElbhjrOs9ssnJOSY/lvndQKhlmkhXbeTfeESXn
+        eZTcRyxiyeH6flNJH7GIFmY9m2h3DdffeZD8gFhEC7OeTbS7huvv/JTcTyxiyeH6fveTB4lFLDlc3++O
+        8SGtBbGu86SMaloLYl3nkUYNsYglh+v7jRm1xCKWHK7vlzAOE4tYcri+34hRRyxiyeH6fteNemIRLf6a
+        /0EoyZ5XxzFu3WtXjFtkqjvGVcNPLKLF9Nx1ykeMW/faFeMWmeqOccVoIBbR4t7vI5SPGHeMTPs5xmXj
+        GLGIFqO//Uj5iHHHyLSfY1wyGolFtPh+dpTyEePWvXbFuEWmumN8bXxMLKLFxRl9XEk2HcO4da9dMW6R
+        qe4YF43jxCKWHK7v95XxCbGIJYfr+31pfEosooVZXymO8z7PJsYtMtUd4wvZRCyihVlfKY7zPs8mxi0y
+        1R1jWDYTi1h0LtxufXVYNjV8LpqvqL2mzf2UU8pvhuXJuuFE4wa0Pz9x2UIsYtEYunZ8/ZBs6VS7LJk7
+        raLqCQQv3Pa/iPH8GZQBYhEtzPpKcZz3eS7GROBGzGipP6cHtvTfP/kyG5XBrQOi9cigbB35T+/diB7Y
+        hCfzo0+2EYtoYdZXiuO8z1czItoeRkXru7giI30yuEP1T2LuUa/euhlH9gnLILGIBYV/7Xtl8N7THU6N
+        hsfbXsdRVgaltlHNjfFsjwym+C4c2aNbhohFLChdMnSa3+4SoYd2PryJpn4IZ2Roiu84I0LtKNtDk+3E
+        IhYMXl69+/fy+yKU8dc+236n9c6d6FnUEtprKOdOu+wgFrFgtIvOI/xuSHTcQCktuewXkh03n/Z11qGU
+        O0H5GbGIBeOU1L7jd9sMrR6ltOSyX5vU/Oi7jFLutAjtzxapUWtS245SQVBv/srvBvTuLSilhXtYxLQ0
+        S20r+iZRyp0m2dWvpGIZ0COvYJVl0vWkE+3L8B2oP0Epd9QXxwsnRFfkhOymYrjyB5CuJ51oX4bvQH0J
+        Jft8JM8Si+g6jfLsJL93LMufQC57NRrd29D3ACX7+GXPXIPsIX+ytyDfBUdlzyV+76joOYJSWriHRUyL
+        uqsBffa/BE3qZW9YSUVwBCukxexDTIs6v8U9dUbkEEr28U1o62r1vnCtiMwpqZAeln07sMYzmD2Iz3BY
+        hHehZ7E2EbP/D6FiUi2i7dWin6pl//SBRPRNlHOmTg5uVPNTfEeN3t+C8trhvWtD6w+KgTsHRJQOiIEx
+        n/pAOMpKTarnDTU3/nQ2mqpNaC/haG1RKaJvVYnBGSUpp6r0gZ04yohPxHZVidgvmJndr0ee7/8Eio1P
+        j2+uFOfuVooYsRVi8Ob7MuavMGLbfInhDcuODb1dKc81qPNbZp8ytUc/v7Y/vAn/OZTrQ53lIr6kpCwu
+        7hXxAM9g/P/DXvVNvlvG/bv189/uFkOPlf8onyh/Xq7p8UPcg3YPDw8PDw8PD4/VKSv7F6/WlqfukyHO
+        AAAAAElFTkSuQmCC
+</value>
+  </data>
+  <data name="btnAddProductOrService.Location" type="System.Drawing.Point, System.Drawing">
+    <value>469, 255</value>
+  </data>
+  <data name="btnAddProductOrService.Text" xml:space="preserve">
+    <value>إضافة منتج / خدمة</value>
+  </data>
+  <data name="btnMiscellaneous.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAABGdBTUEAALGPC/xhBQAAAsJJREFUeF7t
+        mstrE1EUh/N36P/jM2lq2khVKtUWi1QsFh9tsfjowwS1bUxQcOFCcCEKFhSjlibaZu6dCC4KQusDSpO0
+        0XalEYobj/e0ZxaFLoR7FmfkfvBBfjeL+ZiZRRaJOBwOh8PhcDj+gXUdj6358aLxlxGEiU2F9fKhKOXy
+        suo3j9X9ZgiD38rxEcrmYUW3xKp+Amp+65/6pxR8rz6BtdWXosSm+uKNzcbNVs43YclvKRpheSENlZW8
+        aJcXUoCtS37rDOXb89VPNozwpfoMPq+8Fi02YqvxJ+Xbs+gfBnS+Nh0Kg17Kt+ej3wZouTYTCoNeyrdn
+        3j8K6LtqIRQGvZRvzwd9DNBXlbehMOilfHve63ZApyqzoTDopXx7lD4OYZTy7ZnVHRBGKd+eoj4BKE3x
+        sPdO605AaUbe6JOe2XM0xW3zeVuvNXndBShNszvn8qprlqbAvb3Xmhf6FKA0xcPeO6W7AaUpHvbep/o0
+        oDTFw977WPcASlM87L2P9BlAaYqHvfehPgsoTfGw9z7QvYDSFA977319DtCN+vNQGPRSvj33VB+gO11M
+        okEv5duTVecBpSke9t4JdQFQmuJh772lLgFKUzzsvSnVDyhN8bD3jqpBQGmKh733mroMKE3xsPcOqSFA
+        aYqHvXdQXQGUpnjYey+qq4DSFA97b5+6DuhOv7okGvRSvj29ahjQnS4m0aCX8u3pUaOA0hQPe2+3GgOU
+        pnjYe7tUClCa4mHv7fDSgNIUD3tvu3cTUJriYe894t0GlKZ42HuT3njDCG2l9C46EktSje/GVuMPOrIn
+        4U0WjNCiMv10JJZEaWIAW418f5OLqclok5cB4++4uQlNpay4NyFqnnxTKTOAjVutdw7SVzzs97IjB7ws
+        hMPcMGXzskflovu83MxeL9cwgjAbW213eZ+8w+FwOBwOx/9JJPIX7fj3Fj4Zxw0AAAAASUVORK5CYII=
+</value>
+  </data>
+  <data name="btnMiscellaneous.Location" type="System.Drawing.Point, System.Drawing">
+    <value>469, 128</value>
+  </data>
+  <data name="btnMiscellaneous.Text" xml:space="preserve">
+    <value>متنوعه</value>
+  </data>
+  <data name="lblRemarks.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="lblRemarks.Location" type="System.Drawing.Point, System.Drawing">
+    <value>398, 318</value>
+  </data>
+  <data name="lblRemarks.Size" type="System.Drawing.Size, System.Drawing">
+    <value>51, 18</value>
+  </data>
+  <data name="lblRemarks.Text" xml:space="preserve">
+    <value>ملاحظات</value>
+  </data>
+  <data name="txtRemarks.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="txtRemarks.Location" type="System.Drawing.Point, System.Drawing">
+    <value>60, 323</value>
+  </data>
+  <data name="lblRating.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="lblRating.Location" type="System.Drawing.Point, System.Drawing">
+    <value>384, 392</value>
+  </data>
+  <data name="lblRating.Size" type="System.Drawing.Size, System.Drawing">
+    <value>65, 18</value>
+  </data>
+  <data name="lblRating.Text" xml:space="preserve">
+    <value>تقييم الموقع</value>
+  </data>
+  <data name="lblReportTo.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="lblReportTo.Location" type="System.Drawing.Point, System.Drawing">
+    <value>370, 288</value>
+  </data>
+  <data name="lblReportTo.Size" type="System.Drawing.Size, System.Drawing">
+    <value>79, 18</value>
+  </data>
+  <data name="lblReportTo.Text" xml:space="preserve">
+    <value>تقديم تقرير إلى</value>
+  </data>
+  <data name="cmbReportTo.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="cmbReportTo.Location" type="System.Drawing.Point, System.Drawing">
+    <value>60, 288</value>
+  </data>
+  <data name="lblRegisteredBy.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="lblRegisteredBy.Location" type="System.Drawing.Point, System.Drawing">
+    <value>375, 258</value>
+  </data>
+  <data name="lblRegisteredBy.Size" type="System.Drawing.Size, System.Drawing">
+    <value>74, 18</value>
+  </data>
+  <data name="lblRegisteredBy.Text" xml:space="preserve">
+    <value>مسجل من قبل</value>
+  </data>
+  <data name="cmbRegisteredBy.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="cmbRegisteredBy.Location" type="System.Drawing.Point, System.Drawing">
+    <value>60, 258</value>
+  </data>
+  <data name="lblStatus.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="lblStatus.Location" type="System.Drawing.Point, System.Drawing">
+    <value>420, 228</value>
+  </data>
+  <data name="lblStatus.Size" type="System.Drawing.Size, System.Drawing">
+    <value>29, 18</value>
+  </data>
+  <data name="lblStatus.Text" xml:space="preserve">
+    <value>حالة</value>
+  </data>
+  <data name="cmbStatus.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="cmbStatus.Location" type="System.Drawing.Point, System.Drawing">
+    <value>60, 228</value>
+  </data>
+  <data name="lblParty.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="lblParty.Location" type="System.Drawing.Point, System.Drawing">
+    <value>418, 198</value>
+  </data>
+  <data name="lblParty.Size" type="System.Drawing.Size, System.Drawing">
+    <value>31, 18</value>
+  </data>
+  <data name="lblParty.Text" xml:space="preserve">
+    <value>طرف</value>
+  </data>
+  <data name="lblReferedBy.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="lblReferedBy.Location" type="System.Drawing.Point, System.Drawing">
+    <value>379, 139</value>
+  </data>
+  <data name="lblReferedBy.Size" type="System.Drawing.Size, System.Drawing">
+    <value>70, 18</value>
+  </data>
+  <data name="lblReferedBy.Text" xml:space="preserve">
+    <value>محال من قبل</value>
+  </data>
+  <data name="radParty.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="radParty.Location" type="System.Drawing.Point, System.Drawing">
+    <value>189, 137</value>
+  </data>
+  <data name="radParty.Size" type="System.Drawing.Size, System.Drawing">
+    <value>49, 22</value>
+  </data>
+  <data name="radParty.Text" xml:space="preserve">
+    <value>طرف</value>
+  </data>
+  <data name="radAgent.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="radAgent.Location" type="System.Drawing.Point, System.Drawing">
+    <value>244, 137</value>
+  </data>
+  <data name="radAgent.Size" type="System.Drawing.Size, System.Drawing">
+    <value>51, 22</value>
+  </data>
+  <data name="radAgent.Text" xml:space="preserve">
+    <value>عامل</value>
+  </data>
+  <data name="lblAgent.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="lblAgent.Location" type="System.Drawing.Point, System.Drawing">
+    <value>416, 168</value>
+  </data>
+  <data name="lblAgent.Size" type="System.Drawing.Size, System.Drawing">
+    <value>33, 18</value>
+  </data>
+  <data name="lblAgent.Text" xml:space="preserve">
+    <value>عامل</value>
+  </data>
+  <data name="cmbAgent.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="cmbAgent.Location" type="System.Drawing.Point, System.Drawing">
+    <value>60, 168</value>
+  </data>
+  <data name="lblPurposeOfLead.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="lblPurposeOfLead.Location" type="System.Drawing.Point, System.Drawing">
+    <value>347, 109</value>
+  </data>
+  <data name="lblPurposeOfLead.Size" type="System.Drawing.Size, System.Drawing">
+    <value>102, 18</value>
+  </data>
+  <data name="lblPurposeOfLead.Text" xml:space="preserve">
+    <value>الغرض من الرصاص</value>
+  </data>
+  <data name="cmbPurposeOfLead.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="cmbPurposeOfLead.Location" type="System.Drawing.Point, System.Drawing">
+    <value>60, 108</value>
+  </data>
+  <data name="lblIndustryType.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="lblIndustryType.Location" type="System.Drawing.Point, System.Drawing">
+    <value>383, 79</value>
+  </data>
+  <data name="lblIndustryType.Size" type="System.Drawing.Size, System.Drawing">
+    <value>66, 18</value>
+  </data>
+  <data name="lblIndustryType.Text" xml:space="preserve">
+    <value>نوع الصناعة</value>
+  </data>
+  <data name="cmbIndustryType.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="cmbIndustryType.Location" type="System.Drawing.Point, System.Drawing">
+    <value>60, 78</value>
+  </data>
+  <data name="lblLeadMode.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="lblLeadMode.Location" type="System.Drawing.Point, System.Drawing">
+    <value>372, 50</value>
+  </data>
+  <data name="lblLeadMode.Size" type="System.Drawing.Size, System.Drawing">
+    <value>77, 18</value>
+  </data>
+  <data name="lblLeadMode.Text" xml:space="preserve">
+    <value>وضع الرصاص</value>
+  </data>
+  <data name="cmbLeadMode.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="cmbLeadMode.Location" type="System.Drawing.Point, System.Drawing">
+    <value>60, 48</value>
+  </data>
+  <data name="lblLeadSource.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="lblLeadSource.Location" type="System.Drawing.Point, System.Drawing">
+    <value>369, 23</value>
+  </data>
+  <data name="lblLeadSource.Size" type="System.Drawing.Size, System.Drawing">
+    <value>80, 18</value>
+  </data>
+  <data name="lblLeadSource.Text" xml:space="preserve">
+    <value>مصدر الرصاص</value>
+  </data>
+  <data name="cmbLeadSource.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="cmbLeadSource.Location" type="System.Drawing.Point, System.Drawing">
+    <value>60, 18</value>
+  </data>
+  <data name="ratLead.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="ratLead.Location" type="System.Drawing.Point, System.Drawing">
+    <value>179, 393</value>
+  </data>
+  <data name="lblWebSiteLink.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="lblWebSiteLink.Location" type="System.Drawing.Point, System.Drawing">
+    <value>898, 449</value>
+  </data>
+  <data name="lblWebSiteLink.Size" type="System.Drawing.Size, System.Drawing">
+    <value>94, 18</value>
+  </data>
+  <data name="lblWebSiteLink.Text" xml:space="preserve">
+    <value>الموقع الالكترونى</value>
+  </data>
+  <data name="txtWebSiteLink.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="txtWebSiteLink.Location" type="System.Drawing.Point, System.Drawing">
+    <value>592, 449</value>
+  </data>
+  <data name="lblEmail.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="lblEmail.Location" type="System.Drawing.Point, System.Drawing">
+    <value>902, 420</value>
+  </data>
+  <data name="lblEmail.Size" type="System.Drawing.Size, System.Drawing">
+    <value>90, 18</value>
+  </data>
+  <data name="lblEmail.Text" xml:space="preserve">
+    <value>البريد الإلكتروني:</value>
+  </data>
+  <data name="txtEmail.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="txtEmail.Location" type="System.Drawing.Point, System.Drawing">
+    <value>592, 420</value>
+  </data>
+  <data name="lblSocialMediaNumber.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="lblSocialMediaNumber.Location" type="System.Drawing.Point, System.Drawing">
+    <value>927, 390</value>
+  </data>
+  <data name="lblSocialMediaNumber.Size" type="System.Drawing.Size, System.Drawing">
+    <value>65, 18</value>
+  </data>
+  <data name="lblSocialMediaNumber.Text" xml:space="preserve">
+    <value>رقم الوسائط</value>
+  </data>
+  <data name="txtSocialMediaNo.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="txtSocialMediaNo.Location" type="System.Drawing.Point, System.Drawing">
+    <value>592, 392</value>
+  </data>
+  <data name="cmbSMCCode.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="cmbSMCCode.Location" type="System.Drawing.Point, System.Drawing">
+    <value>820, 385</value>
+  </data>
+  <data name="lblMobileNumber.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="lblMobileNumber.Location" type="System.Drawing.Point, System.Drawing">
+    <value>960, 364</value>
+  </data>
+  <data name="lblMobileNumber.Size" type="System.Drawing.Size, System.Drawing">
+    <value>32, 18</value>
+  </data>
+  <data name="lblMobileNumber.Text" xml:space="preserve">
+    <value>جوال</value>
+  </data>
+  <data name="txtMobileNumber.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="txtMobileNumber.Location" type="System.Drawing.Point, System.Drawing">
+    <value>592, 363</value>
+  </data>
+  <data name="cmbMobCCode.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="cmbMobCCode.Location" type="System.Drawing.Point, System.Drawing">
+    <value>820, 356</value>
+  </data>
+  <data name="lblPhoneNumber.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="lblPhoneNumber.Location" type="System.Drawing.Point, System.Drawing">
+    <value>959, 334</value>
+  </data>
+  <data name="lblPhoneNumber.Size" type="System.Drawing.Size, System.Drawing">
+    <value>33, 18</value>
+  </data>
+  <data name="lblPhoneNumber.Text" xml:space="preserve">
+    <value>تلفون</value>
+  </data>
+  <data name="txtPhoneNumber.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="txtPhoneNumber.Location" type="System.Drawing.Point, System.Drawing">
+    <value>592, 334</value>
+  </data>
+  <data name="lblPostalCode.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="lblPostalCode.Location" type="System.Drawing.Point, System.Drawing">
+    <value>922, 303</value>
+  </data>
+  <data name="lblPostalCode.Size" type="System.Drawing.Size, System.Drawing">
+    <value>70, 18</value>
+  </data>
+  <data name="lblPostalCode.Text" xml:space="preserve">
+    <value>الرمز البريدي</value>
+  </data>
+  <data name="txtPostalCode.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="txtPostalCode.Location" type="System.Drawing.Point, System.Drawing">
+    <value>592, 306</value>
+  </data>
+  <data name="lblCountry.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="lblCountry.Location" type="System.Drawing.Point, System.Drawing">
+    <value>969, 276</value>
+  </data>
+  <data name="lblCountry.Size" type="System.Drawing.Size, System.Drawing">
+    <value>23, 18</value>
+  </data>
+  <data name="lblCountry.Text" xml:space="preserve">
+    <value>بلد </value>
+  </data>
+  <data name="cmbCountry.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="cmbCountry.Location" type="System.Drawing.Point, System.Drawing">
+    <value>592, 271</value>
+  </data>
+  <data name="lblState.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="lblState.Location" type="System.Drawing.Point, System.Drawing">
+    <value>963, 248</value>
+  </data>
+  <data name="lblState.Size" type="System.Drawing.Size, System.Drawing">
+    <value>29, 18</value>
+  </data>
+  <data name="lblState.Text" xml:space="preserve">
+    <value>حالة</value>
+  </data>
+  <data name="txtState.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="txtState.Location" type="System.Drawing.Point, System.Drawing">
+    <value>592, 248</value>
+  </data>
+  <data name="lblCity.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="lblCity.Location" type="System.Drawing.Point, System.Drawing">
+    <value>960, 220</value>
+  </data>
+  <data name="lblCity.Size" type="System.Drawing.Size, System.Drawing">
+    <value>32, 18</value>
+  </data>
+  <data name="lblCity.Text" xml:space="preserve">
+    <value>مدينة</value>
+  </data>
+  <data name="txtCity.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="txtCity.Location" type="System.Drawing.Point, System.Drawing">
+    <value>592, 220</value>
+  </data>
+  <data name="lblAddress3.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="lblAddress3.Location" type="System.Drawing.Point, System.Drawing">
+    <value>942, 192</value>
+  </data>
+  <data name="lblAddress3.Size" type="System.Drawing.Size, System.Drawing">
+    <value>50, 18</value>
+  </data>
+  <data name="lblAddress3.Text" xml:space="preserve">
+    <value>العنوان 3</value>
+  </data>
+  <data name="lblAddress2.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="lblAddress2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>942, 164</value>
+  </data>
+  <data name="lblAddress2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>50, 18</value>
+  </data>
+  <data name="lblAddress2.Text" xml:space="preserve">
+    <value>العنوان 2</value>
+  </data>
+  <data name="txtAddress3.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="txtAddress3.Location" type="System.Drawing.Point, System.Drawing">
+    <value>592, 192</value>
+  </data>
+  <data name="txtAddress2.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="txtAddress2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>592, 164</value>
+  </data>
+  <data name="lblAddress1.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="lblAddress1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>942, 136</value>
+  </data>
+  <data name="lblAddress1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>50, 18</value>
+  </data>
+  <data name="lblAddress1.Text" xml:space="preserve">
+    <value>العنوان 1</value>
+  </data>
+  <data name="txtAddress1.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="txtAddress1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>592, 136</value>
+  </data>
+  <data name="lblCompany.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="lblCompany.Location" type="System.Drawing.Point, System.Drawing">
+    <value>956, 108</value>
+  </data>
+  <data name="lblCompany.Size" type="System.Drawing.Size, System.Drawing">
+    <value>36, 18</value>
+  </data>
+  <data name="lblCompany.Text" xml:space="preserve">
+    <value>شركة</value>
+  </data>
+  <data name="lblCustomer.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="lblCustomer.Location" type="System.Drawing.Point, System.Drawing">
+    <value>961, 80</value>
+  </data>
+  <data name="lblCustomer.Size" type="System.Drawing.Size, System.Drawing">
+    <value>31, 18</value>
+  </data>
+  <data name="lblCustomer.Text" xml:space="preserve">
+    <value>زبون</value>
+  </data>
+  <data name="lblName.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="lblName.Location" type="System.Drawing.Point, System.Drawing">
+    <value>967, 25</value>
+  </data>
+  <data name="lblName.Size" type="System.Drawing.Size, System.Drawing">
+    <value>25, 18</value>
+  </data>
+  <data name="lblName.Text" xml:space="preserve">
+    <value>اسم</value>
+  </data>
+  <data name="txtCompany.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="txtCompany.Location" type="System.Drawing.Point, System.Drawing">
+    <value>592, 108</value>
+  </data>
+  <data name="cmbSalutation.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="cmbSalutation.Location" type="System.Drawing.Point, System.Drawing">
+    <value>820, 73</value>
+  </data>
+  <data name="txtOwner.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="txtOwner.Location" type="System.Drawing.Point, System.Drawing">
+    <value>592, 80</value>
+  </data>
+  <data name="txtName.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="txtName.Location" type="System.Drawing.Point, System.Drawing">
+    <value>592, 25</value>
+  </data>
+  <data name="lblMandatory1.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="lblMandatory1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>989, 23</value>
+  </data>
+  <data name="lblMandatory2.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="lblMandatory2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>989, 79</value>
+  </data>
+  <data name="lblMandatory3.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="lblMandatory3.Location" type="System.Drawing.Point, System.Drawing">
+    <value>989, 363</value>
+  </data>
+  <data name="lblMandatory5.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="lblMandatory5.Location" type="System.Drawing.Point, System.Drawing">
+    <value>445, 48</value>
+  </data>
+  <data name="lblMandatory4.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="lblMandatory4.Location" type="System.Drawing.Point, System.Drawing">
+    <value>445, 21</value>
+  </data>
+  <data name="lblMandatory7.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="lblMandatory7.Location" type="System.Drawing.Point, System.Drawing">
+    <value>445, 256</value>
+  </data>
+  <data name="txtExistingCustomer.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="txtExistingCustomer.Location" type="System.Drawing.Point, System.Drawing">
+    <value>592, 80</value>
+  </data>
+  <data name="dtVoucherDate.Location" type="System.Drawing.Point, System.Drawing">
+    <value>207, 4</value>
+  </data>
+  <data name="lblVoucherNo.Location" type="System.Drawing.Point, System.Drawing">
+    <value>612, 12</value>
+  </data>
+  <data name="lblVoucherNo.Size" type="System.Drawing.Size, System.Drawing">
+    <value>63, 18</value>
+  </data>
+  <data name="lblVoucherNo.Text" xml:space="preserve">
+    <value>رقم القسيمة</value>
+  </data>
+  <data name="txtVoucherNo.Location" type="System.Drawing.Point, System.Drawing">
+    <value>456, 6</value>
+  </data>
+  <data name="lblVoucherDate.Location" type="System.Drawing.Point, System.Drawing">
+    <value>368, 12</value>
+  </data>
+  <data name="lblVoucherDate.Size" type="System.Drawing.Size, System.Drawing">
+    <value>74, 18</value>
+  </data>
+  <data name="lblVoucherDate.Text" xml:space="preserve">
+    <value>تاريخ القسيمة</value>
+  </data>
+  <assembly alias="mscorlib" name="mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="$this.RightToLeftLayout" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+</root>

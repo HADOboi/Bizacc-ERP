@@ -1,0 +1,1203 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <ApplicationIcon>
+    </ApplicationIcon>
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{D863A68D-48DA-468B-A258-C00454E46CAE}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>RMS</RootNamespace>
+    <AssemblyName>RMS</AssemblyName>
+    <TargetFrameworkVersion>v4.5.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>X:\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup>
+    <SignManifests>false</SignManifests>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="ERPFramework.UserControls">
+      <HintPath>X:\ERPFramework.UserControls.dll</HintPath>
+    </Reference>
+    <Reference Include="Emgu.CV.UI, Version=4.1.0.3420, Culture=neutral, PublicKeyToken=7281126722ab4438, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>X:\Emgu.CV.UI.dll</HintPath>
+    </Reference>
+    <Reference Include="Emgu.CV.World, Version=4.1.0.3420, Culture=neutral, PublicKeyToken=7281126722ab4438, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>X:\Emgu.CV.World.DLL</HintPath>
+    </Reference>
+    <Reference Include="Emgu.Util, Version=2.3.0.1416, Culture=neutral, PublicKeyToken=7281126722ab4438, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>X:\Emgu.Util.dll</HintPath>
+    </Reference>
+    <Reference Include="Interop.WIA">
+      <HintPath>X:\Interop.WIA.dll</HintPath>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.Common, Version=10.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL" />
+    <Reference Include="Microsoft.ReportViewer.WinForms, Version=10.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL" />
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.ServiceModel" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="zxing, Version=0.16.6.0, Culture=neutral, PublicKeyToken=4e88037ac681fe60, processorArchitecture=MSIL">
+      <HintPath>..\packages\ZXing.Net.0.16.6\lib\net40\zxing.dll</HintPath>
+    </Reference>
+    <Reference Include="zxing.presentation, Version=0.16.6.0, Culture=neutral, PublicKeyToken=4e88037ac681fe60, processorArchitecture=MSIL">
+      <HintPath>..\packages\ZXing.Net.0.16.6\lib\net40\zxing.presentation.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="BaseForms\FormBase.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="BaseForms\FormBase.Designer.cs">
+      <DependentUpon>FormBase.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Classes\AccountPosting.cs" />
+    <Compile Include="Classes\ANISettingClass.cs" />
+    <Compile Include="Classes\atEnums.cs" />
+    <Compile Include="Classes\BundleDTL.cs" />
+    <Compile Include="Classes\DirectReportPrint.cs" />
+    <Compile Include="Classes\Inventory.cs" />
+    <Compile Include="Classes\MailHelper.cs" />
+    <Compile Include="Classes\OEM.cs" />
+    <Compile Include="Classes\PaymentList.cs" />
+    <Compile Include="Classes\ProductionList.cs" />
+    <Compile Include="Classes\RMSPayment.cs" />
+    <Compile Include="Classes\Common.cs" />
+    <Compile Include="Classes\CommonClasses.cs" />
+    <Compile Include="Classes\DbHelper.cs" />
+    <Compile Include="Classes\Delegates.cs" />
+    <Compile Include="Classes\Enums2.cs" />
+    <Compile Include="Classes\GroupPrinterMapp.cs" />
+    <Compile Include="Classes\IKOTView.cs" />
+    <Compile Include="Classes\Math2.cs" />
+    <Compile Include="Classes\ProductSearchClass.cs" />
+    <Compile Include="Classes\RateHelper.cs" />
+    <Compile Include="Classes\StringExtention.cs" />
+    <Compile Include="Classes\TableClass.cs" />
+    <Compile Include="Classes\TextPrinter.cs" />
+    <Compile Include="Classes\UpDownData.cs" />
+    <Compile Include="Classes\WIAScanner.cs" />
+    <Compile Include="Controls\AnimatedMsgBox.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Controls\atExButton.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Controls\atGradientPanel.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Controls\atGradientPanel.Designer.cs">
+      <DependentUpon>atGradientPanel.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\atPOSButton.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Controls\atRoundPictureBox.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Controls\atTab.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Controls\atUpDown.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Controls\atUpDown.Designer.cs">
+      <DependentUpon>atUpDown.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\atUpDownInherited.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Controls\atUpDownNormal.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Controls\CheckBoxTouch.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Controls\FocusButton.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Controls\ImageViewer.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Controls\ImageViewer.Designer.cs">
+      <DependentUpon>ImageViewer.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\LabelEx.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Controls\NumKeyBoardPOS.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Controls\NumKeyBoardPOS.Designer.cs">
+      <DependentUpon>NumKeyBoardPOS.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\PaggedPannel.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Controls\PaggedPannel.designer.cs">
+      <DependentUpon>PaggedPannel.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\PeriodSelect.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Controls\PeriodSelect.Designer.cs">
+      <DependentUpon>PeriodSelect.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\POSButtonTouch.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Controls\RadioButtonTouch.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Controls\ScannerView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Controls\ScannerView.Designer.cs">
+      <DependentUpon>ScannerView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\ServiceProvidersView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Controls\ServiceProvidersView.Designer.cs">
+      <DependentUpon>ServiceProvidersView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\SkyAttachFrame.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Controls\SkyAttachFrame.Designer.cs">
+      <DependentUpon>SkyAttachFrame.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\SkyButton.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Controls\SkyCheckBox.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Controls\SkyCombobox.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Controls\SkyDateTimePicker.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Controls\SkyFlatButton.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Controls\SkyFlatButton.Designer.cs">
+      <DependentUpon>SkyFlatButton.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\SkyGridView.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Controls\SkyGroupBox.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Controls\SkyLabel.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Controls\SkyPanel.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Controls\SkyRadioButton.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Controls\TextBoxEx.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Controls\TouchableFlowLayoutPanel.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Controls\WebCamView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Controls\WebCamView.Designer.cs">
+      <DependentUpon>WebCamView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DataSetRMSAuditLogReport.cs">
+      <DependentUpon>DataSetRMSAuditLogReport.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSetRMSAuditLogReport.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetRMSAuditLogReport.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSetRMSAuditLogTransactions.cs">
+      <DependentUpon>DataSetRMSAuditLogTransactions.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSetRMSAuditLogTransactions.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetRMSAuditLogTransactions.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSetRMS\DataSetRmsProductWiseSalesReport.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetRmsProductWiseSalesReport.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSetRMS\dsMasters.cs">
+      <DependentUpon>dsMasters.xsd</DependentUpon>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Compile>
+    <Compile Include="DataSetRMS\dsMasters.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>dsMasters.xsd</DependentUpon>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Compile>
+    <Compile Include="DataSetRMS\dsRMS.cs">
+      <DependentUpon>dsRMS.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSetRMS\dsRMS.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>dsRMS.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AdditionalChargeView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AdditionalChargeView.Designer.cs">
+      <DependentUpon>AdditionalChargeView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\BookingView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\BookingView.Designer.cs">
+      <DependentUpon>BookingView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\CardPaymentView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\CardPaymentView.Designer.cs">
+      <DependentUpon>CardPaymentView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\CashPaymentView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\CashPaymentView.Designer.cs">
+      <DependentUpon>CashPaymentView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\DeliveryDetailsSearchView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\DeliveryDetailsSearchView.Designer.cs">
+      <DependentUpon>DeliveryDetailsSearchView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\DeliveryManWisePaymentView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\DeliveryManWisePaymentView.Designer.cs">
+      <DependentUpon>DeliveryManWisePaymentView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\MultiplePaymentView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\MultiplePaymentView.Designer.cs">
+      <DependentUpon>MultiplePaymentView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\ProductGroupModifierView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\ProductGroupModifierView.Designer.cs">
+      <DependentUpon>ProductGroupModifierView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\ProductionView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\ProductionView.Designer.cs">
+      <DependentUpon>ProductionView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\SearchProductionView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\SearchProductionView.Designer.cs">
+      <DependentUpon>SearchProductionView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\SelectUnitView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\SelectUnitView.Designer.cs">
+      <DependentUpon>SelectUnitView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\TableSplittingView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\TableSplittingView.Designer.cs">
+      <DependentUpon>TableSplittingView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\CloseSessionView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reports\CloseSessionView.Designer.cs">
+      <DependentUpon>CloseSessionView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\CommonSearchButtonView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\CommonSearchButtonView.Designer.cs">
+      <DependentUpon>CommonSearchButtonView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Dashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Dashboard.Designer.cs">
+      <DependentUpon>Dashboard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\OpeningCashView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\OpeningCashView.Designer.cs">
+      <DependentUpon>OpeningCashView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\ServiceProviderListView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\ServiceProviderListView.Designer.cs">
+      <DependentUpon>ServiceProviderListView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\DriveThruDetailsView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\DriveThruDetailsView.Designer.cs">
+      <DependentUpon>DriveThruDetailsView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\DeliveryManListView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\DeliveryManListView.Designer.cs">
+      <DependentUpon>DeliveryManListView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\WaiterListView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\WaiterListView.Designer.cs">
+      <DependentUpon>WaiterListView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\KitchenNoteView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\KitchenNoteView.Designer.cs">
+      <DependentUpon>KitchenNoteView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\CancelReasonView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\CancelReasonView.Designer.cs">
+      <DependentUpon>CancelReasonView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\CommonSearchView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\CommonSearchView.Designer.cs">
+      <DependentUpon>CommonSearchView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\DeliveryDetailsView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\DeliveryDetailsView.Designer.cs">
+      <DependentUpon>DeliveryDetailsView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\FloorView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\FloorView.Designer.cs">
+      <DependentUpon>FloorView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\GroupPrinterMappingView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\GroupPrinterMappingView.Designer.cs">
+      <DependentUpon>GroupPrinterMappingView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\KOTView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\KOTView.Designer.cs">
+      <DependentUpon>KOTView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\LoginView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\LoginView.Designer.cs">
+      <DependentUpon>LoginView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\OpenCompanyView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\OpenCompanyView.Designer.cs">
+      <DependentUpon>OpenCompanyView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\PasswordView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\PasswordView.Designer.cs">
+      <DependentUpon>PasswordView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\ProductModifierView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\ProductModifierView.Designer.cs">
+      <DependentUpon>ProductModifierView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\RateSelectionView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\RateSelectionView.Designer.cs">
+      <DependentUpon>RateSelectionView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\SearchInvoiceView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\SearchInvoiceView.Designer.cs">
+      <DependentUpon>SearchInvoiceView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\SecondDisplayView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\SecondDisplayView.Designer.cs">
+      <DependentUpon>SecondDisplayView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\SelectKOTTypeView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\SelectKOTTypeView.Designer.cs">
+      <DependentUpon>SelectKOTTypeView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\SettingsView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\SettingsView.Designer.cs">
+      <DependentUpon>SettingsView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\TableSelectionView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\TableSelectionView.Designer.cs">
+      <DependentUpon>TableSelectionView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\TableView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\TableView.Designer.cs">
+      <DependentUpon>TableView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\DeliveryManView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\DeliveryManView.Designer.cs">
+      <DependentUpon>DeliveryManView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\TaxDetailsView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\TaxDetailsView.Designer.cs">
+      <DependentUpon>TaxDetailsView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\TypeMultiRateMappView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\TypeMultiRateMappView.Designer.cs">
+      <DependentUpon>TypeMultiRateMappView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\UserwiseMenuView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\UserwiseMenuView.Designer.cs">
+      <DependentUpon>UserwiseMenuView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\WaiterView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\WaiterView.Designer.cs">
+      <DependentUpon>WaiterView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Forms\frmreportRdl.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\frmreportRdl.Designer.cs">
+      <DependentUpon>frmreportRdl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\BookingReportView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reports\BookingReportView.Designer.cs">
+      <DependentUpon>BookingReportView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\CloseCashReportView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reports\CloseCashReportView.Designer.cs">
+      <DependentUpon>CloseCashReportView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\frmFastMovingItemReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reports\frmFastMovingItemReport.Designer.cs">
+      <DependentUpon>frmFastMovingItemReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\frmProductWiseSalesReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reports\frmProductWiseSalesReport.Designer.cs">
+      <DependentUpon>frmProductWiseSalesReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\RMSAuditLogReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reports\RMSAuditLogReport.Designer.cs">
+      <DependentUpon>RMSAuditLogReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\SalesReportView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reports\SalesReportView.Designer.cs">
+      <DependentUpon>SalesReportView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\SessionListView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reports\SessionListView.Designer.cs">
+      <DependentUpon>SessionListView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SubForms\AdminVerificationView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SubForms\AdminVerificationView.Designer.cs">
+      <DependentUpon>AdminVerificationView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SubForms\ItemSearchPOSView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SubForms\ItemSearchPOSView.Designer.cs">
+      <DependentUpon>ItemSearchPOSView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SubForms\ProductNotFoundInfo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SubForms\ProductNotFoundInfo.Designer.cs">
+      <DependentUpon>ProductNotFoundInfo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SubForms\SearchBookingView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SubForms\SearchBookingView.Designer.cs">
+      <DependentUpon>SearchBookingView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SubForms\WeighScaleSettingView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SubForms\WeighScaleSettingView.Designer.cs">
+      <DependentUpon>WeighScaleSettingView.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="BaseForms\FormBase.ar-QA.resx">
+      <DependentUpon>FormBase.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BaseForms\FormBase.resx">
+      <DependentUpon>FormBase.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controls\AnimatedMsgBox.resx">
+      <DependentUpon>AnimatedMsgBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controls\atUpDown.resx">
+      <DependentUpon>atUpDown.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controls\ImageViewer.resx">
+      <DependentUpon>ImageViewer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controls\NumKeyBoardPOS.ar-QA.resx">
+      <DependentUpon>NumKeyBoardPOS.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controls\NumKeyBoardPOS.resx">
+      <DependentUpon>NumKeyBoardPOS.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controls\PaggedPannel.resx">
+      <DependentUpon>PaggedPannel.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controls\PeriodSelect.ar-QA.resx">
+      <DependentUpon>PeriodSelect.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controls\PeriodSelect.resx">
+      <DependentUpon>PeriodSelect.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controls\POSButtonTouch.resx">
+      <DependentUpon>POSButtonTouch.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controls\ScannerView.resx">
+      <DependentUpon>ScannerView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controls\ServiceProvidersView.resx">
+      <DependentUpon>ServiceProvidersView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controls\SkyAttachFrame.resx">
+      <DependentUpon>SkyAttachFrame.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controls\SkyFlatButton.resx">
+      <DependentUpon>SkyFlatButton.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controls\WebCamView.resx">
+      <DependentUpon>WebCamView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AdditionalChargeView.ar-QA.resx">
+      <DependentUpon>AdditionalChargeView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AdditionalChargeView.resx">
+      <DependentUpon>AdditionalChargeView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\BookingView.ar-QA.resx">
+      <DependentUpon>BookingView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\BookingView.resx">
+      <DependentUpon>BookingView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CancelReasonView.ar-QA.resx">
+      <DependentUpon>CancelReasonView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CardPaymentView.ar-QA.resx">
+      <DependentUpon>CardPaymentView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CardPaymentView.resx">
+      <DependentUpon>CardPaymentView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CashPaymentView.ar-QA.resx">
+      <DependentUpon>CashPaymentView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CashPaymentView.resx">
+      <DependentUpon>CashPaymentView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\DeliveryDetailsSearchView.ar-QA.resx">
+      <DependentUpon>DeliveryDetailsSearchView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\DeliveryDetailsSearchView.resx">
+      <DependentUpon>DeliveryDetailsSearchView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\DeliveryManWisePaymentView.ar-QA.resx">
+      <DependentUpon>DeliveryManWisePaymentView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\DeliveryManWisePaymentView.resx">
+      <DependentUpon>DeliveryManWisePaymentView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\MultiplePaymentView.ar-QA.resx">
+      <DependentUpon>MultiplePaymentView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\MultiplePaymentView.resx">
+      <DependentUpon>MultiplePaymentView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\OpeningCashView.ar-QA.resx">
+      <DependentUpon>OpeningCashView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ProductGroupModifierView.resx">
+      <DependentUpon>ProductGroupModifierView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ProductionView.ar-QA.resx">
+      <DependentUpon>ProductionView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ProductionView.resx">
+      <DependentUpon>ProductionView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\SearchProductionView.ar-QA.resx">
+      <DependentUpon>SearchProductionView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\SearchProductionView.resx">
+      <DependentUpon>SearchProductionView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\SelectUnitView.ar-QA.resx">
+      <DependentUpon>SelectUnitView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\SelectUnitView.resx">
+      <DependentUpon>SelectUnitView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\SettingsView.ar-SA.resx">
+      <DependentUpon>SettingsView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\TableSplittingView.ar-QA.resx">
+      <DependentUpon>TableSplittingView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\TableSplittingView.resx">
+      <DependentUpon>TableSplittingView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\CloseSessionView.resx">
+      <DependentUpon>CloseSessionView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CommonSearchButtonView.ar-QA.resx">
+      <DependentUpon>CommonSearchButtonView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CommonSearchButtonView.resx">
+      <DependentUpon>CommonSearchButtonView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CommonSearchView.ar-QA.resx">
+      <DependentUpon>CommonSearchView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Dashboard.ar-QA.resx">
+      <DependentUpon>Dashboard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Dashboard.resx">
+      <DependentUpon>Dashboard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\DeliveryDetailsView.ar-QA.resx">
+      <DependentUpon>DeliveryDetailsView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\DeliveryManListView.ar-QA.resx">
+      <DependentUpon>DeliveryManListView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\KOTView.ar-QA.resx">
+      <DependentUpon>KOTView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\OpeningCashView.resx">
+      <DependentUpon>OpeningCashView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\RateSelectionView.ar-QA.resx">
+      <DependentUpon>RateSelectionView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\SelectKOTTypeView.ar-QA.resx">
+      <DependentUpon>SelectKOTTypeView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ServiceProviderListView.ar-QA.resx">
+      <DependentUpon>ServiceProviderListView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ServiceProviderListView.resx">
+      <DependentUpon>ServiceProviderListView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\DeliveryManView.ar-QA.resx">
+      <DependentUpon>DeliveryManView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\DriveThruDetailsView.ar-QA.resx">
+      <DependentUpon>DriveThruDetailsView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\DriveThruDetailsView.resx">
+      <DependentUpon>DriveThruDetailsView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\DeliveryManListView.resx">
+      <DependentUpon>DeliveryManListView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\SettingsView.ar-QA.resx">
+      <DependentUpon>SettingsView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\UserwiseMenuView.ar-QA.resx">
+      <DependentUpon>UserwiseMenuView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\WaiterListView.ar-QA.resx">
+      <DependentUpon>WaiterListView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\WaiterListView.resx">
+      <DependentUpon>WaiterListView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\FloorView.ar-QA.resx">
+      <DependentUpon>FloorView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\GroupPrinterMappingView.ar-QA.resx">
+      <DependentUpon>GroupPrinterMappingView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\KitchenNoteView.ar-QA.resx">
+      <DependentUpon>KitchenNoteView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\KitchenNoteView.resx">
+      <DependentUpon>KitchenNoteView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CancelReasonView.resx">
+      <DependentUpon>CancelReasonView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CommonSearchView.resx">
+      <DependentUpon>CommonSearchView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\DeliveryDetailsView.resx">
+      <DependentUpon>DeliveryDetailsView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\FloorView.resx">
+      <DependentUpon>FloorView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\GroupPrinterMappingView.resx">
+      <DependentUpon>GroupPrinterMappingView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\KOTView.resx">
+      <DependentUpon>KOTView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\LoginView.ar-QA.resx">
+      <DependentUpon>LoginView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\LoginView.resx">
+      <DependentUpon>LoginView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\OpenCompanyView.ar-QA.resx">
+      <DependentUpon>OpenCompanyView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\OpenCompanyView.resx">
+      <DependentUpon>OpenCompanyView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\PasswordView.ar-QA.resx">
+      <DependentUpon>PasswordView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\PasswordView.resx">
+      <DependentUpon>PasswordView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ProductModifierView.ar-QA.resx">
+      <DependentUpon>ProductModifierView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ProductModifierView.resx">
+      <DependentUpon>ProductModifierView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\RateSelectionView.resx">
+      <DependentUpon>RateSelectionView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\SearchInvoiceView.ar-QA.resx">
+      <DependentUpon>SearchInvoiceView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\SearchInvoiceView.resx">
+      <DependentUpon>SearchInvoiceView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\SecondDisplayView.ar-QA.resx">
+      <DependentUpon>SecondDisplayView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\SecondDisplayView.resx">
+      <DependentUpon>SecondDisplayView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\SelectKOTTypeView.resx">
+      <DependentUpon>SelectKOTTypeView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\SettingsView.resx">
+      <DependentUpon>SettingsView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\TableSelectionView.ar-QA.resx">
+      <DependentUpon>TableSelectionView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\TableSelectionView.resx">
+      <DependentUpon>TableSelectionView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\TableView.ar-QA.resx">
+      <DependentUpon>TableView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\TableView.resx">
+      <DependentUpon>TableView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\DeliveryManView.resx">
+      <DependentUpon>DeliveryManView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\TaxDetailsView.ar-QA.resx">
+      <DependentUpon>TaxDetailsView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\TaxDetailsView.resx">
+      <DependentUpon>TaxDetailsView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\TypeMultiRateMappView.ar-QA.resx">
+      <DependentUpon>TypeMultiRateMappView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\TypeMultiRateMappView.resx">
+      <DependentUpon>TypeMultiRateMappView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\UserwiseMenuView.resx">
+      <DependentUpon>UserwiseMenuView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\WaiterView.ar-QA.resx">
+      <DependentUpon>WaiterView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\WaiterView.resx">
+      <DependentUpon>WaiterView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="Forms\frmreportRdl.ar-QA.resx">
+      <DependentUpon>frmreportRdl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmreportRdl.resx">
+      <DependentUpon>frmreportRdl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\BookingReportView.ar-QA.resx">
+      <DependentUpon>BookingReportView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\BookingReportView.resx">
+      <DependentUpon>BookingReportView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\SalesReportView.ar-KW.resx">
+      <DependentUpon>SalesReportView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\SessionListView.ar-QA.resx">
+      <DependentUpon>SessionListView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubForms\WeighScaleSettingView.ar-QA.resx">
+      <DependentUpon>WeighScaleSettingView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubForms\WeighScaleSettingView.resx">
+      <DependentUpon>WeighScaleSettingView.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="ClassDiagram1.cd" />
+    <None Include="DataSetRMSAuditLogReport.xsc">
+      <DependentUpon>DataSetRMSAuditLogReport.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetRMSAuditLogReport.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetRMSAuditLogReport.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSetRMSAuditLogReport.xss">
+      <DependentUpon>DataSetRMSAuditLogReport.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetRMSAuditLogTransactions.xsc">
+      <DependentUpon>DataSetRMSAuditLogTransactions.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetRMSAuditLogTransactions.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetRMSAuditLogTransactions.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSetRMSAuditLogTransactions.xss">
+      <DependentUpon>DataSetRMSAuditLogTransactions.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetRMS\DataSetRmsProductWiseSalesReport.xsc">
+      <DependentUpon>DataSetRmsProductWiseSalesReport.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetRMS\DataSetRmsProductWiseSalesReport.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetRmsProductWiseSalesReport.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DataSetRMS\DataSetRmsProductWiseSalesReport.xss">
+      <DependentUpon>DataSetRmsProductWiseSalesReport.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetRMS\dsMasters.xsc">
+      <DependentUpon>dsMasters.xsd</DependentUpon>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="DataSetRMS\dsMasters.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>dsMasters.Designer.cs</LastGenOutput>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="DataSetRMS\dsMasters.xss">
+      <DependentUpon>dsMasters.xsd</DependentUpon>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="packages.config" />
+    <None Include="Properties\DataSources\RMS.DataSetRMS.dsMasters+dtcancelledDataTable.datasource" />
+    <None Include="Properties\DataSources\RMS.DataSetRMS.dsMasters+dtcancelledDataTable1.datasource" />
+    <None Include="Properties\DataSources\RMS.DataSetRMS.dsRMS2.datasource" />
+    <None Include="Properties\DataSources\RMS.DataSetRMS.dsRMS3.datasource" />
+    <None Include="Properties\DataSources\RMS.DataSetRMS.dsRMS5.datasource" />
+    <None Include="RMS.Reports\BookingReport.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="RMS.Reports\SalesConsolidatedReport.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <EmbeddedResource Include="Reports\CloseCashReportView.ar-QA.resx">
+      <DependentUpon>CloseCashReportView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\frmFastMovingItemReport.ar-QA.resx">
+      <DependentUpon>frmFastMovingItemReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\frmFastMovingItemReport.resx">
+      <DependentUpon>frmFastMovingItemReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\frmProductWiseSalesReport.ar-QA.resx">
+      <DependentUpon>frmProductWiseSalesReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\frmProductWiseSalesReport.resx">
+      <DependentUpon>frmProductWiseSalesReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\RMSAuditLogReport.ar-QA.resx">
+      <DependentUpon>RMSAuditLogReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\RMSAuditLogReport.resx">
+      <DependentUpon>RMSAuditLogReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\SalesReportView.ar-QA.resx">
+      <DependentUpon>SalesReportView.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="RMS.Reports\ProductWiseSalesReport.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <EmbeddedResource Include="Reports\SessionListView.resx">
+      <DependentUpon>SessionListView.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="RMS.Reports\CloseCash.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="RMS.Reports\FastMovingItemReport.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="RMS.Reports\SalesHourlyReport.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="RMS.Reports\RMSAuditLogMasters.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="RMS.Reports\RMSAuditLogTransaction.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <EmbeddedResource Include="SubForms\AdminVerificationView.ar-QA.resx">
+      <DependentUpon>AdminVerificationView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubForms\AdminVerificationView.fr-FR.resx">
+      <DependentUpon>AdminVerificationView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubForms\AdminVerificationView.resx">
+      <DependentUpon>AdminVerificationView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubForms\ProductNotFoundInfo.resx">
+      <DependentUpon>ProductNotFoundInfo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubForms\SearchBookingView.ar-QA.resx">
+      <DependentUpon>SearchBookingView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubForms\SearchBookingView.resx">
+      <DependentUpon>SearchBookingView.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Properties\DataSources\RMS.DataSetRMS.dsRMS.datasource" />
+    <None Include="Properties\DataSources\RMS.DataSetRMS.dsRMS1.datasource" />
+    <None Include="RMS.Reports\BillPrint.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="RMS.Reports\OrderPrint.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <EmbeddedResource Include="Reports\CloseCashReportView.resx">
+      <DependentUpon>CloseCashReportView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\SalesReportView.resx">
+      <DependentUpon>SalesReportView.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="RMS.Reports\SalesReportSummary.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="RMS.Reports\SalesReportDetail.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <EmbeddedResource Include="SubForms\ItemSearchPOSView.ar-QA.resx">
+      <DependentUpon>ItemSearchPOSView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubForms\ItemSearchPOSView.fr-FR.resx">
+      <DependentUpon>ItemSearchPOSView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubForms\ItemSearchPOSView.resx">
+      <DependentUpon>ItemSearchPOSView.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="app.config" />
+    <None Include="DataSetRMS\dsRMS.xsc">
+      <DependentUpon>dsRMS.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetRMS\dsRMS.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>dsRMS.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSetRMS\dsRMS.xss">
+      <DependentUpon>dsRMS.xsd</DependentUpon>
+    </None>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <None Include="RMS.Reports\RMSReport.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Unlock.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Company.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\LogIn.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Log Out.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\DineInWhite.bmp" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Image1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\DineInWhite.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include="Microsoft.Net.Client.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1 Client Profile</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\lock1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\unlock1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="OEM.ICO" />
+    <None Include="Resources\notfound.wav" />
+    <None Include="Resources\neworder.png" />
+    <None Include="Resources\reserved.png" />
+    <None Include="Resources\hold.png" />
+    <None Include="Resources\bill.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

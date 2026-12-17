@@ -1,0 +1,772 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{998CDF46-1DCC-4EF5-B6DC-6842E9405F4D}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>atACC.ADM.Tools</RootNamespace>
+    <AssemblyName>ERP.ADM.Tools</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <SccProjectName>
+    </SccProjectName>
+    <SccLocalPath>
+    </SccLocalPath>
+    <SccAuxPath>
+    </SccAuxPath>
+    <SccProvider>
+    </SccProvider>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>.\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>none</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>Z:\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x86'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>Z:\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisIgnoreBuiltInRuleSets>false</CodeAnalysisIgnoreBuiltInRuleSets>
+    <CodeAnalysisIgnoreBuiltInRules>false</CodeAnalysisIgnoreBuiltInRules>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x86'">
+    <OutputPath>bin\x86\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <PlatformTarget>x86</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisIgnoreBuiltInRuleSets>false</CodeAnalysisIgnoreBuiltInRuleSets>
+    <CodeAnalysisIgnoreBuiltInRules>false</CodeAnalysisIgnoreBuiltInRules>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="BarcodePrint, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\ERP_TOOLS\Barcode\BarcodePrint\obj\x86\Debug\BarcodePrint.dll</HintPath>
+    </Reference>
+    <Reference Include="BouncyCastle.Cryptography, Version=2.0.0.0, Culture=neutral, PublicKeyToken=072edcf4a5328938, processorArchitecture=MSIL">
+      <HintPath>..\packages\BouncyCastle.Cryptography.2.6.2\lib\net461\BouncyCastle.Cryptography.dll</HintPath>
+    </Reference>
+    <Reference Include="CommonExtensions">
+      <HintPath>..\..\ERP_COMMON\CommonExtensions\obj\Debug\CommonExtensions.dll</HintPath>
+    </Reference>
+    <Reference Include="DotmatrixPrint, Version=1.0.0.0, Culture=neutral, processorArchitecture=x86">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\Other_extensions\DotmatrixPrint.dll</HintPath>
+    </Reference>
+    <Reference Include="EPPlus, Version=4.5.3.1, Culture=neutral, PublicKeyToken=ea159fdaa78159a1, processorArchitecture=MSIL">
+      <HintPath>..\..\Other_extensions\EPPlus.DLL</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="ERP.Common, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\ERP_COMMON\ERP.Common\ERP.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="ERP.CommonMessages, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\ERP_COMMON\CommonMessages.cs\ERP.CommonMessages.dll</HintPath>
+    </Reference>
+    <Reference Include="ERP.Framework.NepaliDateConversion, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\Other_extensions\ERP.Framework.NepaliDateConversion.dll</HintPath>
+    </Reference>
+    <Reference Include="ERP.ProductionORM, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\ERP_PRD\ERP.ProductionORM\ERP.ProductionORM.dll</HintPath>
+    </Reference>
+    <Reference Include="ERPFramework, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\ERP_FrameWork\ERPFramework\bin\Debug\ERPFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\ERP_FrameWork\ERPFramework.UserControls\ERPFramework.UserControls.dll</HintPath>
+    </Reference>
+    <Reference Include="ERPORM, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\ERP_ORM\ERPORM\ERPORM.dll</HintPath>
+    </Reference>
+    <Reference Include="Google.Protobuf, Version=3.35.0.0, Culture=neutral, PublicKeyToken=a7d26565bac4d604, processorArchitecture=MSIL">
+      <HintPath>..\packages\Google.Protobuf.3.35.0\lib\net45\Google.Protobuf.dll</HintPath>
+    </Reference>
+    <Reference Include="K4os.Compression.LZ4, Version=1.3.8.0, Culture=neutral, PublicKeyToken=2186fa9121ef231d, processorArchitecture=MSIL">
+      <HintPath>..\packages\K4os.Compression.LZ4.1.3.8\lib\net462\K4os.Compression.LZ4.dll</HintPath>
+    </Reference>
+    <Reference Include="K4os.Compression.LZ4.Streams, Version=1.3.8.0, Culture=neutral, PublicKeyToken=2186fa9121ef231d, processorArchitecture=MSIL">
+      <HintPath>..\packages\K4os.Compression.LZ4.Streams.1.3.8\lib\net462\K4os.Compression.LZ4.Streams.dll</HintPath>
+    </Reference>
+    <Reference Include="K4os.Hash.xxHash, Version=1.0.8.0, Culture=neutral, PublicKeyToken=32cd54395057cec3, processorArchitecture=MSIL">
+      <HintPath>..\packages\K4os.Hash.xxHash.1.0.8\lib\net462\K4os.Hash.xxHash.dll</HintPath>
+    </Reference>
+    <Reference Include="LocalORM, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\ERP_ORM\LocalORM\LocalORM.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.SqlServer.ConnectionInfo, Version=12.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Unofficial.Microsoft.SQLServer.SMO.2014.12.0.2000.8\lib\Microsoft.SqlServer.ConnectionInfo.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.SqlServer.ConnectionInfoExtended, Version=12.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Unofficial.Microsoft.SQLServer.SMO.2014.12.0.2000.8\lib\Microsoft.SqlServer.ConnectionInfoExtended.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.SqlServer.Management.Sdk.Sfc, Version=12.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Unofficial.Microsoft.SQLServer.SMO.2014.12.0.2000.8\lib\Microsoft.SqlServer.Management.Sdk.Sfc.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.SqlServer.Smo, Version=12.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Unofficial.Microsoft.SQLServer.SMO.2014.12.0.2000.8\lib\Microsoft.SqlServer.Smo.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.SqlServer.SmoExtended, Version=12.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Unofficial.Microsoft.SQLServer.SMO.2014.12.0.2000.8\lib\Microsoft.SqlServer.SmoExtended.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.SqlServer.SqlClrProvider, Version=12.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Unofficial.Microsoft.SQLServer.SMO.2014.12.0.2000.8\lib\Microsoft.SqlServer.SqlClrProvider.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.SqlServer.SqlEnum, Version=12.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Unofficial.Microsoft.SQLServer.SMO.2014.12.0.2000.8\lib\Microsoft.SqlServer.SqlEnum.dll</HintPath>
+    </Reference>
+    <Reference Include="MySql.Data, Version=26.7.0.0, Culture=neutral, PublicKeyToken=c5687fc88969c44d, processorArchitecture=MSIL">
+      <HintPath>..\packages\MySql.Data.26.7.0\lib\net48\MySql.Data.dll</HintPath>
+    </Reference>
+    <Reference Include="PresentationCore" />
+    <Reference Include="System" />
+    <Reference Include="System.Buffers, Version=4.0.4.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Buffers.4.6.0\lib\net462\System.Buffers.dll</HintPath>
+    </Reference>
+    <Reference Include="System.configuration" />
+    <Reference Include="System.Configuration.ConfigurationManager, Version=10.0.0.8, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Configuration.ConfigurationManager.10.0.8\lib\net462\System.Configuration.ConfigurationManager.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.Entity" />
+    <Reference Include="System.Data.Linq" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.IO.Pipelines, Version=5.0.0.2, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.IO.Pipelines.5.0.2\lib\net461\System.IO.Pipelines.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Management" />
+    <Reference Include="System.Memory, Version=4.0.2.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Memory.4.6.0\lib\net462\System.Memory.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Numerics" />
+    <Reference Include="System.Numerics.Vectors, Version=4.1.5.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Numerics.Vectors.4.6.0\lib\net462\System.Numerics.Vectors.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.CompilerServices.Unsafe, Version=6.0.1.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Runtime.CompilerServices.Unsafe.6.1.0\lib\net462\System.Runtime.CompilerServices.Unsafe.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Security" />
+    <Reference Include="System.Threading.Tasks.Extensions, Version=4.2.0.1, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Threading.Tasks.Extensions.4.5.4\lib\net461\System.Threading.Tasks.Extensions.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Transactions" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Windows.Forms.DataVisualization" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+    <Reference Include="ZstdSharp, Version=0.8.8.0, Culture=neutral, PublicKeyToken=8d151af33a4ad5cf, processorArchitecture=MSIL">
+      <HintPath>..\packages\ZstdSharp.Port.0.8.8\lib\net462\ZstdSharp.dll</HintPath>
+    </Reference>
+    <Reference Include="_ERP.ANI.Transactions">
+      <HintPath>..\..\Other_extensions\_ERP.ANI.Transactions.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AdminVerificationView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AdminVerificationView.Designer.cs">
+      <DependentUpon>AdminVerificationView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ServiceContractReminderView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ServiceContractReminderView.Designer.cs">
+      <DependentUpon>ServiceContractReminderView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ApplyDiscount.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ApplyDiscount.Designer.cs">
+      <DependentUpon>ApplyDiscount.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ApplyHSNCode.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ApplyHSNCode.Designer.cs">
+      <DependentUpon>ApplyHSNCode.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ApplyRates.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ApplyRates.Designer.cs">
+      <DependentUpon>ApplyRates.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ApplySlabView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ApplySlabView.Designer.cs">
+      <DependentUpon>ApplySlabView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AutoBackUpView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AutoBackUpView.Designer.cs">
+      <DependentUpon>AutoBackUpView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BackupdatabaseView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="BackupdatabaseView.Designer.cs">
+      <DependentUpon>BackupdatabaseView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BarcodeDesignerView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="BarcodeDesignerView.Designer.cs">
+      <DependentUpon>BarcodeDesignerView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BarcodePrinterView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="BarcodePrinterView.Designer.cs">
+      <DependentUpon>BarcodePrinterView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BatchExpiryView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="BatchExpiryView.Designer.cs">
+      <DependentUpon>BatchExpiryView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ChequeReminderView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ChequeReminderView.Designer.cs">
+      <DependentUpon>ChequeReminderView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Class\ApplyProductDiscount.cs" />
+    <Compile Include="Class\CurrencyClass.cs" />
+    <Compile Include="Class\EditLockClass.cs" />
+    <Compile Include="Class\EditUnLockClass.cs" />
+    <Compile Include="Class\MultiPrintClass.cs" />
+    <Compile Include="Class\ProductRatesClass.cs" />
+    <Compile Include="Class\ShortcutListClass.cs" />
+    <Compile Include="Class\UserType.cs" />
+    <Compile Include="CurrencyView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CurrencyView.Designer.cs">
+      <DependentUpon>CurrencyView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DocumentReminderView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="DocumentReminderView.Designer.cs">
+      <DependentUpon>DocumentReminderView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="EditLockView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="EditLockView.Designer.cs">
+      <DependentUpon>EditLockView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="EditUnLockView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="EditUnLockView.Designer.cs">
+      <DependentUpon>EditUnLockView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ExportView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ExportView.Designer.cs">
+      <DependentUpon>ExportView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Graphs\atGraphAccountGroupBalance.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Graphs\atGraphAccountGroupBalance.Designer.cs">
+      <DependentUpon>atGraphAccountGroupBalance.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Graphs\atGraphIncomeExpense.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Graphs\atGraphIncomeExpense.Designer.cs">
+      <DependentUpon>atGraphIncomeExpense.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Graphs\atGraphProductGroupSales.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Graphs\atGraphProductGroupSales.Designer.cs">
+      <DependentUpon>atGraphProductGroupSales.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Graphs\atGraphSales.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Graphs\atGraphSales.Designer.cs">
+      <DependentUpon>atGraphSales.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Graphs\atGraphPurchase.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Graphs\atGraphPurchase.Designer.cs">
+      <DependentUpon>atGraphPurchase.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Graphs\Graph.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+      <DependentUpon>Graph.settings</DependentUpon>
+    </Compile>
+    <Compile Include="Graphs\GraphFastMovingItems.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Graphs\GraphFastMovingItems.Designer.cs">
+      <DependentUpon>GraphFastMovingItems.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Graphs\GraphView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Graphs\GraphView.Designer.cs">
+      <DependentUpon>GraphView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ImportFromOldView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ImportFromOldView.Designer.cs">
+      <DependentUpon>ImportFromOldView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="InvoiceDesignerView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="InvoiceDesignerView.Designer.cs">
+      <DependentUpon>InvoiceDesignerView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MultipleInvoicePrintView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MultipleInvoicePrintView.Designer.cs">
+      <DependentUpon>MultipleInvoicePrintView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PaymentTerminalView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PaymentTerminalView.Designer.cs">
+      <DependentUpon>PaymentTerminalView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PriceCodeView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PriceCodeView.Designer.cs">
+      <DependentUpon>PriceCodeView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ProductSupplierMappingView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ProductSupplierMappingView.Designer.cs">
+      <DependentUpon>ProductSupplierMappingView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="LanguageEditorView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LanguageEditorView.Designer.cs">
+      <DependentUpon>LanguageEditorView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="ReorderReminderView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ReorderReminderView.Designer.cs">
+      <DependentUpon>ReorderReminderView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReportDesignerView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReportDesignerView.Designer.cs">
+      <DependentUpon>ReportDesignerView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="RestoreDatabaseView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="RestoreDatabaseView.Designer.cs">
+      <DependentUpon>RestoreDatabaseView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SequenceConfugurationView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SequenceConfugurationView.Designer.cs">
+      <DependentUpon>SequenceConfugurationView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+      <DependentUpon>Settings.settings</DependentUpon>
+    </Compile>
+    <Compile Include="ShortcutListView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ShortcutListView.Designer.cs">
+      <DependentUpon>ShortcutListView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SubForms\BarcodeFieldsView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SubForms\BarcodeFieldsView.Designer.cs">
+      <DependentUpon>BarcodeFieldsView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UpdateProductRatesView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UpdateProductRatesView.Designer.cs">
+      <DependentUpon>UpdateProductRatesView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserBranchMappingView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UserBranchMappingView.Designer.cs">
+      <DependentUpon>UserBranchMappingView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="WeighmachinePLUView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="WeighmachinePLUView.Designer.cs">
+      <DependentUpon>WeighmachinePLUView.cs</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="AdminVerificationView.ar-QA.resx">
+      <DependentUpon>AdminVerificationView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AdminVerificationView.fr-FR.resx">
+      <DependentUpon>AdminVerificationView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AdminVerificationView.resx">
+      <DependentUpon>AdminVerificationView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ServiceContractReminderView.resx">
+      <DependentUpon>ServiceContractReminderView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ApplyDiscount.ar-QA.resx">
+      <DependentUpon>ApplyDiscount.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ApplyDiscount.resx">
+      <DependentUpon>ApplyDiscount.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ApplyHSNCode.ar-QA.resx">
+      <DependentUpon>ApplyHSNCode.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ApplyHSNCode.resx">
+      <DependentUpon>ApplyHSNCode.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ApplyRates.ar-QA.resx">
+      <DependentUpon>ApplyRates.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ApplyRates.fr-FR.resx">
+      <DependentUpon>ApplyRates.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ApplyRates.resx">
+      <DependentUpon>ApplyRates.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ApplySlabView.ar-QA.resx">
+      <DependentUpon>ApplySlabView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ApplySlabView.fr-FR.resx">
+      <DependentUpon>ApplySlabView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ApplySlabView.resx">
+      <DependentUpon>ApplySlabView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AutoBackUpView.ar-QA.resx">
+      <DependentUpon>AutoBackUpView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AutoBackUpView.fr-FR.resx">
+      <DependentUpon>AutoBackUpView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AutoBackUpView.resx">
+      <DependentUpon>AutoBackUpView.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BackupdatabaseView.ar-QA.resx">
+      <DependentUpon>BackupdatabaseView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BackupdatabaseView.fr-FR.resx">
+      <DependentUpon>BackupdatabaseView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BackupdatabaseView.resx">
+      <DependentUpon>BackupdatabaseView.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BarcodeDesignerView.ar-QA.resx">
+      <DependentUpon>BarcodeDesignerView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BarcodeDesignerView.fr-FR.resx">
+      <DependentUpon>BarcodeDesignerView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BarcodeDesignerView.resx">
+      <DependentUpon>BarcodeDesignerView.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BarcodePrinterView.ar-QA.resx">
+      <DependentUpon>BarcodePrinterView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BarcodePrinterView.fr-FR.resx">
+      <DependentUpon>BarcodePrinterView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BarcodePrinterView.resx">
+      <DependentUpon>BarcodePrinterView.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BatchExpiryView.ar-QA.resx">
+      <DependentUpon>BatchExpiryView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BatchExpiryView.resx">
+      <DependentUpon>BatchExpiryView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ChequeReminderView.ar-QA.resx">
+      <DependentUpon>ChequeReminderView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ChequeReminderView.resx">
+      <DependentUpon>ChequeReminderView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CurrencyView.ar-QA.resx">
+      <DependentUpon>CurrencyView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CurrencyView.fr-FR.resx">
+      <DependentUpon>CurrencyView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CurrencyView.resx">
+      <DependentUpon>CurrencyView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DocumentReminderView.ar-QA.resx">
+      <DependentUpon>DocumentReminderView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DocumentReminderView.resx">
+      <DependentUpon>DocumentReminderView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="EditLockView.ar-QA.resx">
+      <DependentUpon>EditLockView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="EditLockView.fr-FR.resx">
+      <DependentUpon>EditLockView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="EditLockView.resx">
+      <DependentUpon>EditLockView.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="EditUnLockView.ar-QA.resx">
+      <DependentUpon>EditUnLockView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="EditUnLockView.resx">
+      <DependentUpon>EditUnLockView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ExportView.ar-QA.resx">
+      <DependentUpon>ExportView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ExportView.resx">
+      <DependentUpon>ExportView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Graphs\atGraphAccountGroupBalance.ar-QA.resx">
+      <DependentUpon>atGraphAccountGroupBalance.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Graphs\atGraphAccountGroupBalance.resx">
+      <DependentUpon>atGraphAccountGroupBalance.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Graphs\atGraphIncomeExpense.ar-QA.resx">
+      <DependentUpon>atGraphIncomeExpense.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Graphs\atGraphIncomeExpense.resx">
+      <DependentUpon>atGraphIncomeExpense.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Graphs\atGraphProductGroupSales.ar-QA.resx">
+      <DependentUpon>atGraphProductGroupSales.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Graphs\atGraphProductGroupSales.resx">
+      <DependentUpon>atGraphProductGroupSales.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Graphs\atGraphPurchase.ar-QA.resx">
+      <DependentUpon>atGraphPurchase.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Graphs\atGraphSales.ar-QA.resx">
+      <DependentUpon>atGraphSales.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Graphs\atGraphSales.resx">
+      <DependentUpon>atGraphSales.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Graphs\atGraphPurchase.resx">
+      <DependentUpon>atGraphPurchase.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Graphs\GraphFastMovingItems.resx">
+      <DependentUpon>GraphFastMovingItems.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Graphs\GraphView.ar-QA.resx">
+      <DependentUpon>GraphView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Graphs\GraphView.resx">
+      <DependentUpon>GraphView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ImportFromOldView.ar-QA.resx">
+      <DependentUpon>ImportFromOldView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ImportFromOldView.resx">
+      <DependentUpon>ImportFromOldView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="InvoiceDesignerView.ar-QA.resx">
+      <DependentUpon>InvoiceDesignerView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="InvoiceDesignerView.fr-FR.resx">
+      <DependentUpon>InvoiceDesignerView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="InvoiceDesignerView.resx">
+      <DependentUpon>InvoiceDesignerView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LanguageEditorView.ar-QA.resx">
+      <DependentUpon>LanguageEditorView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LanguageEditorView.resx">
+      <DependentUpon>LanguageEditorView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MultipleInvoicePrintView.ar-QA.resx">
+      <DependentUpon>MultipleInvoicePrintView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MultipleInvoicePrintView.resx">
+      <DependentUpon>MultipleInvoicePrintView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PaymentTerminalView.resx">
+      <DependentUpon>PaymentTerminalView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PriceCodeView.ar-QA.resx">
+      <DependentUpon>PriceCodeView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PriceCodeView.fr-FR.resx">
+      <DependentUpon>PriceCodeView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PriceCodeView.resx">
+      <DependentUpon>PriceCodeView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ProductSupplierMappingView.ar-QA.resx">
+      <DependentUpon>ProductSupplierMappingView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ProductSupplierMappingView.resx">
+      <DependentUpon>ProductSupplierMappingView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReorderReminderView.resx">
+      <DependentUpon>ReorderReminderView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportDesignerView.ar-QA.resx">
+      <DependentUpon>ReportDesignerView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportDesignerView.fr-FR.resx">
+      <DependentUpon>ReportDesignerView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportDesignerView.resx">
+      <DependentUpon>ReportDesignerView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="RestoreDatabaseView.ar-QA.resx">
+      <DependentUpon>RestoreDatabaseView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="RestoreDatabaseView.fr-FR.resx">
+      <DependentUpon>RestoreDatabaseView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="RestoreDatabaseView.resx">
+      <DependentUpon>RestoreDatabaseView.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SequenceConfugurationView.ar-QA.resx">
+      <DependentUpon>SequenceConfugurationView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SequenceConfugurationView.fr-FR.resx">
+      <DependentUpon>SequenceConfugurationView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SequenceConfugurationView.resx">
+      <DependentUpon>SequenceConfugurationView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ShortcutListView.ar-QA.resx">
+      <DependentUpon>ShortcutListView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ShortcutListView.resx">
+      <DependentUpon>ShortcutListView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubForms\BarcodeFieldsView.ar-QA.resx">
+      <DependentUpon>BarcodeFieldsView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubForms\BarcodeFieldsView.fr-FR.resx">
+      <DependentUpon>BarcodeFieldsView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubForms\BarcodeFieldsView.resx">
+      <DependentUpon>BarcodeFieldsView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UpdateProductRatesView.resx">
+      <DependentUpon>UpdateProductRatesView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserBranchMappingView.ar-QA.resx">
+      <DependentUpon>UserBranchMappingView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserBranchMappingView.resx">
+      <DependentUpon>UserBranchMappingView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="WeighmachinePLUView.ar-QA.resx">
+      <DependentUpon>WeighmachinePLUView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="WeighmachinePLUView.resx">
+      <DependentUpon>WeighmachinePLUView.cs</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config" />
+    <None Include="Graphs\Graph.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Graph.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="packages.config" />
+    <None Include="Resources\up.png" />
+    <None Include="Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\down.png" />
+  </ItemGroup>
+  <ItemGroup />
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

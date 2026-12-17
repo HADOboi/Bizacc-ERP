@@ -1,0 +1,364 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="2.0" xmlns:edmx="http://schemas.microsoft.com/ado/2008/10/edmx">
+  <!-- EF Runtime content -->
+  <edmx:Runtime>
+    <!-- SSDL content -->
+    <edmx:StorageModels>
+    <Schema Namespace="BugTrackerModel.Store" Alias="Self" Provider="System.Data.SqlClient" ProviderManifestToken="2008" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns="http://schemas.microsoft.com/ado/2009/02/edm/ssdl">
+        <EntityContainer Name="BugTrackerModelStoreContainer">
+          <EntitySet Name="tblBugs" EntityType="BugTrackerModel.Store.tblBugs" store:Type="Tables" Schema="dbo" />
+          <EntitySet Name="tblEmployee" EntityType="BugTrackerModel.Store.tblEmployee" store:Type="Tables" Schema="dbo" />
+          <EntitySet Name="tblMasterType" EntityType="BugTrackerModel.Store.tblMasterType" store:Type="Tables" Schema="dbo" />
+          <EntitySet Name="tblMasterValue" EntityType="BugTrackerModel.Store.tblMasterValue" store:Type="Tables" Schema="dbo" />
+          <AssociationSet Name="FK_tblBugs_tblEmployee" Association="BugTrackerModel.Store.FK_tblBugs_tblEmployee">
+            <End Role="tblEmployee" EntitySet="tblEmployee" />
+            <End Role="tblBugs" EntitySet="tblBugs" />
+          </AssociationSet>
+          <AssociationSet Name="FK_tblBugs_tblEmployee1" Association="BugTrackerModel.Store.FK_tblBugs_tblEmployee1">
+            <End Role="tblEmployee" EntitySet="tblEmployee" />
+            <End Role="tblBugs" EntitySet="tblBugs" />
+          </AssociationSet>
+          <AssociationSet Name="FK_tblBugs_tblMasterValue" Association="BugTrackerModel.Store.FK_tblBugs_tblMasterValue">
+            <End Role="tblMasterValue" EntitySet="tblMasterValue" />
+            <End Role="tblBugs" EntitySet="tblBugs" />
+          </AssociationSet>
+          <AssociationSet Name="FK_tblEmployee_tblMasterValue" Association="BugTrackerModel.Store.FK_tblEmployee_tblMasterValue">
+            <End Role="tblMasterValue" EntitySet="tblMasterValue" />
+            <End Role="tblEmployee" EntitySet="tblEmployee" />
+          </AssociationSet>
+          <AssociationSet Name="FK_tblMasterValue_tblMasterType" Association="BugTrackerModel.Store.FK_tblMasterValue_tblMasterType">
+            <End Role="tblMasterType" EntitySet="tblMasterType" />
+            <End Role="tblMasterValue" EntitySet="tblMasterValue" />
+          </AssociationSet>
+        </EntityContainer>
+        <EntityType Name="tblBugs">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="int" Nullable="false" StoreGeneratedPattern="Identity" />
+          <Property Name="BugDescription" Type="varchar" MaxLength="255" />
+          <Property Name="FK_TesterID" Type="int" />
+          <Property Name="FK_DeveloperID" Type="int" />
+          <Property Name="BugDate" Type="datetime" />
+          <Property Name="FK_BugStatus" Type="int" />
+          <Property Name="Remarks" Type="varchar" MaxLength="50" />
+        </EntityType>
+        <EntityType Name="tblEmployee">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="int" Nullable="false" StoreGeneratedPattern="Identity" />
+          <Property Name="Name" Type="varchar" MaxLength="50" />
+          <Property Name="DesignationID" Type="int" />
+        </EntityType>
+        <EntityType Name="tblMasterType">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="int" Nullable="false" StoreGeneratedPattern="Identity" />
+          <Property Name="Name" Type="varchar" MaxLength="50" />
+        </EntityType>
+        <EntityType Name="tblMasterValue">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="int" Nullable="false" StoreGeneratedPattern="Identity" />
+          <Property Name="Name" Type="varchar" MaxLength="50" />
+          <Property Name="MasterTypeID" Type="int" />
+        </EntityType>
+        <Association Name="FK_tblBugs_tblEmployee">
+          <End Role="tblEmployee" Type="BugTrackerModel.Store.tblEmployee" Multiplicity="0..1" />
+          <End Role="tblBugs" Type="BugTrackerModel.Store.tblBugs" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="tblEmployee">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="tblBugs">
+              <PropertyRef Name="FK_DeveloperID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_tblBugs_tblEmployee1">
+          <End Role="tblEmployee" Type="BugTrackerModel.Store.tblEmployee" Multiplicity="0..1" />
+          <End Role="tblBugs" Type="BugTrackerModel.Store.tblBugs" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="tblEmployee">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="tblBugs">
+              <PropertyRef Name="FK_TesterID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_tblBugs_tblMasterValue">
+          <End Role="tblMasterValue" Type="BugTrackerModel.Store.tblMasterValue" Multiplicity="0..1" />
+          <End Role="tblBugs" Type="BugTrackerModel.Store.tblBugs" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="tblMasterValue">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="tblBugs">
+              <PropertyRef Name="FK_BugStatus" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_tblEmployee_tblMasterValue">
+          <End Role="tblMasterValue" Type="BugTrackerModel.Store.tblMasterValue" Multiplicity="0..1" />
+          <End Role="tblEmployee" Type="BugTrackerModel.Store.tblEmployee" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="tblMasterValue">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="tblEmployee">
+              <PropertyRef Name="DesignationID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_tblMasterValue_tblMasterType">
+          <End Role="tblMasterType" Type="BugTrackerModel.Store.tblMasterType" Multiplicity="0..1" />
+          <End Role="tblMasterValue" Type="BugTrackerModel.Store.tblMasterValue" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="tblMasterType">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="tblMasterValue">
+              <PropertyRef Name="MasterTypeID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+      </Schema></edmx:StorageModels>
+    <!-- CSDL content -->
+    <edmx:ConceptualModels>
+      <Schema Namespace="BugTrackerModel" Alias="Self" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns="http://schemas.microsoft.com/ado/2008/09/edm">
+        <EntityContainer Name="BugTrackerEntities" annotation:LazyLoadingEnabled="true">
+          <EntitySet Name="Bugs" EntityType="BugTrackerModel.Bug" />
+          <EntitySet Name="Employees" EntityType="BugTrackerModel.Employee" />
+          <EntitySet Name="MasterTypes" EntityType="BugTrackerModel.MasterType" />
+          <EntitySet Name="MasterValues" EntityType="BugTrackerModel.MasterValue" />
+          <AssociationSet Name="FK_tblEmployee_tblMasterValue" Association="BugTrackerModel.FK_tblEmployee_tblMasterValue">
+            <End Role="tblMasterValue" EntitySet="MasterValues" />
+            <End Role="tblEmployee" EntitySet="Employees" />
+          </AssociationSet>
+          <AssociationSet Name="FK_tblMasterValue_tblMasterType" Association="BugTrackerModel.FK_tblMasterValue_tblMasterType">
+            <End Role="tblMasterType" EntitySet="MasterTypes" />
+            <End Role="tblMasterValue" EntitySet="MasterValues" />
+          </AssociationSet>
+          <AssociationSet Name="FK_tblBugs_tblEmployee" Association="BugTrackerModel.FK_tblBugs_tblEmployee">
+            <End Role="Employee" EntitySet="Employees" />
+            <End Role="Bug" EntitySet="Bugs" />
+          </AssociationSet>
+          <AssociationSet Name="FK_tblBugs_tblEmployee1" Association="BugTrackerModel.FK_tblBugs_tblEmployee1">
+            <End Role="Employee" EntitySet="Employees" />
+            <End Role="Bug" EntitySet="Bugs" />
+          </AssociationSet>
+          <AssociationSet Name="FK_tblBugs_tblMasterValue" Association="BugTrackerModel.FK_tblBugs_tblMasterValue">
+            <End Role="MasterValue" EntitySet="MasterValues" />
+            <End Role="Bug" EntitySet="Bugs" />
+          </AssociationSet>
+        </EntityContainer>
+        <EntityType Name="Bug">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="BugDescription" Type="String" MaxLength="255" Unicode="false" FixedLength="false" />
+          <Property Name="FK_TesterID" Type="Int32" />
+          <Property Name="FK_DeveloperID" Type="Int32" />
+          <Property Name="BugDate" Type="DateTime" />
+          <Property Name="FK_BugStatus" Type="Int32" />
+          <Property Name="Remarks" Type="String" MaxLength="50" Unicode="false" FixedLength="false" />
+          <NavigationProperty Name="tblEmployee" Relationship="BugTrackerModel.FK_tblBugs_tblEmployee" FromRole="Bug" ToRole="Employee" />
+          <NavigationProperty Name="tblEmployee1" Relationship="BugTrackerModel.FK_tblBugs_tblEmployee1" FromRole="Bug" ToRole="Employee" />
+          <NavigationProperty Name="tblMasterValue" Relationship="BugTrackerModel.FK_tblBugs_tblMasterValue" FromRole="Bug" ToRole="MasterValue" />
+        </EntityType>
+        <EntityType Name="Employee">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="Name" Type="String" MaxLength="50" Unicode="false" FixedLength="false" />
+          <Property Name="DesignationID" Type="Int32" />
+          <NavigationProperty Name="tblMasterValue" Relationship="BugTrackerModel.FK_tblEmployee_tblMasterValue" FromRole="tblEmployee" ToRole="tblMasterValue" />
+          <NavigationProperty Name="tblBugs" Relationship="BugTrackerModel.FK_tblBugs_tblEmployee" FromRole="Employee" ToRole="Bug" />
+          <NavigationProperty Name="tblBugs1" Relationship="BugTrackerModel.FK_tblBugs_tblEmployee1" FromRole="Employee" ToRole="Bug" />
+        </EntityType>
+        <EntityType Name="MasterType">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="Name" Type="String" MaxLength="50" Unicode="false" FixedLength="false" />
+          <NavigationProperty Name="tblMasterValues" Relationship="BugTrackerModel.FK_tblMasterValue_tblMasterType" FromRole="tblMasterType" ToRole="tblMasterValue" />
+        </EntityType>
+        <EntityType Name="MasterValue">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="Name" Type="String" MaxLength="50" Unicode="false" FixedLength="false" />
+          <Property Name="MasterTypeID" Type="Int32" />
+          <NavigationProperty Name="tblEmployees" Relationship="BugTrackerModel.FK_tblEmployee_tblMasterValue" FromRole="tblMasterValue" ToRole="tblEmployee" />
+          <NavigationProperty Name="tblMasterType" Relationship="BugTrackerModel.FK_tblMasterValue_tblMasterType" FromRole="tblMasterValue" ToRole="tblMasterType" />
+          <NavigationProperty Name="tblBugs" Relationship="BugTrackerModel.FK_tblBugs_tblMasterValue" FromRole="MasterValue" ToRole="Bug" />
+        </EntityType>
+        <Association Name="FK_tblEmployee_tblMasterValue">
+          <End Role="tblMasterValue" Type="BugTrackerModel.MasterValue" Multiplicity="0..1" />
+          <End Role="tblEmployee" Type="BugTrackerModel.Employee" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="tblMasterValue">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="tblEmployee">
+              <PropertyRef Name="DesignationID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_tblMasterValue_tblMasterType">
+          <End Role="tblMasterType" Type="BugTrackerModel.MasterType" Multiplicity="0..1" />
+          <End Role="tblMasterValue" Type="BugTrackerModel.MasterValue" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="tblMasterType">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="tblMasterValue">
+              <PropertyRef Name="MasterTypeID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_tblBugs_tblEmployee">
+          <End Type="BugTrackerModel.Employee" Role="Employee" Multiplicity="0..1" />
+          <End Type="BugTrackerModel.Bug" Role="Bug" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Employee">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="Bug">
+              <PropertyRef Name="FK_DeveloperID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_tblBugs_tblEmployee1">
+          <End Type="BugTrackerModel.Employee" Role="Employee" Multiplicity="0..1" />
+          <End Type="BugTrackerModel.Bug" Role="Bug" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Employee">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="Bug">
+              <PropertyRef Name="FK_TesterID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_tblBugs_tblMasterValue">
+          <End Type="BugTrackerModel.MasterValue" Role="MasterValue" Multiplicity="0..1" />
+          <End Type="BugTrackerModel.Bug" Role="Bug" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="MasterValue">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="Bug">
+              <PropertyRef Name="FK_BugStatus" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+      </Schema>
+    </edmx:ConceptualModels>
+    <!-- C-S mapping content -->
+    <edmx:Mappings>
+      <Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2008/09/mapping/cs">
+        <EntityContainerMapping StorageEntityContainer="BugTrackerModelStoreContainer" CdmEntityContainer="BugTrackerEntities">
+          <EntitySetMapping Name="Bugs">
+            <EntityTypeMapping TypeName="BugTrackerModel.Bug">
+              <MappingFragment StoreEntitySet="tblBugs">
+                <ScalarProperty Name="id" ColumnName="id" />
+                <ScalarProperty Name="BugDescription" ColumnName="BugDescription" />
+                <ScalarProperty Name="FK_TesterID" ColumnName="FK_TesterID" />
+                <ScalarProperty Name="FK_DeveloperID" ColumnName="FK_DeveloperID" />
+                <ScalarProperty Name="BugDate" ColumnName="BugDate" />
+                <ScalarProperty Name="FK_BugStatus" ColumnName="FK_BugStatus" />
+                <ScalarProperty Name="Remarks" ColumnName="Remarks" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="Employees">
+            <EntityTypeMapping TypeName="BugTrackerModel.Employee">
+              <MappingFragment StoreEntitySet="tblEmployee">
+                <ScalarProperty Name="id" ColumnName="id" />
+                <ScalarProperty Name="Name" ColumnName="Name" />
+                <ScalarProperty Name="DesignationID" ColumnName="DesignationID" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="MasterTypes">
+            <EntityTypeMapping TypeName="BugTrackerModel.MasterType">
+              <MappingFragment StoreEntitySet="tblMasterType">
+                <ScalarProperty Name="id" ColumnName="id" />
+                <ScalarProperty Name="Name" ColumnName="Name" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="MasterValues">
+            <EntityTypeMapping TypeName="BugTrackerModel.MasterValue">
+              <MappingFragment StoreEntitySet="tblMasterValue">
+                <ScalarProperty Name="id" ColumnName="id" />
+                <ScalarProperty Name="Name" ColumnName="Name" />
+                <ScalarProperty Name="MasterTypeID" ColumnName="MasterTypeID" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+        </EntityContainerMapping>
+      </Mapping>
+    </edmx:Mappings>
+  </edmx:Runtime>
+  <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <Designer xmlns="http://schemas.microsoft.com/ado/2008/10/edmx">
+    <Connection>
+      <DesignerInfoPropertySet>
+        <DesignerProperty Name="MetadataArtifactProcessing" Value="EmbedInOutputAssembly" />
+      </DesignerInfoPropertySet>
+    </Connection>
+    <Options>
+      <DesignerInfoPropertySet>
+        <DesignerProperty Name="ValidateOnBuild" Value="true" />
+        <DesignerProperty Name="EnablePluralization" Value="True" />
+        <DesignerProperty Name="IncludeForeignKeysInModel" Value="True" />
+      </DesignerInfoPropertySet>
+    </Options>
+    <!-- Diagram content (shape and connector positions) -->
+    <Diagrams>
+      <Diagram Name="TrackerModel">
+        <EntityTypeShape EntityType="BugTrackerModel.Bug" Width="1.5" PointX="0.75" PointY="3.75" Height="2.364889322916667" IsExpanded="true" />
+        <EntityTypeShape EntityType="BugTrackerModel.Employee" Width="1.5" PointX="5.25" PointY="1" Height="1.7879850260416674" IsExpanded="true" />
+        <EntityTypeShape EntityType="BugTrackerModel.MasterType" Width="1.5" PointX="0.75" PointY="1.125" Height="1.5956835937499996" IsExpanded="true" />
+        <EntityTypeShape EntityType="BugTrackerModel.MasterValue" Width="1.5" PointX="3" PointY="0.875" Height="1.9802864583333335" IsExpanded="true" />
+        <AssociationConnector Association="BugTrackerModel.FK_tblEmployee_tblMasterValue" ManuallyRouted="false">
+          <ConnectorPoint PointX="4.5" PointY="2.0237939453125" />
+          <ConnectorPoint PointX="5.25" PointY="2.0237939453125" />
+        </AssociationConnector>
+        <AssociationConnector Association="BugTrackerModel.FK_tblMasterValue_tblMasterType" ManuallyRouted="false">
+          <ConnectorPoint PointX="2.25" PointY="1.9228417968749998" />
+          <ConnectorPoint PointX="3" PointY="1.9228417968749998" />
+        </AssociationConnector>
+        <AssociationConnector Association="BugTrackerModel.FK_tblBugs_tblEmployee" >
+          <ConnectorPoint PointX="6" PointY="3.172587890625" />
+          <ConnectorPoint PointX="6" PointY="5.2208968098958328" />
+          <ConnectorPoint PointX="3.8333333333333335" PointY="5.2208968098958319" />
+          <ConnectorPoint PointX="3.6666666666666665" PointY="5.2208968098958328" />
+          <ConnectorPoint PointX="2.25" PointY="5.2208968098958328" />
+        </AssociationConnector>
+        <AssociationConnector Association="BugTrackerModel.FK_tblBugs_tblEmployee1" >
+          <ConnectorPoint PointX="5.5937475" PointY="3.172587890625" />
+          <ConnectorPoint PointX="5.5937475" PointY="4.4541959049479161" />
+          <ConnectorPoint PointX="3.8333333333333335" PointY="4.4541959049479152" />
+          <ConnectorPoint PointX="3.6666666666666665" PointY="4.4541959049479161" />
+          <ConnectorPoint PointX="2.25" PointY="4.4541959049479161" />
+        </AssociationConnector>
+        <AssociationConnector Association="BugTrackerModel.FK_tblBugs_tblMasterValue" >
+          <ConnectorPoint PointX="3.75" PointY="3.047587890625" />
+          <ConnectorPoint PointX="3.75" PointY="5.98759771484375" />
+          <ConnectorPoint PointX="2.25" PointY="5.98759771484375" />
+        </AssociationConnector>
+      </Diagram>
+    </Diagrams>
+  </Designer>
+</edmx:Edmx>

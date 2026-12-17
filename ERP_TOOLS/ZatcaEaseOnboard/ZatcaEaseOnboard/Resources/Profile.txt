@@ -1,0 +1,23 @@
+<cbc:ProfileID>reporting:1.0</cbc:ProfileID>
+    <cbc:ID>{PROFILEID}</cbc:ID>
+    <cbc:UUID>{UUID}</cbc:UUID>
+    <cbc:IssueDate>{ISSUEDATE}</cbc:IssueDate>
+    <cbc:IssueTime>{ISSUETIME}</cbc:IssueTime>
+    <cbc:InvoiceTypeCode name="{INVOICESUBTYPECODE}">{INVOICETYPECODE}</cbc:InvoiceTypeCode>
+    <cbc:DocumentCurrencyCode>SAR</cbc:DocumentCurrencyCode>
+    <cbc:TaxCurrencyCode>SAR</cbc:TaxCurrencyCode>{INV-REF}
+    <cac:AdditionalDocumentReference>
+        <cbc:ID>ICV</cbc:ID>
+        <cbc:UUID>63</cbc:UUID>
+    </cac:AdditionalDocumentReference>
+    <cac:AdditionalDocumentReference>
+        <cbc:ID>PIH</cbc:ID>
+        <cac:Attachment>
+            <cbc:EmbeddedDocumentBinaryObject mimeCode="text/plain">{PIH}</cbc:EmbeddedDocumentBinaryObject>
+        </cac:Attachment>
+    </cac:AdditionalDocumentReference>
+    {QRTAG}
+    <cac:Signature>
+        <cbc:ID>urn:oasis:names:specification:ubl:signature:Invoice</cbc:ID>
+        <cbc:SignatureMethod>urn:oasis:names:specification:ubl:dsig:enveloped:xades</cbc:SignatureMethod>
+    </cac:Signature>

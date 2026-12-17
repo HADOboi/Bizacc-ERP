@@ -1,0 +1,2258 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Microsoft.SqlServer.Management.Collector</name>
+    </assembly>
+    <members>
+        <member name="T:Microsoft.SqlServer.Management.Collector.CollectionItem">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.CollectionItem.Id">
+            <summary>
+            Collection item id
+            </summary>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.CollectionItem.Name">
+            <summary>
+            Collection item name
+            </summary>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.CollectionItem.TypeName">
+            <summary>
+            The collector type name that this collection item implements
+            </summary>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.CollectionItem.CollectionFrequency">
+            <summary>
+            The collection frequency for this item if the set is running in CollectionMode "continuous"
+            </summary>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.CollectionItem.Parameters">
+            <summary>
+            An xml fragment representing the specific parameters for this collection item. It has to conform to the 
+            schema of the collector type that this item implements
+            </summary>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionItem.#ctor(Microsoft.SqlServer.Management.Collector.CollectionSet,System.String)">
+            <summary>
+            Create an instance of a collection item given the collection set and an item name
+            <param name='set'>The parent collection set</param>
+            <param name='name'>The name of the collection item</param>
+            </summary>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionItem.Alter">
+            <summary>
+            Alter a Collection Item by applying the changes to the configuration store
+            </summary>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionItem.Rename(System.String)">
+            <summary>
+            
+            </summary>
+            <param name="newName"></param>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionItem.Microsoft#SqlServer#Management#Sdk#Sfc#ISfcRenamable#Rename(Microsoft.SqlServer.Management.Sdk.Sfc.SfcKey)">
+            <summary>
+            
+            </summary>
+            <param name="newKey"></param>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionItem.MarkForDrop(System.Boolean)">
+            <summary>
+            
+            </summary>
+            <param name="dropOnAlter"></param>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionItem.Discover(Microsoft.SqlServer.Management.Sdk.Sfc.ISfcDependencyDiscoveryObjectSink)">
+            <summary>
+            Unused for now. Discovery for this should have been taken care of by the parent.
+            </summary>
+            <param name="sink"></param>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionItem.GetCreateScript(System.String)">
+            <summary>
+            Get a specific script to create a collection item that belongs to this set.
+            It can either be called when the set is altered, in which case the set_id will be known,
+            or when the set is being created, in which case it assumes the script for creating the 
+            collection set has already stored its id in a declared variable with its name stored
+            in the setParamName argument.
+            </summary>
+            <param name="setParamName">parameter name created for holding the set id, null if not needed</param>
+            <returns></returns>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionItem.GetAlterScript">
+            <summary>
+            We will need this script as part of the alter action in collection set Alter(), hence the 
+            "internal" modifier.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionItem.GetDropScript">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionItem.SetId(System.Int32)">
+            <summary>
+            This is needed for the collection set create method to be able to modify the item id
+            </summary>
+            <param name="id"></param>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionItem.CheckNewName(System.String)">
+            <summary>
+            Throws an exception if the new name is more than the maximum length, or if it is null
+            </summary>
+            <param name="newName"></param>
+        </member>
+        <member name="T:Microsoft.SqlServer.Management.Collector.CollectionItem.Key">
+            <summary>
+            A key class for identification
+            </summary>
+        </member>
+        <member name="F:Microsoft.SqlServer.Management.Collector.CollectionItem.Key.name">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionItem.Key.#ctor(Microsoft.SqlServer.Management.Collector.CollectionItem.Key)">
+            <summary>
+            
+            </summary>
+            <param name="other"></param>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionItem.Key.#ctor(System.String)">
+            <summary>
+            
+            </summary>
+            <param name="name"></param>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.CollectionItem.Key.Name">
+            <summary>
+            Name is the main key property for a collection item
+            </summary>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionItem.Key.Equals(System.Object)">
+            <summary>
+            
+            </summary>
+            <param name="obj"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionItem.Key.Equals(System.Object,System.Object)">
+            <summary>
+            
+            </summary>
+            <param name="obj1"></param>
+            <param name="obj2"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionItem.Key.Equals(Microsoft.SqlServer.Management.Sdk.Sfc.SfcKey)">
+            <summary>
+            
+            </summary>
+            <param name="key"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionItem.Key.op_Equality(System.Object,Microsoft.SqlServer.Management.Collector.CollectionItem.Key)">
+            <summary>
+            Both sides are equal if they both null, 
+            or Both are not null AND rhs is a Key AND the keys are equal
+            </summary>
+            <param name="obj"></param>
+            <param name="rhs"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionItem.Key.op_Equality(Microsoft.SqlServer.Management.Collector.CollectionItem.Key,System.Object)">
+            <summary>
+            Both sides are equal if they both null, 
+            or Both are not null AND lhs is a Key AND the keys are equal
+            </summary>
+            <param name="lhs"></param>
+            <param name="obj"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionItem.Key.op_Equality(Microsoft.SqlServer.Management.Collector.CollectionItem.Key,Microsoft.SqlServer.Management.Collector.CollectionItem.Key)">
+            <summary>
+            
+            </summary>
+            <param name="lhs"></param>
+            <param name="rhs"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionItem.Key.op_Inequality(System.Object,Microsoft.SqlServer.Management.Collector.CollectionItem.Key)">
+            <summary>
+            
+            </summary>
+            <param name="obj"></param>
+            <param name="rhs"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionItem.Key.op_Inequality(Microsoft.SqlServer.Management.Collector.CollectionItem.Key,System.Object)">
+            <summary>
+            
+            </summary>
+            <param name="lhs"></param>
+            <param name="obj"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionItem.Key.op_Inequality(Microsoft.SqlServer.Management.Collector.CollectionItem.Key,Microsoft.SqlServer.Management.Collector.CollectionItem.Key)">
+            <summary>
+            
+            </summary>
+            <param name="lhs"></param>
+            <param name="rhs"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionItem.Key.GetHashCode">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionItem.Key.ToString">
+            <summary>
+            Returns the appropriate string representation of the key for the purpose of default comparison
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionItem.Key.IsEqual(Microsoft.SqlServer.Management.Collector.CollectionItem.Key)">
+            <summary>
+            
+            </summary>
+            <param name="key"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionItem.Key.GetUrnFragment">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionItem.CreateIdentityKey">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.CollectionItem.IdentityKey">
+            <summary>
+            Key property
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.CollectionItem.Parent">
+            <summary>
+            Parent object in the om hierarchy; CollectionSet
+            </summary>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionItem.GetObjectFactory">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionItem.#ctor">
+            <summary>
+            This is only for the factory
+            </summary>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionItem.GetChildCollection(System.String)">
+            <summary>
+            
+            </summary>
+            <param name="elementType"></param>
+            <returns></returns>
+        </member>
+        <member name="T:Microsoft.SqlServer.Management.Collector.CollectionItemCollection">
+            <summary>
+            SFC Collection class for collection item objects
+            </summary>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionItemCollection.#ctor(Microsoft.SqlServer.Management.Collector.CollectionSet)">
+            <summary>
+            Initializes a new instance of a CollectionItemCollection given a CollectionSet
+            </summary>
+            <param name="parent"></param>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.CollectionItemCollection.Item(System.String)">
+            <summary>
+            Get the CollectionItem by name
+            </summary>
+            <param name="name">Item name</param>
+            <returns></returns>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionItemCollection.GetElementFactoryImpl">
+            <summary>
+            Returns an object factory for CollectionItemCollection class
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionItemCollection.AddCollectionItem(Microsoft.SqlServer.Management.Collector.CollectionItem)">
+            <summary>
+            Explicitly add an item to the collection.
+            TODO: This is a temporary solution until SFC v2.
+            </summary>
+            <param name="item"></param>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionItemCollection.RemoveCollectionItem(Microsoft.SqlServer.Management.Collector.CollectionItem)">
+            <summary>
+            Explicitly remove an item from the collection
+            TODO: This is a temporary solution until SFC v2
+            </summary>
+            <param name="item"></param>
+        </member>
+        <member name="T:Microsoft.SqlServer.Management.Collector.CollectionSet">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="T:Microsoft.SqlServer.Management.Collector.CollectionSet.CollectionModes">
+            <summary>
+            Different execution modes for a collection set.
+            </summary>
+        </member>
+        <member name="F:Microsoft.SqlServer.Management.Collector.CollectionSet.CollectionModes.Cached">
+            <summary>
+            The collection part of the collection set executes continuously, while the upload part is 
+            driven by a SQL Agent Schedule. The data is cached locally between scheduled uploads
+            </summary>
+        </member>
+        <member name="F:Microsoft.SqlServer.Management.Collector.CollectionSet.CollectionModes.NonCached">
+            <summary>
+            Execution of the collection set is driven by a SQL Agent schedule. Data is collected and uploaded to the 
+            Management Data Warehouse on the spot.
+            </summary>
+        </member>
+        <member name="T:Microsoft.SqlServer.Management.Collector.CollectionSet.ExecutionStatus">
+            <summary>
+            The status for an execution log entry.
+            </summary>
+        </member>
+        <member name="F:Microsoft.SqlServer.Management.Collector.CollectionSet.ExecutionStatus.Running">
+            <summary>
+            The operation is still running.
+            </summary>
+        </member>
+        <member name="F:Microsoft.SqlServer.Management.Collector.CollectionSet.ExecutionStatus.Finished">
+            <summary>
+            The operation has completed successfully.
+            </summary>
+        </member>
+        <member name="F:Microsoft.SqlServer.Management.Collector.CollectionSet.ExecutionStatus.Failed">
+            <summary>
+            The operation has completed with a failure.
+            </summary>
+        </member>
+        <member name="F:Microsoft.SqlServer.Management.Collector.CollectionSet.ExecutionStatus.Warning">
+            <summary>
+            The operation had a failure during upload but the most recent upload succeeded
+            </summary>
+        </member>
+        <member name="T:Microsoft.SqlServer.Management.Collector.CollectionSet.RuntimeExecutionMode">
+            <summary>
+            Indicate whether the execution log entry corresponds to a collection or an upload 
+            </summary>
+        </member>
+        <member name="F:Microsoft.SqlServer.Management.Collector.CollectionSet.RuntimeExecutionMode.Collection">
+            <summary>
+            A collection operation.
+            </summary>
+        </member>
+        <member name="F:Microsoft.SqlServer.Management.Collector.CollectionSet.RuntimeExecutionMode.Upload">
+            <summary>
+            An upload operation.
+            </summary>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.CollectionSet.CollectionItems">
+            <summary>
+            The collection items belonging to this collection set
+            </summary>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.CollectionSet.Id">
+            <summary>
+            Id of the collection set in the config store
+            </summary>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.CollectionSet.UId">
+            <summary>
+            A GUID uniqely identifying the collection set
+            </summary>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.CollectionSet.Name">
+            <summary>
+            Collection set name
+            </summary>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.CollectionSet.TargetName">
+            <summary>
+            Name of the target from which the collection set is collecting data
+            </summary>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.CollectionSet.ScheduleName">
+            <summary>
+            Name of the SQL Agent schedule for the collection set. Used to drive the collection set upload
+            in "Cached" colleciton mode, and to drive the snampshot collection in "Snapshot" collection mode
+            </summary>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.CollectionSet.ProxyName">
+            <summary>
+            Name of the SQL Agent proxy account the collection set uses to connect to target and the Management Data 
+            Warehouse
+            </summary>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.CollectionSet.CollectionMode">
+            <summary>
+            Collection mode for the collection set. <see cref="T:Microsoft.SqlServer.Management.Collector.CollectionSet.CollectionModes"/>
+            </summary>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.CollectionSet.LoggingLevel">
+            <summary>
+            Logging level for the collection set. 
+            </summary>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.CollectionSet.IsRunning">
+            <summary>
+            True if the collection set is currently executing
+            </summary>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.CollectionSet.IsSystem">
+            <summary>
+            True if the set is a system collection set
+            </summary>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.CollectionSet.IsTransactionPerformance">
+            <summary>
+            True if the set is one of defined Transaction Performance collection sets
+            </summary>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.CollectionSet.Description">
+            <summary>
+            Free text description of the collection set
+            </summary>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.CollectionSet.DaysUntilExpiration">
+            <summary>
+            Defines how long the collected data should be kept in the repository
+            </summary>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.CollectionSet.State">
+            <summary>
+            Object state of collection set
+            </summary>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionSet.#ctor">
+            <summary>
+            Default constructor used for deserialization and for the factory
+            
+            CollectionSet must have a public parameterless constructor in order to use it as parameter 'TDcInstance' in the generic type or 
+            method 'Microsoft.SqlServer.Management.DataCollectionUITasks.DcTaskFormComponent TDcInstance
+            </summary>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionSet.#ctor(Microsoft.SqlServer.Management.Collector.CollectorConfigStore,System.String)">
+            <summary>
+            Initialize an instance of a CollectionSet given a CollectorConfigStore object as a parent and a name
+            <param name='store'>The parent config store</param>
+            <param name='name'>The name of the collection set</param>
+            </summary>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionSet.Create">
+            <summary>
+            Create a collection set on the config store 
+            </summary>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionSet.ScriptAlter">
+            <summary>
+            Script alter for collection set objects 
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionSet.Alter">
+            <summary>
+            Alter the collection set on the config store. Only the schedule, the target, the proxy, 
+            and the description could be updated. Items can also be added dropped or altered
+            </summary>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionSet.Drop">
+            <summary>
+            Drop the collectoin set from the config store
+            </summary>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionSet.Rename(System.String)">
+            <summary>
+            
+            </summary>
+            <param name="newName"></param>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionSet.Microsoft#SqlServer#Management#Sdk#Sfc#ISfcRenamable#Rename(Microsoft.SqlServer.Management.Sdk.Sfc.SfcKey)">
+            <summary>
+            
+            </summary>
+            <param name="newKey"></param>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionSet.Stop">
+            <summary>
+            Stop collection from a running collection set
+            </summary>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionSet.Start">
+            <summary>
+            Start collection from a collection set
+            </summary>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionSet.Upload">
+            <summary>
+            Do an on demand upload on the collection set to the Management Data Warehouse. 
+            Only meaningful if the collection mode is "Cached" and the set is currently running.
+            </summary>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionSet.RunOnce">
+            <summary>
+            Run a collection and upload once, on demand. A single snapshot of data will be collected and uploaded to the 
+            Management Data Warehouse. Can only be used if the collection mode is "NonCached".
+            </summary>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionSet.Cleanup">
+            <summary>
+            This method cleans up all activities done while configuring/starting/running this collection set
+            Cleanup tasks:
+                Delete collect, upload jobs 
+                Change set's state to out of the box settings
+                Set Data collector to non-configured state if this collection set is the last running set
+                Delete all collection set logs
+            </summary>
+            <remarks> This method does not delete the collection set from MSDB tables </remarks>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionSet.PostCreate(System.Object)">
+            <summary>
+            A call back with the result of executing the create script.
+            The execution result is a data set of tables.
+            The first table contains the id and the uid of the newly created set,
+            the following tables each contain an id of one of the collection items
+            </summary>
+            <param name="executionResult"></param>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionSet.PostAlter(System.Object)">
+            <summary>
+            This is called with the result of executing the alter script.
+            Since we have indicated it to return a data set, we expect it to be so.
+            The data set consists of a table of singletons, each with the id of a newly
+            added items.
+            </summary>
+            <param name="executionResult"></param>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionSet.PostDrop(System.Object)">
+            <summary>
+            Called after drop is done.
+            </summary>
+            <param name="executionResult"></param>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionSet.StartStopUpload(System.String,System.Boolean,System.Boolean,System.String)">
+            <summary>
+            Will perform the main function for start/stop/upload.
+            </summary>
+            <param name="script"></param>
+            <param name="modifyIsRunning"></param>
+            <param name="isRunningVal"></param>
+            <param name="exptnString"></param>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionSet.GetCreateScript">
+            <summary>
+            Scripting a collection set requires creating the set and all its collection items in one
+            batch. So, it is comprised of several small sub-scripts, one for creating the set and one 
+            for each of its items. 
+            To preserve the data integrity, everything is lumped into one transaction. If any of the 
+            sub-scripts fails the whole transactions is rolled back.
+            The script return multiple rowsets. Each rowset represents the output id of the object that 
+            created on the backend store. In the furture, it might also include the object GUID.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionSet.GetCreateSetScript(System.String@)">
+            <summary>
+            
+            </summary>
+            <param name="setParamName">variable name in the script that holds the value of the set id</param>
+            <returns></returns>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionSet.GetAlterScript">
+            <summary>
+            We need transactional symantics here for the same reasons we need them on the Create() interface.
+            See comments for GetCreateScript()
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionSet.GetAlterItemScript(Microsoft.SqlServer.Management.Collector.CollectionItem)">
+            <summary>
+            The script for a child item depends on its state, which can be one of three things:
+            1- Pending: newly created, get a create script and mark the item as existing
+            2- Existing: already existing on the backend, get an alter script and don't change state
+            3- ToBeDropped: will be removed from the collection when parent altered or dropped, get a delete script and mark the item as dropped
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionSet.GetDropScript">
+            <summary>
+            In the drop script, we don't need to have transactional symantics since the server
+            will guarantee that all items belonging to a collection set are removed when the 
+            set is removed. This is by virtue of the cascading delete constraint on the item.
+            
+            So, we only need to generate a drop script for the collection set
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionSet.GetStartScript">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionSet.GetCleanupScript">
+            <summary>
+            Gets script to cleanup a collection set
+            </summary>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionSet.CreateRemoveScript">
+            <summary>
+            Creates script to cleanup a collection set
+            </summary>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionSet.CheckNewName(System.String)">
+            <summary>S
+            Throws an exception if the new name is more than the maximum length, or if it is null
+            </summary>
+            <param name="newName"></param>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionSet.AssertCorrectNumberOfTables(System.Data.DataSet)">
+            <summary>
+            makes sure the alter script returned the correct number of tables
+            </summary>
+            <param name="ds"></param>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionSet.EnumCollectionSetExecutionHistory">
+            <summary>
+            Gets the top-level history records for given collection set
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionSet.EnumCollectionSetExecutionHistory(System.Int64)">
+            <summary>
+            Gets history records for given collection set for a given parent log id
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionSet.EnumCollectionSetExecutionHistoryDetail(System.Int64)">
+            <summary>
+            Gets detail records for given collection set execution (logId)
+            </summary>
+            <param name="logId"></param>
+            <returns></returns>
+        </member>
+        <member name="T:Microsoft.SqlServer.Management.Collector.CollectionSet.Key">
+            <summary>
+            A key class for identification
+            </summary>
+        </member>
+        <member name="F:Microsoft.SqlServer.Management.Collector.CollectionSet.Key.name">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionSet.Key.#ctor(Microsoft.SqlServer.Management.Collector.CollectionSet.Key)">
+            <summary>
+            
+            </summary>
+            <param name="other"></param>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionSet.Key.#ctor(System.String)">
+            <summary>
+            
+            </summary>
+            <param name="name"></param>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.CollectionSet.Key.Name">
+            <summary>
+            Name is the key property for a collection set
+            </summary>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionSet.Key.Equals(System.Object)">
+            <summary>
+            
+            </summary>
+            <param name="obj"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionSet.Key.Equals(System.Object,System.Object)">
+            <summary>
+            
+            </summary>
+            <param name="obj1"></param>
+            <param name="obj2"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionSet.Key.Equals(Microsoft.SqlServer.Management.Sdk.Sfc.SfcKey)">
+            <summary>
+            
+            </summary>
+            <param name="key"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionSet.Key.op_Equality(System.Object,Microsoft.SqlServer.Management.Collector.CollectionSet.Key)">
+            <summary>
+            Both sides are equal if they both null, 
+            or Both are not null AND rhs is a Key AND the keys are equal
+            </summary>
+            <param name="obj"></param>
+            <param name="rhs"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionSet.Key.op_Equality(Microsoft.SqlServer.Management.Collector.CollectionSet.Key,System.Object)">
+            <summary>
+            Both sides are equal if they both null, 
+            or Both are not null AND lhs is a Key AND the keys are equal
+            </summary>
+            <param name="lhs"></param>
+            <param name="obj"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionSet.Key.op_Equality(Microsoft.SqlServer.Management.Collector.CollectionSet.Key,Microsoft.SqlServer.Management.Collector.CollectionSet.Key)">
+            <summary>
+            
+            </summary>
+            <param name="lhs"></param>
+            <param name="rhs"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionSet.Key.op_Inequality(System.Object,Microsoft.SqlServer.Management.Collector.CollectionSet.Key)">
+            <summary>
+            
+            </summary>
+            <param name="obj"></param>
+            <param name="rhs"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionSet.Key.op_Inequality(Microsoft.SqlServer.Management.Collector.CollectionSet.Key,System.Object)">
+            <summary>
+            
+            </summary>
+            <param name="lhs"></param>
+            <param name="obj"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionSet.Key.op_Inequality(Microsoft.SqlServer.Management.Collector.CollectionSet.Key,Microsoft.SqlServer.Management.Collector.CollectionSet.Key)">
+            <summary>
+            
+            </summary>
+            <param name="lhs"></param>
+            <param name="rhs"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionSet.Key.GetHashCode">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionSet.Key.ToString">
+            <summary>
+            Returns the appropriate string representation of the key for the purpose of default comparison
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionSet.Key.IsEqual(Microsoft.SqlServer.Management.Collector.CollectionSet.Key)">
+            <summary>
+            
+            </summary>
+            <param name="key"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionSet.Key.GetUrnFragment">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionSet.CreateIdentityKey">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.CollectionSet.IdentityKey">
+            <summary>
+            Key property
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.CollectionSet.Parent">
+            <summary>
+            Parent object in the object model hierarchy; CollectorConfigStore
+            </summary>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionSet.GetObjectFactory">
+            <summary>
+            Returns an object factory for the CollectionSet class
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionSet.GetChildCollection(System.String)">
+            <summary>
+            
+            </summary>
+            <param name="elementType"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionSet.GetLastUploadTime">
+            <summary>
+            Gets the time last successful upload finished
+            </summary>
+            <returns>The time last upload finished successfully or DateTime.MinValue if none</returns>
+        </member>
+        <member name="T:Microsoft.SqlServer.Management.Collector.CollectionSetCollection">
+            <summary>
+            SFC Collection class for collection sets
+            </summary>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionSetCollection.#ctor(Microsoft.SqlServer.Management.Collector.CollectorConfigStore)">
+            <summary>
+            Instantiate a new collection given a config store object as a parent
+            </summary>
+            <param name="parent"></param>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.CollectionSetCollection.Item(System.String)">
+            <summary>
+            Returns a collection set by name
+            </summary>
+            <param name="name">Name of the collection set</param>
+            <returns></returns>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionSetCollection.GetElementFactoryImpl">
+            <summary>
+            Returns an object factory for the CollectionSet class
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="T:Microsoft.SqlServer.Management.Collector.CollectionSetExtender">
+            <summary>
+            Extender of CollectionSet for UI
+            </summary>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionSetExtender.#ctor">
+            <summary>
+            default ctor
+            </summary>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionSetExtender.#ctor(Microsoft.SqlServer.Management.Collector.CollectionSet)">
+            <summary>
+            ctor. Takes parent CollectionSet object to aggregate on
+            </summary>
+            <param name="collectionSet"></param>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectionSetExtender.#ctor(Microsoft.SqlServer.Management.Collector.CollectorConfigStore,System.String)">
+            <summary>
+            ctor. Create a new CollectionSet object and aggregates on it.
+            </summary>
+            <param name="collectorConfigStore"></param>
+            <param name="name"></param>
+        </member>
+        <member name="T:Microsoft.SqlServer.Management.Collector.CollectorConfigStore">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:Microsoft.SqlServer.Management.Collector.CollectorConfigStore.TransactionPerformanceCollectors">
+            <summary>
+            Transaction performance collectors are marked in OM by their GUIDs
+            </summary>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.CollectorConfigStore.MDWInstance">
+            <summary>
+            The name of the instance hosting the Management Data Warehouse
+            </summary>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.CollectorConfigStore.MDWDatabase">
+            <summary>
+            The name of the database hosting the Management Data Warehouse
+            </summary>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.CollectorConfigStore.CacheDirectory">
+            <summary>
+            The temporary directory where the data between the collection and upload packages
+            of each collector type is stored.
+            If this value is Null, it will default at execution time to the value stored in the
+            %TEMP% environment variable.
+            </summary>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.CollectorConfigStore.CacheWindow">
+            <summary>
+            This is the retention window of the locally collected data in the staging area
+            between the collection and upload packages. 
+            </summary>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.CollectorConfigStore.Enabled">
+            <summary>
+            True if the Collector is enabled
+            </summary>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectorConfigStore.ConfigureTransactionPerformanceCollectors(Microsoft.Data.SqlClient.SqlConnection)">
+            <summary>
+            Method creates transaction performance collection sets in case they don't exist
+            </summary>
+            <exception cref="T:Microsoft.SqlServer.Management.Collector.CollectorException"></exception>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectorConfigStore.#ctor">
+            <summary>
+            Creates a new instance of the config store
+            </summary>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectorConfigStore.#ctor(Microsoft.SqlServer.Management.Sdk.Sfc.SqlStoreConnection)">
+            <summary>
+            Creates a new instance of the config store given a connection to the server hosting the collector
+            </summary>
+            <param name="connection"></param>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.CollectorConfigStore.CollectionSets">
+            <summary>
+            Returns a collection of all the collection sets currently defined in the config store
+            </summary>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectorConfigStore.Alter">
+            <summary>
+            Update the config store parameters on the server
+            </summary>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectorConfigStore.EnumTypes">
+            <summary>
+            Return a collection of all the defined collector types on th server
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectorConfigStore.EnableCollector">
+            <summary>
+            Enable the collector
+            </summary>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectorConfigStore.DisableCollector">
+            <summary>
+            Disable the collector
+            </summary>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectorConfigStore.RethrowErrorScript">
+            <summary>
+            returns a script that will rethrow the error that brought the execution into the catch block
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectorConfigStore.IsCleanupProcSupportedOnServer">
+            <summary>
+            Returns true if SQL Version supports cleanup of one collection set
+            using msdb stored procedures
+            </summary>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectorConfigStore.AlterUID(System.Guid,System.Guid)">
+            <summary>
+            Modifies syscollector_collection_sets_internal and changes a uid of a given collector
+            </summary>
+        </member>
+        <member name="T:Microsoft.SqlServer.Management.Collector.CollectorConfigStore.Key">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:Microsoft.SqlServer.Management.Collector.CollectorConfigStore.Key.name">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectorConfigStore.Key.#ctor">
+            <summary>
+            Default constructor for generic Key generation. Caller has to remember to set Root.
+            </summary>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectorConfigStore.Key.#ctor(Microsoft.SqlServer.Management.Sdk.Sfc.ISfcDomain)">
+            <summary>
+            Internal constructor
+            </summary>
+            <param name="root"></param>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.CollectorConfigStore.Key.Name">
+            <summary>
+            Name is the key property for a collection set
+            </summary>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectorConfigStore.Key.Equals(System.Object)">
+            <summary>
+            
+            </summary>
+            <param name="obj"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectorConfigStore.Key.Equals(Microsoft.SqlServer.Management.Sdk.Sfc.SfcKey)">
+            <summary>
+            
+            </summary>
+            <param name="key"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectorConfigStore.Key.Equals(System.Object,System.Object)">
+            <summary>
+            
+            </summary>
+            <param name="obj1"></param>
+            <param name="obj2"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectorConfigStore.Key.op_Equality(System.Object,Microsoft.SqlServer.Management.Collector.CollectorConfigStore.Key)">
+            <summary>
+            Both sides are equal if they both null, 
+            or Both are not null AND rhs is a Key AND the keys are equal
+            </summary>
+            <param name="obj"></param>
+            <param name="rhs"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectorConfigStore.Key.op_Equality(Microsoft.SqlServer.Management.Collector.CollectorConfigStore.Key,System.Object)">
+            <summary>
+            Both sides are equal if they both null, 
+            or Both are not null AND lhs is a Key AND the keys are equal
+            </summary>
+            <param name="lhs"></param>
+            <param name="obj"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectorConfigStore.Key.op_Equality(Microsoft.SqlServer.Management.Collector.CollectorConfigStore.Key,Microsoft.SqlServer.Management.Collector.CollectorConfigStore.Key)">
+            <summary>
+            
+            </summary>
+            <param name="lhs"></param>
+            <param name="rhs"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectorConfigStore.Key.IsEqual(Microsoft.SqlServer.Management.Collector.CollectorConfigStore.Key)">
+            <summary>
+            
+            </summary>
+            <param name="key"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectorConfigStore.Key.op_Inequality(System.Object,Microsoft.SqlServer.Management.Collector.CollectorConfigStore.Key)">
+            <summary>
+            
+            </summary>
+            <param name="obj"></param>
+            <param name="rhs"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectorConfigStore.Key.op_Inequality(Microsoft.SqlServer.Management.Collector.CollectorConfigStore.Key,System.Object)">
+            <summary>
+            
+            </summary>
+            <param name="lhs"></param>
+            <param name="obj"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectorConfigStore.Key.op_Inequality(Microsoft.SqlServer.Management.Collector.CollectorConfigStore.Key,Microsoft.SqlServer.Management.Collector.CollectorConfigStore.Key)">
+            <summary>
+            
+            </summary>
+            <param name="lhs"></param>
+            <param name="rhs"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectorConfigStore.Key.GetHashCode">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectorConfigStore.Key.GetUrnFragment">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectorConfigStore.CreateIdentityKey">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.CollectorConfigStore.IdentityKey">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectorConfigStore.GetChildCollection(System.String)">
+            <summary>
+            
+            </summary>
+            <param name="elementType"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectorConfigStore.Microsoft#SqlServer#Management#Sdk#Sfc#ISfcHasConnection#GetConnection">
+            <summary>
+            Get the current connection to query on.
+            Return a connection supporting a single serial query, so the query must end before another one may begin.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectorConfigStore.Microsoft#SqlServer#Management#Sdk#Sfc#ISfcHasConnection#SetConnection(Microsoft.SqlServer.Management.Common.ISfcConnection)">
+            <summary>
+            Sets the active connection.
+            </summary>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectorConfigStore.Microsoft#SqlServer#Management#Sdk#Sfc#ISfcHasConnection#GetConnection(Microsoft.SqlServer.Management.Sdk.Sfc.SfcObjectQueryMode)">
+            <summary>
+            Get the current connection to query on.
+            Return a connection supporting either a single serial query or multiple simultaneously open queries as requested.
+            </summary>
+            <param name="activeQueriesMode"></param>
+            <returns>The connection to use, or null to use Cache mode. Cache mode avoids connection and open data reader issues.</returns>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.CollectorConfigStore.Microsoft#SqlServer#Management#Sdk#Sfc#ISfcHasConnection#ConnectionContext">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectorConfigStore.Microsoft#SqlServer#Management#Sdk#Sfc#ISfcDomain#GetType(System.String)">
+            <summary>
+            
+            </summary>
+            <param name="typeName"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectorConfigStore.Microsoft#SqlServer#Management#Sdk#Sfc#ISfcDomain#GetExecutionEngine">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectorConfigStore.Microsoft#SqlServer#Management#Sdk#Sfc#ISfcDomain#GetKey(Microsoft.SqlServer.Management.Sdk.Sfc.IUrnFragment)">
+            <summary>
+            
+            </summary>
+            <param name="urnFragment"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectorConfigStore.Microsoft#SqlServer#Management#Sdk#Sfc#ISfcDomain#GetTypeMetadata(System.String)">
+            <summary>
+            
+            </summary>
+            <param name="typeName"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectorConfigStore.Microsoft#SqlServer#Management#Sdk#Sfc#ISfcDomain#UseSfcStateManagement">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectorConfigStore.Microsoft#SqlServer#Management#Sdk#Sfc#ISfcDomainLite#GetLogicalVersion">
+            <summary>
+            Returns the logical version of the domain
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.CollectorConfigStore.Microsoft#SqlServer#Management#Sdk#Sfc#ISfcDomainLite#DomainName">
+            <summary>
+            The name of the domain used to distinguish it from other domains. This is usually the end of the namespace qualifier.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.CollectorConfigStore.Microsoft#SqlServer#Management#Sdk#Sfc#ISfcDomainLite#DomainInstanceName">
+            <summary>
+            The logical name of a domain instance usually derived from the connection and domain information.
+            This name does not have to be unique on the client, but should be different whenever the server representation would be.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectorConfigStore.CreateMDWTable(Microsoft.Data.SqlClient.SqlConnection,System.String,System.Collections.Generic.List{Microsoft.Data.SqlClient.SqlParameter})">
+            <summary>
+            Creates mdw tables, indexes and foreign keys for a given dbname and a set of columns
+            </summary>
+            <remarks>
+            Method creates a table on the MDW database using SQLCommand. This results in CA2100 since a string is used 
+            for command text. But, this string has no user input in it, so it's safe to suppress the warning.
+            </remarks>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectorConfigStore.CreateStoredProcCollector(Microsoft.Data.SqlClient.SqlConnection)">
+            <summary>
+            Create stored procedure usage analysis collector
+            </summary>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectorConfigStore.CreateTableAnalysisCollector(Microsoft.Data.SqlClient.SqlConnection)">
+            <summary>
+            Create table analysis collector
+            </summary>
+        </member>
+        <member name="T:Microsoft.SqlServer.Management.Collector.CollectorException">
+             <summary>
+             This is the base class for all Collector exceptions. 
+            </summary>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectorException.#ctor">
+            <summary>
+            Create an instance of the exception
+            </summary>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectorException.#ctor(System.String)">
+            <summary>
+            Create an instance of the exception given an error message
+            </summary>
+            <param name="message">Error message</param>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectorException.#ctor(System.String,System.Exception)">
+            <summary>
+            Creates an instance of the exception given an error message and another throwing exception instance
+            </summary>
+            <param name="message">Error message</param>
+            <param name="innerException">A throwing exception</param>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.CollectorException.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>
+            Creates an instance of the exception
+            </summary>
+            <param name="info"></param>
+            <param name="context"></param>
+        </member>
+        <member name="T:Microsoft.SqlServer.Management.Collector.Helpers">
+            <summary>
+            This class contains a number of helpers methods and constants that are useful for all Collector classes
+            </summary>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.Helpers.CheckPropertyValueLength(System.String,System.Int32,System.String)">
+            <summary>
+            Checks the value of a certain string property to make sure it is within its specified length.
+            If the check fails, throws a collector exception.
+            </summary>
+            <param name="value">string value of the properyt</param>
+            <param name="maxLength"></param>
+            <param name="propertyName"></param>
+        </member>
+        <member name="T:Microsoft.SqlServer.Management.Collector.TsqlProcFormatter">
+            <summary>
+            This is copied from the Dmf proc formatter class with many addtions/modifications
+            </summary>
+        </member>
+        <member name="T:Microsoft.SqlServer.Management.Collector.TsqlProcFormatter.SprocArg">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.TsqlProcFormatter.SprocArg.#ctor(System.String,System.String,System.Boolean,System.Boolean)">
+            <summary>
+            
+            </summary>
+            <param name="name"></param>
+            <param name="property"></param>
+            <param name="required"></param>
+            <param name="output"></param>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.TsqlProcFormatter.SprocArg.#ctor(System.String,System.Boolean)">
+            <summary>
+            This constructor is used when a parameter is not a
+            property on an object but will be provided during the
+            call to GenerateScript as a RuntimeArg.
+            </summary>
+            <param name="name"></param>
+            <param name="required"></param>
+        </member>
+        <member name="F:Microsoft.SqlServer.Management.Collector.TsqlProcFormatter.SprocArg.argName">
+            
+        </member>
+        <member name="F:Microsoft.SqlServer.Management.Collector.TsqlProcFormatter.SprocArg.property">
+            
+        </member>
+        <member name="F:Microsoft.SqlServer.Management.Collector.TsqlProcFormatter.SprocArg.required">
+            
+        </member>
+        <member name="F:Microsoft.SqlServer.Management.Collector.TsqlProcFormatter.SprocArg.output">
+            
+        </member>
+        <member name="F:Microsoft.SqlServer.Management.Collector.TsqlProcFormatter.SprocArg.outputParamName">
+            
+        </member>
+        <member name="T:Microsoft.SqlServer.Management.Collector.TsqlProcFormatter.RuntimeArg">
+            <summary>
+            This struct is used for arguments that are not based on a
+            Property inside of the object, but on some arbitrary
+            value.
+            </summary>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.TsqlProcFormatter.RuntimeArg.#ctor(System.Type,System.Object)">
+            <summary>
+            </summary>
+            <param name="type"></param>
+            <param name="value"></param>
+        </member>
+        <member name="F:Microsoft.SqlServer.Management.Collector.TsqlProcFormatter.RuntimeArg.type">
+            
+        </member>
+        <member name="F:Microsoft.SqlServer.Management.Collector.TsqlProcFormatter.RuntimeArg.value">
+            
+        </member>
+        <member name="F:Microsoft.SqlServer.Management.Collector.TsqlProcFormatter.RuntimeArg.isScript">
+            <summary>
+            true if added because of a script type argument, if so, ignore the type and print out the value literally
+            </summary>
+        </member>
+        <member name="T:Microsoft.SqlServer.Management.Collector.TsqlProcFormatter.ScriptTypeArg">
+            <summary>
+            This struct is used for arguments that are generated using an arbitrary script.
+            The script is assumed to be correct and properly escaped.
+            The script is a string format that takes one parameter to be filled by the name of 
+            the generated variable name
+            </summary>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.TsqlProcFormatter.ScriptTypeArg.#ctor(System.String,System.Type,System.String)">
+            <summary>
+            Init with the script
+            </summary>
+            <param name="name"></param>
+            <param name="type"></param>
+            <param name="script"></param>
+        </member>
+        <member name="F:Microsoft.SqlServer.Management.Collector.TsqlProcFormatter.ScriptTypeArg.argName">
+            <summary>
+            The name of the argument should match the name of the procedure argument name
+            </summary>
+        </member>
+        <member name="F:Microsoft.SqlServer.Management.Collector.TsqlProcFormatter.ScriptTypeArg.type">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.TsqlProcFormatter.Procedure">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.TsqlProcFormatter.Arguments">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.TsqlProcFormatter.HasOutput">
+            <summary>
+            Procedure defines OUTPUT parameter and the query returns a value
+            </summary>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.TsqlProcFormatter.#ctor">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.TsqlProcFormatter.GenerateScript(Microsoft.SqlServer.Management.Sdk.Sfc.SfcInstance)">
+            <summary>
+            
+            </summary>
+            <param name="sfcObject"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.TsqlProcFormatter.GenerateScript(Microsoft.SqlServer.Management.Sdk.Sfc.SfcInstance,System.Collections.Generic.IEnumerable{Microsoft.SqlServer.Management.Collector.TsqlProcFormatter.RuntimeArg})">
+            <summary>
+            
+            </summary>
+            <param name="sfcObject"></param>
+            <param name="runtimeArgs"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.TsqlProcFormatter.GenerateScript(Microsoft.SqlServer.Management.Sdk.Sfc.SfcInstance,System.Collections.Generic.IEnumerable{Microsoft.SqlServer.Management.Collector.TsqlProcFormatter.RuntimeArg},System.Collections.Generic.IEnumerable{Microsoft.SqlServer.Management.Collector.TsqlProcFormatter.ScriptTypeArg})">
+            <summary>
+            
+            </summary>
+            <param name="sfcObject"></param>
+            <param name="runtimeArgs"></param>
+            <param name="scriptArgs"></param>
+            <returns></returns>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.ConfigStoreCannotBeNull">
+            <summary>Config store cannot be null.</summary>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.UnableToAlterConfigStore">
+            <summary>Unable to alter properties for the configuration store.</summary>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.UnableToEnableCollector">
+            <summary>Unable to enable the collector.</summary>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.UnableToDisableCollector">
+            <summary>Unable to disable the collector.</summary>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.UnableToEnumerateCollectorTypes">
+            <summary>Unable to enumerate collector types names.</summary>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.UnableToReadExecutionLog">
+            <summary>Unable to read the execution log.</summary>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.CollectionItemAlreadyCreatedBefore">
+            <summary>Collection item {itemName} has been created before.</summary>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.FormatCollectionItemAlreadyCreatedBefore(System.Object)">
+            <summary>Collection item {itemName} has been created before.</summary>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.CollectionItemAlreadyInCollection">
+            <summary>Collection item {itemName} is already in the collection.</summary>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.FormatCollectionItemAlreadyInCollection(System.Object)">
+            <summary>Collection item {itemName} is already in the collection.</summary>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.CollectionItemNoType">
+            <summary>Cannot create collection item {itemName} without a type name.</summary>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.FormatCollectionItemNoType(System.Object)">
+            <summary>Cannot create collection item {itemName} without a type name.</summary>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.CollectionItemHasNoName">
+            <summary>Cannot create a collection item without a name.</summary>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.CollectionItemNotInCollection">
+            <summary>Collection item {itemName} is not in the collection.</summary>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.FormatCollectionItemNotInCollection(System.Object)">
+            <summary>Collection item {itemName} is not in the collection.</summary>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.CollectionItemWasNotCreated">
+            <summary>Collection item {itemName} was not created on the configuration store.</summary>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.FormatCollectionItemWasNotCreated(System.Object)">
+            <summary>Collection item {itemName} was not created on the configuration store.</summary>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.CollectionItemWasRemoved">
+            <summary>Collection item {itemName} was dropped on the configuration store.</summary>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.FormatCollectionItemWasRemoved(System.Object)">
+            <summary>Collection item {itemName} was dropped on the configuration store.</summary>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.CollectionFrequencyIsNegative">
+            <summary>Collection frequency for item {itemName} cannot be negative.</summary>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.FormatCollectionFrequencyIsNegative(System.Object)">
+            <summary>Collection frequency for item {itemName} cannot be negative.</summary>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.CollectionFrequencyTooLarge">
+            <summary>Collection frequency cannot exceed {maxVal} seconds.</summary>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.FormatCollectionFrequencyTooLarge(System.Object)">
+            <summary>Collection frequency cannot exceed {maxVal} seconds.</summary>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.CollectionItemCannotBeNull">
+            <summary>Collection item cannot be null.</summary>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.ParentCollectionSetCannotBeNull">
+            <summary>Collection set cannot be null.</summary>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.UnableToAlterCollectionItem">
+            <summary>Unable to alter the collection item {itemName}.</summary>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.FormatUnableToAlterCollectionItem(System.Object)">
+            <summary>Unable to alter the collection item {itemName}.</summary>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.CollectionSetAlreadyExists">
+            <summary>Collection set {setName} already exists.</summary>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.FormatCollectionSetAlreadyExists(System.Object)">
+            <summary>Collection set {setName} already exists.</summary>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.CollectionSetWithoutSchedule">
+            <summary>Cannot create collection set {setName} without a schedule unless in AdHoc CollectionMode.</summary>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.FormatCollectionSetWithoutSchedule(System.Object)">
+            <summary>Cannot create collection set {setName} without a schedule unless in AdHoc CollectionMode.</summary>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.CollectionSetProxyNotExist">
+            <summary>The specified agent proxy {proxyName} for the collection set does not exist.</summary>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.FormatCollectionSetProxyNotExist(System.Object)">
+            <summary>The specified agent proxy {proxyName} for the collection set does not exist.</summary>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.CollectionSetScheduleNotExist">
+            <summary>The specified agent schedule {schedName} for collection set {setName} does not exist.</summary>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.FormatCollectionSetScheduleNotExist(System.Object,System.Object)">
+            <summary>The specified agent schedule {schedName} for collection set {setName} does not exist.</summary>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.CollectionSetHasNoName">
+            <summary>Cannot create a collection set without a name.</summary>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.CollectionSetDoesNotExist">
+            <summary>Collection set {setName} does not exist on the configuration store.</summary>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.FormatCollectionSetDoesNotExist(System.Object)">
+            <summary>Collection set {setName} does not exist on the configuration store.</summary>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.CollectionSetWasRemoved">
+            <summary>Collection set {setName} was dropped on the configuration store.</summary>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.FormatCollectionSetWasRemoved(System.Object)">
+            <summary>Collection set {setName} was dropped on the configuration store.</summary>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.InvalidCollectionMode">
+            <summary>Invalid collection mode for collection set {setName}.</summary>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.FormatInvalidCollectionMode(System.Object)">
+            <summary>Invalid collection mode for collection set {setName}.</summary>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.InvalidLoggingLevel">
+            <summary>Invalid logging level for collection set {setName}. Valid values are 0, 1, or 2.</summary>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.FormatInvalidLoggingLevel(System.Object)">
+            <summary>Invalid logging level for collection set {setName}. Valid values are 0, 1, or 2.</summary>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.InvalidDaysUntilExpiration">
+            <summary>Invalid value {setName} for days until expiration property. Valid values must be greater than or equal to zero.</summary>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.FormatInvalidDaysUntilExpiration(System.Object)">
+            <summary>Invalid value {setName} for days until expiration property. Valid values must be greater than or equal to zero.</summary>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.UnableToCreateCollectionSet">
+            <summary>Unable to create collection set {setName}.</summary>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.FormatUnableToCreateCollectionSet(System.Object)">
+            <summary>Unable to create collection set {setName}.</summary>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.UnableToAlterCollectionSet">
+            <summary>Unable to alter collection set {setName}.</summary>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.FormatUnableToAlterCollectionSet(System.Object)">
+            <summary>Unable to alter collection set {setName}.</summary>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.UnableToDropCollectionSet">
+            <summary>Unable to drop collection set {setName}.</summary>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.FormatUnableToDropCollectionSet(System.Object)">
+            <summary>Unable to drop collection set {setName}.</summary>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.UnableToStartCollectionSet">
+            <summary>Unable to start collection set {setName}.</summary>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.FormatUnableToStartCollectionSet(System.Object)">
+            <summary>Unable to start collection set {setName}.</summary>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.UnableToStopCollectionSet">
+            <summary>Unable to stop collection set {setName}.</summary>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.FormatUnableToStopCollectionSet(System.Object)">
+            <summary>Unable to stop collection set {setName}.</summary>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.UnableToUploadCollectionSet">
+            <summary>Unable to upload collection set {setName}.</summary>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.FormatUnableToUploadCollectionSet(System.Object)">
+            <summary>Unable to upload collection set {setName}.</summary>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.UnableToRunCollectionSet">
+            <summary>Unable to run collection set {setName}.</summary>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.FormatUnableToRunCollectionSet(System.Object)">
+            <summary>Unable to run collection set {setName}.</summary>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.UnableToCleanupCollectionSet">
+            <summary>Unable to clean up collection set {setName}.</summary>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.FormatUnableToCleanupCollectionSet(System.Object)">
+            <summary>Unable to clean up collection set {setName}.</summary>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.CollectionSetCannotBeNull">
+            <summary>Collection set cannot be null.</summary>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.CannotSetObjectNameExistingObject">
+            <summary>The name property is not settable for an object existing on the back end, use Rename() instead.</summary>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.NameNotNull">
+            <summary>Object name cannot be null.</summary>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.ValueTooLong">
+            <summary>Value of property {valueName} cannot exceed {maxLength} characters.</summary>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.FormatValueTooLong(System.Object,System.Object)">
+            <summary>Value of property {valueName} cannot exceed {maxLength} characters.</summary>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.NoSuchCollection">
+            <summary>Collection '{name}' does not exist.</summary>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.FormatNoSuchCollection(System.Object)">
+            <summary>Collection '{name}' does not exist.</summary>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.SqlConnectionCannotBeNull">
+            <summary>SqlStoreConnection cannot be null.</summary>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.UnknownEnumeration">
+            <summary>The value for enumeration type {type} is not valid.</summary>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.FormatUnknownEnumeration(System.Object)">
+            <summary>The value for enumeration type {type} is not valid.</summary>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.UnsupportedAction">
+            <summary>Action not supported.</summary>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.UnsupportedObjectTypeByFactory">
+            <summary>Class {host} does not have a factory for {typeName}.</summary>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.FormatUnsupportedObjectTypeByFactory(System.Object,System.Object)">
+            <summary>Class {host} does not have a factory for {typeName}.</summary>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.UnsupportedObjectType">
+            <summary>Object type {type} is not supported by {host}.</summary>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.FormatUnsupportedObjectType(System.Object,System.Object)">
+            <summary>Object type {type} is not supported by {host}.</summary>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.UnsupportedConnectionType">
+            <summary>Connection type '{type}' is not supported. Use a SqlStoreConnection or ServerConnection object instead.</summary>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.FormatUnsupportedConnectionType(System.Object)">
+            <summary>Connection type '{type}' is not supported. Use a SqlStoreConnection or ServerConnection object instead.</summary>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.UnableToCreateSPParserFn">
+            <summary>Unable to create '{name}' to identify table references from stored procedures.</summary>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.FormatUnableToCreateSPParserFn(System.Object)">
+            <summary>Unable to create '{name}' to identify table references from stored procedures.</summary>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.UnableToCreateTblParserFn">
+            <summary>Unable to create '{name}' to identify point scans on tables.</summary>
+        </member>
+        <member name="M:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.FormatUnableToCreateTblParserFn(System.Object)">
+            <summary>Unable to create '{name}' to identify point scans on tables.</summary>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.UnableToCreateMDWObjects">
+            <summary>Unable to create required tables for transaction performance collectors in the management data warehouse.</summary>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.StoredProcAnalysisCollectorName">
+            <summary>Stored Procedure Usage Analysis</summary>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.StoredProcAnalysisCollectorDesc">
+            <summary>Collects information about stored procedure use.</summary>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.TableAnalysisCollectorName">
+            <summary>Table Usage Analysis</summary>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.TableAnalysisCollectorDesc">
+            <summary>Collects information about table use and the wait time of queries on locks and latches.</summary>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.TableStatsName">
+            <summary>Table Usage Statistics</summary>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.MigrationBlockers">
+            <summary>Migration Blockers</summary>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.TransactionCount">
+            <summary>Transaction Statistics</summary>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.SPStatsName">
+            <summary>Stored Procedure Usage Statistics</summary>
+        </member>
+        <member name="P:Microsoft.SqlServer.Management.Collector.ExceptionTemplatesSR.SPTableRefs">
+            <summary>Stored Procedure Table References</summary>
+        </member>
+        <member name="T:HighestIncompatibleMDWVersion">
+            <summary>
+            This is a singleton class that includes the highest version of the MDW database that is 
+            incompatible with the current collector.
+            Whenever an MDW ships with a breaking schema/API change from the previous version, the value
+            has to change to reflect this.
+            
+            </summary>
+        </member>
+        <member name="P:HighestIncompatibleMDWVersion.Version">
+            <summary>
+            The highest MDW database version not compatible with this version of the collector
+            </summary>
+        </member>
+        <member name="T:System.Diagnostics.CodeAnalysis.AllowNullAttribute">
+            <summary>
+            Specifies that null is allowed as an input even if the corresponding type disallows it.
+            </summary>
+        </member>
+        <member name="T:System.Diagnostics.CodeAnalysis.ConstantExpectedAttribute">
+            <summary>
+            Indicates that the specified method parameter expects a constant.
+            </summary>
+            <remarks>
+            This can be used to inform tooling that a constant should be used as an argument for the annotated parameter.
+            </remarks>
+        </member>
+        <member name="P:System.Diagnostics.CodeAnalysis.ConstantExpectedAttribute.Min">
+            <summary>
+            Indicates the minimum bound of the expected constant, inclusive.
+            </summary>
+        </member>
+        <member name="P:System.Diagnostics.CodeAnalysis.ConstantExpectedAttribute.Max">
+            <summary>
+            Indicates the maximum bound of the expected constant, inclusive.
+            </summary>
+        </member>
+        <member name="T:System.Diagnostics.CodeAnalysis.DisallowNullAttribute">
+            <summary>
+            Specifies that null is disallowed as an input even if the corresponding type allows it.
+            </summary>
+        </member>
+        <member name="T:System.Diagnostics.CodeAnalysis.DoesNotReturnAttribute">
+            <summary>
+            Applied to a method that will never return under any circumstance.
+            </summary>
+        </member>
+        <member name="T:System.Diagnostics.CodeAnalysis.DoesNotReturnIfAttribute">
+            <summary>
+            Specifies that the method will not return if the associated Boolean parameter is passed the specified value.
+            </summary>
+        </member>
+        <member name="M:System.Diagnostics.CodeAnalysis.DoesNotReturnIfAttribute.#ctor(System.Boolean)">
+            <summary>
+            Initializes the attribute with the specified parameter value.
+            </summary>
+            <param name="parameterValue">
+            The condition parameter value. Code after the method will be considered unreachable
+            by diagnostics if the argument to the associated parameter matches this value.
+            </param>
+        </member>
+        <member name="P:System.Diagnostics.CodeAnalysis.DoesNotReturnIfAttribute.ParameterValue">
+            <summary>
+            Gets the condition parameter value.
+            </summary>
+        </member>
+        <member name="T:System.Diagnostics.CodeAnalysis.ExperimentalAttribute">
+            <summary>
+            Indicates that an API is experimental and it may change in the future.
+            </summary>
+            <remarks>
+            This attribute allows call sites to be flagged with a diagnostic that indicates that an experimental
+            feature is used. Authors can use this attribute to ship preview features in their assemblies.
+            </remarks>
+        </member>
+        <member name="M:System.Diagnostics.CodeAnalysis.ExperimentalAttribute.#ctor(System.String)">
+            <summary>
+            Initializes a new instance of the <see cref="T:System.Diagnostics.CodeAnalysis.ExperimentalAttribute"/> class,
+            specifying the ID that the compiler will use when reporting a use of the API the attribute applies to.
+            </summary>
+            <param name="diagnosticId">The ID that the compiler will use when reporting a use of the API the attribute applies to.</param>
+        </member>
+        <member name="P:System.Diagnostics.CodeAnalysis.ExperimentalAttribute.DiagnosticId">
+            <summary>
+            Gets the ID that the compiler will use when reporting a use of the API the attribute applies to.
+            </summary>
+            <value>The unique diagnostic ID.</value>
+            <remarks>
+            The diagnostic ID is shown in build output for warnings and errors.
+            <para>This property represents the unique ID that can be used to suppress the warnings or errors, if needed.</para>
+            </remarks>
+        </member>
+        <member name="P:System.Diagnostics.CodeAnalysis.ExperimentalAttribute.UrlFormat">
+            <summary>
+            Gets or sets the URL for corresponding documentation.
+            The API accepts a format string instead of an actual URL, creating a generic URL that includes the diagnostic ID.
+            </summary>
+            <value>The format string that represents a URL to corresponding documentation.</value>
+            <remarks>An example format string is <c>https://contoso.com/obsoletion-warnings/{0}</c>.</remarks>
+        </member>
+        <member name="T:System.Diagnostics.CodeAnalysis.MaybeNullAttribute">
+            <summary>
+            Specifies that an output may be null even if the corresponding type disallows it.
+            </summary>
+        </member>
+        <member name="T:System.Diagnostics.CodeAnalysis.MaybeNullWhenAttribute">
+            <summary>
+            Specifies that when a method returns <see cref="P:System.Diagnostics.CodeAnalysis.MaybeNullWhenAttribute.ReturnValue"/>, the parameter may be null even if the corresponding type disallows it.
+            </summary>
+        </member>
+        <member name="M:System.Diagnostics.CodeAnalysis.MaybeNullWhenAttribute.#ctor(System.Boolean)">
+            <summary>
+            Initializes the attribute with the specified return value condition.
+            </summary>
+            <param name="returnValue">The return value condition. If the method returns this value, the associated parameter may be null.</param>
+        </member>
+        <member name="P:System.Diagnostics.CodeAnalysis.MaybeNullWhenAttribute.ReturnValue">
+            <summary>
+            Gets the return value condition.
+            </summary>
+        </member>
+        <member name="T:System.Diagnostics.CodeAnalysis.MemberNotNullAttribute">
+            <summary>
+            Specifies that the method or property will ensure that the listed field and property members have not-null values.
+            </summary>
+        </member>
+        <member name="M:System.Diagnostics.CodeAnalysis.MemberNotNullAttribute.#ctor(System.String)">
+            <summary>
+            Initializes the attribute with a field or property member.
+            </summary>
+            <param name="member">The field or property member that is promised to be not-null.</param>
+        </member>
+        <member name="M:System.Diagnostics.CodeAnalysis.MemberNotNullAttribute.#ctor(System.String[])">
+            <summary>
+            Initializes the attribute with the list of field and property members.
+            </summary>
+            <param name="members">The list of field and property members that are promised to be not-null.</param>
+        </member>
+        <member name="P:System.Diagnostics.CodeAnalysis.MemberNotNullAttribute.Members">
+            <summary>
+            Gets field or property member names.
+            </summary>
+        </member>
+        <member name="T:System.Diagnostics.CodeAnalysis.MemberNotNullWhenAttribute">
+            <summary>
+            Specifies that the method or property will ensure that the listed field and property
+            members have not-null values when returning with the specified return value condition.
+            </summary>
+        </member>
+        <member name="M:System.Diagnostics.CodeAnalysis.MemberNotNullWhenAttribute.#ctor(System.Boolean,System.String)">
+            <summary>
+            Initializes the attribute with the specified return value condition and a field or property member.
+            </summary>
+            <param name="returnValue">The return value condition. If the method returns this value, the associated parameter will not be null.</param>
+            <param name="member">The field or property member that is promised to be not-null.</param>
+        </member>
+        <member name="M:System.Diagnostics.CodeAnalysis.MemberNotNullWhenAttribute.#ctor(System.Boolean,System.String[])">
+            <summary>
+            Initializes the attribute with the specified return value condition and list of field and property members.
+            </summary>
+            <param name="returnValue">The return value condition. If the method returns this value, the associated parameter will not be null.</param>
+            <param name="members">The list of field and property members that are promised to be not-null.</param>
+        </member>
+        <member name="P:System.Diagnostics.CodeAnalysis.MemberNotNullWhenAttribute.ReturnValue">
+            <summary>
+            Gets the return value condition.
+            </summary>
+        </member>
+        <member name="P:System.Diagnostics.CodeAnalysis.MemberNotNullWhenAttribute.Members">
+            <summary>
+            Gets field or property member names.
+            </summary>
+        </member>
+        <member name="T:System.Diagnostics.CodeAnalysis.NotNullAttribute">
+            <summary>
+            Specifies that an output will not be null even if the corresponding type allows it.
+            Specifies that an input argument was not null when the call returns.
+            </summary>
+        </member>
+        <member name="T:System.Diagnostics.CodeAnalysis.NotNullIfNotNullAttribute">
+            <summary>
+            Specifies that the output will be non-null if the named parameter is non-null.
+            </summary>
+        </member>
+        <member name="M:System.Diagnostics.CodeAnalysis.NotNullIfNotNullAttribute.#ctor(System.String)">
+            <summary>
+            Initializes the attribute with the associated parameter name.
+            </summary>
+            <param name="parameterName">The associated parameter name. The output will be non-null if the argument to the parameter specified is non-null.</param>
+        </member>
+        <member name="P:System.Diagnostics.CodeAnalysis.NotNullIfNotNullAttribute.ParameterName">
+            <summary>
+            Gets the associated parameter name.
+            </summary>
+        </member>
+        <member name="T:System.Diagnostics.CodeAnalysis.NotNullWhenAttribute">
+            <summary>
+            Specifies that when a method returns <see cref="P:System.Diagnostics.CodeAnalysis.NotNullWhenAttribute.ReturnValue"/>, the parameter will not be null even if the corresponding type allows it.
+            </summary>
+        </member>
+        <member name="M:System.Diagnostics.CodeAnalysis.NotNullWhenAttribute.#ctor(System.Boolean)">
+            <summary>
+            Initializes the attribute with the specified return value condition.
+            </summary>
+            <param name="returnValue">The return value condition. If the method returns this value, the associated parameter will not be null.</param>
+        </member>
+        <member name="P:System.Diagnostics.CodeAnalysis.NotNullWhenAttribute.ReturnValue">
+            <summary>Gets the return value condition.</summary>
+        </member>
+        <member name="T:System.Diagnostics.CodeAnalysis.SetsRequiredMembersAttribute">
+            <summary>
+            Specifies that this constructor sets all required members for the current type,
+            and callers do not need to set any required members themselves.
+            </summary>
+        </member>
+        <member name="T:System.Diagnostics.CodeAnalysis.StringSyntaxAttribute">
+            <summary>
+            Specifies the syntax used in a string.
+            </summary>
+        </member>
+        <member name="M:System.Diagnostics.CodeAnalysis.StringSyntaxAttribute.#ctor(System.String)">
+            <summary>
+            Initializes the <see cref="T:System.Diagnostics.CodeAnalysis.StringSyntaxAttribute"/> with the identifier of the syntax used.
+            </summary>
+            <param name="syntax">The syntax identifier.</param>
+        </member>
+        <member name="M:System.Diagnostics.CodeAnalysis.StringSyntaxAttribute.#ctor(System.String,System.Object[])">
+            <summary>Initializes the <see cref="T:System.Diagnostics.CodeAnalysis.StringSyntaxAttribute"/> with the identifier of the syntax used.</summary>
+            <param name="syntax">The syntax identifier.</param>
+            <param name="arguments">Optional arguments associated with the specific syntax employed.</param>
+        </member>
+        <member name="P:System.Diagnostics.CodeAnalysis.StringSyntaxAttribute.Syntax">
+            <summary>Gets the identifier of the syntax used.</summary>
+        </member>
+        <member name="P:System.Diagnostics.CodeAnalysis.StringSyntaxAttribute.Arguments">
+            <summary>Optional arguments associated with the specific syntax employed.</summary>
+        </member>
+        <member name="F:System.Diagnostics.CodeAnalysis.StringSyntaxAttribute.CompositeFormat">
+            <summary>The syntax identifier for strings containing composite formats for string formatting.</summary>
+        </member>
+        <member name="F:System.Diagnostics.CodeAnalysis.StringSyntaxAttribute.DateOnlyFormat">
+            <summary>The syntax identifier for strings containing date format specifiers.</summary>
+        </member>
+        <member name="F:System.Diagnostics.CodeAnalysis.StringSyntaxAttribute.DateTimeFormat">
+            <summary>The syntax identifier for strings containing date and time format specifiers.</summary>
+        </member>
+        <member name="F:System.Diagnostics.CodeAnalysis.StringSyntaxAttribute.EnumFormat">
+            <summary>The syntax identifier for strings containing <see cref="T:System.Enum"/> format specifiers.</summary>
+        </member>
+        <member name="F:System.Diagnostics.CodeAnalysis.StringSyntaxAttribute.GuidFormat">
+            <summary>The syntax identifier for strings containing <see cref="T:System.Guid"/> format specifiers.</summary>
+        </member>
+        <member name="F:System.Diagnostics.CodeAnalysis.StringSyntaxAttribute.Json">
+            <summary>The syntax identifier for strings containing JavaScript Object Notation (JSON).</summary>
+        </member>
+        <member name="F:System.Diagnostics.CodeAnalysis.StringSyntaxAttribute.NumericFormat">
+            <summary>The syntax identifier for strings containing numeric format specifiers.</summary>
+        </member>
+        <member name="F:System.Diagnostics.CodeAnalysis.StringSyntaxAttribute.Regex">
+            <summary>The syntax identifier for strings containing regular expressions.</summary>
+        </member>
+        <member name="F:System.Diagnostics.CodeAnalysis.StringSyntaxAttribute.TimeOnlyFormat">
+            <summary>The syntax identifier for strings containing time format specifiers.</summary>
+        </member>
+        <member name="F:System.Diagnostics.CodeAnalysis.StringSyntaxAttribute.TimeSpanFormat">
+            <summary>The syntax identifier for strings containing <see cref="T:System.TimeSpan"/> format specifiers.</summary>
+        </member>
+        <member name="F:System.Diagnostics.CodeAnalysis.StringSyntaxAttribute.Uri">
+            <summary>The syntax identifier for strings containing URIs.</summary>
+        </member>
+        <member name="F:System.Diagnostics.CodeAnalysis.StringSyntaxAttribute.Xml">
+            <summary>The syntax identifier for strings containing XML.</summary>
+        </member>
+        <member name="T:System.Diagnostics.CodeAnalysis.UnscopedRefAttribute">
+            <summary>
+            Used to indicate a byref escapes and is not scoped.
+            </summary>
+            <remarks>
+            <para>
+            There are several cases where the C# compiler treats a <see langword="ref"/> as implicitly
+            <see langword="scoped"/> - where the compiler does not allow the <see langword="ref"/> to escape the method.
+            </para>
+            <para>
+            For example:
+            <list type="number">
+                <item><see langword="this"/> for <see langword="struct"/> instance methods.</item>
+                <item><see langword="ref"/> parameters that refer to <see langword="ref"/> <see langword="struct"/> types.</item>
+                <item><see langword="out"/> parameters.</item>
+            </list>
+            </para>
+            <para>
+            This attribute is used in those instances where the <see langword="ref"/> should be allowed to escape.
+            </para>
+            <para>
+            Applying this attribute, in any form, has impact on consumers of the applicable API. It is necessary for
+            API authors to understand the lifetime implications of applying this attribute and how it may impact their users.
+            </para>
+            </remarks>
+        </member>
+        <member name="T:System.Index">
+            <summary>Represent a type can be used to index a collection either from the start or the end.</summary>
+            <remarks>
+            Index is used by the C# compiler to support the new index syntax
+            <code>
+            int[] someArray = new int[5] { 1, 2, 3, 4, 5 } ;
+            int lastElement = someArray[^1]; // lastElement = 5
+            </code>
+            </remarks>
+        </member>
+        <member name="M:System.Index.#ctor(System.Int32,System.Boolean)">
+            <summary>Construct an Index using a value and indicating if the index is from the start or from the end.</summary>
+            <param name="value">The index value. it has to be zero or positive number.</param>
+            <param name="fromEnd">Indicating if the index is from the start or from the end.</param>
+            <remarks>
+            If the Index constructed from the end, index value 1 means pointing at the last element and index value 0 means pointing at beyond last element.
+            </remarks>
+        </member>
+        <member name="P:System.Index.Start">
+            <summary>Create an Index pointing at first element.</summary>
+        </member>
+        <member name="P:System.Index.End">
+            <summary>Create an Index pointing at beyond last element.</summary>
+        </member>
+        <member name="M:System.Index.FromStart(System.Int32)">
+            <summary>Create an Index from the start at the position indicated by the value.</summary>
+            <param name="value">The index value from the start.</param>
+        </member>
+        <member name="M:System.Index.FromEnd(System.Int32)">
+            <summary>Create an Index from the end at the position indicated by the value.</summary>
+            <param name="value">The index value from the end.</param>
+        </member>
+        <member name="P:System.Index.Value">
+            <summary>Returns the index value.</summary>
+        </member>
+        <member name="P:System.Index.IsFromEnd">
+            <summary>Indicates whether the index is from the start or the end.</summary>
+        </member>
+        <member name="M:System.Index.GetOffset(System.Int32)">
+            <summary>Calculate the offset from the start using the giving collection length.</summary>
+            <param name="length">The length of the collection that the Index will be used with. length has to be a positive value</param>
+            <remarks>
+            For performance reason, we don't validate the input length parameter and the returned offset value against negative values.
+            we don't validate either the returned offset is greater than the input length.
+            It is expected Index will be used with collections which always have non negative length/count. If the returned offset is negative and
+            then used to index a collection will get out of range exception which will be same affect as the validation.
+            </remarks>
+        </member>
+        <member name="M:System.Index.Equals(System.Object)">
+            <summary>Indicates whether the current Index object is equal to another object of the same type.</summary>
+            <param name="value">An object to compare with this object</param>
+        </member>
+        <member name="M:System.Index.Equals(System.Index)">
+            <summary>Indicates whether the current Index object is equal to another Index object.</summary>
+            <param name="other">An object to compare with this object</param>
+        </member>
+        <member name="M:System.Index.GetHashCode">
+            <summary>Returns the hash code for this instance.</summary>
+        </member>
+        <member name="M:System.Index.op_Implicit(System.Int32)~System.Index">
+            <summary>Converts integer number to an Index.</summary>
+        </member>
+        <member name="M:System.Index.ToString">
+            <summary>Converts the value of the current Index object to its equivalent string representation.</summary>
+        </member>
+        <member name="T:System.Range">
+            <summary>Represent a range has start and end indexes.</summary>
+            <remarks>
+            Range is used by the C# compiler to support the range syntax.
+            <code>
+            int[] someArray = new int[5] { 1, 2, 3, 4, 5 };
+            int[] subArray1 = someArray[0..2]; // { 1, 2 }
+            int[] subArray2 = someArray[1..^0]; // { 2, 3, 4, 5 }
+            </code>
+            </remarks>
+        </member>
+        <member name="P:System.Range.Start">
+            <summary>Represent the inclusive start index of the Range.</summary>
+        </member>
+        <member name="P:System.Range.End">
+            <summary>Represent the exclusive end index of the Range.</summary>
+        </member>
+        <member name="M:System.Range.#ctor(System.Index,System.Index)">
+            <summary>Construct a Range object using the start and end indexes.</summary>
+            <param name="start">Represent the inclusive start index of the range.</param>
+            <param name="end">Represent the exclusive end index of the range.</param>
+        </member>
+        <member name="M:System.Range.Equals(System.Object)">
+            <summary>Indicates whether the current Range object is equal to another object of the same type.</summary>
+            <param name="value">An object to compare with this object</param>
+        </member>
+        <member name="M:System.Range.Equals(System.Range)">
+            <summary>Indicates whether the current Range object is equal to another Range object.</summary>
+            <param name="other">An object to compare with this object</param>
+        </member>
+        <member name="M:System.Range.GetHashCode">
+            <summary>Returns the hash code for this instance.</summary>
+        </member>
+        <member name="M:System.Range.ToString">
+            <summary>Converts the value of the current Range object to its equivalent string representation.</summary>
+        </member>
+        <member name="M:System.Range.StartAt(System.Index)">
+            <summary>Create a Range object starting from start index to the end of the collection.</summary>
+        </member>
+        <member name="M:System.Range.EndAt(System.Index)">
+            <summary>Create a Range object starting from first element in the collection to the end Index.</summary>
+        </member>
+        <member name="P:System.Range.All">
+            <summary>Create a Range object starting from first element to the end.</summary>
+        </member>
+        <member name="M:System.Range.GetOffsetAndLength(System.Int32)">
+            <summary>Calculate the start offset and length of range object using a collection length.</summary>
+            <param name="length">The length of the collection that the range will be used with. length has to be a positive value.</param>
+            <remarks>
+            For performance reason, we don't validate the input length parameter against negative values.
+            It is expected Range will be used with collections which always have non negative length/count.
+            We validate the range is inside the length scope though.
+            </remarks>
+        </member>
+        <member name="T:System.Runtime.CompilerServices.CallerArgumentExpressionAttribute">
+            <summary>
+            An attribute that allows parameters to receive the expression of other parameters.
+            </summary>
+        </member>
+        <member name="M:System.Runtime.CompilerServices.CallerArgumentExpressionAttribute.#ctor(System.String)">
+            <summary>
+            Initializes a new instance of the <see cref="T:System.Runtime.CompilerServices.CallerArgumentExpressionAttribute"/> class.
+            </summary>
+            <param name="parameterName">The condition parameter value.</param>
+        </member>
+        <member name="P:System.Runtime.CompilerServices.CallerArgumentExpressionAttribute.ParameterName">
+            <summary>
+            Gets the parameter name the expression is retrieved from.
+            </summary>
+        </member>
+        <member name="M:System.Runtime.CompilerServices.CollectionBuilderAttribute.#ctor(System.Type,System.String)">
+            <summary>
+            Initialize the attribute to refer to the <paramref name="methodName"/> method on the <paramref name="builderType"/> type.
+            </summary>
+            <param name="builderType">The type of the builder to use to construct the collection.</param>
+            <param name="methodName">The name of the method on the builder to use to construct the collection.</param>
+            <remarks>
+            <paramref name="methodName"/> must refer to a static method that accepts a single parameter of
+            type <see cref="T:System.ReadOnlySpan`1"/> and returns an instance of the collection being built containing
+            a copy of the data from that span.  In future releases of .NET, additional patterns may be supported.
+            </remarks>
+        </member>
+        <member name="P:System.Runtime.CompilerServices.CollectionBuilderAttribute.BuilderType">
+            <summary>
+            Gets the type of the builder to use to construct the collection.
+            </summary>
+        </member>
+        <member name="P:System.Runtime.CompilerServices.CollectionBuilderAttribute.MethodName">
+            <summary>
+            Gets the name of the method on the builder to use to construct the collection.
+            </summary>
+            <remarks>
+            This should match the metadata name of the target method.
+            For example, this might be ".ctor" if targeting the type's constructor.
+            </remarks>
+        </member>
+        <member name="T:System.Runtime.CompilerServices.CompilerFeatureRequiredAttribute">
+            <summary>
+            Indicates that compiler support for a particular feature is required for the location where this attribute is applied.
+            </summary>
+        </member>
+        <member name="M:System.Runtime.CompilerServices.CompilerFeatureRequiredAttribute.#ctor(System.String)">
+            <summary>
+            Creates a new instance of the <see cref="T:System.Runtime.CompilerServices.CompilerFeatureRequiredAttribute"/> type.
+            </summary>
+            <param name="featureName">The name of the feature to indicate.</param>
+        </member>
+        <member name="P:System.Runtime.CompilerServices.CompilerFeatureRequiredAttribute.FeatureName">
+            <summary>
+            The name of the compiler feature.
+            </summary>
+        </member>
+        <member name="P:System.Runtime.CompilerServices.CompilerFeatureRequiredAttribute.IsOptional">
+            <summary>
+            If true, the compiler can choose to allow access to the location where this attribute is applied if it does not understand <see cref="P:System.Runtime.CompilerServices.CompilerFeatureRequiredAttribute.FeatureName"/>.
+            </summary>
+        </member>
+        <member name="F:System.Runtime.CompilerServices.CompilerFeatureRequiredAttribute.RefStructs">
+            <summary>
+            The <see cref="P:System.Runtime.CompilerServices.CompilerFeatureRequiredAttribute.FeatureName"/> used for the ref structs C# feature.
+            </summary>
+        </member>
+        <member name="F:System.Runtime.CompilerServices.CompilerFeatureRequiredAttribute.RequiredMembers">
+            <summary>
+            The <see cref="P:System.Runtime.CompilerServices.CompilerFeatureRequiredAttribute.FeatureName"/> used for the required members C# feature.
+            </summary>
+        </member>
+        <member name="T:System.Runtime.CompilerServices.InterpolatedStringHandlerArgumentAttribute">
+            <summary>
+            Indicates which arguments to a method involving an interpolated string handler should be passed to that handler.
+            </summary>
+        </member>
+        <member name="M:System.Runtime.CompilerServices.InterpolatedStringHandlerArgumentAttribute.#ctor(System.String)">
+            <summary>
+            Initializes a new instance of the <see cref="T:System.Runtime.CompilerServices.InterpolatedStringHandlerArgumentAttribute"/> class.
+            </summary>
+            <param name="argument">The name of the argument that should be passed to the handler.</param>
+            <remarks><see langword="null"/> may be used as the name of the receiver in an instance method.</remarks>
+        </member>
+        <member name="M:System.Runtime.CompilerServices.InterpolatedStringHandlerArgumentAttribute.#ctor(System.String[])">
+            <summary>
+            Initializes a new instance of the <see cref="T:System.Runtime.CompilerServices.InterpolatedStringHandlerArgumentAttribute"/> class.
+            </summary>
+            <param name="arguments">The names of the arguments that should be passed to the handler.</param>
+            <remarks><see langword="null"/> may be used as the name of the receiver in an instance method.</remarks>
+        </member>
+        <member name="P:System.Runtime.CompilerServices.InterpolatedStringHandlerArgumentAttribute.Arguments">
+            <summary>
+            Gets the names of the arguments that should be passed to the handler.
+            </summary>
+            <remarks><see langword="null"/> may be used as the name of the receiver in an instance method.</remarks>
+        </member>
+        <member name="T:System.Runtime.CompilerServices.InterpolatedStringHandlerAttribute">
+            <summary>
+            Indicates the attributed type is to be used as an interpolated string handler.
+            </summary>
+        </member>
+        <member name="T:System.Runtime.CompilerServices.IsExternalInit">
+            <summary>
+            Reserved to be used by the compiler for tracking metadata.
+            This class should not be used by developers in source code.
+            </summary>
+        </member>
+        <member name="T:System.Runtime.CompilerServices.ModuleInitializerAttribute">
+             <summary>
+             Used to indicate to the compiler that a method should be called
+             in its containing module's initializer.
+             </summary>
+             <remarks>
+             When one or more valid methods
+             with this attribute are found in a compilation, the compiler will
+             emit a module initializer which calls each of the attributed methods.
+            
+             Certain requirements are imposed on any method targeted with this attribute:
+             - The method must be `static`.
+             - The method must be an ordinary member method, as opposed to a property accessor, constructor, local function, etc.
+             - The method must be parameterless.
+             - The method must return `void`.
+             - The method must not be generic or be contained in a generic type.
+             - The method's effective accessibility must be `internal` or `public`.
+            
+             The specification for module initializers in the .NET runtime can be found here:
+             https://github.com/dotnet/runtime/blob/main/docs/design/specs/Ecma-335-Augments.md#module-initializer
+             </remarks>
+        </member>
+        <member name="T:System.Runtime.CompilerServices.OverloadResolutionPriorityAttribute">
+            <summary>
+            Specifies the priority of a member in overload resolution. When unspecified, the default priority is 0.
+            </summary>
+        </member>
+        <member name="M:System.Runtime.CompilerServices.OverloadResolutionPriorityAttribute.#ctor(System.Int32)">
+            <summary>
+            Initializes a new instance of the <see cref="T:System.Runtime.CompilerServices.OverloadResolutionPriorityAttribute"/> class.
+            </summary>
+            <param name="priority">The priority of the attributed member. Higher numbers are prioritized, lower numbers are deprioritized. 0 is the default if no attribute is present.</param>
+        </member>
+        <member name="P:System.Runtime.CompilerServices.OverloadResolutionPriorityAttribute.Priority">
+            <summary>
+            The priority of the member.
+            </summary>
+        </member>
+        <member name="T:System.Runtime.CompilerServices.ParamCollectionAttribute">
+            <summary>
+            Indicates that a method will allow a variable number of arguments in its invocation.
+            </summary>
+        </member>
+        <member name="T:System.Runtime.CompilerServices.RequiredMemberAttribute">
+            <summary>
+            Specifies that a type has required members or that a member is required.
+            </summary>
+        </member>
+        <member name="T:System.Runtime.CompilerServices.RequiresLocationAttribute">
+            <summary>
+            Reserved for use by a compiler for tracking metadata.
+            This attribute should not be used by developers in source code.
+            </summary>
+        </member>
+        <member name="T:System.Runtime.CompilerServices.SkipLocalsInitAttribute">
+            <summary>
+            Used to indicate to the compiler that the <c>.locals init</c> flag should not be set in method headers.
+            </summary>
+        </member>
+        <member name="M:System.Runtime.Versioning.RequiresPreviewFeaturesAttribute.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:System.Runtime.Versioning.RequiresPreviewFeaturesAttribute"/> class.
+            </summary>
+        </member>
+        <member name="M:System.Runtime.Versioning.RequiresPreviewFeaturesAttribute.#ctor(System.String)">
+            <summary>
+            Initializes a new instance of the <see cref="T:System.Runtime.Versioning.RequiresPreviewFeaturesAttribute"/> class with the specified message.
+            </summary>
+            <param name="message">An optional message associated with this attribute instance.</param>
+        </member>
+        <member name="P:System.Runtime.Versioning.RequiresPreviewFeaturesAttribute.Message">
+            <summary>
+            Returns the optional message associated with this attribute instance.
+            </summary>
+        </member>
+        <member name="P:System.Runtime.Versioning.RequiresPreviewFeaturesAttribute.Url">
+            <summary>
+            Returns the optional URL associated with this attribute instance.
+            </summary>
+        </member>
+    </members>
+</doc>

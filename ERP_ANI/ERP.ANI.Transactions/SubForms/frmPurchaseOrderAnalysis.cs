@@ -1,0 +1,260 @@
+﻿using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Windows.Forms;
+using atACCORM;
+using System.Data.Entity;
+using atACC.CommonMessages;
+using atACC.Common;
+using atACC.CommonExtensions;
+using System.Text.RegularExpressions;
+using atACCFramework.UserControls;
+using atACCFramework.BaseClasses;
+namespace atACC.ANI.Transactions.SubForms
+{
+    public partial class frmPurchaseOrderAnalysis : FormBase
+    {
+        #region Private Variable
+        List<PurchaseOrderAnalysisDTL> entPurchaseOrderAnalysisDTLs;
+        List<MasterType> entAnalysisTypes;
+        List<MasterValue> entAnalysisValues;
+        string NumberFormat;
+        decimal dcBillAmount;  
+        #endregion
+        #region Constructor
+        public frmPurchaseOrderAnalysis(List<PurchaseOrderAnalysisDTL> _entPurchaseAnalysis, List<MasterType> _entAnalysisTypes, List<MasterValue> _entAnalysisValues, string _NumberFormat, decimal _dcBillAmount)
+        {
+            InitializeComponent();
+            NumberFormat = _NumberFormat;
+            entPurchaseOrderAnalysisDTLs = _entPurchaseAnalysis;
+            entAnalysisTypes = _entAnalysisTypes;
+            entAnalysisValues = _entAnalysisValues;
+            dcBillAmount = _dcBillAmount;
+            PopulateCombos();
+            BindGrid();
+            SelectLastRowOfGrid();
+        }
+        #endregion
+        #region Private Methods
+        private void SelectLastRowOfGrid()
+        {
+            if (dgAnalysis.Rows.Count > 1)
+            {
+                int rowindex = dgAnalysis.Rows.Count - 1;
+                dgAnalysis.ClearSelection();
+                dgAnalysis.Rows[rowindex].Cells[0].Selected = true;
+                dgAnalysis.CurrentCell = dgAnalysis.Rows[rowindex].Cells[0];
+                SendKeys.Send("{Tab}");
+                SendKeys.Send("{Tab}");
+                SendKeys.Send("{Tab}");
+            }
+
+        }
+        private bool ValidateAnalysis()
+        {
+            try
+            {
+                foreach (DataGridViewRow drow in dgAnalysis.Rows)
+                {
+                    drow.ErrorText = string.Empty;
+                    PurchaseOrderAnalysisDTL purchaseAnalysis = (PurchaseOrderAnalysisDTL)drow.DataBoundItem;
+                    if (purchaseAnalysis != null)
+                    {
+                        if (purchaseAnalysis.FK_MTAnalysisType == null) { drow.ErrorText = MessageKeys.MsgAnalysisTypeMustBeSelected; dgAnalysis.CurrentCell = drow.Cells[0]; return false; }
+                        if (purchaseAnalysis.FK_MVAnalysisValue == null) { drow.ErrorText = MessageKeys.MsgAnalysisValueMustBeSelected; dgAnalysis.CurrentCell = drow.Cells[1]; return false; }
+                        if (purchaseAnalysis.Percentage.ToDouble() == 0) { drow.ErrorText = MessageKeys.MsgPercentageMustBeEntered; dgAnalysis.CurrentCell = drow.Cells[2]; return false; }
+
+                        foreach (PurchaseOrderAnalysisDTL dtl in entPurchaseOrderAnalysisDTLs)
+                        {
+                            if (dtl.FK_MTAnalysisType != null)
+                            {
+                                if (entPurchaseOrderAnalysisDTLs.Count(x => x.FK_MVAnalysisValue == dtl.FK_MVAnalysisValue) > 1)
+                                {
+                                    string sAnalysisValue = entAnalysisValues.Where(x => x.id == dtl.FK_MVAnalysisValue).SingleOrDefault().Name;
+                                    MessageBox.Show(MessageKeys.MsgAnalysisValueCannotBeDuplicated + sAnalysisValue, MessageKeys.MsgProductName);
+                                    return false;
+                                }
+                                decimal totPerc = entPurchaseOrderAnalysisDTLs.Where(x => x.FK_MTAnalysisType == dtl.FK_MTAnalysisType).Sum(y => y.Percentage).ToDecimal();
+                                if (totPerc != 100)
+                                {
+                                    string sAnalysisTypeName = entAnalysisTypes.Where(x => x.id == dtl.FK_MTAnalysisType).SingleOrDefault().Name;
+                                    MessageBox.Show(MessageKeys.Msg100PercOfBillAmountMustBeAllocatedTo + sAnalysisTypeName, MessageKeys.MsgProductName);
+                                    return false;
+                                }
+                            }
+                        }
+                    }
+                }
+                return true;
+            }
+            catch (IndexOutOfRangeException)
+            {
+                return false;
+            }
+            catch (Exception ex)
+            {
+                throw ex;
+            }
+        }
+        private void OkClick()
+        {
+            
+            if (ValidateAnalysis())
+            {
+                
+                this.DialogResult = DialogResult.OK;
+            }
+        }
+        private void CancelClick()
+        {
+
+            if (MessageBox.Show(MessageKeys.MsgAreYouSureToClearAllThisRecord, MessageKeys.MsgProductName, MessageBoxButtons.YesNo, MessageBoxIcon.Question) == DialogResult.Yes)
+            {
+                entPurchaseOrderAnalysisDTLs.Clear();
+                BindGrid();
+            }
+            
+        }
+       
+        private void PopulateCombos()
+        {
+            col_AnalysisType.DataSource = null;
+            col_AnalysisType.DataSource = entAnalysisTypes;
+            col_AnalysisType.DisplayMember = "Name";
+            col_AnalysisType.ValueMember = "id";
+
+            col_AnalysisValue.DataSource = null;
+            col_AnalysisValue.DataSource = entAnalysisValues;
+            col_AnalysisValue.DisplayMember = "Name";
+            col_AnalysisValue.ValueMember = "id";
+        }
+        private void BindGrid()
+        {
+            col_Value.DefaultCellStyle.Format = NumberFormat;
+            dgAnalysis.AutoGenerateColumns = false;
+            bindAnalysis.DataSource = null;
+            bindAnalysis.DataSource = entPurchaseOrderAnalysisDTLs;
+            dgAnalysis.DataSource = bindAnalysis;
+        }
+        private void InitPercentage()
+        {
+            if (dgAnalysis.CurrentRow != null)
+            {
+                PurchaseOrderAnalysisDTL purchaseAnalysisDtl = (PurchaseOrderAnalysisDTL)dgAnalysis.CurrentRow.DataBoundItem;
+                if (purchaseAnalysisDtl == null) { return; }
+                if (purchaseAnalysisDtl.Percentage == null || purchaseAnalysisDtl.Percentage == 0)
+                {
+                    purchaseAnalysisDtl.Percentage = 100;
+                }
+            }
+        }
+        private void CalcValue()
+        {
+            if (dgAnalysis.CurrentRow != null)
+            {
+                PurchaseOrderAnalysisDTL purchaseAnalysisDtl = (PurchaseOrderAnalysisDTL)dgAnalysis.CurrentRow.DataBoundItem;
+                if (purchaseAnalysisDtl == null) { return; }
+                if (purchaseAnalysisDtl.Percentage != null && purchaseAnalysisDtl.Percentage != 0)
+                {
+                    purchaseAnalysisDtl.Value = dcBillAmount * purchaseAnalysisDtl.Percentage / 100;
+                }
+            }
+        }
+        #endregion
+        #region Form Events
+        private void btnOK_Click(object sender, EventArgs e)
+        {
+            OkClick();
+        }
+        private void btnCancel_Click(object sender, EventArgs e)
+        {
+            CancelClick();
+        }
+        private void frmPurchaseAnalysis_KeyDown(object sender, KeyEventArgs e)
+        {
+            if (e.KeyCode == Keys.F5)
+            {
+                OkClick();
+            }
+        }
+        private void dgAnalysis_CellValidating(object sender, DataGridViewCellValidatingEventArgs e)
+        {
+            if (dgAnalysis.CurrentRow.DataBoundItem != null)
+            {
+                dgAnalysis.CurrentRow.ErrorText = string.Empty;
+                PurchaseOrderAnalysisDTL purchaseAnalysis = (PurchaseOrderAnalysisDTL)dgAnalysis.CurrentRow.DataBoundItem;
+                if (dgAnalysis.CurrentCell.OwningColumn.Name == col_Percentage.Name)
+                {
+                    if (e.FormattedValue.ToString().ToDouble() == 0)
+                    {
+                        dgAnalysis.CurrentRow.ErrorText = MessageKeys.MsgPercentageMustBeEntered;
+                        e.Cancel = true;
+                    }
+                }
+            }
+        }
+        private void dgAnalysis_CellBeginEdit(object sender, DataGridViewCellCancelEventArgs e)
+        {
+            InitPercentage();
+        }
+        private void dgAnalysis_CellEndEdit(object sender, DataGridViewCellEventArgs e)
+        {
+            CalcValue();
+        }
+        private void frmPurchaseAnalysis_FormClosing(object sender, FormClosingEventArgs e)
+        {
+            if (!ValidateAnalysis())
+            {
+                e.Cancel = true;
+            }
+            entPurchaseOrderAnalysisDTLs.RemoveAll(x => x.FK_MTAnalysisType == null);
+
+
+        }
+        #endregion
+        #region GridEvents
+        private void dgAnalysis_EditingControlShowing(object sender, DataGridViewEditingControlShowingEventArgs e)
+        {
+            if (e.Control is ComboBox)
+            {
+                if (dgAnalysis.CurrentCell.OwningColumn.Name == col_AnalysisValue.Name)
+                {
+                    ComboBox cbValue;
+                    if (dgAnalysis.CurrentRow.DataBoundItem == null) { return; }
+                    PurchaseOrderAnalysisDTL analysisDtl=(PurchaseOrderAnalysisDTL)dgAnalysis.CurrentRow.DataBoundItem;
+                    cbValue = (ComboBox)e.Control;
+                    int _AnalysisTypeID = analysisDtl.FK_MTAnalysisType.toInt32();
+                    cbValue.DataSource= entAnalysisValues.Where(x => x.FK_MasterTypeID == _AnalysisTypeID).ToList();
+                    cbValue.DisplayMember = "Name";
+                    cbValue.ValueMember = "id";
+
+                }
+
+            }
+        }
+        private void bindAnalysis_AddingNew(object sender, AddingNewEventArgs e)
+        {
+            if (dgAnalysis.Rows.Count == bindAnalysis.Count)
+            {
+                bindAnalysis.RemoveAt(bindAnalysis.Count - 1);
+            }
+        }
+        private void dgAnalysis_DataError(object sender, DataGridViewDataErrorEventArgs e)
+        {
+            e.Cancel = true;
+        }
+        #endregion
+        
+        
+
+       
+
+
+
+
+    }
+}

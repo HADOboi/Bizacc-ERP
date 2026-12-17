@@ -1,0 +1,153 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{FAB7D404-C325-4E4A-A170-6E860ACCF77E}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>atACC.CRM.Tasks</RootNamespace>
+    <AssemblyName>ERP.CRM.Tasks</AssemblyName>
+    <TargetFrameworkVersion>v4.5.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>X:\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>0</WarningLevel>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="ERP.ADM.Masters, Version=1.0.0.0, Culture=neutral, processorArchitecture=x86">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>X:\ERP.ADM.Masters.dll</HintPath>
+    </Reference>
+    <Reference Include="ERP.Common">
+      <HintPath>X:\\ERP.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="ERP.CommonMessages">
+      <HintPath>X:\\ERP.CommonMessages.dll</HintPath>
+    </Reference>
+    <Reference Include="ERP.CRM.Masters, Version=1.0.0.0, Culture=neutral, processorArchitecture=x86">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>X:\ERP.CRM.Masters.dll</HintPath>
+    </Reference>
+    <Reference Include="ERP.CRM.ORM">
+      <HintPath>X:\\ERP.CRM.ORM.dll</HintPath>
+    </Reference>
+    <Reference Include="ERPFramework">
+      <HintPath>X:\\ERPFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="ERPFramework.UserControls">
+      <HintPath>X:\\ERPFramework.UserControls.dll</HintPath>
+    </Reference>
+    <Reference Include="ERPORM, Version=1.0.0.0, Culture=neutral, processorArchitecture=x86">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>X:\ERPORM.dll</HintPath>
+    </Reference>
+    <Reference Include="CommonExtensions">
+      <HintPath>X:\\CommonExtensions.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.Entity" />
+    <Reference Include="System.Data.Linq" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="frmImport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmImport.Designer.cs">
+      <DependentUpon>frmImport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmMeeting.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmMeeting.Designer.cs">
+      <DependentUpon>frmMeeting.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmProductChanges.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmProductChanges.Designer.cs">
+      <DependentUpon>frmProductChanges.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmReminder.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmReminder.Designer.cs">
+      <DependentUpon>frmReminder.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmTask.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmTask.Designer.cs">
+      <DependentUpon>frmTask.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="frmImport.ar-QA.resx">
+      <DependentUpon>frmImport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmImport.resx">
+      <DependentUpon>frmImport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmMeeting.ar-QA.resx">
+      <DependentUpon>frmMeeting.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmMeeting.resx">
+      <DependentUpon>frmMeeting.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmProductChanges.ar-QA.resx">
+      <DependentUpon>frmProductChanges.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmProductChanges.resx">
+      <DependentUpon>frmProductChanges.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmReminder.ar-QA.resx">
+      <DependentUpon>frmReminder.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmReminder.resx">
+      <DependentUpon>frmReminder.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmTask.ar-QA.resx">
+      <DependentUpon>frmTask.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmTask.resx">
+      <DependentUpon>frmTask.cs</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

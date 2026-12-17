@@ -1,0 +1,1260 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{596C76AF-234F-4E0C-8AA5-0739220769B1}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>atACC.ADM.Reports</RootNamespace>
+    <AssemblyName>ERP.ADM.Reports</AssemblyName>
+    <TargetFrameworkVersion>v4.5.2</TargetFrameworkVersion>
+    <TargetFrameworkProfile>
+    </TargetFrameworkProfile>
+    <SccProjectName>
+    </SccProjectName>
+    <SccLocalPath>
+    </SccLocalPath>
+    <SccAuxPath>
+    </SccAuxPath>
+    <SccProvider>
+    </SccProvider>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>X:\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>none</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>Z:\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <StartupObject />
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="CommonExtensions, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\001.Framework\CommonExtensions\obj\Debug\CommonExtensions.dll</HintPath>
+    </Reference>
+    <Reference Include="ERP.Common, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>X:\ERP.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="ERP.CommonMessages, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>X:\ERP.CommonMessages.dll</HintPath>
+    </Reference>
+    <Reference Include="ERP.Framework.NepaliDateConversion, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>X:\ERP.Framework.NepaliDateConversion.dll</HintPath>
+    </Reference>
+    <Reference Include="ERP.UI, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>X:\ERP.UI.exe</HintPath>
+    </Reference>
+    <Reference Include="ERPFramework, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>X:\ERPFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>X:\ERPFramework.UserControls.dll</HintPath>
+    </Reference>
+    <Reference Include="ERPORM, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>X:\ERPORM.dll</HintPath>
+    </Reference>
+    <Reference Include="LocalORM, Version=1.0.2.1, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>X:\LocalORM.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.WinForms, Version=10.0.0.0 Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Data.Entity" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Core">
+      <RequiredTargetFramework>4.0</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Xml.Linq">
+      <RequiredTargetFramework>4.0</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data.DataSetExtensions">
+      <RequiredTargetFramework>4.0</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="Microsoft.CSharp">
+      <RequiredTargetFramework>4.0</RequiredTargetFramework>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="DataSetBillwiseAgeing1.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetBillwiseAgeing.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSetBillwiseAgeingSub.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetBillwiseAgeingSub.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSetCheckListAgent.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetCheckListAgent.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSetCheckListBatch.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetCheckListBatch.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSetCheckListChartOfAccounts.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetCheckListChartOfAccounts.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSetCheckListEmployee.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetCheckListEmployee.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSetCheckListMasterValue.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetCheckListMasterValue.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSetCheckListProject.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetCheckListProject.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSetCheckListService.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetCheckListService.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSetCheckListServiceGroup.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetCheckListServiceGroup.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSetProjectBalanceReport.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetProjectBalanceReport.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSetProjectProfitReport.cs">
+      <DependentUpon>DataSetProjectProfitReport.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSetProjectProfitReport.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetProjectProfitReport.xsd</DependentUpon>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Compile>
+    <Compile Include="DataSetProjectReport.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetProjectReport.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSetProjectSalesAndPurchase.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetProjectSalesAndPurchase.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSetTrialBalanceLevels.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetTrialBalanceLevels.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="dsCommon.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>dsCommon.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="ReportInterface\CheckListProjectView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReportInterface\CheckListProjectView.Designer.cs">
+      <DependentUpon>CheckListProjectView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReportInterface\LoadingListView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReportInterface\LoadingListView.Designer.cs">
+      <DependentUpon>LoadingListView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReportInterface\ProjectBalanceReportView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReportInterface\ProjectBalanceReportView.designer.cs">
+      <DependentUpon>ProjectBalanceReportView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReportInterface\ProjectReportView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReportInterface\ProjectReportView.Designer.cs">
+      <DependentUpon>ProjectReportView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReportInterface\BalanceSheetView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReportInterface\BalanceSheetView.Designer.cs">
+      <DependentUpon>BalanceSheetView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReportInterface\CheckListBatchView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReportInterface\CheckListBatchView.Designer.cs">
+      <DependentUpon>CheckListBatchView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReportInterface\CheckListChartOfAccounts.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReportInterface\CheckListChartOfAccounts.Designer.cs">
+      <DependentUpon>CheckListChartOfAccounts.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReportInterface\CreditorsAgeingReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReportInterface\CreditorsAgeingReport.Designer.cs">
+      <DependentUpon>CreditorsAgeingReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReportInterface\CreditorsDueReportView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReportInterface\CreditorsDueReportView.Designer.cs">
+      <DependentUpon>CreditorsDueReportView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReportInterface\DebtorsAgeingReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReportInterface\DebtorsAgeingReport.Designer.cs">
+      <DependentUpon>DebtorsAgeingReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReportInterface\DebtorsDueReportView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReportInterface\DebtorsDueReportView.Designer.cs">
+      <DependentUpon>DebtorsDueReportView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReportInterface\frmCheckListService.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReportInterface\frmCheckListService.Designer.cs">
+      <DependentUpon>frmCheckListService.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReportInterface\frmCheckListServiceGroup.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReportInterface\frmCheckListServiceGroup.Designer.cs">
+      <DependentUpon>frmCheckListServiceGroup.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DataSetCheckListBank.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetCheckListBank.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSetCheckListBranch.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetCheckListBranch.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSetCheckListFinancialYear.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetCheckListFinancialYear.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSetCheckListManufacturer.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetCheckListManufacturer.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSetCheckListMultiRate.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetCheckListMultiRate.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSetCheckListParty.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetCheckListParty.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSetCheckListProduct.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetCheckListProduct.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSetCheckListProductGroup.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetCheckListProductGroup.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSetCheckListSupplier.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetCheckListSupplier.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSetdsCheckListSlab.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetdsCheckListSlab.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="ReportInterface\frmCheckListAgent.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReportInterface\frmCheckListAgent.Designer.cs">
+      <DependentUpon>frmCheckListAgent.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReportInterface\frmCheckListBank.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReportInterface\frmCheckListBank.Designer.cs">
+      <DependentUpon>frmCheckListBank.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReportInterface\frmCheckListBranch.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReportInterface\frmCheckListBranch.Designer.cs">
+      <DependentUpon>frmCheckListBranch.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReportInterface\frmCheckListEmployee.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReportInterface\frmCheckListEmployee.Designer.cs">
+      <DependentUpon>frmCheckListEmployee.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReportInterface\frmCheckListManufacturer.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReportInterface\frmCheckListManufacturer.Designer.cs">
+      <DependentUpon>frmCheckListManufacturer.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReportInterface\frmCheckListMasterType.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReportInterface\frmCheckListMasterType.Designer.cs">
+      <DependentUpon>frmCheckListMasterType.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReportInterface\frmCheckListMasterValue.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReportInterface\frmCheckListMasterValue.Designer.cs">
+      <DependentUpon>frmCheckListMasterValue.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReportInterface\frmCheckListMultiRate.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReportInterface\frmCheckListMultiRate.Designer.cs">
+      <DependentUpon>frmCheckListMultiRate.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReportInterface\frmCheckListParty.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReportInterface\frmCheckListParty.Designer.cs">
+      <DependentUpon>frmCheckListParty.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReportInterface\frmCheckListProduct.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReportInterface\frmCheckListProduct.Designer.cs">
+      <DependentUpon>frmCheckListProduct.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReportInterface\frmCheckListProductGroup.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReportInterface\frmCheckListProductGroup.Designer.cs">
+      <DependentUpon>frmCheckListProductGroup.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReportInterface\frmCheckListSlab.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReportInterface\frmCheckListSlab.Designer.cs">
+      <DependentUpon>frmCheckListSlab.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReportInterface\frmCheckListSupplierView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReportInterface\frmCheckListSupplierView.Designer.cs">
+      <DependentUpon>frmCheckListSupplierView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReportInterface\ProfitAndLossAccountView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReportInterface\ProfitAndLossAccountView.Designer.cs">
+      <DependentUpon>ProfitAndLossAccountView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReportInterface\SalesTrackingReportView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReportInterface\SalesTrackingReportView.Designer.cs">
+      <DependentUpon>SalesTrackingReportView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReportInterface\TrialBalanceView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReportInterface\TrialBalanceView.Designer.cs">
+      <DependentUpon>TrialBalanceView.cs</DependentUpon>
+    </Compile>
+    <None Include="ADM.Reports\rptProjectBalanceReport.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="ADM.Reports\rptTrialBalancePeriodSummary.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="ADM.Reports\rptTrialBalanceSummary.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="ADM.Reports\rptBalanceSheetSummary.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="ADM.Reports\rptPandLSummary.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="ADM.Reports\rptDebtorsDueReport.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="ADM.Reports\rptCreditorsDueReport.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="ADM.Reports\rptCheckListBatch.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="ADM.Reports\rptCheckListChartOfAccounts.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="ADM.Reports\rptBalanceSheetDetail.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="ADM.Reports\rptPandLDetail.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="ADM.Reports\rptDebtorsAgeing.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="ADM.Reports\rptTrialBalanceDetail.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="ADM.Reports\rptProjectReport.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="ADM.Reports\rptBillwiseAgeing.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="ADM.Reports\rptBillwiseAgeingSub.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="ADM.Reports\rptCheckListProject.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <EmbeddedResource Include="ADM.Reports\rptDebtorsBillWaysAgeing.rdlc" />
+    <None Include="ADM.Reports\rptTrialBalanceLevelsReport.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="ADM.Reports\rptTrialBalancePeriodDetail.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="ADM.Reports\rptTrialBalancePeriodLevelSummary.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="ADM.Reports\rptLoadingList.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="ADM.Reports\rptProjectIncomeAndExpence.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="ADM.Reports\rptProjectAssetAndLiabilities.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="ADM.Reports\rptTrackingReportSales.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="ADM.Reports\rptProjectSalesAndPurchase.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <EmbeddedResource Include="ReportInterface\CheckListProjectView.ar-QA.resx">
+      <DependentUpon>CheckListProjectView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\CheckListProjectView.resx">
+      <DependentUpon>CheckListProjectView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\DebtorsAgeingReport.ar-QA.resx">
+      <DependentUpon>DebtorsAgeingReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\LoadingListView.ar-QA.resx">
+      <DependentUpon>LoadingListView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\LoadingListView.resx">
+      <DependentUpon>LoadingListView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\ProjectBalanceReportView.ar-QA.resx">
+      <DependentUpon>ProjectBalanceReportView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\ProjectBalanceReportView.fr-FR.resx">
+      <DependentUpon>ProjectBalanceReportView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\ProjectBalanceReportView.resx">
+      <DependentUpon>ProjectBalanceReportView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\ProjectReportView.ar-QA.resx">
+      <DependentUpon>ProjectReportView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\ProjectReportView.resx">
+      <DependentUpon>ProjectReportView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\BalanceSheetView.ar-QA.resx">
+      <DependentUpon>BalanceSheetView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\BalanceSheetView.fr-FR.resx">
+      <DependentUpon>BalanceSheetView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\BalanceSheetView.resx">
+      <DependentUpon>BalanceSheetView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\CheckListBatchView.ar-QA.resx">
+      <DependentUpon>CheckListBatchView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\CheckListBatchView.fr-FR.resx">
+      <DependentUpon>CheckListBatchView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\CheckListBatchView.resx">
+      <DependentUpon>CheckListBatchView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\CheckListChartOfAccounts.ar-QA.resx">
+      <DependentUpon>CheckListChartOfAccounts.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\CheckListChartOfAccounts.fr-FR.resx">
+      <DependentUpon>CheckListChartOfAccounts.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\CheckListChartOfAccounts.resx">
+      <DependentUpon>CheckListChartOfAccounts.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\CreditorsAgeingReport.ar-QA.resx">
+      <DependentUpon>CreditorsAgeingReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\CreditorsAgeingReport.fr-FR.resx">
+      <DependentUpon>CreditorsAgeingReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\CreditorsAgeingReport.resx">
+      <DependentUpon>CreditorsAgeingReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\CreditorsDueReportView.ar-QA.resx">
+      <DependentUpon>CreditorsDueReportView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\CreditorsDueReportView.fr-FR.resx">
+      <DependentUpon>CreditorsDueReportView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\CreditorsDueReportView.resx">
+      <DependentUpon>CreditorsDueReportView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\DebtorsAgeingReport.fr-FR.resx">
+      <DependentUpon>DebtorsAgeingReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\DebtorsAgeingReport.resx">
+      <DependentUpon>DebtorsAgeingReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\DebtorsDueReportView.ar-QA.resx">
+      <DependentUpon>DebtorsDueReportView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\DebtorsDueReportView.fr-FR.resx">
+      <DependentUpon>DebtorsDueReportView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\DebtorsDueReportView.resx">
+      <DependentUpon>DebtorsDueReportView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\ProfitAndLossAccountView.ar-QA.resx">
+      <DependentUpon>ProfitAndLossAccountView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\ProfitAndLossAccountView.fr-FR.resx">
+      <DependentUpon>ProfitAndLossAccountView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\ProfitAndLossAccountView.resx">
+      <DependentUpon>ProfitAndLossAccountView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\SalesTrackingReportView.resx">
+      <DependentUpon>SalesTrackingReportView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\TrialBalanceView.ar-QA.resx">
+      <DependentUpon>TrialBalanceView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\TrialBalanceView.fr-FR.resx">
+      <DependentUpon>TrialBalanceView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\TrialBalanceView.resx">
+      <DependentUpon>TrialBalanceView.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="ADM.Reports\rptCheckListService.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="ADM.Reports\rptCheckListServiceGroup.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="ADM.Reports\rptCheckListAgent.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <EmbeddedResource Include="ReportInterface\frmCheckListAgent.ar-QA.resx">
+      <DependentUpon>frmCheckListAgent.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListAgent.fr-FR.resx">
+      <DependentUpon>frmCheckListAgent.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListService.ar-QA.resx">
+      <DependentUpon>frmCheckListService.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListService.fr-FR.resx">
+      <DependentUpon>frmCheckListService.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListServiceGroup.ar-QA.resx">
+      <DependentUpon>frmCheckListServiceGroup.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListServiceGroup.fr-FR.resx">
+      <DependentUpon>frmCheckListServiceGroup.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListService.resx">
+      <DependentUpon>frmCheckListService.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListServiceGroup.resx">
+      <DependentUpon>frmCheckListServiceGroup.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListAgent.resx">
+      <DependentUpon>frmCheckListAgent.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListSupplierView.es-ES.resx">
+      <DependentUpon>frmCheckListSupplierView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListSupplierView.si-LK.resx">
+      <DependentUpon>frmCheckListSupplierView.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="ADM.Reports\rptCheckListSlab.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="ADM.Reports\rptCheckListManufacturer.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="ADM.Reports\rptCheckListMasterType.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="ADM.Reports\rptCheckListMultiRate.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="ADM.Reports\rptCheckListProduct.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="ADM.Reports\rptCheckListSupplier.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <EmbeddedResource Include="ReportInterface\frmCheckListBank.ar-QA.resx">
+      <DependentUpon>frmCheckListBank.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListBank.es-ES.resx">
+      <DependentUpon>frmCheckListBank.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListBank.fr-FR.resx">
+      <DependentUpon>frmCheckListBank.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListBank.hi-IN.resx">
+      <DependentUpon>frmCheckListBank.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListBank.ml-IN.resx">
+      <DependentUpon>frmCheckListBank.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListBank.si-LK.resx">
+      <DependentUpon>frmCheckListBank.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListBranch.ar-QA.resx">
+      <DependentUpon>frmCheckListBranch.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListBranch.es-ES.resx">
+      <DependentUpon>frmCheckListBranch.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListBranch.fr-FR.resx">
+      <DependentUpon>frmCheckListBranch.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListBranch.hi-IN.resx">
+      <DependentUpon>frmCheckListBranch.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListBranch.ml-IN.resx">
+      <DependentUpon>frmCheckListBranch.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListBranch.si-LK.resx">
+      <DependentUpon>frmCheckListBranch.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListEmployee.ar-QA.resx">
+      <DependentUpon>frmCheckListEmployee.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListEmployee.es-ES.resx">
+      <DependentUpon>frmCheckListEmployee.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListEmployee.fr-FR.resx">
+      <DependentUpon>frmCheckListEmployee.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListEmployee.hi-IN.resx">
+      <DependentUpon>frmCheckListEmployee.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListEmployee.ml-IN.resx">
+      <DependentUpon>frmCheckListEmployee.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListEmployee.si-LK.resx">
+      <DependentUpon>frmCheckListEmployee.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListManufacturer.ar-QA.resx">
+      <DependentUpon>frmCheckListManufacturer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListManufacturer.es-ES.resx">
+      <DependentUpon>frmCheckListManufacturer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListManufacturer.fr-FR.resx">
+      <DependentUpon>frmCheckListManufacturer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListManufacturer.hi-IN.resx">
+      <DependentUpon>frmCheckListManufacturer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListManufacturer.ml-IN.resx">
+      <DependentUpon>frmCheckListManufacturer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListManufacturer.si-LK.resx">
+      <DependentUpon>frmCheckListManufacturer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListMasterType.ar-QA.resx">
+      <DependentUpon>frmCheckListMasterType.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListMasterType.es-ES.resx">
+      <DependentUpon>frmCheckListMasterType.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListMasterType.fr-FR.resx">
+      <DependentUpon>frmCheckListMasterType.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListMasterType.hi-IN.resx">
+      <DependentUpon>frmCheckListMasterType.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListMasterType.ml-IN.resx">
+      <DependentUpon>frmCheckListMasterType.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListMasterType.si-LK.resx">
+      <DependentUpon>frmCheckListMasterType.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListMasterValue.ar-QA.resx">
+      <DependentUpon>frmCheckListMasterValue.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListMasterValue.es-ES.resx">
+      <DependentUpon>frmCheckListMasterValue.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListMasterValue.fr-FR.resx">
+      <DependentUpon>frmCheckListMasterValue.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListMasterValue.hi-IN.resx">
+      <DependentUpon>frmCheckListMasterValue.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListMasterValue.ml-IN.resx">
+      <DependentUpon>frmCheckListMasterValue.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListMasterValue.si-LK.resx">
+      <DependentUpon>frmCheckListMasterValue.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListMultiRate.ar-QA.resx">
+      <DependentUpon>frmCheckListMultiRate.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListMultiRate.es-ES.resx">
+      <DependentUpon>frmCheckListMultiRate.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListMultiRate.fr-FR.resx">
+      <DependentUpon>frmCheckListMultiRate.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListMultiRate.hi-IN.resx">
+      <DependentUpon>frmCheckListMultiRate.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListMultiRate.ml-IN.resx">
+      <DependentUpon>frmCheckListMultiRate.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListMultiRate.si-LK.resx">
+      <DependentUpon>frmCheckListMultiRate.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListParty.ar-QA.resx">
+      <DependentUpon>frmCheckListParty.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListParty.es-ES.resx">
+      <DependentUpon>frmCheckListParty.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListParty.fr-FR.resx">
+      <DependentUpon>frmCheckListParty.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListParty.hi-IN.resx">
+      <DependentUpon>frmCheckListParty.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListParty.ml-IN.resx">
+      <DependentUpon>frmCheckListParty.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListParty.si-LK.resx">
+      <DependentUpon>frmCheckListParty.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListProduct.ar-QA.resx">
+      <DependentUpon>frmCheckListProduct.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListProduct.es-ES.resx">
+      <DependentUpon>frmCheckListProduct.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListProduct.fr-FR.resx">
+      <DependentUpon>frmCheckListProduct.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListProduct.hi-IN.resx">
+      <DependentUpon>frmCheckListProduct.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListProduct.ml-IN.resx">
+      <DependentUpon>frmCheckListProduct.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListProduct.si-LK.resx">
+      <DependentUpon>frmCheckListProduct.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListProductGroup.ar-QA.resx">
+      <DependentUpon>frmCheckListProductGroup.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListProductGroup.es-ES.resx">
+      <DependentUpon>frmCheckListProductGroup.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListProductGroup.fr-FR.resx">
+      <DependentUpon>frmCheckListProductGroup.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListProductGroup.hi-IN.resx">
+      <DependentUpon>frmCheckListProductGroup.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListProductGroup.ml-IN.resx">
+      <DependentUpon>frmCheckListProductGroup.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListProductGroup.si-LK.resx">
+      <DependentUpon>frmCheckListProductGroup.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListSlab.ar-QA.resx">
+      <DependentUpon>frmCheckListSlab.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListSlab.es-ES.resx">
+      <DependentUpon>frmCheckListSlab.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListSlab.fr-FR.resx">
+      <DependentUpon>frmCheckListSlab.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListSlab.hi-IN.resx">
+      <DependentUpon>frmCheckListSlab.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListSlab.ml-IN.resx">
+      <DependentUpon>frmCheckListSlab.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListSlab.resx">
+      <DependentUpon>frmCheckListSlab.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListSlab.si-LK.resx">
+      <DependentUpon>frmCheckListSlab.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListSupplierView.ar-QA.resx">
+      <DependentUpon>frmCheckListSupplierView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListSupplierView.fr-FR.resx">
+      <DependentUpon>frmCheckListSupplierView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListSupplierView.hi-IN.resx">
+      <DependentUpon>frmCheckListSupplierView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListSupplierView.ml-IN.resx">
+      <DependentUpon>frmCheckListSupplierView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListSupplierView.resx">
+      <DependentUpon>frmCheckListSupplierView.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="ADM.Reports\rptCheckListBankView.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <EmbeddedResource Include="ReportInterface\frmCheckListMultiRate.resx">
+      <DependentUpon>frmCheckListMultiRate.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="ADM.Reports\rptCheckListParty.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="ADM.Reports\rptCheckListEmployee.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="ADM.Reports\rptCheckListProductGroup.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <EmbeddedResource Include="ReportInterface\frmCheckListBank.resx">
+      <DependentUpon>frmCheckListBank.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListEmployee.resx">
+      <DependentUpon>frmCheckListEmployee.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListManufacturer.resx">
+      <DependentUpon>frmCheckListManufacturer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListParty.resx">
+      <DependentUpon>frmCheckListParty.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListProduct.resx">
+      <DependentUpon>frmCheckListProduct.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListProductGroup.resx">
+      <DependentUpon>frmCheckListProductGroup.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="ADM.Reports\rptCheckListMasterValue.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="ADM.Reports\rptCheckListBranch.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="ReportInterface\frmCheckListBranch.resx">
+      <DependentUpon>frmCheckListBranch.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListMasterType.resx">
+      <DependentUpon>frmCheckListMasterType.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListMasterValue.resx">
+      <DependentUpon>frmCheckListMasterValue.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="app.config" />
+    <None Include="ClassDiagram1.cd" />
+    <None Include="ClassDiagram2.cd" />
+    <None Include="ClassDiagram3.cd" />
+    <None Include="ClassDiagram4.cd" />
+    <None Include="DataSetBillwiseAgeing.xsc">
+      <DependentUpon>DataSetBillwiseAgeing.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetBillwiseAgeing.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetBillwiseAgeing1.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DataSetBillwiseAgeing.xss">
+      <DependentUpon>DataSetBillwiseAgeing.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetBillwiseAgeingSub.xsc">
+      <DependentUpon>DataSetBillwiseAgeingSub.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetBillwiseAgeingSub.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetBillwiseAgeingSub.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DataSetBillwiseAgeingSub.xss">
+      <DependentUpon>DataSetBillwiseAgeingSub.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetCheckListAgent.xsc">
+      <DependentUpon>DataSetCheckListAgent.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetCheckListAgent.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetCheckListAgent.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DataSetCheckListAgent.xss">
+      <DependentUpon>DataSetCheckListAgent.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetCheckListBank.xsc">
+      <DependentUpon>DataSetCheckListBank.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetCheckListBank.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetCheckListBank.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DataSetCheckListBank.xss">
+      <DependentUpon>DataSetCheckListBank.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetCheckListBatch.xsc">
+      <DependentUpon>DataSetCheckListBatch.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetCheckListBatch.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetCheckListBatch.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DataSetCheckListBatch.xss">
+      <DependentUpon>DataSetCheckListBatch.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetCheckListBranch.xsc">
+      <DependentUpon>DataSetCheckListBranch.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetCheckListBranch.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetCheckListBranch.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DataSetCheckListBranch.xss">
+      <DependentUpon>DataSetCheckListBranch.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetCheckListChartOfAccounts.xsc">
+      <DependentUpon>DataSetCheckListChartOfAccounts.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetCheckListChartOfAccounts.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetCheckListChartOfAccounts.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DataSetCheckListChartOfAccounts.xss">
+      <DependentUpon>DataSetCheckListChartOfAccounts.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetCheckListEmployee.xsc">
+      <DependentUpon>DataSetCheckListEmployee.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetCheckListEmployee.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetCheckListEmployee.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DataSetCheckListEmployee.xss">
+      <DependentUpon>DataSetCheckListEmployee.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetCheckListFinancialYear.xsc">
+      <DependentUpon>DataSetCheckListFinancialYear.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetCheckListFinancialYear.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetCheckListFinancialYear.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DataSetCheckListFinancialYear.xss">
+      <DependentUpon>DataSetCheckListFinancialYear.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetCheckListManufacturer.xsc">
+      <DependentUpon>DataSetCheckListManufacturer.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetCheckListManufacturer.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetCheckListManufacturer.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DataSetCheckListManufacturer.xss">
+      <DependentUpon>DataSetCheckListManufacturer.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetCheckListMasterValue.xsc">
+      <DependentUpon>DataSetCheckListMasterValue.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetCheckListMasterValue.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetCheckListMasterValue.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DataSetCheckListMasterValue.xss">
+      <DependentUpon>DataSetCheckListMasterValue.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetCheckListMultiRate.xsc">
+      <DependentUpon>DataSetCheckListMultiRate.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetCheckListMultiRate.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetCheckListMultiRate.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DataSetCheckListMultiRate.xss">
+      <DependentUpon>DataSetCheckListMultiRate.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetCheckListParty.xsc">
+      <DependentUpon>DataSetCheckListParty.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetCheckListParty.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetCheckListParty.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DataSetCheckListParty.xss">
+      <DependentUpon>DataSetCheckListParty.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetCheckListProduct.xsc">
+      <DependentUpon>DataSetCheckListProduct.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetCheckListProduct.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetCheckListProduct.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DataSetCheckListProduct.xss">
+      <DependentUpon>DataSetCheckListProduct.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetCheckListProductGroup.xsc">
+      <DependentUpon>DataSetCheckListProductGroup.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetCheckListProductGroup.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetCheckListProductGroup.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DataSetCheckListProductGroup.xss">
+      <DependentUpon>DataSetCheckListProductGroup.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetCheckListProject.xsc">
+      <DependentUpon>DataSetCheckListProject.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetCheckListProject.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetCheckListProject.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSetCheckListProject.xss">
+      <DependentUpon>DataSetCheckListProject.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetCheckListService.xsc">
+      <DependentUpon>DataSetCheckListService.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetCheckListService.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetCheckListService.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DataSetCheckListService.xss">
+      <DependentUpon>DataSetCheckListService.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetCheckListServiceGroup.xsc">
+      <DependentUpon>DataSetCheckListServiceGroup.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetCheckListServiceGroup.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetCheckListServiceGroup.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DataSetCheckListServiceGroup.xss">
+      <DependentUpon>DataSetCheckListServiceGroup.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetCheckListSupplier.xsc">
+      <DependentUpon>DataSetCheckListSupplier.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetCheckListSupplier.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetCheckListSupplier.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DataSetCheckListSupplier.xss">
+      <DependentUpon>DataSetCheckListSupplier.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetdsCheckListSlab.xsc">
+      <DependentUpon>DataSetdsCheckListSlab.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetdsCheckListSlab.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetdsCheckListSlab.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DataSetdsCheckListSlab.xss">
+      <DependentUpon>DataSetdsCheckListSlab.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetProjectBalanceReport.xsc">
+      <DependentUpon>DataSetProjectBalanceReport.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetProjectBalanceReport.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetProjectBalanceReport.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSetProjectBalanceReport.xss">
+      <DependentUpon>DataSetProjectBalanceReport.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetProjectProfitReport.xsc">
+      <DependentUpon>DataSetProjectProfitReport.xsd</DependentUpon>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="DataSetProjectProfitReport.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetProjectProfitReport.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="DataSetProjectProfitReport.xss">
+      <DependentUpon>DataSetProjectProfitReport.xsd</DependentUpon>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="DataSetProjectReport.xsc">
+      <DependentUpon>DataSetProjectReport.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetProjectReport.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetProjectReport.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DataSetProjectReport.xss">
+      <DependentUpon>DataSetProjectReport.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetProjectSalesAndPurchase.xsc">
+      <DependentUpon>DataSetProjectSalesAndPurchase.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetProjectSalesAndPurchase.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetProjectSalesAndPurchase.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSetProjectSalesAndPurchase.xss">
+      <DependentUpon>DataSetProjectSalesAndPurchase.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetTrialBalanceLevels.xsc">
+      <DependentUpon>DataSetTrialBalanceLevels.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetTrialBalanceLevels.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetTrialBalanceLevels.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DataSetTrialBalanceLevels.xss">
+      <DependentUpon>DataSetTrialBalanceLevels.xsd</DependentUpon>
+    </None>
+    <None Include="dsCommon.xsc">
+      <DependentUpon>dsCommon.xsd</DependentUpon>
+    </None>
+    <None Include="dsCommon.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>dsCommon.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="dsCommon.xss">
+      <DependentUpon>dsCommon.xsd</DependentUpon>
+    </None>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Scripts\SPCheckListBank.sql" />
+    <Content Include="Scripts\SPCheckListBranch.sql" />
+    <Content Include="Scripts\SPCheckListEmployee.sql" />
+    <Content Include="Scripts\SPCheckListParty.sql" />
+    <Content Include="Scripts\SPCheckListProductGroup.sql" />
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Service References\" />
+  </ItemGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

@@ -1,0 +1,559 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="lblHeading.Size" type="System.Drawing.Size, System.Drawing">
+    <value>273, 20</value>
+  </data>
+  <data name="lblHeading.Text" xml:space="preserve">
+    <value>Rapport de réception du matériel</value>
+  </data>
+  <data name="pnlHead.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1030, 35</value>
+  </data>
+  <data name="rbtAllForSanctionedOrNot.Size" type="System.Drawing.Size, System.Drawing">
+    <value>49, 19</value>
+  </data>
+  <data name="rbtAllForSanctionedOrNot.Text" xml:space="preserve">
+    <value>Tout</value>
+  </data>
+  <data name="rbtNonSactioned.Size" type="System.Drawing.Size, System.Drawing">
+    <value>111, 19</value>
+  </data>
+  <data name="rbtNonSactioned.Text" xml:space="preserve">
+    <value>Non sanctionné</value>
+  </data>
+  <data name="rbtSanctioned.Text" xml:space="preserve">
+    <value>Sanctionné</value>
+  </data>
+  <data name="rbtVoucherNowise.Size" type="System.Drawing.Size, System.Drawing">
+    <value>83, 19</value>
+  </data>
+  <data name="rbtVoucherNowise.Text" xml:space="preserve">
+    <value>N ° de bon</value>
+  </data>
+  <data name="rbtProductwise.Size" type="System.Drawing.Size, System.Drawing">
+    <value>94, 19</value>
+  </data>
+  <data name="rbtProductwise.Text" xml:space="preserve">
+    <value>Produit sage</value>
+  </data>
+  <data name="rbtSummarised.Size" type="System.Drawing.Size, System.Drawing">
+    <value>72, 19</value>
+  </data>
+  <data name="rbtSummarised.Text" xml:space="preserve">
+    <value>Résumé</value>
+  </data>
+  <data name="rbtDetailed.Size" type="System.Drawing.Size, System.Drawing">
+    <value>67, 19</value>
+  </data>
+  <data name="rbtDetailed.Text" xml:space="preserve">
+    <value>Détaillé</value>
+  </data>
+  <data name="rbtAll.Size" type="System.Drawing.Size, System.Drawing">
+    <value>49, 19</value>
+  </data>
+  <data name="rbtAll.Text" xml:space="preserve">
+    <value>Tout</value>
+  </data>
+  <data name="rbtCashPurchase.Size" type="System.Drawing.Size, System.Drawing">
+    <value>126, 19</value>
+  </data>
+  <data name="rbtCashPurchase.Text" xml:space="preserve">
+    <value>Achat au comptant</value>
+  </data>
+  <data name="rbtCreditPurchase.Size" type="System.Drawing.Size, System.Drawing">
+    <value>98, 19</value>
+  </data>
+  <data name="rbtCreditPurchase.Text" xml:space="preserve">
+    <value>Achat à crédit</value>
+  </data>
+  <data name="lblSearchBy.Size" type="System.Drawing.Size, System.Drawing">
+    <value>101, 15</value>
+  </data>
+  <data name="lblSearchBy.Text" xml:space="preserve">
+    <value>Recherché par</value>
+  </data>
+  <data name="lblReportFormat.Size" type="System.Drawing.Size, System.Drawing">
+    <value>122, 15</value>
+  </data>
+  <data name="lblReportFormat.Text" xml:space="preserve">
+    <value>Format du rapport</value>
+  </data>
+  <data name="pnlReportFormat.Size" type="System.Drawing.Size, System.Drawing">
+    <value>134, 28</value>
+  </data>
+  <data name="ChkPartysVoucherDate.Location" type="System.Drawing.Point, System.Drawing">
+    <value>48, 92</value>
+  </data>
+  <data name="ChkPartysVoucherDate.Size" type="System.Drawing.Size, System.Drawing">
+    <value>106, 19</value>
+  </data>
+  <data name="ChkPartysVoucherDate.Text" xml:space="preserve">
+    <value>V.Date du parti</value>
+  </data>
+  <data name="dtpPartysVoucherDate.Location" type="System.Drawing.Point, System.Drawing">
+    <value>160, 91</value>
+  </data>
+  <data name="dtpPartysVoucherDate.Size" type="System.Drawing.Size, System.Drawing">
+    <value>264, 21</value>
+  </data>
+  <data name="lblPartysVoucherNumber.Location" type="System.Drawing.Point, System.Drawing">
+    <value>77, 113</value>
+  </data>
+  <data name="lblPartysVoucherNumber.Size" type="System.Drawing.Size, System.Drawing">
+    <value>77, 15</value>
+  </data>
+  <data name="lblPartysVoucherNumber.Text" xml:space="preserve">
+    <value>V.No du parti</value>
+  </data>
+  <data name="txtPartysVoucherNumber.Location" type="System.Drawing.Point, System.Drawing">
+    <value>160, 111</value>
+  </data>
+  <data name="txtPartysVoucherNumber.Size" type="System.Drawing.Size, System.Drawing">
+    <value>262, 21</value>
+  </data>
+  <data name="lblBranchName.Location" type="System.Drawing.Point, System.Drawing">
+    <value>58, 154</value>
+  </data>
+  <data name="lblBranchName.Size" type="System.Drawing.Size, System.Drawing">
+    <value>96, 15</value>
+  </data>
+  <data name="lblBranchName.Text" xml:space="preserve">
+    <value>Nom de la filiale</value>
+  </data>
+  <data name="lblAnalysisType.Location" type="System.Drawing.Point, System.Drawing">
+    <value>66, 220</value>
+  </data>
+  <data name="lblAnalysisType.Size" type="System.Drawing.Size, System.Drawing">
+    <value>88, 15</value>
+  </data>
+  <data name="lblAnalysisType.Text" xml:space="preserve">
+    <value>Type d'analyse</value>
+  </data>
+  <data name="CmbAnalysisType.Location" type="System.Drawing.Point, System.Drawing">
+    <value>160, 217</value>
+  </data>
+  <data name="CmbAnalysisType.Size" type="System.Drawing.Size, System.Drawing">
+    <value>262, 23</value>
+  </data>
+  <data name="lblTo.Size" type="System.Drawing.Size, System.Drawing">
+    <value>14, 15</value>
+  </data>
+  <data name="lblTo.Text" xml:space="preserve">
+    <value>À</value>
+  </data>
+  <data name="lblFrom.Location" type="System.Drawing.Point, System.Drawing">
+    <value>124, 29</value>
+  </data>
+  <data name="lblFrom.Size" type="System.Drawing.Size, System.Drawing">
+    <value>23, 15</value>
+  </data>
+  <data name="lblFrom.Text" xml:space="preserve">
+    <value>De</value>
+  </data>
+  <data name="txtAmountTo.Size" type="System.Drawing.Size, System.Drawing">
+    <value>124, 21</value>
+  </data>
+  <data name="txtAmountFrom.Location" type="System.Drawing.Point, System.Drawing">
+    <value>153, 27</value>
+  </data>
+  <data name="GrpAmountwise.Size" type="System.Drawing.Size, System.Drawing">
+    <value>431, 61</value>
+  </data>
+  <data name="GrpAmountwise.Text" xml:space="preserve">
+    <value>Montant sage</value>
+  </data>
+  <data name="CmbBranchName.Location" type="System.Drawing.Point, System.Drawing">
+    <value>160, 151</value>
+  </data>
+  <data name="CmbBranchName.Size" type="System.Drawing.Size, System.Drawing">
+    <value>262, 23</value>
+  </data>
+  <data name="lblPurchaseType.Location" type="System.Drawing.Point, System.Drawing">
+    <value>78, 198</value>
+  </data>
+  <data name="lblPurchaseType.Size" type="System.Drawing.Size, System.Drawing">
+    <value>76, 15</value>
+  </data>
+  <data name="lblPurchaseType.Text" xml:space="preserve">
+    <value>Type d'achat</value>
+  </data>
+  <data name="lblRemarks.Location" type="System.Drawing.Point, System.Drawing">
+    <value>82, 133</value>
+  </data>
+  <data name="lblRemarks.Size" type="System.Drawing.Size, System.Drawing">
+    <value>72, 15</value>
+  </data>
+  <data name="lblRemarks.Text" xml:space="preserve">
+    <value>Remarques</value>
+  </data>
+  <data name="txtRemarks.Location" type="System.Drawing.Point, System.Drawing">
+    <value>160, 131</value>
+  </data>
+  <data name="txtRemarks.Size" type="System.Drawing.Size, System.Drawing">
+    <value>262, 21</value>
+  </data>
+  <data name="CmbPurchaseType.Location" type="System.Drawing.Point, System.Drawing">
+    <value>160, 195</value>
+  </data>
+  <data name="CmbPurchaseType.Size" type="System.Drawing.Size, System.Drawing">
+    <value>262, 23</value>
+  </data>
+  <data name="lblPurchaseAccount.Location" type="System.Drawing.Point, System.Drawing">
+    <value>61, 176</value>
+  </data>
+  <data name="lblPurchaseAccount.Size" type="System.Drawing.Size, System.Drawing">
+    <value>93, 15</value>
+  </data>
+  <data name="lblPurchaseAccount.Text" xml:space="preserve">
+    <value>Compte d'achat</value>
+  </data>
+  <data name="ChkSupplierGroup.Location" type="System.Drawing.Point, System.Drawing">
+    <value>6, 44</value>
+  </data>
+  <data name="ChkSupplierGroup.Size" type="System.Drawing.Size, System.Drawing">
+    <value>154, 19</value>
+  </data>
+  <data name="ChkSupplierGroup.Text" xml:space="preserve">
+    <value>Groupe de fournisseurs</value>
+  </data>
+  <data name="txtSupplier.Location" type="System.Drawing.Point, System.Drawing">
+    <value>160, 22</value>
+  </data>
+  <data name="txtSupplier.Size" type="System.Drawing.Size, System.Drawing">
+    <value>263, 21</value>
+  </data>
+  <data name="lblSupplier.Location" type="System.Drawing.Point, System.Drawing">
+    <value>76, 25</value>
+  </data>
+  <data name="lblSupplier.Size" type="System.Drawing.Size, System.Drawing">
+    <value>77, 15</value>
+  </data>
+  <data name="lblSupplier.Text" xml:space="preserve">
+    <value>fournisseuse</value>
+  </data>
+  <data name="CmbSupplierGroup.Location" type="System.Drawing.Point, System.Drawing">
+    <value>160, 42</value>
+  </data>
+  <data name="CmbSupplierGroup.Size" type="System.Drawing.Size, System.Drawing">
+    <value>263, 23</value>
+  </data>
+  <data name="lblPartyandSupplier.Location" type="System.Drawing.Point, System.Drawing">
+    <value>37, 24</value>
+  </data>
+  <data name="lblPartyandSupplier.Size" type="System.Drawing.Size, System.Drawing">
+    <value>116, 15</value>
+  </data>
+  <data name="lblPartyandSupplier.Text" xml:space="preserve">
+    <value>Partie et fournisseur</value>
+  </data>
+  <data name="GrpPartywise.Location" type="System.Drawing.Point, System.Drawing">
+    <value>3, 1</value>
+  </data>
+  <data name="GrpPartywise.Size" type="System.Drawing.Size, System.Drawing">
+    <value>438, 78</value>
+  </data>
+  <data name="GrpPartywise.Text" xml:space="preserve">
+    <value>Sage fête</value>
+  </data>
+  <data name="CmbPurchaseAccount.Location" type="System.Drawing.Point, System.Drawing">
+    <value>160, 173</value>
+  </data>
+  <data name="CmbPurchaseAccount.Size" type="System.Drawing.Size, System.Drawing">
+    <value>262, 23</value>
+  </data>
+  <data name="pnlMain.Size" type="System.Drawing.Size, System.Drawing">
+    <value>450, 320</value>
+  </data>
+  <data name="lblUserType4.Location" type="System.Drawing.Point, System.Drawing">
+    <value>22, 85</value>
+  </data>
+  <data name="lblUserType4.Size" type="System.Drawing.Size, System.Drawing">
+    <value>109, 15</value>
+  </data>
+  <data name="lblUserType4.Text" xml:space="preserve">
+    <value>Type d'utilisateur 4</value>
+  </data>
+  <data name="lblUserType2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>22, 45</value>
+  </data>
+  <data name="lblUserType2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>109, 15</value>
+  </data>
+  <data name="lblUserType2.Text" xml:space="preserve">
+    <value>Type d'utilisateur 2</value>
+  </data>
+  <data name="lblUserType3.Location" type="System.Drawing.Point, System.Drawing">
+    <value>22, 65</value>
+  </data>
+  <data name="lblUserType3.Size" type="System.Drawing.Size, System.Drawing">
+    <value>109, 15</value>
+  </data>
+  <data name="lblUserType3.Text" xml:space="preserve">
+    <value>Type d'utilisateur 3</value>
+  </data>
+  <data name="txtUserType4.Location" type="System.Drawing.Point, System.Drawing">
+    <value>136, 83</value>
+  </data>
+  <data name="txtUserType4.Size" type="System.Drawing.Size, System.Drawing">
+    <value>281, 21</value>
+  </data>
+  <data name="txtUserType2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>136, 43</value>
+  </data>
+  <data name="txtUserType2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>281, 21</value>
+  </data>
+  <data name="txtUserType3.Location" type="System.Drawing.Point, System.Drawing">
+    <value>136, 63</value>
+  </data>
+  <data name="txtUserType3.Size" type="System.Drawing.Size, System.Drawing">
+    <value>281, 21</value>
+  </data>
+  <data name="txtUserType1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>136, 23</value>
+  </data>
+  <data name="txtUserType1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>281, 21</value>
+  </data>
+  <data name="lblUserType1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>22, 25</value>
+  </data>
+  <data name="lblUserType1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>109, 15</value>
+  </data>
+  <data name="lblUserType1.Text" xml:space="preserve">
+    <value>Type d'utilisateur 1</value>
+  </data>
+  <data name="GrpUserTypewise.Location" type="System.Drawing.Point, System.Drawing">
+    <value>10, 196</value>
+  </data>
+  <data name="GrpUserTypewise.Size" type="System.Drawing.Size, System.Drawing">
+    <value>431, 117</value>
+  </data>
+  <data name="GrpUserTypewise.Text" xml:space="preserve">
+    <value>Type d'utilisateur sage</value>
+  </data>
+  <data name="txtVoucherNumber.Location" type="System.Drawing.Point, System.Drawing">
+    <value>136, 34</value>
+  </data>
+  <data name="txtVoucherNumber.Size" type="System.Drawing.Size, System.Drawing">
+    <value>281, 21</value>
+  </data>
+  <data name="lblVoucherNumber.Location" type="System.Drawing.Point, System.Drawing">
+    <value>36, 37</value>
+  </data>
+  <data name="lblVoucherNumber.Size" type="System.Drawing.Size, System.Drawing">
+    <value>93, 15</value>
+  </data>
+  <data name="lblVoucherNumber.Text" xml:space="preserve">
+    <value>Numéro de bon</value>
+  </data>
+  <data name="GrpVoucherNumberwise.Location" type="System.Drawing.Point, System.Drawing">
+    <value>10, 122</value>
+  </data>
+  <data name="GrpVoucherNumberwise.Size" type="System.Drawing.Size, System.Drawing">
+    <value>431, 73</value>
+  </data>
+  <data name="GrpVoucherNumberwise.Text" xml:space="preserve">
+    <value>Numéro du bon d'achat</value>
+  </data>
+  <data name="txtProductName.Location" type="System.Drawing.Point, System.Drawing">
+    <value>120, 2</value>
+  </data>
+  <data name="txtProductName.Size" type="System.Drawing.Size, System.Drawing">
+    <value>281, 21</value>
+  </data>
+  <data name="lblProductName.Location" type="System.Drawing.Point, System.Drawing">
+    <value>26, 5</value>
+  </data>
+  <data name="lblProductName.Size" type="System.Drawing.Size, System.Drawing">
+    <value>92, 15</value>
+  </data>
+  <data name="lblProductName.Text" xml:space="preserve">
+    <value>Nom du produit</value>
+  </data>
+  <data name="ChkIMEI.Location" type="System.Drawing.Point, System.Drawing">
+    <value>66, 44</value>
+  </data>
+  <data name="lblBatchName.Location" type="System.Drawing.Point, System.Drawing">
+    <value>50, 26</value>
+  </data>
+  <data name="lblBatchName.Size" type="System.Drawing.Size, System.Drawing">
+    <value>67, 15</value>
+  </data>
+  <data name="lblBatchName.Text" xml:space="preserve">
+    <value>Nom du lot</value>
+  </data>
+  <data name="txtIMEI.Location" type="System.Drawing.Point, System.Drawing">
+    <value>120, 44</value>
+  </data>
+  <data name="txtIMEI.Size" type="System.Drawing.Size, System.Drawing">
+    <value>281, 21</value>
+  </data>
+  <data name="CmbBatchName.Location" type="System.Drawing.Point, System.Drawing">
+    <value>120, 22</value>
+  </data>
+  <data name="CmbBatchName.Size" type="System.Drawing.Size, System.Drawing">
+    <value>281, 23</value>
+  </data>
+  <data name="pnlProduct.Size" type="System.Drawing.Size, System.Drawing">
+    <value>409, 65</value>
+  </data>
+  <data name="chkProductGroup.Size" type="System.Drawing.Size, System.Drawing">
+    <value>131, 19</value>
+  </data>
+  <data name="chkProductGroup.Text" xml:space="preserve">
+    <value>Groupe de produits</value>
+  </data>
+  <data name="CmbProductGroup.Location" type="System.Drawing.Point, System.Drawing">
+    <value>136, 84</value>
+  </data>
+  <data name="CmbProductGroup.Size" type="System.Drawing.Size, System.Drawing">
+    <value>281, 23</value>
+  </data>
+  <data name="GrpProductwise.Location" type="System.Drawing.Point, System.Drawing">
+    <value>10, 1</value>
+  </data>
+  <data name="GrpProductwise.Size" type="System.Drawing.Size, System.Drawing">
+    <value>431, 120</value>
+  </data>
+  <data name="GrpProductwise.Text" xml:space="preserve">
+    <value>Produit sage</value>
+  </data>
+  <data name="pnlForDetail.Location" type="System.Drawing.Point, System.Drawing">
+    <value>581, 34</value>
+  </data>
+  <data name="pnlForDetail.Size" type="System.Drawing.Size, System.Drawing">
+    <value>450, 320</value>
+  </data>
+  <data name="ucrDatePicker.Size" type="System.Drawing.Size, System.Drawing">
+    <value>556, 76</value>
+  </data>
+  <data name="pnlPeriod.Size" type="System.Drawing.Size, System.Drawing">
+    <value>895, 76</value>
+  </data>
+  <data name="$this.ClientSize" type="System.Drawing.Size, System.Drawing">
+    <value>1031, 483</value>
+  </data>
+  <data name="$this.Text" xml:space="preserve">
+    <value>Rapport de réception du matériel</value>
+  </data>
+</root>

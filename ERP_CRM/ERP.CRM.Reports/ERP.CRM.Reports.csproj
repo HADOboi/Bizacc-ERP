@@ -1,0 +1,905 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{9E515587-379B-48D5-B871-F1D11EB54EF0}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>atACC.CRM.Reports</RootNamespace>
+    <AssemblyName>ERP.CRM.Reports</AssemblyName>
+    <TargetFrameworkVersion>v4.5.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>X:\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="ERP.Common, Version=1.0.0.0, Culture=neutral, processorArchitecture=x86">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>X:\\ERP.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="ERP.CommonMessages, Version=1.0.0.0, Culture=neutral, processorArchitecture=x86">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>X:\\ERP.CommonMessages.dll</HintPath>
+    </Reference>
+    <Reference Include="ERP.CRM.Masters, Version=1.0.0.0, Culture=neutral, processorArchitecture=x86">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>X:\ERP.CRM.Masters.dll</HintPath>
+    </Reference>
+    <Reference Include="ERP.CRM.ORM, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>X:\\ERP.CRM.ORM.dll</HintPath>
+    </Reference>
+    <Reference Include="ERP.CRM.UI, Version=1.0.0.0, Culture=neutral, processorArchitecture=x86">
+      <SpecificVersion>False</SpecificVersion>
+      <ExecutableExtension>.exe</ExecutableExtension>
+      <HintPath>X:\ERP.CRM.UI.exe</HintPath>
+    </Reference>
+    <Reference Include="ERPFramework, Version=1.0.0.0, Culture=neutral, processorArchitecture=x86">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>X:\\ERPFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, processorArchitecture=x86">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>X:\\ERPFramework.UserControls.dll</HintPath>
+    </Reference>
+    <Reference Include="CommonExtensions, Version=1.0.0.0, Culture=neutral, processorArchitecture=x86">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>X:\\CommonExtensions.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.Common, Version=10.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>X:\\Microsoft.ReportViewer.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.WinForms, Version=10.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>X:\\Microsoft.ReportViewer.WinForms.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.VisualBasic" />
+    <Reference Include="Microsoft.VisualBasic.PowerPacks.Vs, Version=10.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL" />
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.Entity" />
+    <Reference Include="System.Data.Linq" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="DataSetAdvancePaymentReportDetail1.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetAdvancePaymentReportDetail.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSetAdvancePaymentReportSummary.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetAdvancePaymentReportSummary.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSetCustomerList.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetCustomerList.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSetDealDemoReport.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetDealDemoReport.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSetDealHistoryReport1.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetDealHistoryReport.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSetDealMeetingReport1.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetDealMeetingReport.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSetLeadDemoReport.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetLeadDemoReport.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSetLeadEmailSubmission.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetLeadEmailSubmission.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSetLeadEmailSubmissionSummary.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetLeadEmailSubmissionSummary.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSetLeadHistoryReport.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetLeadHistoryReport.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSetLeadMeetingReport.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetLeadMeetingReport.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSetLeadReport.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetLeadReport.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSetLeadTransferSummary1.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetLeadTransferSummary.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSetNewDealReportDetail.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetNewDealReportDetail.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSetNewDealReportSummary.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetNewDealReportSummary.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSetNewLeadSummary.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetNewLeadSummary.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSetOpeningWarrantyReport.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetOpeningWarrantyReport.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSetProductChangesReport.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetProductChangesReport.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSetSalesEstimationReportDetail.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetSalesEstimationReportDetail.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSetSalesEstimationReportSummary.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetSalesEstimationReportSummary.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSetSalesReport.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetSalesReport.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSetSupportHistoryReport.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetSupportHistoryReport.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSetSupportReport.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetSupportReport.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSetTaskMeetingReport.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetTaskMeetingReport.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSetTaskReport.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetTaskReport.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSetWarrantyHistoryReport.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetWarrantyHistoryReport.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSetWarrantyRenewalReport.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetWarrantyRenewalReport.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+      <DependentUpon>Settings.settings</DependentUpon>
+    </Compile>
+    <Compile Include="ReportForms\frmAdvancePayment.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReportForms\frmAdvancePayment.Designer.cs">
+      <DependentUpon>frmAdvancePayment.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReportForms\frmCustomerList.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReportForms\frmCustomerList.Designer.cs">
+      <DependentUpon>frmCustomerList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReportForms\frmDealDemo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReportForms\frmDealDemo.Designer.cs">
+      <DependentUpon>frmDealDemo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReportForms\frmDealHistory.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReportForms\frmDealHistory.Designer.cs">
+      <DependentUpon>frmDealHistory.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReportForms\frmDealMeeting.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReportForms\frmDealMeeting.Designer.cs">
+      <DependentUpon>frmDealMeeting.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReportForms\frmLeadDemo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReportForms\frmLeadDemo.Designer.cs">
+      <DependentUpon>frmLeadDemo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReportForms\frmLeadEmailSubmission.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReportForms\frmLeadEmailSubmission.Designer.cs">
+      <DependentUpon>frmLeadEmailSubmission.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReportForms\frmLeadHistory.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReportForms\frmLeadHistory.Designer.cs">
+      <DependentUpon>frmLeadHistory.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReportForms\frmLeadMeeting.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReportForms\frmLeadMeeting.Designer.cs">
+      <DependentUpon>frmLeadMeeting.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReportForms\frmLeadReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReportForms\frmLeadReport.Designer.cs">
+      <DependentUpon>frmLeadReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReportForms\frmLeadTransfer.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReportForms\frmLeadTransfer.Designer.cs">
+      <DependentUpon>frmLeadTransfer.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReportForms\frmDealReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReportForms\frmDealReport.Designer.cs">
+      <DependentUpon>frmDealReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReportForms\frmOpeningWarrantyReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReportForms\frmOpeningWarrantyReport.Designer.cs">
+      <DependentUpon>frmOpeningWarrantyReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReportForms\frmProductChangesReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReportForms\frmProductChangesReport.Designer.cs">
+      <DependentUpon>frmProductChangesReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReportForms\frmSalesEstimationReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReportForms\frmSalesEstimationReport.Designer.cs">
+      <DependentUpon>frmSalesEstimationReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReportForms\frmSalesInvoiceReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReportForms\frmSalesInvoiceReport.Designer.cs">
+      <DependentUpon>frmSalesInvoiceReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReportForms\frmSupportHistory.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReportForms\frmSupportHistory.Designer.cs">
+      <DependentUpon>frmSupportHistory.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReportForms\frmSupportReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReportForms\frmSupportReport.Designer.cs">
+      <DependentUpon>frmSupportReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReportForms\frmTaskMeetingReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReportForms\frmTaskMeetingReport.Designer.cs">
+      <DependentUpon>frmTaskMeetingReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReportForms\frmTaskReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReportForms\frmTaskReport.Designer.cs">
+      <DependentUpon>frmTaskReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReportForms\frmWarrantyHistory.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReportForms\frmWarrantyHistory.Designer.cs">
+      <DependentUpon>frmWarrantyHistory.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReportForms\frmWarrantyRenewalReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReportForms\frmWarrantyRenewalReport.Designer.cs">
+      <DependentUpon>frmWarrantyRenewalReport.cs</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="DataSets\" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="CRM.Reports\rptCRMSalesReportSummary.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="CRM.Reports\rptCRMSalesReportDeatil.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="CRM.Reports\rptCRMSalesReportDeatilSub.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="CRM.Reports\rptLeadEmailSubmission.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="CRM.Reports\rptLeadDemoReport.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="CRM.Reports\rptDealDemoReport.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="CRM.Reports\rptAdvancePaymentReportSummary.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="CRM.Reports\rptCustomerList.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="CRM.Reports\rptDealHistoryReport.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="CRM.Reports\rptAdvancePaymentReportDetail.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="CRM.Reports\rptDealMeetingReport.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="CRM.Reports\rptCRMSalesEstimationReportDetail.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <EmbeddedResource Include="CRM.Reports\rptLeadEmailSubmissionSummary.rdlc" />
+    <None Include="CRM.Reports\rptSupportReport.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="CRM.Reports\rptSupportHistoryReport.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="CRM.Reports\rptOpeningWarrantyReport.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="CRM.Reports\rptWarrantyRenewalReport.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="CRM.Reports\rptWarrantyHistoryReport.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="CRM.Reports\rptProductChangesReport.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="CRM.Reports\rptTaskReport.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="CRM.Reports\rptTaskMeetingReport.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="CRM.Reports\rptLeadReportSummary.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="CRM.Reports\rptLeadReportDeatil.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="CRM.Reports\rptLeadMeetingReport.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="CRM.Reports\rptLeadHistoryReport.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="CRM.Reports\rptLeadTransferSummary.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="CRM.Reports\rptNewDealReportSummary.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="CRM.Reports\rptNewDealReportDeatil.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="CRM.Reports\rptSalesEstimationReportSummary.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <EmbeddedResource Include="ReportForms\frmAdvancePayment.ar-QA.resx">
+      <DependentUpon>frmAdvancePayment.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportForms\frmCustomerList.ar-QA.resx">
+      <DependentUpon>frmCustomerList.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportForms\frmCustomerList.resx">
+      <DependentUpon>frmCustomerList.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportForms\frmDealDemo.ar-QA.resx">
+      <DependentUpon>frmDealDemo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportForms\frmDealHistory.ar-QA.resx">
+      <DependentUpon>frmDealHistory.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportForms\frmDealHistory.resx">
+      <DependentUpon>frmDealHistory.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportForms\frmDealMeeting.ar-QA.resx">
+      <DependentUpon>frmDealMeeting.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportForms\frmDealReport.ar-QA.resx">
+      <DependentUpon>frmDealReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportForms\frmLeadDemo.ar-QA.resx">
+      <DependentUpon>frmLeadDemo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportForms\frmLeadEmailSubmission.ar-QA.resx">
+      <DependentUpon>frmLeadEmailSubmission.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportForms\frmLeadHistory.ar-QA.resx">
+      <DependentUpon>frmLeadHistory.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportForms\frmLeadHistory.resx">
+      <DependentUpon>frmLeadHistory.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportForms\frmLeadMeeting.ar-QA.resx">
+      <DependentUpon>frmLeadMeeting.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportForms\frmLeadReport.ar-QA.resx">
+      <DependentUpon>frmLeadReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportForms\frmLeadTransfer.ar-QA.resx">
+      <DependentUpon>frmLeadTransfer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportForms\frmOpeningWarrantyReport.ar-QA.resx">
+      <DependentUpon>frmOpeningWarrantyReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportForms\frmOpeningWarrantyReport.resx">
+      <DependentUpon>frmOpeningWarrantyReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportForms\frmProductChangesReport.ar-QA.resx">
+      <DependentUpon>frmProductChangesReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportForms\frmProductChangesReport.resx">
+      <DependentUpon>frmProductChangesReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportForms\frmSalesEstimationReport.ar-QA.resx">
+      <DependentUpon>frmSalesEstimationReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportForms\frmSalesInvoiceReport.ar-QA.resx">
+      <DependentUpon>frmSalesInvoiceReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportForms\frmSalesInvoiceReport.resx">
+      <DependentUpon>frmSalesInvoiceReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportForms\frmSupportHistory.ar-QA.resx">
+      <DependentUpon>frmSupportHistory.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportForms\frmSupportHistory.resx">
+      <DependentUpon>frmSupportHistory.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportForms\frmSupportReport.ar-QA.resx">
+      <DependentUpon>frmSupportReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportForms\frmSupportReport.resx">
+      <DependentUpon>frmSupportReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportForms\frmTaskMeetingReport.ar-QA.resx">
+      <DependentUpon>frmTaskMeetingReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportForms\frmTaskMeetingReport.resx">
+      <DependentUpon>frmTaskMeetingReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportForms\frmTaskReport.ar-QA.resx">
+      <DependentUpon>frmTaskReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportForms\frmTaskReport.resx">
+      <DependentUpon>frmTaskReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportForms\frmWarrantyHistory.ar-QA.resx">
+      <DependentUpon>frmWarrantyHistory.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportForms\frmWarrantyHistory.resx">
+      <DependentUpon>frmWarrantyHistory.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportForms\frmWarrantyRenewalReport.ar-QA.resx">
+      <DependentUpon>frmWarrantyRenewalReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportForms\frmWarrantyRenewalReport.resx">
+      <DependentUpon>frmWarrantyRenewalReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="DataSetAdvancePaymentReportDetail.xsc">
+      <DependentUpon>DataSetAdvancePaymentReportDetail.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetAdvancePaymentReportDetail.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetAdvancePaymentReportDetail1.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DataSetAdvancePaymentReportDetail.xss">
+      <DependentUpon>DataSetAdvancePaymentReportDetail.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetAdvancePaymentReportSummary.xsc">
+      <DependentUpon>DataSetAdvancePaymentReportSummary.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetAdvancePaymentReportSummary.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetAdvancePaymentReportSummary.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DataSetAdvancePaymentReportSummary.xss">
+      <DependentUpon>DataSetAdvancePaymentReportSummary.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetCustomerList.xsc">
+      <DependentUpon>DataSetCustomerList.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetCustomerList.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetCustomerList.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSetCustomerList.xss">
+      <DependentUpon>DataSetCustomerList.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetDealDemoReport.xsc">
+      <DependentUpon>DataSetDealDemoReport.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetDealDemoReport.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetDealDemoReport.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DataSetDealDemoReport.xss">
+      <DependentUpon>DataSetDealDemoReport.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetDealHistoryReport.xsc">
+      <DependentUpon>DataSetDealHistoryReport.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetDealHistoryReport.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetDealHistoryReport1.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DataSetDealHistoryReport.xss">
+      <DependentUpon>DataSetDealHistoryReport.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetDealMeetingReport.xsc">
+      <DependentUpon>DataSetDealMeetingReport.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetDealMeetingReport.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetDealMeetingReport1.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DataSetDealMeetingReport.xss">
+      <DependentUpon>DataSetDealMeetingReport.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetLeadDemoReport.xsc">
+      <DependentUpon>DataSetLeadDemoReport.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetLeadDemoReport.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetLeadDemoReport.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSetLeadDemoReport.xss">
+      <DependentUpon>DataSetLeadDemoReport.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetLeadEmailSubmission.xsc">
+      <DependentUpon>DataSetLeadEmailSubmission.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetLeadEmailSubmission.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetLeadEmailSubmission.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSetLeadEmailSubmission.xss">
+      <DependentUpon>DataSetLeadEmailSubmission.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetLeadEmailSubmissionSummary.xsc">
+      <DependentUpon>DataSetLeadEmailSubmissionSummary.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetLeadEmailSubmissionSummary.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetLeadEmailSubmissionSummary.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DataSetLeadEmailSubmissionSummary.xss">
+      <DependentUpon>DataSetLeadEmailSubmissionSummary.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetLeadHistoryReport.xsc">
+      <DependentUpon>DataSetLeadHistoryReport.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetLeadHistoryReport.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetLeadHistoryReport.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSetLeadHistoryReport.xss">
+      <DependentUpon>DataSetLeadHistoryReport.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetLeadMeetingReport.xsc">
+      <DependentUpon>DataSetLeadMeetingReport.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetLeadMeetingReport.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetLeadMeetingReport.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSetLeadMeetingReport.xss">
+      <DependentUpon>DataSetLeadMeetingReport.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetLeadReport.xsc">
+      <DependentUpon>DataSetLeadReport.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetLeadReport.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetLeadReport.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSetLeadReport.xss">
+      <DependentUpon>DataSetLeadReport.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetLeadTransferSummary.xsc">
+      <DependentUpon>DataSetLeadTransferSummary.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetLeadTransferSummary.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetLeadTransferSummary1.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DataSetLeadTransferSummary.xss">
+      <DependentUpon>DataSetLeadTransferSummary.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetNewDealReportDetail.xsc">
+      <DependentUpon>DataSetNewDealReportDetail.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetNewDealReportDetail.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetNewDealReportDetail.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DataSetNewDealReportDetail.xss">
+      <DependentUpon>DataSetNewDealReportDetail.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetNewDealReportSummary.xsc">
+      <DependentUpon>DataSetNewDealReportSummary.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetNewDealReportSummary.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetNewDealReportSummary.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DataSetNewDealReportSummary.xss">
+      <DependentUpon>DataSetNewDealReportSummary.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetOpeningWarrantyReport.xsc">
+      <DependentUpon>DataSetOpeningWarrantyReport.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetOpeningWarrantyReport.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetOpeningWarrantyReport.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSetOpeningWarrantyReport.xss">
+      <DependentUpon>DataSetOpeningWarrantyReport.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetProductChangesReport.xsc">
+      <DependentUpon>DataSetProductChangesReport.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetProductChangesReport.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetProductChangesReport.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSetProductChangesReport.xss">
+      <DependentUpon>DataSetProductChangesReport.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetSalesEstimationReportDetail.xsc">
+      <DependentUpon>DataSetSalesEstimationReportDetail.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetSalesEstimationReportDetail.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetSalesEstimationReportDetail.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DataSetSalesEstimationReportDetail.xss">
+      <DependentUpon>DataSetSalesEstimationReportDetail.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetSalesEstimationReportSummary.xsc">
+      <DependentUpon>DataSetSalesEstimationReportSummary.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetSalesEstimationReportSummary.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetSalesEstimationReportSummary.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DataSetSalesEstimationReportSummary.xss">
+      <DependentUpon>DataSetSalesEstimationReportSummary.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetSalesReport.xsc">
+      <DependentUpon>DataSetSalesReport.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetSalesReport.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetSalesReport.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSetSalesReport.xss">
+      <DependentUpon>DataSetSalesReport.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetSupportHistoryReport.xsc">
+      <DependentUpon>DataSetSupportHistoryReport.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetSupportHistoryReport.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetSupportHistoryReport.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSetSupportHistoryReport.xss">
+      <DependentUpon>DataSetSupportHistoryReport.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetSupportReport.xsc">
+      <DependentUpon>DataSetSupportReport.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetSupportReport.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetSupportReport.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSetSupportReport.xss">
+      <DependentUpon>DataSetSupportReport.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetTaskMeetingReport.xsc">
+      <DependentUpon>DataSetTaskMeetingReport.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetTaskMeetingReport.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetTaskMeetingReport.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSetTaskMeetingReport.xss">
+      <DependentUpon>DataSetTaskMeetingReport.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetTaskReport.xsc">
+      <DependentUpon>DataSetTaskReport.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetTaskReport.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetTaskReport.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSetTaskReport.xss">
+      <DependentUpon>DataSetTaskReport.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetWarrantyHistoryReport.xsc">
+      <DependentUpon>DataSetWarrantyHistoryReport.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetWarrantyHistoryReport.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetWarrantyHistoryReport.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSetWarrantyHistoryReport.xss">
+      <DependentUpon>DataSetWarrantyHistoryReport.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetWarrantyRenewalReport.xsc">
+      <DependentUpon>DataSetWarrantyRenewalReport.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetWarrantyRenewalReport.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetWarrantyRenewalReport.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSetWarrantyRenewalReport.xss">
+      <DependentUpon>DataSetWarrantyRenewalReport.xsd</DependentUpon>
+    </None>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="CRM.Reports\rptNewLeadSummary.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <EmbeddedResource Include="CRM.Reports\rptLeadMeetingSummary.rdlc" />
+    <EmbeddedResource Include="ReportForms\frmAdvancePayment.resx">
+      <DependentUpon>frmAdvancePayment.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportForms\frmDealDemo.resx">
+      <DependentUpon>frmDealDemo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportForms\frmDealMeeting.resx">
+      <DependentUpon>frmDealMeeting.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportForms\frmLeadDemo.resx">
+      <DependentUpon>frmLeadDemo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportForms\frmLeadEmailSubmission.resx">
+      <DependentUpon>frmLeadEmailSubmission.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportForms\frmLeadMeeting.resx">
+      <DependentUpon>frmLeadMeeting.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportForms\frmLeadReport.resx">
+      <DependentUpon>frmLeadReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportForms\frmLeadTransfer.resx">
+      <DependentUpon>frmLeadTransfer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportForms\frmDealReport.resx">
+      <DependentUpon>frmDealReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportForms\frmSalesEstimationReport.resx">
+      <DependentUpon>frmSalesEstimationReport.cs</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="DataSetNewLeadSummary.xsc">
+      <DependentUpon>DataSetNewLeadSummary.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetNewLeadSummary.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetNewLeadSummary.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DataSetNewLeadSummary.xss">
+      <DependentUpon>DataSetNewLeadSummary.xsd</DependentUpon>
+    </None>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

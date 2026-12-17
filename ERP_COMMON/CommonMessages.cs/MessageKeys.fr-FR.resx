@@ -1,0 +1,3057 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Msg100PercOfBillAmountMustBeAllocatedTo" xml:space="preserve">
+    <value>100% du montant de la facture doit être affecté à</value>
+  </data>
+  <data name="MsgAccount" xml:space="preserve">
+    <value>Compte</value>
+  </data>
+  <data name="MsgAccountGroup" xml:space="preserve">
+    <value>Compte de groupe</value>
+  </data>
+  <data name="MsgAccountGroupMustBeSelected" xml:space="preserve">
+    <value>Le groupe de compte doit être sélectionné!</value>
+  </data>
+  <data name="MsgAccountMustBeSelected" xml:space="preserve">
+    <value>Le compte doit être sélectionné</value>
+  </data>
+  <data name="MsgAccountName" xml:space="preserve">
+    <value>Nom du compte</value>
+  </data>
+  <data name="MsgAccountNumber" xml:space="preserve">
+    <value>Numéro de compte</value>
+  </data>
+  <data name="MsgAccountShouldBeSelected" xml:space="preserve">
+    <value>Le compte doit être sélectionné</value>
+  </data>
+  <data name="MsgAccountStatementReport" xml:space="preserve">
+    <value>Relevé de compte</value>
+  </data>
+  <data name="MsgAction" xml:space="preserve">
+    <value>action</value>
+  </data>
+  <data name="MsgActive" xml:space="preserve">
+    <value>actif</value>
+  </data>
+  <data name="MsgAdd" xml:space="preserve">
+    <value>Ajouter</value>
+  </data>
+  <data name="MsgAddBranch" xml:space="preserve">
+    <value>Ajouter une branche</value>
+  </data>
+  <data name="MsgAddDepot" xml:space="preserve">
+    <value>Ajouter un dépôt</value>
+  </data>
+  <data name="MsgAddGroup" xml:space="preserve">
+    <value>Ajouter un groupe</value>
+  </data>
+  <data name="MsgAdditionalDiscount" xml:space="preserve">
+    <value>Remise additionnelle</value>
+  </data>
+  <data name="MsgAdditionalTax" xml:space="preserve">
+    <value>Taxe additionnelle</value>
+  </data>
+  <data name="MsgAdditionalTaxAmount" xml:space="preserve">
+    <value>Montant de taxe supplémentaire</value>
+  </data>
+  <data name="MsgAdditionalTaxPercentage" xml:space="preserve">
+    <value>Taxe additionnelle%</value>
+  </data>
+  <data name="MsgAdditionalTaxValue" xml:space="preserve">
+    <value>Valeur fiscale supplémentaire</value>
+  </data>
+  <data name="MsgAdditionalUnitinReport" xml:space="preserve">
+    <value>Unité supplémentaire dans le rapport</value>
+  </data>
+  <data name="MsgAddLedger" xml:space="preserve">
+    <value>Ajouter un grand livre</value>
+  </data>
+  <data name="MsgAddnlDiscount" xml:space="preserve">
+    <value>Remise additionnelle</value>
+  </data>
+  <data name="MsgAddnlRoundoff" xml:space="preserve">
+    <value>Arrondi Complémentaire</value>
+  </data>
+  <data name="MsgAddOrLess" xml:space="preserve">
+    <value>Ajouter ou moins</value>
+  </data>
+  <data name="MsgAddorLessMustBeSelected" xml:space="preserve">
+    <value>Ajouter ou Moins doit être sélectionné!</value>
+  </data>
+  <data name="MsgAddProduct" xml:space="preserve">
+    <value>Ajouter un produit</value>
+  </data>
+  <data name="MsgAddress" xml:space="preserve">
+    <value>Adresse</value>
+  </data>
+  <data name="MsgAddress1" xml:space="preserve">
+    <value>Adresse 1</value>
+  </data>
+  <data name="MsgAddress2" xml:space="preserve">
+    <value>Adresse 2</value>
+  </data>
+  <data name="MsgAddress3" xml:space="preserve">
+    <value>Adresse 3</value>
+  </data>
+  <data name="MsgAddSlab" xml:space="preserve">
+    <value>Ajouter une dalle</value>
+  </data>
+  <data name="MsgAdjustmentAmount" xml:space="preserve">
+    <value>Montant de l'ajustement</value>
+  </data>
+  <data name="MsgAdministratorRole" xml:space="preserve">
+    <value>Rôle d'administrateur</value>
+  </data>
+  <data name="MsgAdministratorRoleCouldNotBeDeleted" xml:space="preserve">
+    <value>Le rôle d'administrateur n'a pas pu être supprimé</value>
+  </data>
+  <data name="MsgAgeingReport" xml:space="preserve">
+    <value>Rapport de vieillissement</value>
+  </data>
+  <data name="MsgAgentCreation" xml:space="preserve">
+    <value>Création d'agent</value>
+  </data>
+  <data name="MsgAgentDetails" xml:space="preserve">
+    <value>Détails de l'agent</value>
+  </data>
+  <data name="MsgAgentGroup" xml:space="preserve">
+    <value>Groupe d'agents</value>
+  </data>
+  <data name="MsgAgentName" xml:space="preserve">
+    <value>Nom d'agent</value>
+  </data>
+  <data name="MsgAgentView" xml:space="preserve">
+    <value>Vue de l'agent</value>
+  </data>
+  <data name="MsgAll" xml:space="preserve">
+    <value>Tout</value>
+  </data>
+  <data name="MsgAllLedgers" xml:space="preserve">
+    <value>Tous les grands livres</value>
+  </data>
+  <data name="MsgAllocationAmountCannotBeZero" xml:space="preserve">
+    <value>Le montant de l'allocation ne peut être nul!</value>
+  </data>
+  <data name="MsgAllProducts" xml:space="preserve">
+    <value>Tous les produits</value>
+  </data>
+  <data name="MsgAlreadyExist" xml:space="preserve">
+    <value>Existe déjà</value>
+  </data>
+  <data name="MsgAlreadyExistInAnotherVoucher" xml:space="preserve">
+    <value>Existe déjà dans un autre bon!</value>
+  </data>
+  <data name="MsgAmount" xml:space="preserve">
+    <value>Montant</value>
+  </data>
+  <data name="MsgAmountCannotBeGreaterThanNetAmount" xml:space="preserve">
+    <value>Le montant ne peut être supérieur au montant net!</value>
+  </data>
+  <data name="MsgAmountMustBeEntered" xml:space="preserve">
+    <value>Le montant doit être entré!</value>
+  </data>
+  <data name="MsgAmountMustBeGreaterThanZero" xml:space="preserve">
+    <value>Le montant doit être supérieur à zéro!</value>
+  </data>
+  <data name="MsgAnalysisAmount" xml:space="preserve">
+    <value>Montant d'analyse</value>
+  </data>
+  <data name="MsgAnalysisPercentage" xml:space="preserve">
+    <value>Pourcentage d'analyse</value>
+  </data>
+  <data name="MsgAnalysisType" xml:space="preserve">
+    <value>Type d'analyse</value>
+  </data>
+  <data name="MsgAnalysisTypeMustBeSelected" xml:space="preserve">
+    <value>Le type d'analyse doit être sélectionné!</value>
+  </data>
+  <data name="MsgAnalysisValue" xml:space="preserve">
+    <value>Valeur d'analyse</value>
+  </data>
+  <data name="MsgAnalysisValueCannotBeDuplicated" xml:space="preserve">
+    <value>La valeur d'analyse ne peut pas être dupliquée!</value>
+  </data>
+  <data name="MsgAnalysisValueMustBeSelected" xml:space="preserve">
+    <value>La valeur d'analyse doit être sélectionnée!</value>
+  </data>
+  <data name="MsgAnd" xml:space="preserve">
+    <value>Et</value>
+  </data>
+  <data name="MsgApplicationName" xml:space="preserve">
+    <value>atACC ERP</value>
+  </data>
+  <data name="MsgAreYouSureToClearAllThisRecord" xml:space="preserve">
+    <value>Êtes-vous sûr de vouloir effacer tous ces enregistrements?</value>
+  </data>
+  <data name="MsgAreYouSureToClose" xml:space="preserve">
+    <value>Êtes-vous sûr de fermer?</value>
+  </data>
+  <data name="MsgAreYouSureToDeleteMappings" xml:space="preserve">
+    <value>Êtes-vous sûr de vouloir supprimer les mappages?</value>
+  </data>
+  <data name="MsgAsOn" xml:space="preserve">
+    <value>Un fils</value>
+  </data>
+  <data name="MsgAsPerLedgerPosting" xml:space="preserve">
+    <value>Selon l'affichage du grand livre</value>
+  </data>
+  <data name="MsgAssignedAmount" xml:space="preserve">
+    <value>Montant assigné</value>
+  </data>
+  <data name="MsgatACC" xml:space="preserve">
+    <value>atACC ERP</value>
+  </data>
+  <data name="MsgAtleastDebitOrCreditAmountShouldBeEntered" xml:space="preserve">
+    <value>Un montant minimum de débit ou de crédit doit être saisi!</value>
+  </data>
+  <data name="MsgAtleastOneOptionMustBeSelected" xml:space="preserve">
+    <value>Au moins une option doit être sélectionnée!</value>
+  </data>
+  <data name="MsgAtleastOneRowMustBeEntered" xml:space="preserve">
+    <value>Au moins une ligne doit être entrée!</value>
+  </data>
+  <data name="MsgAtleastOneRowMustBeEnteredInAllocationGrid" xml:space="preserve">
+    <value>Au moins une ligne doit être entrée dans la grille d'allocation!</value>
+  </data>
+  <data name="MsgAtleastOneSearchCriteriaMustBeSpecified" xml:space="preserve">
+    <value>Au moins un critère de recherche doit être spécifié!</value>
+  </data>
+  <data name="MsgAuditLogReport" xml:space="preserve">
+    <value>Rapport du journal d'audit</value>
+  </data>
+  <data name="MsgBalance" xml:space="preserve">
+    <value>Équilibre</value>
+  </data>
+  <data name="MsgBalanceAmount" xml:space="preserve">
+    <value>Montant du solde</value>
+  </data>
+  <data name="MsgBalanceSheetReport" xml:space="preserve">
+    <value>Rapport de bilan</value>
+  </data>
+  <data name="MsgBankAccount" xml:space="preserve">
+    <value>Compte bancaire</value>
+  </data>
+  <data name="MsgBankBookReport" xml:space="preserve">
+    <value>Rapport de livre de banque</value>
+  </data>
+  <data name="MsgBankClosingBalance" xml:space="preserve">
+    <value>Solde de clôture bancaire</value>
+  </data>
+  <data name="MsgBankCreation" xml:space="preserve">
+    <value>Création de banque</value>
+  </data>
+  <data name="MsgBankDetails" xml:space="preserve">
+    <value>Coordonnées bancaires</value>
+  </data>
+  <data name="MsgBankName" xml:space="preserve">
+    <value>Nom de banque</value>
+  </data>
+  <data name="MsgBankOpeningBalance" xml:space="preserve">
+    <value>Solde d'ouverture de banque</value>
+  </data>
+  <data name="MsgBankPayment" xml:space="preserve">
+    <value>Paiement bancaire</value>
+  </data>
+  <data name="MsgBankReceipt" xml:space="preserve">
+    <value>Reçu de banque</value>
+  </data>
+  <data name="MsgBankView" xml:space="preserve">
+    <value>Vue de la banque</value>
+  </data>
+  <data name="MsgBarcode" xml:space="preserve">
+    <value>code à barre</value>
+  </data>
+  <data name="MsgBarcodeAlreadyExistEnterNewBarcode" xml:space="preserve">
+    <value>Le code à barres existe déjà, entrez un nouveau code à barres!</value>
+  </data>
+  <data name="MsgBarcodeAndProductCodeMustNotBeTheSame" xml:space="preserve">
+    <value>Le code à barres et le code de produit ne doivent pas être identiques!</value>
+  </data>
+  <data name="MsgBaseUnit" xml:space="preserve">
+    <value>Unité de base</value>
+  </data>
+  <data name="MsgBatch" xml:space="preserve">
+    <value>Lot</value>
+  </data>
+  <data name="MsgBatches" xml:space="preserve">
+    <value>Des lots</value>
+  </data>
+  <data name="MsgBatchName" xml:space="preserve">
+    <value>Nom du lot</value>
+  </data>
+  <data name="MsgBetween" xml:space="preserve">
+    <value>Entre</value>
+  </data>
+  <data name="MsgBillWiseBalanceReport" xml:space="preserve">
+    <value>Rapport sur le solde de Bill Wise</value>
+  </data>
+  <data name="MsgBouncedChequesReport" xml:space="preserve">
+    <value>Rapport de chèques sans provision</value>
+  </data>
+  <data name="MsgBouncedDate" xml:space="preserve">
+    <value>Date de rebond</value>
+  </data>
+  <data name="MsgBranch" xml:space="preserve">
+    <value>Branche</value>
+  </data>
+  <data name="MsgBranchCode" xml:space="preserve">
+    <value>Code de succursale</value>
+  </data>
+  <data name="MsgBranchCreation" xml:space="preserve">
+    <value>Création de branche</value>
+  </data>
+  <data name="MsgBranchDetails" xml:space="preserve">
+    <value>Détails de la branche</value>
+  </data>
+  <data name="MsgBranchName" xml:space="preserve">
+    <value>Nom de la filiale</value>
+  </data>
+  <data name="MsgBranchType" xml:space="preserve">
+    <value>Type de branche</value>
+  </data>
+  <data name="MsgBranchTypeMustBeChoosen" xml:space="preserve">
+    <value>Le type de branche doit être choisi</value>
+  </data>
+  <data name="MsgBranchTypeMustBeEntered" xml:space="preserve">
+    <value>Le type de branche doit être entré</value>
+  </data>
+  <data name="MsgBranchUnderShouldBeSelected" xml:space="preserve">
+    <value>Branche sous devrait être sélectionné</value>
+  </data>
+  <data name="MsgBranchView" xml:space="preserve">
+    <value>Vue branche</value>
+  </data>
+  <data name="MsgBudgetAnalysisReport" xml:space="preserve">
+    <value>Rapport d'analyse budgétaire</value>
+  </data>
+  <data name="MsgBudgetName" xml:space="preserve">
+    <value>Nom du budget</value>
+  </data>
+  <data name="MsgBudgetNameMustBeEntered" xml:space="preserve">
+    <value>Le nom du budget doit être entré!</value>
+  </data>
+  <data name="MsgCalculationOn" xml:space="preserve">
+    <value>Calcul sur</value>
+  </data>
+  <data name="MsgCalulationBase" xml:space="preserve">
+    <value>Base de calcul</value>
+  </data>
+  <data name="MsgCancel" xml:space="preserve">
+    <value>Annuler</value>
+  </data>
+  <data name="MsgCancelledVoucher" xml:space="preserve">
+    <value>Bon annulé</value>
+  </data>
+  <data name="MsgCancelledVouchersReport" xml:space="preserve">
+    <value>Rapport de bons annulés</value>
+  </data>
+  <data name="MsgCannotAllowAccountDuplication" xml:space="preserve">
+    <value>Impossible d'autoriser la duplication de compte!</value>
+  </data>
+  <data name="MsgCannotAllowInstrumentNumberDuplication" xml:space="preserve">
+    <value>Impossible d'autoriser la duplication du numéro d'instrument!</value>
+  </data>
+  <data name="MsgCannotCreateGroupLedgerUnder" xml:space="preserve">
+    <value>Impossible de créer un groupe / grand livre sous</value>
+  </data>
+  <data name="MsgCannotDeleteOrEditBulitinAccount" xml:space="preserve">
+    <value>Impossible de supprimer ou de modifier un compte intégré</value>
+  </data>
+  <data name="MsgCardCollected" xml:space="preserve">
+    <value>Carte collectée</value>
+  </data>
+  <data name="MsgCardNumber" xml:space="preserve">
+    <value>Numéro de carte</value>
+  </data>
+  <data name="MsgCardType" xml:space="preserve">
+    <value>Type de carte</value>
+  </data>
+  <data name="MsgCardTypeMustBeSelected" xml:space="preserve">
+    <value>Le type de carte doit être sélectionné</value>
+  </data>
+  <data name="MsgCases" xml:space="preserve">
+    <value>Des cas</value>
+  </data>
+  <data name="MsgCash" xml:space="preserve">
+    <value>En espèces</value>
+  </data>
+  <data name="MsgCashAccount" xml:space="preserve">
+    <value>Compte de caisse</value>
+  </data>
+  <data name="MsgCashAccountMustBeSelected" xml:space="preserve">
+    <value>Le compte cash doit être sélectionné!</value>
+  </data>
+  <data name="MsgCashAccountShouldBeSelected" xml:space="preserve">
+    <value>Compte en espèces devrait être sélectionné!</value>
+  </data>
+  <data name="MsgCashBookReport" xml:space="preserve">
+    <value>Rapport de caisse</value>
+  </data>
+  <data name="MsgCashClosingBalance" xml:space="preserve">
+    <value>Solde de clôture de trésorerie</value>
+  </data>
+  <data name="MsgCashDifferenceOfSystemAndActual" xml:space="preserve">
+    <value>Différence de trésorerie du système et réel</value>
+  </data>
+  <data name="MsgCashier" xml:space="preserve">
+    <value>La caissière</value>
+  </data>
+  <data name="MsgCashierMustBeSelected" xml:space="preserve">
+    <value>Le caissier doit être sélectionné!</value>
+  </data>
+  <data name="MsgCashInHand" xml:space="preserve">
+    <value>Du liquide en main</value>
+  </data>
+  <data name="MsgCashOpeningBalance" xml:space="preserve">
+    <value>Solde d'ouverture de caisse</value>
+  </data>
+  <data name="MsgCashOrCredit" xml:space="preserve">
+    <value>Trésorerie ou crédit</value>
+  </data>
+  <data name="MsgCashOrParty" xml:space="preserve">
+    <value>Trésorerie ou fête</value>
+  </data>
+  <data name="MsgCashorPartyMustBeSelected" xml:space="preserve">
+    <value>Cash ou Party doivent être sélectionnés!</value>
+  </data>
+  <data name="MsgCashPayment" xml:space="preserve">
+    <value>Paiement en espèces</value>
+  </data>
+  <data name="MsgCashPOSSales" xml:space="preserve">
+    <value>Cash POS Sales</value>
+  </data>
+  <data name="MsgCashPurchase" xml:space="preserve">
+    <value>Achat au comptant</value>
+  </data>
+  <data name="MsgCashPurchaseReturn" xml:space="preserve">
+    <value>Retour d’achat au comptant</value>
+  </data>
+  <data name="MsgCashReceipt" xml:space="preserve">
+    <value>Ticket de caisse</value>
+  </data>
+  <data name="MsgCashReceivedAmount" xml:space="preserve">
+    <value>Montant reçu</value>
+  </data>
+  <data name="MsgCashSales" xml:space="preserve">
+    <value>Les ventes au comptant</value>
+  </data>
+  <data name="MsgCashSalesReturn" xml:space="preserve">
+    <value>Retour de vente au comptant</value>
+  </data>
+  <data name="MsgCashServicePurchase" xml:space="preserve">
+    <value>Achat de services en espèces</value>
+  </data>
+  <data name="MsgCashServiceSales" xml:space="preserve">
+    <value>Service de caisse</value>
+  </data>
+  <data name="MsgCF" xml:space="preserve">
+    <value>Facteur de couverture</value>
+  </data>
+  <data name="MsgCFValueShouldNotBeEqualToOrLessThanZero" xml:space="preserve">
+    <value>La valeur du facteur de couverture ne doit pas être inférieure ou égale à zéro</value>
+  </data>
+  <data name="MsgCGSTAmount" xml:space="preserve">
+    <value>Montant CGST</value>
+  </data>
+  <data name="MsgChange" xml:space="preserve">
+    <value>Changement</value>
+  </data>
+  <data name="MsgChartOfAccounts" xml:space="preserve">
+    <value>Plan comptable</value>
+  </data>
+  <data name="MsgChecklist" xml:space="preserve">
+    <value>Liste de contrôle</value>
+  </data>
+  <data name="MsgChequeDate" xml:space="preserve">
+    <value>Date de vérification</value>
+  </data>
+  <data name="MsgChequeNumber" xml:space="preserve">
+    <value>Numéro du chèque</value>
+  </data>
+  <data name="MsgChequeNumberMustBeEntered" xml:space="preserve">
+    <value>Le numéro de chèque doit être entré!</value>
+  </data>
+  <data name="MsgChequePayment" xml:space="preserve">
+    <value>Paiement par chèque</value>
+  </data>
+  <data name="MsgChequeStatus" xml:space="preserve">
+    <value>Vérifier le statut</value>
+  </data>
+  <data name="MsgChoose" xml:space="preserve">
+    <value>Choisir</value>
+  </data>
+  <data name="MsgChooseAccount" xml:space="preserve">
+    <value>Choisissez un compte</value>
+  </data>
+  <data name="MsgChooseAdditionalTaxSlabForPurchase" xml:space="preserve">
+    <value>Choisir une tranche de taxe supplémentaire pour l'achat</value>
+  </data>
+  <data name="MsgChooseAdditionalTaxSlabForSales" xml:space="preserve">
+    <value>Choisir une tranche de taxe supplémentaire pour les ventes</value>
+  </data>
+  <data name="MsgChooseBatch" xml:space="preserve">
+    <value>Choisissez le lot</value>
+  </data>
+  <data name="MsgChooseBranchType" xml:space="preserve">
+    <value>Choisissez le type de branche</value>
+  </data>
+  <data name="MsgChooseBranchUnder" xml:space="preserve">
+    <value>Choisissez une branche sous</value>
+  </data>
+  <data name="MsgChooseCountry" xml:space="preserve">
+    <value>Choisissez un pays</value>
+  </data>
+  <data name="MsgChooseCurrency" xml:space="preserve">
+    <value>Choisir la devise</value>
+  </data>
+  <data name="MsgChooseDepot" xml:space="preserve">
+    <value>Choisissez un dépôt</value>
+  </data>
+  <data name="MsgChooseDiscountSlabForPurchase" xml:space="preserve">
+    <value>Choisir une dalle à prix réduit pour achat</value>
+  </data>
+  <data name="MsgChooseDiscountSlabForSales" xml:space="preserve">
+    <value>Choisir une dalle d'escompte pour les ventes</value>
+  </data>
+  <data name="MsgChooseEmployee" xml:space="preserve">
+    <value>Choisissez un employé</value>
+  </data>
+  <data name="MsgChooseEmployeeType" xml:space="preserve">
+    <value>Choisissez le type d'employé</value>
+  </data>
+  <data name="MsgChooseEndingDate" xml:space="preserve">
+    <value>Choisissez la date de fin</value>
+  </data>
+  <data name="MsgChooseExciseDutySlabForPurchase" xml:space="preserve">
+    <value>Choisir une dalle de droit d'accise à l'achat</value>
+  </data>
+  <data name="MsgChooseExciseDutySlabForSales" xml:space="preserve">
+    <value>Choisissez une dalle de droit d'accise pour les ventes</value>
+  </data>
+  <data name="MsgChooseExpiryDate" xml:space="preserve">
+    <value>Choisir la date d'expiration</value>
+  </data>
+  <data name="MsgChooseFromDate" xml:space="preserve">
+    <value>Choisir à partir de la date</value>
+  </data>
+  <data name="MsgChooseGroupUnder" xml:space="preserve">
+    <value>Choisir groupe sous</value>
+  </data>
+  <data name="MsgChooseGSTSlabForPurchase" xml:space="preserve">
+    <value>Choisir la dalle de la TPS à l'achat</value>
+  </data>
+  <data name="MsgChooseGSTSlabForSales" xml:space="preserve">
+    <value>Choisir la dalle de la TPS pour les ventes</value>
+  </data>
+  <data name="MsgChooseManufacturingDate" xml:space="preserve">
+    <value>Choisir la date de fabrication</value>
+  </data>
+  <data name="MsgChooseMasterType" xml:space="preserve">
+    <value>Choisissez le type de maître</value>
+  </data>
+  <data name="MsgChooseMonthName" xml:space="preserve">
+    <value>Choisissez le nom du mois</value>
+  </data>
+  <data name="MsgChooseMultiRate" xml:space="preserve">
+    <value>Choisissez Multi Rate</value>
+  </data>
+  <data name="MsgChooseOpeningBalanceDate" xml:space="preserve">
+    <value>Choisir la date d'ouverture</value>
+  </data>
+  <data name="MsgChooseProductGroup" xml:space="preserve">
+    <value>Choisissez un groupe de produits</value>
+  </data>
+  <data name="MsgChooseServiceGroup" xml:space="preserve">
+    <value>Choisissez un groupe de services</value>
+  </data>
+  <data name="MsgChooseSlab" xml:space="preserve">
+    <value>Choisissez dalle</value>
+  </data>
+  <data name="MsgChooseSlabType" xml:space="preserve">
+    <value>Choisissez le type de dalle</value>
+  </data>
+  <data name="MsgChooseStartingDate" xml:space="preserve">
+    <value>Choisissez la date de début</value>
+  </data>
+  <data name="MsgChooseStatus" xml:space="preserve">
+    <value>Choisissez le statut</value>
+  </data>
+  <data name="MsgChooseTax1SlabForPurchase" xml:space="preserve">
+    <value>Choisissez la taxe 1 dalle pour l'achat</value>
+  </data>
+  <data name="MsgChooseTax1SlabForSales" xml:space="preserve">
+    <value>Choisissez la taxe 1 dalle pour les ventes</value>
+  </data>
+  <data name="MsgChooseTax2SlabForPurchase" xml:space="preserve">
+    <value>Choisissez Tax 2 Slab for Purchase</value>
+  </data>
+  <data name="MsgChooseTax2SlabForSales" xml:space="preserve">
+    <value>Choisissez la taxe 2 Dalle pour les ventes</value>
+  </data>
+  <data name="MsgChooseTax3SlabForPurchase" xml:space="preserve">
+    <value>Choisissez la taxe 3 dalle pour l'achat</value>
+  </data>
+  <data name="MsgChooseTax3SlabForSales" xml:space="preserve">
+    <value>Choisissez la taxe 3 Dalle pour les ventes</value>
+  </data>
+  <data name="MsgChooseTheCalculationBase" xml:space="preserve">
+    <value>Choisissez la base de calcul</value>
+  </data>
+  <data name="MsgChooseToDate" xml:space="preserve">
+    <value>Choisir la date</value>
+  </data>
+  <data name="MsgChooseTransactionType" xml:space="preserve">
+    <value>Choisissez le type de transaction</value>
+  </data>
+  <data name="MsgChooseUnit" xml:space="preserve">
+    <value>Choisissez l'unité</value>
+  </data>
+  <data name="MsgChooseUserField1" xml:space="preserve">
+    <value>Choisissez le champ utilisateur 1</value>
+  </data>
+  <data name="MsgChooseUserField2" xml:space="preserve">
+    <value>Choisissez le champ utilisateur 2</value>
+  </data>
+  <data name="MsgChooseUserField3" xml:space="preserve">
+    <value>Choisissez le champ utilisateur 3</value>
+  </data>
+  <data name="MsgChooseUserField4" xml:space="preserve">
+    <value>Choisissez le champ utilisateur 4</value>
+  </data>
+  <data name="MsgChooseUserRole" xml:space="preserve">
+    <value>Choisissez le rôle de l'utilisateur</value>
+  </data>
+  <data name="MsgChooseVATSlabForPurchase" xml:space="preserve">
+    <value>Choisir la dalle TVA à l'achat</value>
+  </data>
+  <data name="MsgChooseVATSlabForSales" xml:space="preserve">
+    <value>Choisir la dalle TVA pour les ventes</value>
+  </data>
+  <data name="MsgChooseWindowsLogin" xml:space="preserve">
+    <value>Choisissez windows Login</value>
+  </data>
+  <data name="MsgChooseYourImageToUpload" xml:space="preserve">
+    <value>Choisissez votre image à télécharger</value>
+  </data>
+  <data name="MsgCity" xml:space="preserve">
+    <value>Ville</value>
+  </data>
+  <data name="MsgCleared" xml:space="preserve">
+    <value>Effacé</value>
+  </data>
+  <data name="MsgClearingDate" xml:space="preserve">
+    <value>Date de compensation</value>
+  </data>
+  <data name="MsgClose" xml:space="preserve">
+    <value>Fermer</value>
+  </data>
+  <data name="MsgCloseCashReport" xml:space="preserve">
+    <value>Fermer le rapport de caisse</value>
+  </data>
+  <data name="MsgCloseSessionReport" xml:space="preserve">
+    <value>Fermer le rapport de session</value>
+  </data>
+  <data name="MsgCode" xml:space="preserve">
+    <value>Code</value>
+  </data>
+  <data name="MsgCodeAlreadyExist" xml:space="preserve">
+    <value>Le code existe déjà</value>
+  </data>
+  <data name="MsgCodeMustBeEntered" xml:space="preserve">
+    <value>Le code doit être entré</value>
+  </data>
+  <data name="MsgCollected" xml:space="preserve">
+    <value>Collecté</value>
+  </data>
+  <data name="MsgComments" xml:space="preserve">
+    <value>commentaires</value>
+  </data>
+  <data name="MsgCompany" xml:space="preserve">
+    <value>Entreprise</value>
+  </data>
+  <data name="MsgCompanyInformations" xml:space="preserve">
+    <value>Informations sur l'entreprise</value>
+  </data>
+  <data name="MsgCompanyName" xml:space="preserve">
+    <value>Nom de la compagnie</value>
+  </data>
+  <data name="MsgConsumedAmount" xml:space="preserve">
+    <value>Quantité consommée</value>
+  </data>
+  <data name="MsgContactDetails" xml:space="preserve">
+    <value>Détails du contact</value>
+  </data>
+  <data name="MsgContactPerson" xml:space="preserve">
+    <value>Contact</value>
+  </data>
+  <data name="MsgCouldNotDeleteBuiltInMasterType" xml:space="preserve">
+    <value>Impossible de supprimer le type de maître intégré!</value>
+  </data>
+  <data name="MsgCouldNotDeleteBuiltInMasterValue" xml:space="preserve">
+    <value>Impossible de supprimer la valeur principale intégrée!</value>
+  </data>
+  <data name="MsgCouldNotEditBuiltInMasterType" xml:space="preserve">
+    <value>Impossible de modifier le type de maître intégré!</value>
+  </data>
+  <data name="MsgCouldNotEditBuiltInMasterValue" xml:space="preserve">
+    <value>Impossible de modifier la valeur principale intégrée!</value>
+  </data>
+  <data name="MsgCounterSales" xml:space="preserve">
+    <value>Ventes au comptoir</value>
+  </data>
+  <data name="MsgCounterSalesReportDetail" xml:space="preserve">
+    <value>Détail du rapport de vente au comptoir</value>
+  </data>
+  <data name="MsgCounterSalesReportSummary" xml:space="preserve">
+    <value>Résumé du rapport de vente au comptoir</value>
+  </data>
+  <data name="MsgCountry" xml:space="preserve">
+    <value>Pays</value>
+  </data>
+  <data name="MsgCreatedDate" xml:space="preserve">
+    <value>Date de création</value>
+  </data>
+  <data name="MsgCreateNewAccount" xml:space="preserve">
+    <value>Créer un nouveau compte</value>
+  </data>
+  <data name="MsgCreateNewBatchOnOpeningStock" xml:space="preserve">
+    <value>Créer un nouveau lot sur le stock d'ouverture?</value>
+  </data>
+  <data name="MsgCredit" xml:space="preserve">
+    <value>Crédit</value>
+  </data>
+  <data name="MsgCreditCardNumberMustBeEntered" xml:space="preserve">
+    <value>Le numéro de carte de crédit doit être entré!</value>
+  </data>
+  <data name="MsgCreditCardPayment" xml:space="preserve">
+    <value>Paiement par carte de crédit</value>
+  </data>
+  <data name="MsgCreditLimit" xml:space="preserve">
+    <value>Limite de crédit</value>
+  </data>
+  <data name="MsgCreditMustBeNumeric" xml:space="preserve">
+    <value>Le crédit doit être numérique!</value>
+  </data>
+  <data name="MsgCreditNote" xml:space="preserve">
+    <value>Note de crédit</value>
+  </data>
+  <data name="MsgCreditSales" xml:space="preserve">
+    <value>Ventes à crédit</value>
+  </data>
+  <data name="MsgCurrency" xml:space="preserve">
+    <value>Devise</value>
+  </data>
+  <data name="MsgCurrencyMustBeSelected" xml:space="preserve">
+    <value>La devise doit être sélectionnée!</value>
+  </data>
+  <data name="MsgCurrencyName" xml:space="preserve">
+    <value>Nom de la monnaie</value>
+  </data>
+  <data name="MsgCustomerMustBeSelected" xml:space="preserve">
+    <value>Le client doit être sélectionné!</value>
+  </data>
+  <data name="MsgCustomerType" xml:space="preserve">
+    <value>Type de client</value>
+  </data>
+  <data name="MsgDamage" xml:space="preserve">
+    <value>Dommage</value>
+  </data>
+  <data name="MsgDate" xml:space="preserve">
+    <value>Rendez-vous amoureux</value>
+  </data>
+  <data name="MsgDateFrom" xml:space="preserve">
+    <value>Dater de</value>
+  </data>
+  <data name="MsgDateTo" xml:space="preserve">
+    <value>Date à</value>
+  </data>
+  <data name="MsgDayBookReportDetail" xml:space="preserve">
+    <value>Day Book Report Detail</value>
+  </data>
+  <data name="MsgDayBookReportSummary" xml:space="preserve">
+    <value>Résumé du rapport du livre journalier</value>
+  </data>
+  <data name="MsgDayLimit" xml:space="preserve">
+    <value>Limite de jour</value>
+  </data>
+  <data name="MsgDDDate" xml:space="preserve">
+    <value>Date DD</value>
+  </data>
+  <data name="MsgDDNumber" xml:space="preserve">
+    <value>Numéro DD</value>
+  </data>
+  <data name="MsgDDNumberMustBeEntered" xml:space="preserve">
+    <value>Le numéro DD doit être entré!</value>
+  </data>
+  <data name="MsgDDPayment" xml:space="preserve">
+    <value>Paiement DD</value>
+  </data>
+  <data name="MsgDebit" xml:space="preserve">
+    <value>Débit</value>
+  </data>
+  <data name="MsgDebitMustBeNumeric" xml:space="preserve">
+    <value>Le débit doit être numérique!</value>
+  </data>
+  <data name="MsgDebitNote" xml:space="preserve">
+    <value>Note de débit</value>
+  </data>
+  <data name="MsgDefault" xml:space="preserve">
+    <value>Défaut</value>
+  </data>
+  <data name="MsgDefaultUnit" xml:space="preserve">
+    <value>Unité par défaut</value>
+  </data>
+  <data name="MsgDeleteBranch" xml:space="preserve">
+    <value>Supprimer une branche</value>
+  </data>
+  <data name="MsgDeleteDepot" xml:space="preserve">
+    <value>Supprimer Dépôt</value>
+  </data>
+  <data name="MsgDeleteGroup" xml:space="preserve">
+    <value>Supprimer le groupe</value>
+  </data>
+  <data name="MsgDeleteLedger" xml:space="preserve">
+    <value>Supprimer le grand livre</value>
+  </data>
+  <data name="MsgDeleteProduct" xml:space="preserve">
+    <value>Supprimer le produit</value>
+  </data>
+  <data name="MsgDeliveryDate" xml:space="preserve">
+    <value>Date de livraison</value>
+  </data>
+  <data name="MsgDeliveryNote" xml:space="preserve">
+    <value>Bon de livraison</value>
+  </data>
+  <data name="MsgDeliveryNoteReportDetail" xml:space="preserve">
+    <value>Détail du rapport de livraison</value>
+  </data>
+  <data name="MsgDeliveryNoteReportSummary" xml:space="preserve">
+    <value>Résumé du rapport du bon de livraison</value>
+  </data>
+  <data name="MsgDenominationNameMustBeEntered" xml:space="preserve">
+    <value>Le nom de la dénomination doit être entré!</value>
+  </data>
+  <data name="MsgDenominations" xml:space="preserve">
+    <value>Dénominations</value>
+  </data>
+  <data name="MsgDenominationValueMustBeEntered" xml:space="preserve">
+    <value>La valeur de dénomination doit être entrée!</value>
+  </data>
+  <data name="MsgDepoMustbeSelected" xml:space="preserve">
+    <value>Le dépôt doit être sélectionné!</value>
+  </data>
+  <data name="MsgDepotName" xml:space="preserve">
+    <value>Nom du dépôt</value>
+  </data>
+  <data name="MsgDescription" xml:space="preserve">
+    <value>La description</value>
+  </data>
+  <data name="MsgDestinationCurrencyMustBeSelected" xml:space="preserve">
+    <value>La devise de destination doit être sélectionnée!</value>
+  </data>
+  <data name="MsgDiscount" xml:space="preserve">
+    <value>Remise</value>
+  </data>
+  <data name="MsgDiscountCoupenCollected" xml:space="preserve">
+    <value>Coupon de réduction collecté</value>
+  </data>
+  <data name="MsgDiscountMustBeLessThanBalanceAmount" xml:space="preserve">
+    <value>Le rabais doit être inférieur au montant du solde!</value>
+  </data>
+  <data name="MsgDiscountPerc" xml:space="preserve">
+    <value>Remise %</value>
+  </data>
+  <data name="MsgDiscountPercentage" xml:space="preserve">
+    <value>Remise %</value>
+  </data>
+  <data name="MsgDMGStock" xml:space="preserve">
+    <value>Action DMG</value>
+  </data>
+  <data name="MsgDNStock" xml:space="preserve">
+    <value>Stock DN</value>
+  </data>
+  <data name="MsgDocThru" xml:space="preserve">
+    <value>DocThru</value>
+  </data>
+  <data name="MsgDoctor" xml:space="preserve">
+    <value>Médecin</value>
+  </data>
+  <data name="MsgDoctorName" xml:space="preserve">
+    <value>Nom du docteur</value>
+  </data>
+  <data name="MsgDoYouWantToShowTheCloseSessionReport" xml:space="preserve">
+    <value>Voulez-vous afficher le rapport de fermeture de session?</value>
+  </data>
+  <data name="MsgDueDate" xml:space="preserve">
+    <value>Date d'échéance</value>
+  </data>
+  <data name="MsgDueDays" xml:space="preserve">
+    <value>Échéance</value>
+  </data>
+  <data name="MsgDueDaysReport" xml:space="preserve">
+    <value>Rapport d'échéance</value>
+  </data>
+  <data name="MsgDuplicateAccountNotPermitted" xml:space="preserve">
+    <value>Le compte en double n'est pas autorisé!</value>
+  </data>
+  <data name="MsgDuplicateInstrumentNumberNotPermitted" xml:space="preserve">
+    <value>Dupliquer le numéro d'instrument non autorisé!</value>
+  </data>
+  <data name="MsgDuplicateLoyaltyProgramNotBeAllowed" xml:space="preserve">
+    <value>Le programme de fidélité en double ne sera pas autorisé!</value>
+  </data>
+  <data name="MsgEditBranch" xml:space="preserve">
+    <value>Modifier la branche</value>
+  </data>
+  <data name="MsgEditDepot" xml:space="preserve">
+    <value>Editer Dépôt</value>
+  </data>
+  <data name="MsgEditGroup" xml:space="preserve">
+    <value>Editer le groupe</value>
+  </data>
+  <data name="MsgEditLedger" xml:space="preserve">
+    <value>Editer Grand Livre</value>
+  </data>
+  <data name="MsgEditProduct" xml:space="preserve">
+    <value>Modifier le produit</value>
+  </data>
+  <data name="MsgEmail" xml:space="preserve">
+    <value>Email</value>
+  </data>
+  <data name="MsgEmployee" xml:space="preserve">
+    <value>Employé</value>
+  </data>
+  <data name="MsgEmployeeCreation" xml:space="preserve">
+    <value>Création d'employés</value>
+  </data>
+  <data name="MsgEmployeeDetails" xml:space="preserve">
+    <value>Détails de l'employé</value>
+  </data>
+  <data name="MsgEmployeeMustBeChosen" xml:space="preserve">
+    <value>L'employé doit être choisi</value>
+  </data>
+  <data name="MsgEmployeeName" xml:space="preserve">
+    <value>Nom de l'employé</value>
+  </data>
+  <data name="MsgEmployeeType" xml:space="preserve">
+    <value>Type d'employé</value>
+  </data>
+  <data name="MsgEnable" xml:space="preserve">
+    <value>Activer</value>
+  </data>
+  <data name="MsgEnableAllOptionToPreviewTheFullReportWithoutSorting" xml:space="preserve">
+    <value>Activer toutes les options pour prévisualiser l'intégralité du rapport sans trier</value>
+  </data>
+  <data name="MsgEnableIsInclusiveSlab" xml:space="preserve">
+    <value>Activer est la dalle inclusive</value>
+  </data>
+  <data name="MsgEnableToAddSlabBasedOnASpecificRange" xml:space="preserve">
+    <value>Activer pour ajouter une dalle basée sur une plage spécifique</value>
+  </data>
+  <data name="MsgEnableToAddThisAccountAsMerchantAccount" xml:space="preserve">
+    <value>Activer pour ajouter ce compte en tant que compte marchand</value>
+  </data>
+  <data name="MsgEnableToCalculateSalesRateBasedOnProfitPercAndAmountCorrespondingToPurchaseRate" xml:space="preserve">
+    <value>Activer pour calculer le taux de vente en fonction du% de profit et du montant correspondant à Purchaserate</value>
+  </data>
+  <data name="MsgEnableToConsiderTheProductAsNonStockItem" xml:space="preserve">
+    <value>Activer pour considérer le produit comme article non en stock</value>
+  </data>
+  <data name="MsgEnableToConsiderTheProductAsWeighingScale" xml:space="preserve">
+    <value>Activer pour considérer comme un produit basé sur une balance</value>
+  </data>
+  <data name="MsgEnableToSearchUsingNameOrCode" xml:space="preserve">
+    <value>Activer la recherche avec un nom ou un code</value>
+  </data>
+  <data name="MsgEnableToSetAsBaseUnit" xml:space="preserve">
+    <value>Activer pour définir comme unité de base</value>
+  </data>
+  <data name="MsgEnableToSetThisBranchAsYourLoginBranch" xml:space="preserve">
+    <value>Activer pour définir cette branche comme branche de connexion</value>
+  </data>
+  <data name="MsgEndDate" xml:space="preserve">
+    <value>Date de fin</value>
+  </data>
+  <data name="MsgEndDateCanotBeLessThanStartDate" xml:space="preserve">
+    <value>La date de fin ne peut être inférieure à la date de début!</value>
+  </data>
+  <data name="MsgEndingDate" xml:space="preserve">
+    <value>Fin</value>
+  </data>
+  <data name="MsgEndPointCanotBeLessthanStartPoint" xml:space="preserve">
+    <value>Le point final ne peut pas être inférieur au point de départ</value>
+  </data>
+  <data name="MsgEndPointMustBeEntered" xml:space="preserve">
+    <value>Le point final doit être entré!</value>
+  </data>
+  <data name="MsgEnter" xml:space="preserve">
+    <value>Entrer</value>
+  </data>
+  <data name="MsgEnterAccountName" xml:space="preserve">
+    <value>Entrez le nom du compte</value>
+  </data>
+  <data name="MsgEnterAccountNumber" xml:space="preserve">
+    <value>Entrer le numéro de compte</value>
+  </data>
+  <data name="MsgEnterAdditionalUnitName" xml:space="preserve">
+    <value>Entrez le nom de l'unité supplémentaire</value>
+  </data>
+  <data name="MsgEnterAdditionalUnitPurchaseRate" xml:space="preserve">
+    <value>Entrez le taux d'achat d'unité supplémentaire</value>
+  </data>
+  <data name="MsgEnterAdditionalUnitSalesRate" xml:space="preserve">
+    <value>Entrer un taux de vente supplémentaire</value>
+  </data>
+  <data name="MsgEnterAddress" xml:space="preserve">
+    <value>Entrer l'adresse</value>
+  </data>
+  <data name="MsgEnterAddress1" xml:space="preserve">
+    <value>Entrez l'adresse 1</value>
+  </data>
+  <data name="MsgEnterAddress2" xml:space="preserve">
+    <value>Entrez l'adresse 2</value>
+  </data>
+  <data name="MsgEnterAddress3" xml:space="preserve">
+    <value>Entrez l'adresse 3</value>
+  </data>
+  <data name="MsgEnterAgentGroup" xml:space="preserve">
+    <value>Entrer le groupe d'agents</value>
+  </data>
+  <data name="MsgEnterAnalysisCode" xml:space="preserve">
+    <value>Entrez le code d'analyse</value>
+  </data>
+  <data name="MsgEnterAnalysisName" xml:space="preserve">
+    <value>Entrez le nom de l'analyse</value>
+  </data>
+  <data name="MsgEnterAnalysisType" xml:space="preserve">
+    <value>Entrer le type d'analyse</value>
+  </data>
+  <data name="MsgEnterBankName" xml:space="preserve">
+    <value>Entrez le nom de la banque</value>
+  </data>
+  <data name="MsgEnterBarcode" xml:space="preserve">
+    <value>Entrer le code à barres</value>
+  </data>
+  <data name="MsgEnterBatchName" xml:space="preserve">
+    <value>Entrez le nom du lot</value>
+  </data>
+  <data name="MsgEnterBranchCode" xml:space="preserve">
+    <value>Entrez le code de la succursale</value>
+  </data>
+  <data name="MsgEnterBranchName" xml:space="preserve">
+    <value>Entrez le nom de la branche</value>
+  </data>
+  <data name="MsgEnterCfValueCorrespondingToBaseUnit" xml:space="preserve">
+    <value>Entrer la valeur du facteur de conversion correspondant à l'unité de base</value>
+  </data>
+  <data name="MsgEnterCity" xml:space="preserve">
+    <value>Entrez la ville</value>
+  </data>
+  <data name="MsgEnterCode" xml:space="preserve">
+    <value>Entrez le code</value>
+  </data>
+  <data name="MsgEnterCompanyName" xml:space="preserve">
+    <value>Entrez le nom de l'entreprise</value>
+  </data>
+  <data name="MsgEnterContactPerson" xml:space="preserve">
+    <value>Entrez la personne de contact</value>
+  </data>
+  <data name="MsgEnterDescription" xml:space="preserve">
+    <value>Entrez la description</value>
+  </data>
+  <data name="MsgEnterEmailAddress" xml:space="preserve">
+    <value>Entrer l'adresse e-mail</value>
+  </data>
+  <data name="MsgEnterEmployeeName" xml:space="preserve">
+    <value>Entrez le nom de l'employé</value>
+  </data>
+  <data name="MsgEnterExchangeRate" xml:space="preserve">
+    <value>Entrer le taux de change</value>
+  </data>
+  <data name="MsgEnterFaxNumber" xml:space="preserve">
+    <value>Entrer un numéro de fax</value>
+  </data>
+  <data name="MsgEnterFinancialPeriod" xml:space="preserve">
+    <value>Entrer période financière</value>
+  </data>
+  <data name="MsgEnterGroupCode" xml:space="preserve">
+    <value>Entrez le code du groupe</value>
+  </data>
+  <data name="MsgEnterGSTNumber" xml:space="preserve">
+    <value>Entrez le numéro de TPS</value>
+  </data>
+  <data name="MsgEnterHSNCode" xml:space="preserve">
+    <value>Entrez le code HSN</value>
+  </data>
+  <data name="MsgEnterIFSCCode" xml:space="preserve">
+    <value>Entrez le code IFSC</value>
+  </data>
+  <data name="MsgEnterLicenseNumber" xml:space="preserve">
+    <value>Entrez le numéro de licence</value>
+  </data>
+  <data name="MsgEnterLoginName" xml:space="preserve">
+    <value>Entrez le nom de connexion</value>
+  </data>
+  <data name="MsgEnterManufacturer" xml:space="preserve">
+    <value>Entrez le fabricant</value>
+  </data>
+  <data name="MsgEnterMasterType" xml:space="preserve">
+    <value>Entrez le type de maître</value>
+  </data>
+  <data name="MsgEnterMasterValue" xml:space="preserve">
+    <value>Entrer la valeur maîtresse</value>
+  </data>
+  <data name="MsgEnterMaximumLimit" xml:space="preserve">
+    <value>Entrez la limite maximale</value>
+  </data>
+  <data name="MsgEnterMaximumRetailPrice" xml:space="preserve">
+    <value>Entrez le prix de vente maximum</value>
+  </data>
+  <data name="MsgEnterMICRCode" xml:space="preserve">
+    <value>Entrer le code MICR</value>
+  </data>
+  <data name="MsgEnterMinimumLimit" xml:space="preserve">
+    <value>Entrez la limite minimale</value>
+  </data>
+  <data name="MsgEnterMinimumSalesRate" xml:space="preserve">
+    <value>Entrer le taux de vente minimum</value>
+  </data>
+  <data name="MsgEnterMobileNumber" xml:space="preserve">
+    <value>Entrer le numéro de portable</value>
+  </data>
+  <data name="MsgEnterMultiRateName" xml:space="preserve">
+    <value>Entrer un nom multi-taux</value>
+  </data>
+  <data name="MsgEnterName" xml:space="preserve">
+    <value>Entrez le nom</value>
+  </data>
+  <data name="MsgEnterNoOfDecimals" xml:space="preserve">
+    <value>Entrez le nombre de décimales</value>
+  </data>
+  <data name="MsgEnterNoOfDecimalsInQty" xml:space="preserve">
+    <value>Entrer le nombre de décimales en quantité</value>
+  </data>
+  <data name="MsgEnterPackingValueCorrespondingToBaseUnit" xml:space="preserve">
+    <value>Entrez la valeur d'emballage correspondant à l'unité de base</value>
+  </data>
+  <data name="MsgEnterPartyName" xml:space="preserve">
+    <value>Entrez le nom du parti</value>
+  </data>
+  <data name="MsgEnterPassword" xml:space="preserve">
+    <value>Entrer le mot de passe</value>
+  </data>
+  <data name="MsgEnterPointExpiryDays" xml:space="preserve">
+    <value>Entrez les jours d'expiration des points!</value>
+  </data>
+  <data name="MsgEnterPostalCode" xml:space="preserve">
+    <value>Entrez le code postal</value>
+  </data>
+  <data name="MsgEnterProductDescription" xml:space="preserve">
+    <value>Entrez la description du produit</value>
+  </data>
+  <data name="MsgEnterProductName" xml:space="preserve">
+    <value>Entrez le nom du produit</value>
+  </data>
+  <data name="MsgEnterProfitAmountForCalculatingSalesRate" xml:space="preserve">
+    <value>Entrez le montant du bénéfice pour le calcul du taux de vente</value>
+  </data>
+  <data name="MsgEnterProfitPercForCalculatingSalesRate" xml:space="preserve">
+    <value>Entrez le% de profit pour le calcul du taux de vente</value>
+  </data>
+  <data name="MsgEnterPurchaseMultiRate1CorrespondingToBaseUnit" xml:space="preserve">
+    <value>Entrez achat multi-tarif 1 correspondant à l'unité de base</value>
+  </data>
+  <data name="MsgEnterPurchaseMultiRate2CorrespondingToBaseUnit" xml:space="preserve">
+    <value>Entrez achat multi-tarif 2 correspondant à l'unité de base</value>
+  </data>
+  <data name="MsgEnterPurchaseMultiRate3CorrespondingToBaseUnit" xml:space="preserve">
+    <value>Entrez achat multi-tarif 3 correspondant à l'unité de base</value>
+  </data>
+  <data name="MsgEnterPurchaseMultiRate4CorrespondingToBaseUnit" xml:space="preserve">
+    <value>Entrez achat multi-tarif 4 correspondant à l'unité de base</value>
+  </data>
+  <data name="MsgEnterPurchaseRate" xml:space="preserve">
+    <value>Entrer le taux d'achat</value>
+  </data>
+  <data name="MsgEnterRemarks" xml:space="preserve">
+    <value>Entrez les remarques</value>
+  </data>
+  <data name="MsgEnterReorderLimit" xml:space="preserve">
+    <value>Entrer la limite de réapprovisionnement</value>
+  </data>
+  <data name="MsgEnterSACCode" xml:space="preserve">
+    <value>Entrez le code SAC</value>
+  </data>
+  <data name="MsgEnterSalesMultiRate1CorrespondingToBaseUnit" xml:space="preserve">
+    <value>Saisir le tarif multi-tarif 1 correspondant à l'unité de base</value>
+  </data>
+  <data name="MsgEnterSalesMultiRate2CorrespondingToBaseUnit" xml:space="preserve">
+    <value>Entrez les ventes multidébit 2 correspondant à l'unité de base</value>
+  </data>
+  <data name="MsgEnterSalesMultiRate3CorrespondingToBaseUnit" xml:space="preserve">
+    <value>Entrez les ventes multidébit 3 correspondant à l'unité de base</value>
+  </data>
+  <data name="MsgEnterSalesMultiRate4CorrespondingToBaseUnit" xml:space="preserve">
+    <value>Entrez les ventes multi-tarifs 4 correspondant à l'unité de base</value>
+  </data>
+  <data name="MsgEnterSalesRate" xml:space="preserve">
+    <value>Entrer le taux de vente</value>
+  </data>
+  <data name="MsgEnterServiceGroupName" xml:space="preserve">
+    <value>Entrez le nom du groupe de services</value>
+  </data>
+  <data name="MsgEnterShippingAddress1" xml:space="preserve">
+    <value>Entrez l'adresse de livraison 1</value>
+  </data>
+  <data name="MsgEnterShippingAddress2" xml:space="preserve">
+    <value>Entrez l'adresse de livraison 2</value>
+  </data>
+  <data name="MsgEnterShippingAddress3" xml:space="preserve">
+    <value>Entrez l'adresse de livraison 3</value>
+  </data>
+  <data name="MsgEnterState" xml:space="preserve">
+    <value>Entrer l'état</value>
+  </data>
+  <data name="MsgEnterStatus" xml:space="preserve">
+    <value>Entrer le statut</value>
+  </data>
+  <data name="MsgEnterSupplierName" xml:space="preserve">
+    <value>Entrez le nom du fournisseur</value>
+  </data>
+  <data name="MsgEnterSWIFTCode" xml:space="preserve">
+    <value>Entrez le code SWIFT</value>
+  </data>
+  <data name="MsgEnterTax1Number" xml:space="preserve">
+    <value>Entrez le numéro de taxe 1</value>
+  </data>
+  <data name="MsgEnterTax2Number" xml:space="preserve">
+    <value>Entrez le numéro de taxe 2</value>
+  </data>
+  <data name="MsgEnterTax3Number" xml:space="preserve">
+    <value>Entrez le numéro de taxe 3</value>
+  </data>
+  <data name="MsgEnterTelephoneNumber" xml:space="preserve">
+    <value>Entrez le numéro de téléphone</value>
+  </data>
+  <data name="MsgEnterUnit" xml:space="preserve">
+    <value>Entrer dans l'unité</value>
+  </data>
+  <data name="MsgEnterUnitShortName" xml:space="preserve">
+    <value>Entrez le nom abrégé de l'unité</value>
+  </data>
+  <data name="MsgEnterUserName" xml:space="preserve">
+    <value>Saisissez votre nom d'utilisateur</value>
+  </data>
+  <data name="MsgEnterUserRole" xml:space="preserve">
+    <value>Entrez le rôle de l'utilisateur</value>
+  </data>
+  <data name="MsgEnterValue" xml:space="preserve">
+    <value>Entrez la valeur!</value>
+  </data>
+  <data name="MsgEnterVATNumber" xml:space="preserve">
+    <value>Entrez le numéro de TVA</value>
+  </data>
+  <data name="MsgEnterVoucherNumber" xml:space="preserve">
+    <value>Entrez le numéro du coupon</value>
+  </data>
+  <data name="MsgEnterWebsiteAddress" xml:space="preserve">
+    <value>Entrez l'adresse du site</value>
+  </data>
+  <data name="MsgEvaluationPeriodIsOver" xml:space="preserve">
+    <value>La période d'évaluation est terminée</value>
+  </data>
+  <data name="MsgExceptionOccuredAfterEdit" xml:space="preserve">
+    <value>Une exception s'est produite après l'édition</value>
+  </data>
+  <data name="MsgExceptionOccuredAfterInitialisation" xml:space="preserve">
+    <value>Une exception s'est produite après l'initialisation</value>
+  </data>
+  <data name="MsgExceptionOccuredatHyperLinkClick" xml:space="preserve">
+    <value>Une exception s'est produite lors d'un clic sur un lien hypertexte</value>
+  </data>
+  <data name="MsgExceptionOccuredWhileIntialising" xml:space="preserve">
+    <value>Une exception s'est produite lors de l'initialisation</value>
+  </data>
+  <data name="MsgExceptionOccuredWhileNewButtonClicked" xml:space="preserve">
+    <value>Une exception s'est produite lors du clic sur le nouveau bouton</value>
+  </data>
+  <data name="MsgExceptionOccuredWhileSubReportProcessing" xml:space="preserve">
+    <value>Une exception s'est produite lors du traitement du sous-rapport</value>
+  </data>
+  <data name="MsgExceptionOccurredAfterDeleting" xml:space="preserve">
+    <value>Une exception s'est produite après la suppression</value>
+  </data>
+  <data name="MsgExceptionOccurredAfterSave" xml:space="preserve">
+    <value>Une exception s'est produite après l'enregistrement</value>
+  </data>
+  <data name="MsgExceptionOccurredAfterSearching" xml:space="preserve">
+    <value>Une exception s'est produite après la recherche</value>
+  </data>
+  <data name="MsgExceptionOccurredBeforeSearching" xml:space="preserve">
+    <value>Une exception s'est produite avant la recherche</value>
+  </data>
+  <data name="MsgExceptionOccurredWhileDeleting" xml:space="preserve">
+    <value>Une exception s'est produite lors de la suppression</value>
+  </data>
+  <data name="MsgExceptionOccurredWhileDesignClick" xml:space="preserve">
+    <value>Une exception s'est produite lors d'un clic de conception</value>
+  </data>
+  <data name="MsgExceptionOccurredWhileOkButtonClicked" xml:space="preserve">
+    <value>Une exception s'est produite lorsque le bouton Ok a été cliqué</value>
+  </data>
+  <data name="MsgExceptionOccurredWhilePreviewClick" xml:space="preserve">
+    <value>Une exception s'est produite lors d'un clic sur l'aperçu</value>
+  </data>
+  <data name="MsgExceptionOccurredWhileSaving" xml:space="preserve">
+    <value>Une exception s'est produite lors de la sauvegarde</value>
+  </data>
+  <data name="MsgExceptionOccurredWhileValidating" xml:space="preserve">
+    <value>Une exception s'est produite lors de la validation</value>
+  </data>
+  <data name="MsgExcess" xml:space="preserve">
+    <value>Excès</value>
+  </data>
+  <data name="MsgExcessAmount" xml:space="preserve">
+    <value>Montant excessif</value>
+  </data>
+  <data name="MsgExchangeRate" xml:space="preserve">
+    <value>Taux de change</value>
+  </data>
+  <data name="MsgExchangeRateMustBeSelected" xml:space="preserve">
+    <value>Le taux de change doit être sélectionné!</value>
+  </data>
+  <data name="MsgExciseAmount" xml:space="preserve">
+    <value>Montant de l'accise</value>
+  </data>
+  <data name="MsgExciseDuty" xml:space="preserve">
+    <value>Droit d'accise</value>
+  </data>
+  <data name="MsgExciseDutyPercentage" xml:space="preserve">
+    <value>Droits d'accise%</value>
+  </data>
+  <data name="MsgExpiryDate" xml:space="preserve">
+    <value>Date d'expiration</value>
+  </data>
+  <data name="MsgExpiryDateShouldBeGreaterThanManufacturingDate" xml:space="preserve">
+    <value>La date de péremption doit être supérieure à la date de fabrication!</value>
+  </data>
+  <data name="MsgExRate" xml:space="preserve">
+    <value>Taux de change</value>
+  </data>
+  <data name="MsgEXStock" xml:space="preserve">
+    <value>Stock EX</value>
+  </data>
+  <data name="MsgFax" xml:space="preserve">
+    <value>Fax</value>
+  </data>
+  <data name="MsgFinancialPeriodCreation" xml:space="preserve">
+    <value>Création de période financière</value>
+  </data>
+  <data name="MsgFinancialPeriodView" xml:space="preserve">
+    <value>Vue de la période financière</value>
+  </data>
+  <data name="MsgFindHoldedRecords" xml:space="preserve">
+    <value>Rechercher des enregistrements en attente</value>
+  </data>
+  <data name="MsgFindInvoices" xml:space="preserve">
+    <value>Trouver des factures</value>
+  </data>
+  <data name="MsgFloorSales" xml:space="preserve">
+    <value>Ventes au sol</value>
+  </data>
+  <data name="MsgFloorSalesReportDetail" xml:space="preserve">
+    <value>Détail du rapport sur les ventes au sol</value>
+  </data>
+  <data name="MsgFloorSalesReportSummary" xml:space="preserve">
+    <value>Résumé du rapport sur les ventes au sol</value>
+  </data>
+  <data name="MsgForeignCurrencyCollected" xml:space="preserve">
+    <value>Monnaie étrangère collectée</value>
+  </data>
+  <data name="MsgFormType" xml:space="preserve">
+    <value>Type de formulaire</value>
+  </data>
+  <data name="MsgFreeQty" xml:space="preserve">
+    <value>Qté gratuite</value>
+  </data>
+  <data name="MsgFullAmountOfThisTransactionHasAlreadyBeenPaid" xml:space="preserve">
+    <value>Le montant total de cette transaction a déjà été payé.</value>
+  </data>
+  <data name="MsgFutureDateCannotBeUsed" xml:space="preserve">
+    <value>La date future ne peut pas être utilisée</value>
+  </data>
+  <data name="MsgGrandTotal" xml:space="preserve">
+    <value>somme finale</value>
+  </data>
+  <data name="MsgGrossAmount" xml:space="preserve">
+    <value>Montant brut</value>
+  </data>
+  <data name="MsgGroupCodeMustBeEntered" xml:space="preserve">
+    <value>Le code de groupe doit être entré</value>
+  </data>
+  <data name="MsgGroupName" xml:space="preserve">
+    <value>Nom de groupe</value>
+  </data>
+  <data name="MsgGroupNameMustBeChoosen" xml:space="preserve">
+    <value>Le nom du groupe doit être choisi</value>
+  </data>
+  <data name="MsgGroupNameMustBeEntered" xml:space="preserve">
+    <value>Le nom du groupe doit être entré</value>
+  </data>
+  <data name="MsgGroupUnder" xml:space="preserve">
+    <value>Groupe sous</value>
+  </data>
+  <data name="MsgGroupWise" xml:space="preserve">
+    <value>Groupe Sage</value>
+  </data>
+  <data name="MsgGST" xml:space="preserve">
+    <value>TPS</value>
+  </data>
+  <data name="MsgGSTNumber" xml:space="preserve">
+    <value>Numéro de TPS</value>
+  </data>
+  <data name="MsgGSTPercentage" xml:space="preserve">
+    <value>TPS%</value>
+  </data>
+  <data name="MsgGSTReport" xml:space="preserve">
+    <value>Rapport de la TPS</value>
+  </data>
+  <data name="MsgGSTValue" xml:space="preserve">
+    <value>Valeur de la TPS</value>
+  </data>
+  <data name="Msgid" xml:space="preserve">
+    <value>identifiant</value>
+  </data>
+  <data name="MsgIFSC" xml:space="preserve">
+    <value>IFSC</value>
+  </data>
+  <data name="MsgIFSCCode" xml:space="preserve">
+    <value>Code IFSC</value>
+  </data>
+  <data name="MsgIGSTAmount" xml:space="preserve">
+    <value>Montant IGST</value>
+  </data>
+  <data name="MsgInactive" xml:space="preserve">
+    <value>Inactif</value>
+  </data>
+  <data name="MsgInclusiveRate" xml:space="preserve">
+    <value>Tarif Inclusif</value>
+  </data>
+  <data name="MsgInstrumentDate" xml:space="preserve">
+    <value>Date de l'instrument</value>
+  </data>
+  <data name="MsgInstrumentNumber" xml:space="preserve">
+    <value>Numéro d'instrument</value>
+  </data>
+  <data name="MsgInstrumentNumberMustBeEntered" xml:space="preserve">
+    <value>Le numéro d'instrument doit être entré!</value>
+  </data>
+  <data name="MsgInstrumentStatus" xml:space="preserve">
+    <value>Statut de l'instrument</value>
+  </data>
+  <data name="MsgInstrumentType" xml:space="preserve">
+    <value>Type d'instrument</value>
+  </data>
+  <data name="MsgInvalidBudgetPeriod" xml:space="preserve">
+    <value>Période budgétaire invalide!</value>
+  </data>
+  <data name="MsgInvalidEmailAddress" xml:space="preserve">
+    <value>Adresse e-mail invalide</value>
+  </data>
+  <data name="MsgInvalidEndPoint" xml:space="preserve">
+    <value>Point de fin non valide!</value>
+  </data>
+  <data name="MsgInvalidMobileNumber" xml:space="preserve">
+    <value>Numéro de portable invalide</value>
+  </data>
+  <data name="MsgInvalidPaymentAmount" xml:space="preserve">
+    <value>Montant du paiement invalide!</value>
+  </data>
+  <data name="MsgInvalidPeriod" xml:space="preserve">
+    <value>Période invalide!</value>
+  </data>
+  <data name="MsgInvalidPincode" xml:space="preserve">
+    <value>Code PIN invalide</value>
+  </data>
+  <data name="MsgInvalidPoint" xml:space="preserve">
+    <value>Point invalide!</value>
+  </data>
+  <data name="MsgInvalidPointExpiry" xml:space="preserve">
+    <value>Expiration de point invalide!</value>
+  </data>
+  <data name="MsgInvalidStartPoint" xml:space="preserve">
+    <value>Point de départ invalide!</value>
+  </data>
+  <data name="MsgInvalidStatus" xml:space="preserve">
+    <value>Statut invalide</value>
+  </data>
+  <data name="MsgInvoiceDate" xml:space="preserve">
+    <value>Date de facturation</value>
+  </data>
+  <data name="MsgInvoiceNumber" xml:space="preserve">
+    <value>Numéro de facture</value>
+  </data>
+  <data name="MsgIsInclusive" xml:space="preserve">
+    <value>Est inclusif</value>
+  </data>
+  <data name="MsgIsLoginBranch" xml:space="preserve">
+    <value>Est connecté</value>
+  </data>
+  <data name="MsgIsRangeApplicable" xml:space="preserve">
+    <value>La plage est-elle applicable?</value>
+  </data>
+  <data name="MsgIssue" xml:space="preserve">
+    <value>Problème</value>
+  </data>
+  <data name="MsgIsUserDefined" xml:space="preserve">
+    <value>Est défini par l'utilisateur</value>
+  </data>
+  <data name="MsgItemNote" xml:space="preserve">
+    <value>Note d'article</value>
+  </data>
+  <data name="MsgJournalEntry" xml:space="preserve">
+    <value>Entrée de journal</value>
+  </data>
+  <data name="MsgjournalEntryDifferenceIsNotZeroVoucherCannotBeSaved" xml:space="preserve">
+    <value>La différence d’entrée au journal n’est pas nulle, le voucher ne peut pas être sauvegardé!</value>
+  </data>
+  <data name="MsgLedgerCode" xml:space="preserve">
+    <value>Code de grand livre</value>
+  </data>
+  <data name="MsgLedgerCodeMustBeEntered" xml:space="preserve">
+    <value>Le code de grand livre doit être entré!</value>
+  </data>
+  <data name="MsgLedgerName" xml:space="preserve">
+    <value>Nom du grand livre</value>
+  </data>
+  <data name="MsgLedgerNameMustBeChoosen" xml:space="preserve">
+    <value>Le nom du grand livre doit être choisi!</value>
+  </data>
+  <data name="MsgLedgerNameMustBeEntered" xml:space="preserve">
+    <value>Le nom du grand livre doit être entré!</value>
+  </data>
+  <data name="MsgLedgerReport" xml:space="preserve">
+    <value>Rapport de grand livre</value>
+  </data>
+  <data name="MsgLessSlab" xml:space="preserve">
+    <value>Moins de dalle</value>
+  </data>
+  <data name="MsgLicenseNo" xml:space="preserve">
+    <value>Numéro de licence</value>
+  </data>
+  <data name="MsgLicenseNumber" xml:space="preserve">
+    <value>Numéro de licence</value>
+  </data>
+  <data name="MsgLocationID" xml:space="preserve">
+    <value>ID de lieu</value>
+  </data>
+  <data name="MsgLoginNameMustBeEntered" xml:space="preserve">
+    <value>Le nom d'utilisateur doit être entré!</value>
+  </data>
+  <data name="MsgLoginUserCreation" xml:space="preserve">
+    <value>Création d'utilisateur de connexion</value>
+  </data>
+  <data name="MsgLoginUserView" xml:space="preserve">
+    <value>Login User View</value>
+  </data>
+  <data name="MsgLoyaltyDiscount" xml:space="preserve">
+    <value>Remise de fidélité</value>
+  </data>
+  <data name="MsgMandatoryFieldsShouldNotBeBlank" xml:space="preserve">
+    <value>Les champs obligatoires ne doivent pas être vides!</value>
+  </data>
+  <data name="MsgManufacturer" xml:space="preserve">
+    <value>Fabricant</value>
+  </data>
+  <data name="MsgManufacturerCreation" xml:space="preserve">
+    <value>Création du fabricant</value>
+  </data>
+  <data name="MsgManufacturingDate" xml:space="preserve">
+    <value>Date de fabrication</value>
+  </data>
+  <data name="MsgManufaturerView" xml:space="preserve">
+    <value>Manufaturer Voir</value>
+  </data>
+  <data name="MsgMasterType" xml:space="preserve">
+    <value>Type de maître</value>
+  </data>
+  <data name="MsgMasterTypeCreation" xml:space="preserve">
+    <value>Création du type de maître</value>
+  </data>
+  <data name="MsgMasterTypeMustBeSelected" xml:space="preserve">
+    <value>Le type de maître doit être sélectionné!</value>
+  </data>
+  <data name="MsgMasterValueCreation" xml:space="preserve">
+    <value>Création de valeur maîtresse</value>
+  </data>
+  <data name="MsgMasterValueView" xml:space="preserve">
+    <value>Master Value View</value>
+  </data>
+  <data name="MsgMaterialReceipt" xml:space="preserve">
+    <value>Réception du matériel</value>
+  </data>
+  <data name="MsgMaterialReceiptReportDetail" xml:space="preserve">
+    <value>Détail du rapport de réception d'article</value>
+  </data>
+  <data name="MsgMaterialReceiptReportSummary" xml:space="preserve">
+    <value>Résumé du rapport de réception du matériel</value>
+  </data>
+  <data name="MsgMaximum" xml:space="preserve">
+    <value>Maximum</value>
+  </data>
+  <data name="MsgMerchantAccount" xml:space="preserve">
+    <value>Compte marchand</value>
+  </data>
+  <data name="MsgMICRCode" xml:space="preserve">
+    <value>Code MICR</value>
+  </data>
+  <data name="MsgMinimum" xml:space="preserve">
+    <value>Le minimum</value>
+  </data>
+  <data name="MsgMinimumBalance" xml:space="preserve">
+    <value>La balance minimum</value>
+  </data>
+  <data name="MsgMinimumSalesRate" xml:space="preserve">
+    <value>Taux de vente minimum</value>
+  </data>
+  <data name="MsgMobile" xml:space="preserve">
+    <value>Mobile</value>
+  </data>
+  <data name="MsgMobileNumber" xml:space="preserve">
+    <value>Numéro de portable</value>
+  </data>
+  <data name="MsgMobileNumberMustBeEntered" xml:space="preserve">
+    <value>Le numéro de portable doit être entré!</value>
+  </data>
+  <data name="MsgMode" xml:space="preserve">
+    <value>Mode</value>
+  </data>
+  <data name="MsgModifiedDate" xml:space="preserve">
+    <value>Date modifiée</value>
+  </data>
+  <data name="MsgMonthName" xml:space="preserve">
+    <value>Nom du mois</value>
+  </data>
+  <data name="MsgMRP" xml:space="preserve">
+    <value>Prix ​​de détail maximum</value>
+  </data>
+  <data name="MsgMRStock" xml:space="preserve">
+    <value>MR Stock</value>
+  </data>
+  <data name="MsgMultiRate" xml:space="preserve">
+    <value>Multi-taux</value>
+  </data>
+  <data name="MsgMultiRateCreation" xml:space="preserve">
+    <value>Création multi-taux</value>
+  </data>
+  <data name="MsgMultiRateView" xml:space="preserve">
+    <value>Vue multi-taux</value>
+  </data>
+  <data name="MsgMustBeEntered" xml:space="preserve">
+    <value>Doit être entré!</value>
+  </data>
+  <data name="MsgMustbeSelected" xml:space="preserve">
+    <value>Doit être sélectionné!</value>
+  </data>
+  <data name="MsgName" xml:space="preserve">
+    <value>prénom</value>
+  </data>
+  <data name="MsgNameCanotBeDuplicate" xml:space="preserve">
+    <value>Le nom ne peut pas être dupliqué!</value>
+  </data>
+  <data name="MsgNameMustBeEntered" xml:space="preserve">
+    <value>Le nom doit être entré!</value>
+  </data>
+  <data name="MsgNameMustBeSpecified" xml:space="preserve">
+    <value>Le nom doit être spécifié!</value>
+  </data>
+  <data name="MsgNarration" xml:space="preserve">
+    <value>Narration</value>
+  </data>
+  <data name="MsgNetAmount" xml:space="preserve">
+    <value>Montant net</value>
+  </data>
+  <data name="MsgNonStockItem" xml:space="preserve">
+    <value>Article non en stock</value>
+  </data>
+  <data name="MsgNoOfDecimals" xml:space="preserve">
+    <value>Nombre de décimales</value>
+  </data>
+  <data name="MsgNoOfDecimalsHasBeenChangedDoYouWantToUpdateThisInAllTransactions" xml:space="preserve">
+    <value>Le nombre de décimales a été changé, voulez-vous le mettre à jour dans toutes les transactions?</value>
+  </data>
+  <data name="MsgNote1" xml:space="preserve">
+    <value>Note 1</value>
+  </data>
+  <data name="MsgNote2" xml:space="preserve">
+    <value>Note 2</value>
+  </data>
+  <data name="MsgNote3" xml:space="preserve">
+    <value>Note 3</value>
+  </data>
+  <data name="MsgNote4" xml:space="preserve">
+    <value>Note 4</value>
+  </data>
+  <data name="MsgNote5" xml:space="preserve">
+    <value>Note 5</value>
+  </data>
+  <data name="MsgNotes" xml:space="preserve">
+    <value>Remarques</value>
+  </data>
+  <data name="MsgOf" xml:space="preserve">
+    <value>de</value>
+  </data>
+  <data name="MsgOKF12" xml:space="preserve">
+    <value>OK [F12]</value>
+  </data>
+  <data name="MsgOnlinePayment" xml:space="preserve">
+    <value>Paiement en ligne</value>
+  </data>
+  <data name="MsgOpen" xml:space="preserve">
+    <value>Ouvrir</value>
+  </data>
+  <data name="MsgOpeningBalance" xml:space="preserve">
+    <value>Solde d'ouverture</value>
+  </data>
+  <data name="MsgOpeningBalanceOf" xml:space="preserve">
+    <value>Solde d'ouverture de</value>
+  </data>
+  <data name="MsgOpeningStock" xml:space="preserve">
+    <value>Stock d'ouverture</value>
+  </data>
+  <data name="MsgOSStock" xml:space="preserve">
+    <value>Stock d'ouverture</value>
+  </data>
+  <data name="MsgOtherDetails" xml:space="preserve">
+    <value>Autres détails</value>
+  </data>
+  <data name="MsgPageNumber" xml:space="preserve">
+    <value>Numéro de page :</value>
+  </data>
+  <data name="MsgPaid" xml:space="preserve">
+    <value>Payé</value>
+  </data>
+  <data name="MsgPaidAmount" xml:space="preserve">
+    <value>Montant payé</value>
+  </data>
+  <data name="MsgParentRole" xml:space="preserve">
+    <value>Rôle parent</value>
+  </data>
+  <data name="MsgParentRoleMustBeSelected" xml:space="preserve">
+    <value>Le rôle parent doit être sélectionné!</value>
+  </data>
+  <data name="MsgParticulars" xml:space="preserve">
+    <value>Les détails</value>
+  </data>
+  <data name="MsgParty" xml:space="preserve">
+    <value>Fête</value>
+  </data>
+  <data name="MsgPartyAndSupplier" xml:space="preserve">
+    <value>Partie et fournisseur</value>
+  </data>
+  <data name="MsgPartyBalance" xml:space="preserve">
+    <value>Solde de fête</value>
+  </data>
+  <data name="MsgPartyCode" xml:space="preserve">
+    <value>Code du parti</value>
+  </data>
+  <data name="MsgPartyCreation" xml:space="preserve">
+    <value>Création de fête</value>
+  </data>
+  <data name="MsgPartyDetails" xml:space="preserve">
+    <value>Détails de la fête</value>
+  </data>
+  <data name="MsgPartyGroup" xml:space="preserve">
+    <value>Groupe de fête</value>
+  </data>
+  <data name="MsgPartyName" xml:space="preserve">
+    <value>Nom de la fête</value>
+  </data>
+  <data name="MsgPartyorCashMustBeSelected" xml:space="preserve">
+    <value>La fête ou l'argent doit être sélectionné!</value>
+  </data>
+  <data name="MsgPartysName" xml:space="preserve">
+    <value>Nom de Partys</value>
+  </data>
+  <data name="MsgPartySupplierGroup" xml:space="preserve">
+    <value>Groupe de fournisseurs</value>
+  </data>
+  <data name="MsgPartySupplierMustBeSelected" xml:space="preserve">
+    <value>La partie / le fournisseur doit être sélectionné!</value>
+  </data>
+  <data name="MsgPartysVno" xml:space="preserve">
+    <value>Numéro de chèque du parti</value>
+  </data>
+  <data name="MsgPartyView" xml:space="preserve">
+    <value>Vue de fête</value>
+  </data>
+  <data name="MsgPartyVoucherDate" xml:space="preserve">
+    <value>Date du bon de fête</value>
+  </data>
+  <data name="MsgPassword" xml:space="preserve">
+    <value>Mot de passe</value>
+  </data>
+  <data name="MsgPasswordMustBeConfirmed" xml:space="preserve">
+    <value>Le mot de passe doit être confirmé!</value>
+  </data>
+  <data name="MsgPasswordMustBeEntered" xml:space="preserve">
+    <value>Le mot de passe doit être entré!</value>
+  </data>
+  <data name="MsgPayments" xml:space="preserve">
+    <value>Paiements</value>
+  </data>
+  <data name="MsgPaytmPayment" xml:space="preserve">
+    <value>Paiement Paytm</value>
+  </data>
+  <data name="MsgPendingOrderReport" xml:space="preserve">
+    <value>Rapport de commande en attente</value>
+  </data>
+  <data name="MsgPercentageMustBeEntered" xml:space="preserve">
+    <value>Le pourcentage doit être entré!</value>
+  </data>
+  <data name="MsgPeriod" xml:space="preserve">
+    <value>Période</value>
+  </data>
+  <data name="MsgPeriodMustBeSelected" xml:space="preserve">
+    <value>La période doit être sélectionnée!</value>
+  </data>
+  <data name="MsgPeriodNameMustBeEntered" xml:space="preserve">
+    <value>Le nom de la période doit être entré!</value>
+  </data>
+  <data name="MsgPhoneNumber" xml:space="preserve">
+    <value>Numéro de téléphone</value>
+  </data>
+  <data name="MsgPIStock" xml:space="preserve">
+    <value>Stock PI</value>
+  </data>
+  <data name="MsgPointSettingsAlreadyExist" xml:space="preserve">
+    <value>Les réglages de points existent déjà!</value>
+  </data>
+  <data name="MsgPOSReportDetail" xml:space="preserve">
+    <value>Détail du rapport de PDV</value>
+  </data>
+  <data name="MsgPOSReportSummary" xml:space="preserve">
+    <value>Résumé du rapport de PDV</value>
+  </data>
+  <data name="MsgPOSSales" xml:space="preserve">
+    <value>Ventes aux points de vente</value>
+  </data>
+  <data name="MsgPostalCode" xml:space="preserve">
+    <value>code postal</value>
+  </data>
+  <data name="MsgPostDatedChequeAmount" xml:space="preserve">
+    <value>Montant du chèque postdaté</value>
+  </data>
+  <data name="MsgPostDatedCheques" xml:space="preserve">
+    <value>Chèques postdatés</value>
+  </data>
+  <data name="MsgPostDatedChequesReport" xml:space="preserve">
+    <value>Rapport de contrôles postdatés</value>
+  </data>
+  <data name="MsgProductCode" xml:space="preserve">
+    <value>Code produit</value>
+  </data>
+  <data name="MsgProductCreation" xml:space="preserve">
+    <value>Création de produit</value>
+  </data>
+  <data name="MsgProductDetails" xml:space="preserve">
+    <value>détails du produit</value>
+  </data>
+  <data name="MsgProductGroup" xml:space="preserve">
+    <value>Groupe de produits</value>
+  </data>
+  <data name="MsgProductGroupCreation" xml:space="preserve">
+    <value>Création de groupe de produits</value>
+  </data>
+  <data name="MsgProductGroupMustBeSelected" xml:space="preserve">
+    <value>Le groupe de produits doit être sélectionné</value>
+  </data>
+  <data name="MsgProductGroupView" xml:space="preserve">
+    <value>Vue du groupe de produits</value>
+  </data>
+  <data name="MsgProductName" xml:space="preserve">
+    <value>Nom du produit</value>
+  </data>
+  <data name="MsgProductNameMustBeEntered" xml:space="preserve">
+    <value>Le nom du produit doit être entré</value>
+  </data>
+  <data name="MsgProductRates" xml:space="preserve">
+    <value>Prix ​​du produit</value>
+  </data>
+  <data name="MsgProductSlab" xml:space="preserve">
+    <value>Dalle de produit</value>
+  </data>
+  <data name="MsgProductView" xml:space="preserve">
+    <value>Vue du produit</value>
+  </data>
+  <data name="MsgProfitReport" xml:space="preserve">
+    <value>Rapport de profit</value>
+  </data>
+  <data name="MsgPRStock" xml:space="preserve">
+    <value>Stock de PR</value>
+  </data>
+  <data name="MsgPurchase" xml:space="preserve">
+    <value>achat</value>
+  </data>
+  <data name="MsgPurchaseAccountMustBeSelected" xml:space="preserve">
+    <value>Compte d'achat doit être sélectionné!</value>
+  </data>
+  <data name="MsgPurchaseEstimation" xml:space="preserve">
+    <value>Estimation d'achat</value>
+  </data>
+  <data name="MsgPurchaseEstimationReportDetail" xml:space="preserve">
+    <value>Détail du rapport d'estimation d'achat</value>
+  </data>
+  <data name="MsgPurchaseEstimationReportSummary" xml:space="preserve">
+    <value>Résumé du rapport d'estimation d'achat</value>
+  </data>
+  <data name="MsgPurchaseInvoice" xml:space="preserve">
+    <value>Facture d'achat</value>
+  </data>
+  <data name="MsgPurchaseOrder" xml:space="preserve">
+    <value>Bon de commande</value>
+  </data>
+  <data name="MsgPurchaseOrderReportDetail" xml:space="preserve">
+    <value>Détail du rapport de commande</value>
+  </data>
+  <data name="MsgPurchaseOrderReportSummary" xml:space="preserve">
+    <value>Résumé du rapport de commande</value>
+  </data>
+  <data name="MsgPurchaseRate" xml:space="preserve">
+    <value>Taux d'achat</value>
+  </data>
+  <data name="MsgPurchaseReportDetail" xml:space="preserve">
+    <value>Détail du rapport d'achat</value>
+  </data>
+  <data name="MsgPurchaseReportSummary" xml:space="preserve">
+    <value>Résumé du rapport d'achat</value>
+  </data>
+  <data name="MsgPurchaseReturn" xml:space="preserve">
+    <value>Retour d'achat</value>
+  </data>
+  <data name="MsgPurchaseReturnReportDetail" xml:space="preserve">
+    <value>Détail du rapport de retour d'achat</value>
+  </data>
+  <data name="MsgPurchaseReturnReportSummary" xml:space="preserve">
+    <value>Résumé du rapport de retour d'achat</value>
+  </data>
+  <data name="MsgPurchaseType" xml:space="preserve">
+    <value>type d'achat</value>
+  </data>
+  <data name="MsgPurchaseTypeMustBeSelected" xml:space="preserve">
+    <value>Le type d'achat doit être sélectionné!</value>
+  </data>
+  <data name="MsgPurchaseUnit" xml:space="preserve">
+    <value>Unité d'achat</value>
+  </data>
+  <data name="MsgQRCode" xml:space="preserve">
+    <value>QR Code</value>
+  </data>
+  <data name="MsgQty" xml:space="preserve">
+    <value>Qté</value>
+  </data>
+  <data name="MsgQtyMustBeEntered" xml:space="preserve">
+    <value>La quantité doit être entrée!</value>
+  </data>
+  <data name="MsgQuantity" xml:space="preserve">
+    <value>Quantité</value>
+  </data>
+  <data name="MsgRangeAlreadyExist" xml:space="preserve">
+    <value>La gamme existe déjà!</value>
+  </data>
+  <data name="MsgRangeFrom" xml:space="preserve">
+    <value>Plage de</value>
+  </data>
+  <data name="MsgRangeOrStartValueAlreadyExist" xml:space="preserve">
+    <value>La plage ou la valeur initiale existe déjà</value>
+  </data>
+  <data name="MsgRangeTo" xml:space="preserve">
+    <value>Portée à</value>
+  </data>
+  <data name="MsgRate" xml:space="preserve">
+    <value>Taux</value>
+  </data>
+  <data name="MsgRateIsAlreadySetForThisConfiguration" xml:space="preserve">
+    <value>Le tarif est déjà défini pour cette configuration</value>
+  </data>
+  <data name="MsgRateMustBeEntered" xml:space="preserve">
+    <value>Le taux doit être entré!</value>
+  </data>
+  <data name="MsgRateMustBeGreaterThanZero" xml:space="preserve">
+    <value>Le taux doit être supérieur à zéro!</value>
+  </data>
+  <data name="MsgRateName" xml:space="preserve">
+    <value>Nom du taux</value>
+  </data>
+  <data name="MsgReceipt" xml:space="preserve">
+    <value>Le reçu</value>
+  </data>
+  <data name="MsgReceipts" xml:space="preserve">
+    <value>Recettes</value>
+  </data>
+  <data name="MsgReceiptTypeMustBeSelected" xml:space="preserve">
+    <value>Le type de reçu doit être sélectionné!</value>
+  </data>
+  <data name="MsgRecordNotFound" xml:space="preserve">
+    <value>Enregistrement non trouvé!</value>
+  </data>
+  <data name="MsgRecordSavedSuccessfully" xml:space="preserve">
+    <value>Enregistrement enregistré avec succès!</value>
+  </data>
+  <data name="MsgRecordUpdatedSuccessfully" xml:space="preserve">
+    <value>Record mis à jour avec succès!</value>
+  </data>
+  <data name="MsgReEnterPassword" xml:space="preserve">
+    <value>Retaper le mot de passe</value>
+  </data>
+  <data name="MsgReferenceExistCouldNotBeDeleted" xml:space="preserve">
+    <value>Référence existe, ne peut pas être supprimé!</value>
+  </data>
+  <data name="MsgRefresh" xml:space="preserve">
+    <value>Rafraîchir</value>
+  </data>
+  <data name="MsgRemarks" xml:space="preserve">
+    <value>Remarques</value>
+  </data>
+  <data name="MsgReOrder" xml:space="preserve">
+    <value>Re commande</value>
+  </data>
+  <data name="MsgReturnQtyCannotbeGreaterThanActualQty" xml:space="preserve">
+    <value>La quantité retournée ne peut être supérieure à la quantité réelle!</value>
+  </data>
+  <data name="MsgRevCFValueShouldNotBeEqualToOrLessThanZero" xml:space="preserve">
+    <value>La valeur du facteur de conversion inverse ne doit pas être inférieure ou égale à zéro!</value>
+  </data>
+  <data name="MsgReverseCF" xml:space="preserve">
+    <value>Facteur de conversion inverse</value>
+  </data>
+  <data name="MsgRRMRNO" xml:space="preserve">
+    <value>RRMRNO</value>
+  </data>
+  <data name="MsgSalesAccountMustBeSelected" xml:space="preserve">
+    <value>Le compte de vente doit être sélectionné!</value>
+  </data>
+  <data name="MsgSalesEstimation" xml:space="preserve">
+    <value>Estimation des ventes</value>
+  </data>
+  <data name="MsgSalesEstimationReportDetail" xml:space="preserve">
+    <value>Détail du rapport d'estimation des ventes</value>
+  </data>
+  <data name="MsgSalesEstimationReportSummary" xml:space="preserve">
+    <value>Résumé du rapport d'estimation des ventes</value>
+  </data>
+  <data name="MsgSalesHistory" xml:space="preserve">
+    <value>Histoire des ventes</value>
+  </data>
+  <data name="MsgSalesInvoice" xml:space="preserve">
+    <value>Facture de vente</value>
+  </data>
+  <data name="MsgSalesman" xml:space="preserve">
+    <value>Vendeur</value>
+  </data>
+  <data name="MsgSalesManMustBeSelected" xml:space="preserve">
+    <value>Sales Man doit être sélectionné!</value>
+  </data>
+  <data name="MsgSalesOrder" xml:space="preserve">
+    <value>Commande client</value>
+  </data>
+  <data name="MsgSalesOrderReportDetail" xml:space="preserve">
+    <value>Détail du rapport de commande client</value>
+  </data>
+  <data name="MsgSalesOrderReportSummary" xml:space="preserve">
+    <value>Résumé du rapport de commande client</value>
+  </data>
+  <data name="MsgSalesRate" xml:space="preserve">
+    <value>Taux de vente</value>
+  </data>
+  <data name="MsgSalesReportDetail" xml:space="preserve">
+    <value>Détail du rapport de vente</value>
+  </data>
+  <data name="MsgSalesReportSummary" xml:space="preserve">
+    <value>Résumé du rapport de vente</value>
+  </data>
+  <data name="MsgSalesReportSummary1" xml:space="preserve">
+    <value>Résumé du rapport de vente</value>
+  </data>
+  <data name="MsgSalesReturn" xml:space="preserve">
+    <value>Retour des ventes</value>
+  </data>
+  <data name="MsgSalesReturnHistory" xml:space="preserve">
+    <value>Historique des retours</value>
+  </data>
+  <data name="MsgSalesReturnReportDetail" xml:space="preserve">
+    <value>Détail du rapport de retour des ventes</value>
+  </data>
+  <data name="MsgSalesReturnReportSummary" xml:space="preserve">
+    <value>Résumé du rapport de retour des ventes</value>
+  </data>
+  <data name="MsgSalesType" xml:space="preserve">
+    <value>Type de vente</value>
+  </data>
+  <data name="MsgSalesTypeMustbBeSelected" xml:space="preserve">
+    <value>Le type de vente doit être sélectionné!</value>
+  </data>
+  <data name="MsgSalesUnit" xml:space="preserve">
+    <value>Unité de vente</value>
+  </data>
+  <data name="MsgSanctioned" xml:space="preserve">
+    <value>Sanctionné</value>
+  </data>
+  <data name="MsgSanctionedVouchers" xml:space="preserve">
+    <value>Bons d'achat sanctionnés:</value>
+  </data>
+  <data name="MsgSanctioningRequired" xml:space="preserve">
+    <value>Sanction requise!</value>
+  </data>
+  <data name="MsgSavedSucessfully" xml:space="preserve">
+    <value>Sauvé avec succès!</value>
+  </data>
+  <data name="MsgSaveInvoiceBeforePrint" xml:space="preserve">
+    <value>Enregistrer la facture avant impression!</value>
+  </data>
+  <data name="MsgScanOrEnterBarcodeNumber" xml:space="preserve">
+    <value>Scannez ou entrez le numéro de code à barres</value>
+  </data>
+  <data name="MsgScanOrEnterQRCode" xml:space="preserve">
+    <value>Scannez ou entrez le code QR</value>
+  </data>
+  <data name="MsgSelect" xml:space="preserve">
+    <value>Sélectionner</value>
+  </data>
+  <data name="MsgSelectCustomerF3" xml:space="preserve">
+    <value>Sélectionnez le client [F3]</value>
+  </data>
+  <data name="MsgSelectDepoF5" xml:space="preserve">
+    <value>Sélectionnez Dépôt [F5]</value>
+  </data>
+  <data name="MsgSelectEmployeeType" xml:space="preserve">
+    <value>Sélectionnez le type d'employé</value>
+  </data>
+  <data name="MsgServiceMan" xml:space="preserve">
+    <value>Militaire</value>
+  </data>
+  <data name="MsgServicePurchase" xml:space="preserve">
+    <value>Achat de service</value>
+  </data>
+  <data name="MsgServicePurchaseAccountMustBeSelected" xml:space="preserve">
+    <value>Compte d'achat de service doit être sélectionné!</value>
+  </data>
+  <data name="MsgServicePurchaseInvoice" xml:space="preserve">
+    <value>Facture d'achat de service</value>
+  </data>
+  <data name="MsgServicePurchaseOrder" xml:space="preserve">
+    <value>Commande d'achat de service</value>
+  </data>
+  <data name="MsgServicePurchaseTypeMustBeSelected" xml:space="preserve">
+    <value>Le type d'achat de service doit être sélectionné!</value>
+  </data>
+  <data name="MsgServiceSales" xml:space="preserve">
+    <value>Service de vente</value>
+  </data>
+  <data name="MsgServiceSalesInvoice" xml:space="preserve">
+    <value>Facture de vente de service</value>
+  </data>
+  <data name="MsgServiceSalesOrder" xml:space="preserve">
+    <value>Commande client</value>
+  </data>
+  <data name="MsgServiceSalesType" xml:space="preserve">
+    <value>Type de vente de service</value>
+  </data>
+  <data name="MsgServiceTypeMustBeSelected" xml:space="preserve">
+    <value>Le type de service doit être sélectionné!</value>
+  </data>
+  <data name="MsgSessionClosed" xml:space="preserve">
+    <value>Session fermée!</value>
+  </data>
+  <data name="MsgSessionLocked" xml:space="preserve">
+    <value>Session verrouillée!</value>
+  </data>
+  <data name="MsgSessionMustBeChosen" xml:space="preserve">
+    <value>La session doit être choisie!</value>
+  </data>
+  <data name="MsgSetStatusAsActive" xml:space="preserve">
+    <value>Définir le statut comme actif</value>
+  </data>
+  <data name="MsgSetStatusAsInactive" xml:space="preserve">
+    <value>Définir le statut comme inactif</value>
+  </data>
+  <data name="MsgSettingsApplied" xml:space="preserve">
+    <value>Paramètres appliqués.</value>
+  </data>
+  <data name="MsgSGSTAmount" xml:space="preserve">
+    <value>Montant SGST</value>
+  </data>
+  <data name="MsgShippingAddress" xml:space="preserve">
+    <value>Adresse de livraison</value>
+  </data>
+  <data name="MsgShippingAddress1" xml:space="preserve">
+    <value>Adresse de livraison 1</value>
+  </data>
+  <data name="MsgShippingAddress2" xml:space="preserve">
+    <value>Adresse de livraison 2</value>
+  </data>
+  <data name="MsgShippingAddress3" xml:space="preserve">
+    <value>Adresse de livraison 3</value>
+  </data>
+  <data name="MsgShippingContactPerson" xml:space="preserve">
+    <value>Expédition Personne de contact</value>
+  </data>
+  <data name="MsgShippingDetails" xml:space="preserve">
+    <value>Les détails d'expédition</value>
+  </data>
+  <data name="MsgShippingPhoneNumber" xml:space="preserve">
+    <value>Numéro de téléphone d'expédition</value>
+  </data>
+  <data name="MsgShippingRemarks" xml:space="preserve">
+    <value>Remarques d'expédition</value>
+  </data>
+  <data name="MsgShortage" xml:space="preserve">
+    <value>Pénurie</value>
+  </data>
+  <data name="MsgShortNameMustBeEntered" xml:space="preserve">
+    <value>Nom abrégé doit être entré!</value>
+  </data>
+  <data name="MsgSHStock" xml:space="preserve">
+    <value>Stock de SH</value>
+  </data>
+  <data name="MsgSIStock" xml:space="preserve">
+    <value>Stock SI</value>
+  </data>
+  <data name="MsgSlab" xml:space="preserve">
+    <value>Dalle</value>
+  </data>
+  <data name="MsgSlabCreation" xml:space="preserve">
+    <value>Création de dalle</value>
+  </data>
+  <data name="MsgSlabDiscount" xml:space="preserve">
+    <value>Réduction de dalle</value>
+  </data>
+  <data name="MsgSlabType" xml:space="preserve">
+    <value>Type de dalle</value>
+  </data>
+  <data name="MsgSlabTypeShouldBeSpecified" xml:space="preserve">
+    <value>Le type de dalle doit être spécifié!</value>
+  </data>
+  <data name="MsgSlabValue" xml:space="preserve">
+    <value>Valeur de la dalle</value>
+  </data>
+  <data name="MsgSlabView" xml:space="preserve">
+    <value>Dalle Voir</value>
+  </data>
+  <data name="MsgSourceCurrencyMustBeSelected" xml:space="preserve">
+    <value>La devise source doit être sélectionnée!</value>
+  </data>
+  <data name="MsgSpecialDiscount" xml:space="preserve">
+    <value>Remise spéciale</value>
+  </data>
+  <data name="MsgSpecifyRangeFrom" xml:space="preserve">
+    <value>Spécifiez la plage de</value>
+  </data>
+  <data name="MsgSpecifyRangeTo" xml:space="preserve">
+    <value>Spécifiez la plage à</value>
+  </data>
+  <data name="MsgSRStock" xml:space="preserve">
+    <value>Stock de SR</value>
+  </data>
+  <data name="MsgStartDate" xml:space="preserve">
+    <value>Date de début</value>
+  </data>
+  <data name="MsgStartingDate" xml:space="preserve">
+    <value>Date de début</value>
+  </data>
+  <data name="MsgStartPointMustBeEntered" xml:space="preserve">
+    <value>Le point de départ doit être entré!</value>
+  </data>
+  <data name="MsgStartValueAndEndValueMustBeEntered" xml:space="preserve">
+    <value>La valeur initiale et la valeur finale doivent être entrées</value>
+  </data>
+  <data name="MsgStartValueCanotBeGreaterThanEndValue" xml:space="preserve">
+    <value>La valeur initiale ne peut être supérieure à la valeur finale!</value>
+  </data>
+  <data name="MsgState" xml:space="preserve">
+    <value>Etat</value>
+  </data>
+  <data name="MsgStatus" xml:space="preserve">
+    <value>Statut</value>
+  </data>
+  <data name="MsgStock" xml:space="preserve">
+    <value>Stock</value>
+  </data>
+  <data name="MsgStock1" xml:space="preserve">
+    <value>Stock 1</value>
+  </data>
+  <data name="MsgStock2" xml:space="preserve">
+    <value>Stock 2</value>
+  </data>
+  <data name="MsgStock3" xml:space="preserve">
+    <value>Stock 3</value>
+  </data>
+  <data name="MsgStock4" xml:space="preserve">
+    <value>Stock 4</value>
+  </data>
+  <data name="MsgStock5" xml:space="preserve">
+    <value>Stock 5</value>
+  </data>
+  <data name="MsgStock6" xml:space="preserve">
+    <value>Stock 6</value>
+  </data>
+  <data name="MsgStockAgeingReport" xml:space="preserve">
+    <value>Rapport de vieillissement de stock</value>
+  </data>
+  <data name="MsgStockLedgerReport" xml:space="preserve">
+    <value>Registre des stocks</value>
+  </data>
+  <data name="MsgStockLevel" xml:space="preserve">
+    <value>Niveau de stock</value>
+  </data>
+  <data name="MsgStockListReport" xml:space="preserve">
+    <value>Rapport d'inventaire</value>
+  </data>
+  <data name="MsgStockValuationReport" xml:space="preserve">
+    <value>Rapport d'évaluation des stocks</value>
+  </data>
+  <data name="MsgStockValue" xml:space="preserve">
+    <value>Valeur de l'action</value>
+  </data>
+  <data name="MsgStockValue1" xml:space="preserve">
+    <value>Valeur de stock 1</value>
+  </data>
+  <data name="MsgStockValue2" xml:space="preserve">
+    <value>Valeur du stock 2</value>
+  </data>
+  <data name="MsgStockValue3" xml:space="preserve">
+    <value>Valeur du stock 3</value>
+  </data>
+  <data name="MsgStockValue4" xml:space="preserve">
+    <value>Valeur du stock 4</value>
+  </data>
+  <data name="MsgStockValue5" xml:space="preserve">
+    <value>Valeur du stock 5</value>
+  </data>
+  <data name="MsgStockValue6" xml:space="preserve">
+    <value>Valeur du stock 6</value>
+  </data>
+  <data name="MsgSupplierCode" xml:space="preserve">
+    <value>Code fournisseur</value>
+  </data>
+  <data name="MsgSupplierCreation" xml:space="preserve">
+    <value>Création de fournisseur</value>
+  </data>
+  <data name="MsgSupplierDetails" xml:space="preserve">
+    <value>Détails du fournisseur</value>
+  </data>
+  <data name="MsgSupplierGroup" xml:space="preserve">
+    <value>Groupe de fournisseurs</value>
+  </data>
+  <data name="MsgSupplierName" xml:space="preserve">
+    <value>Nom du fournisseur</value>
+  </data>
+  <data name="MsgSupplierView" xml:space="preserve">
+    <value>Vue fournisseur</value>
+  </data>
+  <data name="MsgSurplusAmount" xml:space="preserve">
+    <value>Surplus</value>
+  </data>
+  <data name="MsgSWIFTCode" xml:space="preserve">
+    <value>Code rapide</value>
+  </data>
+  <data name="MsgTax1" xml:space="preserve">
+    <value>Taxe 1</value>
+  </data>
+  <data name="MsgTax1Amount" xml:space="preserve">
+    <value>Montant de la taxe 1</value>
+  </data>
+  <data name="MsgTax1Number" xml:space="preserve">
+    <value>Numéro de taxe 1</value>
+  </data>
+  <data name="MsgTax1Percentage" xml:space="preserve">
+    <value>Taxe 1%</value>
+  </data>
+  <data name="MsgTax2" xml:space="preserve">
+    <value>Taxe 2</value>
+  </data>
+  <data name="MsgTax2Amount" xml:space="preserve">
+    <value>Montant de la taxe 2</value>
+  </data>
+  <data name="MsgTax2Number" xml:space="preserve">
+    <value>Numéro de taxe 2</value>
+  </data>
+  <data name="MsgTax2Percentage" xml:space="preserve">
+    <value>Taxe 2%</value>
+  </data>
+  <data name="MsgTax2Value" xml:space="preserve">
+    <value>Taxe 2 Valeur</value>
+  </data>
+  <data name="MsgTax3" xml:space="preserve">
+    <value>Taxe 3</value>
+  </data>
+  <data name="MsgTax3Amount" xml:space="preserve">
+    <value>Montant de la taxe 3</value>
+  </data>
+  <data name="MsgTax3Number" xml:space="preserve">
+    <value>Numéro de taxe 3</value>
+  </data>
+  <data name="MsgTax3Percentage" xml:space="preserve">
+    <value>Taxe 3%</value>
+  </data>
+  <data name="MsgTax3Value" xml:space="preserve">
+    <value>Taxe 3Valeur</value>
+  </data>
+  <data name="MsgTaxableAmount" xml:space="preserve">
+    <value>Montant imposable</value>
+  </data>
+  <data name="MsgTelephone" xml:space="preserve">
+    <value>Téléphone</value>
+  </data>
+  <data name="MsgThereisNoPendingBills" xml:space="preserve">
+    <value>Il n'y a pas de factures en attente!</value>
+  </data>
+  <data name="MsgTo" xml:space="preserve">
+    <value>À</value>
+  </data>
+  <data name="MsgToDateShouldBeGreaterThanFromDate" xml:space="preserve">
+    <value>La date de fin doit être supérieure à la date de début</value>
+  </data>
+  <data name="MsgTotal" xml:space="preserve">
+    <value>Total</value>
+  </data>
+  <data name="MsgTotalAdditionalRoundOff" xml:space="preserve">
+    <value>Total arrondi additionnel</value>
+  </data>
+  <data name="MsgTotalBalance" xml:space="preserve">
+    <value>Solde total</value>
+  </data>
+  <data name="MsgTotalCardSales" xml:space="preserve">
+    <value>Total des ventes par carte</value>
+  </data>
+  <data name="MsgTotalCashCollected" xml:space="preserve">
+    <value>Total des espèces collectées</value>
+  </data>
+  <data name="MsgTotalCashSales" xml:space="preserve">
+    <value>Total des ventes au comptant</value>
+  </data>
+  <data name="MsgTotalChequeSales" xml:space="preserve">
+    <value>Total des ventes de chèques</value>
+  </data>
+  <data name="MsgTotalCreditSales" xml:space="preserve">
+    <value>Total des ventes à crédit</value>
+  </data>
+  <data name="MsgTotalDisc" xml:space="preserve">
+    <value>Total de disque</value>
+  </data>
+  <data name="MsgTotalDiscount" xml:space="preserve">
+    <value>Remise totale</value>
+  </data>
+  <data name="MsgTotalOnlineSales" xml:space="preserve">
+    <value>Total des ventes en ligne</value>
+  </data>
+  <data name="MsgTotalPayable" xml:space="preserve">
+    <value>Total à payer</value>
+  </data>
+  <data name="MsgTotalStock" xml:space="preserve">
+    <value>Stock total</value>
+  </data>
+  <data name="MsgTotalTax" xml:space="preserve">
+    <value>Taxe total</value>
+  </data>
+  <data name="MsgTowardsVoucher" xml:space="preserve">
+    <value>Vers bon</value>
+  </data>
+  <data name="MsgTradingProfitAndLossReport" xml:space="preserve">
+    <value>Rapport de profits et pertes</value>
+  </data>
+  <data name="MsgTransactionAmountHasAlreadyBeenPaidInFull" xml:space="preserve">
+    <value>Le montant de la transaction a déjà été payé en totalité!</value>
+  </data>
+  <data name="MsgTransactionDetails" xml:space="preserve">
+    <value>détails de la transaction</value>
+  </data>
+  <data name="MsgTransactionDoesNotExist" xml:space="preserve">
+    <value>La transaction n'existe pas!</value>
+  </data>
+  <data name="MsgTransactionType" xml:space="preserve">
+    <value>Type de transaction</value>
+  </data>
+  <data name="MsgTransport" xml:space="preserve">
+    <value>Transport</value>
+  </data>
+  <data name="MsgTrialBalanceReport" xml:space="preserve">
+    <value>Rapport de la balance de vérification</value>
+  </data>
+  <data name="MsgTypeMustBeSpecified" xml:space="preserve">
+    <value>Le type doit être spécifié!</value>
+  </data>
+  <data name="MsgUnder" xml:space="preserve">
+    <value>Sous</value>
+  </data>
+  <data name="MsgUnit" xml:space="preserve">
+    <value>Unité</value>
+  </data>
+  <data name="MsgUnitandBatches" xml:space="preserve">
+    <value>Unité et lots</value>
+  </data>
+  <data name="MsgUnitinReport" xml:space="preserve">
+    <value>Unité en rapport</value>
+  </data>
+  <data name="MsgUnits" xml:space="preserve">
+    <value>Unités</value>
+  </data>
+  <data name="MsgUpload" xml:space="preserve">
+    <value>Télécharger</value>
+  </data>
+  <data name="MsgUserField1" xml:space="preserve">
+    <value>Champ utilisateur 1</value>
+  </data>
+  <data name="MsgUserField2" xml:space="preserve">
+    <value>Champ utilisateur 2</value>
+  </data>
+  <data name="MsgUserField3" xml:space="preserve">
+    <value>Champ utilisateur 3</value>
+  </data>
+  <data name="MsgUserField4" xml:space="preserve">
+    <value>Champ utilisateur 4</value>
+  </data>
+  <data name="MsgUserFields" xml:space="preserve">
+    <value>Champs utilisateur</value>
+  </data>
+  <data name="MsgUserMustBeSelected" xml:space="preserve">
+    <value>L'utilisateur doit être sélectionné!</value>
+  </data>
+  <data name="MsgUserName" xml:space="preserve">
+    <value>Nom d'utilisateur</value>
+  </data>
+  <data name="MsgUserRightsSavedSuccessfully" xml:space="preserve">
+    <value>Droits d'utilisateur enregistrés avec succès.</value>
+  </data>
+  <data name="MsgUserRole" xml:space="preserve">
+    <value>Rôle d'utilisateur</value>
+  </data>
+  <data name="MsgUserRoleCreation" xml:space="preserve">
+    <value>Création de rôle d'utilisateur</value>
+  </data>
+  <data name="MsgUserRoleMustBeChosen" xml:space="preserve">
+    <value>Le rôle de l'utilisateur doit être choisi!</value>
+  </data>
+  <data name="MsgUserRoleMustBeEntered" xml:space="preserve">
+    <value>Le rôle de l'utilisateur doit être entré!</value>
+  </data>
+  <data name="MsgUserRoleView" xml:space="preserve">
+    <value>Vue du rôle de l'utilisateur</value>
+  </data>
+  <data name="MsgUserType1" xml:space="preserve">
+    <value>Type d'utilisateur 1</value>
+  </data>
+  <data name="MsgUserType2" xml:space="preserve">
+    <value>Type d'utilisateur 2</value>
+  </data>
+  <data name="MsgUserType3" xml:space="preserve">
+    <value>Type d'utilisateur 3</value>
+  </data>
+  <data name="MsgUserType4" xml:space="preserve">
+    <value>Type d'utilisateur 4</value>
+  </data>
+  <data name="MsgValue" xml:space="preserve">
+    <value>Valeur</value>
+  </data>
+  <data name="MsgValueCanotBeLessthanOrEqualToZero" xml:space="preserve">
+    <value>La valeur ne peut être inférieure ou égale à zéro!</value>
+  </data>
+  <data name="MsgValueMustBeEntered" xml:space="preserve">
+    <value>La valeur doit être entrée!</value>
+  </data>
+  <data name="MsgValueMustBeSpecified" xml:space="preserve">
+    <value>La valeur doit être spécifiée!</value>
+  </data>
+  <data name="MsgValueType" xml:space="preserve">
+    <value>Type de valeur</value>
+  </data>
+  <data name="MsgValueTypeMustBeSelected" xml:space="preserve">
+    <value>Le type de valeur doit être sélectionné!</value>
+  </data>
+  <data name="MsgValueTypeMustBeSpecified" xml:space="preserve">
+    <value>Le type de valeur doit être spécifié!</value>
+  </data>
+  <data name="MsgVAT" xml:space="preserve">
+    <value>T.V.A.</value>
+  </data>
+  <data name="MsgVATAmount" xml:space="preserve">
+    <value>Montant de la TVA</value>
+  </data>
+  <data name="MsgVATNumber" xml:space="preserve">
+    <value>Numéro de TVA</value>
+  </data>
+  <data name="MsgVATPercentage" xml:space="preserve">
+    <value>TVA%</value>
+  </data>
+  <data name="MsgVATReport" xml:space="preserve">
+    <value>Rapport de TVA</value>
+  </data>
+  <data name="MsgVATValue" xml:space="preserve">
+    <value>Valeur TVA</value>
+  </data>
+  <data name="MsgVoucherDate" xml:space="preserve">
+    <value>Date du bon d'achat</value>
+  </data>
+  <data name="MsgVoucherHolded" xml:space="preserve">
+    <value>Le coupon est retenu!</value>
+  </data>
+  <data name="MsgVoucherNo" xml:space="preserve">
+    <value>N ° de bon</value>
+  </data>
+  <data name="MsgVoucherNumber" xml:space="preserve">
+    <value>Numéro de bon</value>
+  </data>
+  <data name="MsgVoucherNumberCannotBeBlank" xml:space="preserve">
+    <value>Le numéro du coupon ne peut pas être vide!</value>
+  </data>
+  <data name="MsgVoucherNumberMustBeSelected" xml:space="preserve">
+    <value>Le numéro du bon doit être sélectionné!</value>
+  </data>
+  <data name="MsgVoucherSaved" xml:space="preserve">
+    <value>Bon enregistré!</value>
+  </data>
+  <data name="MsgWebSite" xml:space="preserve">
+    <value>Site Internet</value>
+  </data>
+  <data name="MsgWeighingScale" xml:space="preserve">
+    <value>Balance</value>
+  </data>
+  <data name="MsgYouCantDeleteBuiltInUser" xml:space="preserve">
+    <value>Les utilisateurs intégrés ne peuvent pas être supprimés!</value>
+  </data>
+  <data name="MsgYoudDonotHaveThePrevilegeForSavingMasterType" xml:space="preserve">
+    <value>Vous n'avez pas le privilège de sauvegarder le type maître</value>
+  </data>
+  <data name="MsgYouDonotHaveThePrevilegeForEdit" xml:space="preserve">
+    <value>Vous n'avez pas le privilège de modifier</value>
+  </data>
+  <data name="MsgDeliveryNoteQuantity" xml:space="preserve">
+    <value>Bon de livraison Quantité</value>
+  </data>
+  <data name="MsgDepot" xml:space="preserve">
+    <value>Dépôt</value>
+  </data>
+  <data name="MsgMaterialReceiptQantity" xml:space="preserve">
+    <value>Qualité de réception du matériel</value>
+  </data>
+  <data name="MsgOrderQuantity" xml:space="preserve">
+    <value>Quantité d'ordre</value>
+  </data>
+  <data name="MsgPartyAccount" xml:space="preserve">
+    <value>Compte de parti</value>
+  </data>
+  <data name="MsgPendingQuantity" xml:space="preserve">
+    <value>Quantité en attente</value>
+  </data>
+  <data name="MsgProduct" xml:space="preserve">
+    <value>Produit</value>
+  </data>
+  <data name="MsgProfit" xml:space="preserve">
+    <value>Profit</value>
+  </data>
+  <data name="MsgPurchaseInvoiceQuantity" xml:space="preserve">
+    <value>Quantité de facture d'achat</value>
+  </data>
+  <data name="MsgSalesInvoiceQuantity" xml:space="preserve">
+    <value>Quantité de facture de vente</value>
+  </data>
+  <data name="MsgAllBanks" xml:space="preserve">
+    <value>Toutes les banques</value>
+  </data>
+  <data name="MsgAllCashAccounts" xml:space="preserve">
+    <value>Tous les comptes de caisse</value>
+  </data>
+  <data name="MsgPleaseChooseBankName" xml:space="preserve">
+    <value>Veuillez choisir un nom de banque</value>
+  </data>
+  <data name="MsgPleaseEnterManualOpeningBalance" xml:space="preserve">
+    <value>Veuillez entrer le solde d'ouverture manuelle</value>
+  </data>
+  <data name="MsgBatchCode" xml:space="preserve">
+    <value>Code du lot</value>
+  </data>
+  <data name="MsgBatchExpiryReport" xml:space="preserve">
+    <value>Rapport d'expiration de lot</value>
+  </data>
+  <data name="MsgDays" xml:space="preserve">
+    <value>Journées</value>
+  </data>
+  <data name="MsgPurchaseQuantity" xml:space="preserve">
+    <value>Quantité d'achat</value>
+  </data>
+  <data name="MsgRequired" xml:space="preserve">
+    <value>Champs obligatoires</value>
+  </data>
+  <data name="MsgSalesQuantity" xml:space="preserve">
+    <value>Quantité de vente</value>
+  </data>
+  <data name="MsgAccountID" xml:space="preserve">
+    <value>identifiant de compte</value>
+  </data>
+  <data name="MsgCreditOrDebitNote" xml:space="preserve">
+    <value>Note de crédit ou de débit</value>
+  </data>
+  <data name="MsgReturned" xml:space="preserve">
+    <value>Revenu</value>
+  </data>
+  <data name="MsgActiveOrInactive" xml:space="preserve">
+    <value>Actif ou inactif</value>
+  </data>
+  <data name="MsgSAC" xml:space="preserve">
+    <value>SAC</value>
+  </data>
+  <data name="MsgServiceCode" xml:space="preserve">
+    <value>Code de service</value>
+  </data>
+  <data name="MsgServiceGroup" xml:space="preserve">
+    <value>Groupe de service</value>
+  </data>
+  <data name="MsgServiceName" xml:space="preserve">
+    <value>Nom du service</value>
+  </data>
+  <data name="MsgServicePurchaseType" xml:space="preserve">
+    <value>Type d'achat de service</value>
+  </data>
+  <data name="MsgClickHereToUploadImage" xml:space="preserve">
+    <value>Cliquez ici pour télécharger l'image</value>
+  </data>
+  <data name="MsgCreateNew" xml:space="preserve">
+    <value>Créer un nouveau</value>
+  </data>
+  <data name="MsgFromDepot" xml:space="preserve">
+    <value>De Dépôt</value>
+  </data>
+  <data name="MsgSerialNumber" xml:space="preserve">
+    <value>Numéro de série</value>
+  </data>
+  <data name="MsgToDepot" xml:space="preserve">
+    <value>Au dépôt</value>
+  </data>
+  <data name="MsgTransferedBy" xml:space="preserve">
+    <value>Transféré par</value>
+  </data>
+  <data name="MsgAccountBalanceReport" xml:space="preserve">
+    <value>Rapport de solde de compte</value>
+  </data>
+  <data name="MsgBank" xml:space="preserve">
+    <value>Banque</value>
+  </data>
+  <data name="MsgChecklistReport" xml:space="preserve">
+    <value>Rapport de liste de contrôle</value>
+  </data>
+  <data name="MsgExceptionOccuredWhileEditClick" xml:space="preserve">
+    <value>Une exception s'est produite pendant que vous cliquez sur Modifier</value>
+  </data>
+  <data name="MsgMasterValue" xml:space="preserve">
+    <value>Valeur maîtresse</value>
+  </data>
+  <data name="MsgMaximumRetailPriceShouldNotBeLessThanSalesRate" xml:space="preserve">
+    <value>Le prix de vente maximum ne doit pas être inférieur au taux de vente!</value>
+  </data>
+  <data name="MsgService" xml:space="preserve">
+    <value>Un service</value>
+  </data>
+  <data name="MsgYouCannotDeleteMainBranch" xml:space="preserve">
+    <value>Vous ne pouvez pas supprimer la branche principale</value>
+  </data>
+  <data name="MsgAgent" xml:space="preserve">
+    <value>Agent</value>
+  </data>
+  <data name="MsgPleaseClickGenerateMonth" xml:space="preserve">
+    <value>S'il vous plaît cliquez sur "Générer le mois"</value>
+  </data>
+  <data name="MsgServicePurchaseOrderReportDetail" xml:space="preserve">
+    <value>Détail du rapport de commande d'achat de service</value>
+  </data>
+  <data name="MsgServicePurchaseOrderReportSummary" xml:space="preserve">
+    <value>Récapitulatif du rapport de commande d'achat de service</value>
+  </data>
+  <data name="MsgServicePurchaseReportDetail" xml:space="preserve">
+    <value>Détail du rapport d'achat de service</value>
+  </data>
+  <data name="MsgServicePurchaseReportSummary" xml:space="preserve">
+    <value>Résumé du rapport d'achat de service</value>
+  </data>
+  <data name="MsgServiceSalesOrderReportDetail" xml:space="preserve">
+    <value>Détail du rapport de commande client</value>
+  </data>
+  <data name="MsgServiceSalesOrderReportSummary" xml:space="preserve">
+    <value>Récapitulatif du rapport de commande client</value>
+  </data>
+  <data name="MsgServiceSalesReportDetail" xml:space="preserve">
+    <value>Détail du rapport de vente de service</value>
+  </data>
+  <data name="MsgServiceSalesReportSummary" xml:space="preserve">
+    <value>Résumé du rapport de vente de service</value>
+  </data>
+  <data name="MsgSupplier" xml:space="preserve">
+    <value>Fournisseur</value>
+  </data>
+  <data name="MsgBaseUnitShouldNotBeEmptyWhenAddlUnitIsProvided" xml:space="preserve">
+    <value>L'unité de base ne doit pas être vide si une unité supplémentaire est fournie.</value>
+  </data>
+  <data name="MsgReceivedBy" xml:space="preserve">
+    <value>Reçu par</value>
+  </data>
+  <data name="MsgDetail" xml:space="preserve">
+    <value>Détail</value>
+  </data>
+  <data name="MsgImage" xml:space="preserve">
+    <value>Image</value>
+  </data>
+  <data name="MsgPartyGSTNumber" xml:space="preserve">
+    <value>Numéro de TPS de la partie</value>
+  </data>
+  <data name="MsgPartyTax1Number" xml:space="preserve">
+    <value>Taxe de parti 1 numéro</value>
+  </data>
+  <data name="MsgPartyTax2Number" xml:space="preserve">
+    <value>Partie Taxe 2 Numéro</value>
+  </data>
+  <data name="MsgPartyTax3Number" xml:space="preserve">
+    <value>Taxe de parti numéro 3</value>
+  </data>
+  <data name="MsgPartyVATNumber" xml:space="preserve">
+    <value>Numéro de TVA de la partie</value>
+  </data>
+  <data name="MsgStatementOfAccountReport" xml:space="preserve">
+    <value>Relevé de compte</value>
+  </data>
+  <data name="MsgSummary" xml:space="preserve">
+    <value>Résumé</value>
+  </data>
+  <data name="MsgTax1Report" xml:space="preserve">
+    <value>Rapport d'impôt 1</value>
+  </data>
+  <data name="MsgTax2Report" xml:space="preserve">
+    <value>Rapport d'impôt 2</value>
+  </data>
+  <data name="MsgTax3Report" xml:space="preserve">
+    <value>Rapport d'impôt 3</value>
+  </data>
+  <data name="MsgTransactionAnalysisReport" xml:space="preserve">
+    <value>Rapport d'analyse des transactions</value>
+  </data>
+  <data name="MsgNumberOfDecimals" xml:space="preserve">
+    <value>Nombre de décimales</value>
+  </data>
+  <data name="MsgPartyOrSupplier" xml:space="preserve">
+    <value>Partie ou fournisseur</value>
+  </data>
+  <data name="MsgNone" xml:space="preserve">
+    <value>[Aucun]</value>
+  </data>
+  <data name="MsgPermissionRestrictedToDeleteSinceYouAreLoggedInTheSameFiscalPeriod" xml:space="preserve">
+    <value>Permission restreinte à supprimer, car vous êtes connecté au même exercice.</value>
+  </data>
+  <data name="MsgTransactionExistYouCannotDeleteThisFinancialPeriod" xml:space="preserve">
+    <value>Transaction Exist! Vous ne pouvez pas supprimer cette période financière.</value>
+  </data>
+  <data name="MsgType" xml:space="preserve">
+    <value>Type</value>
+  </data>
+  <data name="MsgBillwiseOpeningBalanceWithShortcut" xml:space="preserve">
+    <value>Facture d'ouverture balance sage [Ctrl + B]</value>
+  </data>
+  <data name="MsgAnother" xml:space="preserve">
+    <value>Un autre</value>
+  </data>
+  <data name="MsgBalanceAmountCannotBeZero" xml:space="preserve">
+    <value>Le montant du solde ne peut être nul!</value>
+  </data>
+  <data name="MsgBalanceAmountShouldNotBeGreaterThanBillAmount" xml:space="preserve">
+    <value>Le montant du solde ne doit pas dépasser le montant de la facture!</value>
+  </data>
+  <data name="MsgBillAmountCannotBeZero" xml:space="preserve">
+    <value>Le montant de la facture ne peut être nul!</value>
+  </data>
+  <data name="MsgBudget" xml:space="preserve">
+    <value>Budget</value>
+  </data>
+  <data name="MsgDenomination" xml:space="preserve">
+    <value>Dénomination</value>
+  </data>
+  <data name="MsgDuplicateVoucherNumberNotAllowed" xml:space="preserve">
+    <value>Le numéro de coupon en double n'est pas autorisé</value>
+  </data>
+  <data name="MsgFinancialPeriod" xml:space="preserve">
+    <value>Période financière</value>
+  </data>
+  <data name="MsgLoyaltyProgram" xml:space="preserve">
+    <value>Programme de fidélité</value>
+  </data>
+  <data name="MsgPartyVsProductReportDetail" xml:space="preserve">
+    <value>Détail du rapport Party vs Product</value>
+  </data>
+  <data name="MsgPartyVsProductReportSummary" xml:space="preserve">
+    <value>Résumé du rapport Party vs Product</value>
+  </data>
+  <data name="MsgPeriodRange" xml:space="preserve">
+    <value>Période</value>
+  </data>
+  <data name="MsgPermissionDenied" xml:space="preserve">
+    <value>Permission refusée!</value>
+  </data>
+  <data name="MsgWithSameCodeAlreadyExistsPleaseEnterDifferentCode" xml:space="preserve">
+    <value>existe déjà avec le même code, veuillez saisir un code différent.</value>
+  </data>
+  <data name="MsgWithSameNameAlreadyExistsPleaseEnterDifferentName" xml:space="preserve">
+    <value>avec le même nom existe déjà, veuillez saisir un autre nom.</value>
+  </data>
+  <data name="MsgBouncedCheque" xml:space="preserve">
+    <value>Chèque refusé</value>
+  </data>
+  <data name="MsgFastMovingReport" xml:space="preserve">
+    <value>Rapport de déplacement rapide</value>
+  </data>
+  <data name="MsgInvalidAllocationAmount" xml:space="preserve">
+    <value>Montant d'allocation invalide</value>
+  </data>
+  <data name="MsgSlowMovingReport" xml:space="preserve">
+    <value>Rapport de déplacement lent</value>
+  </data>
+  <data name="MsgChooseFile" xml:space="preserve">
+    <value>Choisir le fichier</value>
+  </data>
+  <data name="MsgClear" xml:space="preserve">
+    <value>Clair</value>
+  </data>
+  <data name="MsgTakeAPicture" xml:space="preserve">
+    <value>Prendre une photo</value>
+  </data>
+  <data name="MsgInflow" xml:space="preserve">
+    <value>En flux</value>
+  </data>
+  <data name="MsgOutflow" xml:space="preserve">
+    <value>Sortie</value>
+  </data>
+  <data name="MsgRanking" xml:space="preserve">
+    <value>Classement</value>
+  </data>
+  <data name="MsgRatio" xml:space="preserve">
+    <value>Rapport</value>
+  </data>
+  <data name="MsgWACReportSummary" xml:space="preserve">
+    <value />
+  </data>
+  <data name="MsgWACReportDetail" xml:space="preserve">
+    <value />
+  </data>
+</root>

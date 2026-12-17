@@ -1,0 +1,136 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="DataSetCheckListHallView" targetNamespace="http://tempuri.org/DataSetCheckListHallView.xsd" xmlns:mstns="http://tempuri.org/DataSetCheckListHallView.xsd" xmlns="http://tempuri.org/DataSetCheckListHallView.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections>
+          <Connection AppSettingsObjectName="Settings" AppSettingsPropertyName="CompanyConnectionString" IsAppSettingsProperty="true" Modifier="Assembly" Name="CompanyConnectionString (Settings)" ParameterPrefix="@" PropertyReference="ApplicationSettings.atACC.HTL.Reports.Properties.Settings.GlobalReference.Default.CompanyConnectionString" Provider="System.Data.SqlClient" />
+        </Connections>
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="DataSetCheckListHallView" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="DataSetCheckListHallView" msprop:Generator_UserDSName="DataSetCheckListHallView">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="SPCheckListHallView" msprop:Generator_TableClassName="SPCheckListHallViewDataTable" msprop:Generator_TableVarName="tableSPCheckListHallView" msprop:Generator_TablePropName="SPCheckListHallView" msprop:Generator_RowDeletingName="SPCheckListHallViewRowDeleting" msprop:Generator_RowChangingName="SPCheckListHallViewRowChanging" msprop:Generator_RowEvHandlerName="SPCheckListHallViewRowChangeEventHandler" msprop:Generator_RowDeletedName="SPCheckListHallViewRowDeleted" msprop:Generator_UserTableName="SPCheckListHallView" msprop:Generator_RowChangedName="SPCheckListHallViewRowChanged" msprop:Generator_RowEvArgName="SPCheckListHallViewRowChangeEvent" msprop:Generator_RowClassName="SPCheckListHallViewRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="id" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:Generator_ColumnVarNameInTable="columnid" msprop:Generator_ColumnPropNameInRow="id" msprop:Generator_ColumnPropNameInTable="idColumn" msprop:Generator_UserColumnName="id" type="xs:int" />
+              <xs:element name="iVersion" msprop:Generator_ColumnVarNameInTable="columniVersion" msprop:Generator_ColumnPropNameInRow="iVersion" msprop:Generator_ColumnPropNameInTable="iVersionColumn" msprop:Generator_UserColumnName="iVersion" type="xs:int" minOccurs="0" />
+              <xs:element name="cAction" msprop:Generator_ColumnVarNameInTable="columncAction" msprop:Generator_ColumnPropNameInRow="cAction" msprop:Generator_ColumnPropNameInTable="cActionColumn" msprop:Generator_UserColumnName="cAction" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="10" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Code" msprop:Generator_ColumnVarNameInTable="columnCode" msprop:Generator_ColumnPropNameInRow="Code" msprop:Generator_ColumnPropNameInTable="CodeColumn" msprop:Generator_UserColumnName="Code" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Name" msprop:Generator_ColumnVarNameInTable="columnName" msprop:Generator_ColumnPropNameInRow="Name" msprop:Generator_ColumnPropNameInTable="NameColumn" msprop:Generator_UserColumnName="Name" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="500" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Description" msprop:Generator_ColumnVarNameInTable="columnDescription" msprop:Generator_ColumnPropNameInRow="Description" msprop:Generator_ColumnPropNameInTable="DescriptionColumn" msprop:Generator_UserColumnName="Description" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="500" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="FK_RoomTypeID" msprop:Generator_ColumnVarNameInTable="columnFK_RoomTypeID" msprop:Generator_ColumnPropNameInRow="FK_RoomTypeID" msprop:Generator_ColumnPropNameInTable="FK_RoomTypeIDColumn" msprop:Generator_UserColumnName="FK_RoomTypeID" type="xs:int" minOccurs="0" />
+              <xs:element name="RoomType" msprop:Generator_ColumnVarNameInTable="columnRoomType" msprop:Generator_ColumnPropNameInRow="RoomType" msprop:Generator_ColumnPropNameInTable="RoomTypeColumn" msprop:Generator_UserColumnName="RoomType" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="200" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="FK_FloorID" msprop:Generator_ColumnVarNameInTable="columnFK_FloorID" msprop:Generator_ColumnPropNameInRow="FK_FloorID" msprop:Generator_ColumnPropNameInTable="FK_FloorIDColumn" msprop:Generator_UserColumnName="FK_FloorID" type="xs:int" minOccurs="0" />
+              <xs:element name="FloorName" msprop:Generator_ColumnVarNameInTable="columnFloorName" msprop:Generator_ColumnPropNameInRow="FloorName" msprop:Generator_ColumnPropNameInTable="FloorNameColumn" msprop:Generator_UserColumnName="FloorName" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="200" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="FK_BlockID" msprop:Generator_ColumnVarNameInTable="columnFK_BlockID" msprop:Generator_ColumnPropNameInRow="FK_BlockID" msprop:Generator_ColumnPropNameInTable="FK_BlockIDColumn" msprop:Generator_UserColumnName="FK_BlockID" type="xs:int" minOccurs="0" />
+              <xs:element name="BlockName" msprop:Generator_ColumnVarNameInTable="columnBlockName" msprop:Generator_ColumnPropNameInRow="BlockName" msprop:Generator_ColumnPropNameInTable="BlockNameColumn" msprop:Generator_UserColumnName="BlockName" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="200" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="PhoneNo" msprop:Generator_ColumnVarNameInTable="columnPhoneNo" msprop:Generator_ColumnPropNameInRow="PhoneNo" msprop:Generator_ColumnPropNameInTable="PhoneNoColumn" msprop:Generator_UserColumnName="PhoneNo" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="KeyNo" msprop:Generator_ColumnVarNameInTable="columnKeyNo" msprop:Generator_ColumnPropNameInRow="KeyNo" msprop:Generator_ColumnPropNameInTable="KeyNoColumn" msprop:Generator_UserColumnName="KeyNo" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Actice" msprop:Generator_ColumnVarNameInTable="columnActice" msprop:Generator_ColumnPropNameInRow="Actice" msprop:Generator_ColumnPropNameInTable="ActiceColumn" msprop:Generator_UserColumnName="Actice" type="xs:boolean" minOccurs="0" />
+              <xs:element name="UserField1" msprop:Generator_ColumnVarNameInTable="columnUserField1" msprop:Generator_ColumnPropNameInRow="UserField1" msprop:Generator_ColumnPropNameInTable="UserField1Column" msprop:Generator_UserColumnName="UserField1" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="500" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="UserField2" msprop:Generator_ColumnVarNameInTable="columnUserField2" msprop:Generator_ColumnPropNameInRow="UserField2" msprop:Generator_ColumnPropNameInTable="UserField2Column" msprop:Generator_UserColumnName="UserField2" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="500" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="UserField3" msprop:Generator_ColumnVarNameInTable="columnUserField3" msprop:Generator_ColumnPropNameInRow="UserField3" msprop:Generator_ColumnPropNameInTable="UserField3Column" msprop:Generator_UserColumnName="UserField3" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="500" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="UserField4" msprop:Generator_ColumnVarNameInTable="columnUserField4" msprop:Generator_ColumnPropNameInRow="UserField4" msprop:Generator_ColumnPropNameInTable="UserField4Column" msprop:Generator_UserColumnName="UserField4" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="500" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="UserField5" msprop:Generator_ColumnVarNameInTable="columnUserField5" msprop:Generator_ColumnPropNameInRow="UserField5" msprop:Generator_ColumnPropNameInTable="UserField5Column" msprop:Generator_UserColumnName="UserField5" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="500" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="DisplayOrder" msprop:Generator_ColumnVarNameInTable="columnDisplayOrder" msprop:Generator_ColumnPropNameInRow="DisplayOrder" msprop:Generator_ColumnPropNameInTable="DisplayOrderColumn" msprop:Generator_UserColumnName="DisplayOrder" type="xs:int" minOccurs="0" />
+              <xs:element name="IsHall" msprop:Generator_ColumnVarNameInTable="columnIsHall" msprop:Generator_ColumnPropNameInRow="IsHall" msprop:Generator_ColumnPropNameInTable="IsHallColumn" msprop:Generator_UserColumnName="IsHall" type="xs:boolean" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+    <xs:unique name="Constraint1" msdata:PrimaryKey="true">
+      <xs:selector xpath=".//mstns:SPCheckListHallView" />
+      <xs:field xpath="mstns:id" />
+    </xs:unique>
+  </xs:element>
+</xs:schema>

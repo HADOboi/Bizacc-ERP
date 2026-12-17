@@ -1,0 +1,771 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="2.0" xmlns:edmx="http://schemas.microsoft.com/ado/2008/10/edmx">
+  <!-- EF Runtime content -->
+  <edmx:Runtime>
+    <!-- SSDL content -->
+    <edmx:StorageModels>
+    <Schema Namespace="SettingsDbModel.Store" Alias="Self" Provider="System.Data.SqlServerCe.3.5" ProviderManifestToken="3.5" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns="http://schemas.microsoft.com/ado/2009/02/edm/ssdl">
+        <EntityContainer Name="SettingsDbModelStoreContainer">
+          <EntitySet Name="tblANIDefaultSettings" EntityType="SettingsDbModel.Store.tblANIDefaultSettings" store:Type="Tables" />
+          <EntitySet Name="tblAutoBackup" EntityType="SettingsDbModel.Store.tblAutoBackup" store:Type="Tables" />
+          <EntitySet Name="tblBarcodeSetting" EntityType="SettingsDbModel.Store.tblBarcodeSetting" store:Type="Tables" />
+          <EntitySet Name="tblCalendar" EntityType="SettingsDbModel.Store.tblCalendar" store:Type="Tables" />
+          <EntitySet Name="tblEdition" EntityType="SettingsDbModel.Store.tblEdition" store:Type="Tables" />
+          <EntitySet Name="tblFavourite" EntityType="SettingsDbModel.Store.tblFavourite" store:Type="Tables" />
+          <EntitySet Name="tblGroupWisePrinter" EntityType="SettingsDbModel.Store.tblGroupWisePrinter" store:Type="Tables" />
+          <EntitySet Name="tblInstallation" EntityType="SettingsDbModel.Store.tblInstallation" store:Type="Tables" />
+          <EntitySet Name="tblInvoiceDesigner" EntityType="SettingsDbModel.Store.tblInvoiceDesigner" store:Type="Tables" />
+          <EntitySet Name="tblLanguage" EntityType="SettingsDbModel.Store.tblLanguage" store:Type="Tables" />
+          <EntitySet Name="tblLocalSetting" EntityType="SettingsDbModel.Store.tblLocalSetting" store:Type="Tables" />
+          <EntitySet Name="tblLocalVariable" EntityType="SettingsDbModel.Store.tblLocalVariable" store:Type="Tables" />
+          <EntitySet Name="tblMobileRegistration" EntityType="SettingsDbModel.Store.tblMobileRegistration" store:Type="Tables" />
+          <EntitySet Name="tblPoleDisplay" EntityType="SettingsDbModel.Store.tblPoleDisplay" store:Type="Tables" />
+          <EntitySet Name="tblPrintFormatName" EntityType="SettingsDbModel.Store.tblPrintFormatName" store:Type="Tables" store:Name="tblPrintFormatName">
+            <DefiningQuery>SELECT 
+            [tblPrintFormatName].[id] AS [id], 
+            [tblPrintFormatName].[FormatName] AS [FormatName]
+            FROM [tblPrintFormatName] AS [tblPrintFormatName]</DefiningQuery>
+          </EntitySet>
+          <EntitySet Name="tblRegistration" EntityType="SettingsDbModel.Store.tblRegistration" store:Type="Tables" />
+          <EntitySet Name="tblRegistrationMode" EntityType="SettingsDbModel.Store.tblRegistrationMode" store:Type="Tables" />
+          <EntitySet Name="tblServerDetails" EntityType="SettingsDbModel.Store.tblServerDetails" store:Type="Tables" />
+          <EntitySet Name="tblSessionEmail" EntityType="SettingsDbModel.Store.tblSessionEmail" store:Type="Tables" />
+          <EntitySet Name="WheighPLUUpdate" EntityType="SettingsDbModel.Store.WheighPLUUpdate" store:Type="Tables" />
+          <EntitySet Name="WheighScale" EntityType="SettingsDbModel.Store.WheighScale" store:Type="Tables" />
+        </EntityContainer>
+        <EntityType Name="tblANIDefaultSettings">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="int" Nullable="false" />
+          <Property Name="DefaultSettingsType" Type="int" />
+          <Property Name=" Value" Type="int" />
+          <Property Name="Value2" Type="nvarchar" />
+        </EntityType>
+        <EntityType Name="tblAutoBackup">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="int" Nullable="false" />
+          <Property Name="BackupPath" Type="nvarchar" MaxLength="400" />
+          <Property Name="BackupWhileLogin" Type="bit" />
+          <Property Name="BackupWhileLogoff" Type="bit" />
+          <Property Name="BackupLimit" Type="int" />
+          <Property Name="HideBackupWindow" Type="bit" />
+          <Property Name="LocalBackupPath" Type="nvarchar" MaxLength="400" />
+        </EntityType>
+        <EntityType Name="tblBarcodeSetting">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="int" Nullable="false" />
+          <Property Name="TransactionID" Type="int" />
+          <Property Name="PRNFileName" Type="nvarchar" MaxLength="100" />
+          <Property Name="PrinterName" Type="nvarchar" MaxLength="100" />
+          <Property Name="PrinterShareName" Type="nvarchar" MaxLength="100" />
+          <Property Name="isInternal" Type="bit" />
+        </EntityType>
+        <EntityType Name="tblCalendar">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="int" Nullable="false" />
+          <Property Name="Name" Type="nvarchar" MaxLength="100" />
+          <Property Name="Status" Type="bit" />
+          <Property Name="Description" Type="nvarchar" MaxLength="100" />
+        </EntityType>
+        <EntityType Name="tblEdition">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="int" Nullable="false" />
+          <Property Name="Name" Type="nvarchar" MaxLength="100" />
+        </EntityType>
+        <EntityType Name="tblFavourite">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="int" Nullable="false" />
+          <Property Name="FavouritePath" Type="nvarchar" MaxLength="255" />
+        </EntityType>
+        <EntityType Name="tblGroupWisePrinter">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="int" Nullable="false" />
+          <Property Name="DbName" Type="nvarchar" MaxLength="400" />
+          <Property Name="GroupID" Type="int" />
+          <Property Name="PrinterName" Type="nvarchar" MaxLength="400" />
+        </EntityType>
+        <EntityType Name="tblInstallation">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="int" Nullable="false" />
+          <Property Name="InstallationDate" Type="datetime" />
+        </EntityType>
+        <EntityType Name="tblInvoiceDesigner">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="int" Nullable="false" />
+          <Property Name="TransactionTypeName" Type="nvarchar" MaxLength="100" />
+          <Property Name="SalesOrPurchaseType" Type="int" />
+          <Property Name="ReportType" Type="int" />
+          <Property Name="FormatPath" Type="nvarchar" MaxLength="255" />
+          <Property Name="PrinterName" Type="nvarchar" MaxLength="500" />
+          <Property Name="FormatID" Type="int" />
+          <Property Name="DbName" Type="nvarchar" MaxLength="100" />
+          <Property Name="Copies" Type="int" />
+        </EntityType>
+        <EntityType Name="tblLanguage">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="numeric" Nullable="false" />
+          <Property Name="Name" Type="nvarchar" MaxLength="100" />
+          <Property Name="Culture" Type="nvarchar" MaxLength="100" />
+          <Property Name="Active" Type="bit" />
+        </EntityType>
+        <EntityType Name="tblLocalSetting">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="int" Nullable="false" />
+          <Property Name="SettingsName" Type="nvarchar" MaxLength="100" />
+          <Property Name="SettingsCaption" Type="nvarchar" MaxLength="100" />
+          <Property Name="Value" Type="bit" />
+        </EntityType>
+        <EntityType Name="tblLocalVariable">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="int" Nullable="false" />
+          <Property Name="VariableName" Type="nvarchar" MaxLength="50" />
+          <Property Name="LocalValue" Type="nvarchar" MaxLength="400" />
+        </EntityType>
+        <EntityType Name="tblMobileRegistration">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="int" Nullable="false" />
+          <Property Name="CDKey" Type="nvarchar" MaxLength="50" />
+          <Property Name="Productid" Type="nvarchar" MaxLength="100" />
+          <Property Name="RegistrationNo" Type="nvarchar" MaxLength="100" />
+          <Property Name="SubscriptionStartDate" Type="datetime" />
+          <Property Name="SubscriptionDays" Type="int" />
+          <Property Name="SubscriptionEndDays" Type="datetime" />
+          <Property Name="NoofUsers" Type="int" />
+          <Property Name="RandomPassword" Type="nvarchar" MaxLength="50" />
+        </EntityType>
+        <EntityType Name="tblPoleDisplay">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="PORTName" Type="nvarchar" MaxLength="50" />
+          <Property Name="BaudRate" Type="int" />
+          <Property Name="DataBits" Type="int" />
+          <Property Name="Parity" Type="nvarchar" MaxLength="50" />
+          <Property Name="StopBits" Type="int" />
+          <Property Name="ReadBufferSize" Type="int" />
+          <Property Name="WriteBufferSize" Type="int" />
+          <Property Name="IdleDisplayText1" Type="nvarchar" MaxLength="200" />
+          <Property Name="IdleDisplayText2" Type="nvarchar" MaxLength="200" />
+          <Property Name="id" Type="int" Nullable="false" />
+        </EntityType>
+        <!--Errors Found During Generation:
+            warning 6002: The table/view 'tblPrintFormatName' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.
+            -->
+        <EntityType Name="tblPrintFormatName">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="int" Nullable="false" StoreGeneratedPattern="Identity" />
+          <Property Name="FormatName" Type="nvarchar" MaxLength="100" />
+        </EntityType>
+        <EntityType Name="tblRegistration">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="int" Nullable="false" />
+          <Property Name="CDKey" Type="nvarchar" MaxLength="100" />
+          <Property Name="ProductID" Type="nvarchar" MaxLength="100" />
+          <Property Name="RegistrationNo" Type="nvarchar" MaxLength="100" />
+          <Property Name="RegistrationDate" Type="datetime" />
+          <Property Name="SubscriptionDays" Type="int" />
+          <Property Name="SubscriptionEndDate" Type="datetime" />
+          <Property Name="FK_RegistrationMode" Type="int" />
+          <Property Name="FK_Edition" Type="int" />
+          <Property Name="RandomPassword" Type="nvarchar" MaxLength="100" />
+          <Property Name="isClient" Type="bit" />
+        </EntityType>
+        <EntityType Name="tblRegistrationMode">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="int" Nullable="false" />
+          <Property Name="Name" Type="nvarchar" MaxLength="100" />
+        </EntityType>
+        <EntityType Name="tblServerDetails">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="int" Nullable="false" />
+          <Property Name="ServerUserName" Type="nvarchar" MaxLength="50" />
+          <Property Name="ServerPassword" Type="nvarchar" MaxLength="50" />
+          <Property Name="DefaultServer" Type="nvarchar" MaxLength="100" />
+          <Property Name="DefaultDatabase" Type="nvarchar" MaxLength="100" />
+          <Property Name="islocaldb" Type="bit" />
+        </EntityType>
+        <EntityType Name="tblSessionEmail">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="int" Nullable="false" />
+          <Property Name="To" Type="nvarchar" Nullable="false" MaxLength="200" />
+          <Property Name="Body" Type="nvarchar" MaxLength="400" />
+        </EntityType>
+        <EntityType Name="WheighPLUUpdate">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="int" Nullable="false" />
+          <Property Name="PLUPath" Type="nvarchar" Nullable="false" MaxLength="500" />
+          <Property Name="PLUFormat" Type="nvarchar" Nullable="false" MaxLength="500" />
+          <Property Name="PLUFileName" Type="nvarchar" Nullable="false" MaxLength="50" />
+        </EntityType>
+        <EntityType Name="WheighScale">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="int" Nullable="false" />
+          <Property Name="POSChar" Type="nvarchar" MaxLength="100" />
+          <Property Name="PcodeLength" Type="int" />
+          <Property Name="WheightWholeLength" Type="int" />
+          <Property Name="WeightFractionLength" Type="int" />
+          <Property Name="RateWholeLength" Type="int" />
+          <Property Name="RateFractionLength" Type="int" />
+          <Property Name="CheckDigit" Type="nvarchar" MaxLength="6" />
+        </EntityType>
+      </Schema></edmx:StorageModels>
+    <!-- CSDL content -->
+    <edmx:ConceptualModels>
+      <Schema Namespace="SettingsDbModel" Alias="Self" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns="http://schemas.microsoft.com/ado/2008/09/edm">
+        <EntityContainer Name="SettingsDbEntities" annotation:LazyLoadingEnabled="true">
+          <EntitySet Name="ANIDefaultSettings" EntityType="SettingsDbModel.ANIDefaultSetting" />
+          <EntitySet Name="AutoBackups" EntityType="SettingsDbModel.AutoBackup" />
+          <EntitySet Name="BarcodeSettings" EntityType="SettingsDbModel.BarcodeSetting" />
+          <EntitySet Name="Calendars" EntityType="SettingsDbModel.Calendar" />
+          <EntitySet Name="Editions" EntityType="SettingsDbModel.Edition" />
+          <EntitySet Name="Favourites" EntityType="SettingsDbModel.Favourite" />
+          <EntitySet Name="GroupWisePrinters" EntityType="SettingsDbModel.GroupWisePrinter" />
+          <EntitySet Name="Installations" EntityType="SettingsDbModel.Installation" />
+          <EntitySet Name="InvoiceDesigners" EntityType="SettingsDbModel.InvoiceDesigner" />
+          <EntitySet Name="Languages" EntityType="SettingsDbModel.Language" />
+          <EntitySet Name="LocalSettings" EntityType="SettingsDbModel.LocalSetting" />
+          <EntitySet Name="LocalVariables" EntityType="SettingsDbModel.LocalVariable" />
+          <EntitySet Name="MobileRegistrations" EntityType="SettingsDbModel.MobileRegistration" />
+          <EntitySet Name="PoleDisplays" EntityType="SettingsDbModel.PoleDisplay" />
+          <EntitySet Name="PrintFormatNames" EntityType="SettingsDbModel.PrintFormatName" />
+          <EntitySet Name="Registrations" EntityType="SettingsDbModel.Registration" />
+          <EntitySet Name="RegistrationModes" EntityType="SettingsDbModel.RegistrationMode" />
+          <EntitySet Name="ServerDetails" EntityType="SettingsDbModel.ServerDetail" />
+          <EntitySet Name="SessionEmails" EntityType="SettingsDbModel.SessionEmail" />
+          <EntitySet Name="WheighPLUUpdates" EntityType="SettingsDbModel.WheighPLUUpdate" />
+          <EntitySet Name="WeighScales" EntityType="SettingsDbModel.WeighScale" />
+        </EntityContainer>
+        <EntityType Name="ANIDefaultSetting">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="Int32" Nullable="false" />
+          <Property Name="DefaultSettingsType" Type="Int32" />
+          <Property Name="Value" Type="Int32" />
+          <Property Type="String" Name="Value2" MaxLength="4000" FixedLength="false" Unicode="true" />
+        </EntityType>
+        <EntityType Name="AutoBackup">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="Int32" Nullable="false" />
+          <Property Name="BackupPath" Type="String" MaxLength="400" Unicode="true" FixedLength="false" />
+          <Property Name="BackupWhileLogin" Type="Boolean" />
+          <Property Name="BackupWhileLogoff" Type="Boolean" />
+          <Property Name="BackupLimit" Type="Int32" />
+          <Property Name="HideBackupWindow" Type="Boolean" />
+          <Property Name="LocalBackupPath" Type="String" MaxLength="400" Unicode="true" FixedLength="false" />
+        </EntityType>
+        <EntityType Name="BarcodeSetting">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="Int32" Nullable="false" />
+          <Property Name="TransactionID" Type="Int32" />
+          <Property Name="PRNFileName" Type="String" MaxLength="100" Unicode="true" FixedLength="false" />
+          <Property Name="PrinterName" Type="String" MaxLength="100" Unicode="true" FixedLength="false" />
+          <Property Name="PrinterShareName" Type="String" MaxLength="100" Unicode="true" FixedLength="false" />
+          <Property Name="isInternal" Type="Boolean" />
+        </EntityType>
+        <EntityType Name="Calendar">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="Int32" Nullable="false" />
+          <Property Name="Name" Type="String" MaxLength="100" Unicode="true" FixedLength="false" />
+          <Property Name="Status" Type="Boolean" />
+          <Property Name="Description" Type="String" MaxLength="100" Unicode="true" FixedLength="false" />
+        </EntityType>
+        <EntityType Name="Edition">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="Int32" Nullable="false" />
+          <Property Name="Name" Type="String" MaxLength="100" Unicode="true" FixedLength="false" />
+        </EntityType>
+        <EntityType Name="Favourite">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="Int32" Nullable="false" />
+          <Property Name="FavouritePath" Type="String" MaxLength="255" Unicode="true" FixedLength="false" />
+        </EntityType>
+        <EntityType Name="GroupWisePrinter">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="Int32" Nullable="false" />
+          <Property Name="DbName" Type="String" MaxLength="400" Unicode="true" FixedLength="false" />
+          <Property Name="GroupID" Type="Int32" />
+          <Property Name="PrinterName" Type="String" MaxLength="400" Unicode="true" FixedLength="false" />
+        </EntityType>
+        <EntityType Name="Installation">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="Int32" Nullable="false" />
+          <Property Name="InstallationDate" Type="DateTime" />
+        </EntityType>
+        <EntityType Name="InvoiceDesigner">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="Int32" Nullable="false" />
+          <Property Name="TransactionTypeName" Type="String" MaxLength="100" Unicode="true" FixedLength="false" />
+          <Property Name="SalesOrPurchaseType" Type="Int32" />
+          <Property Name="ReportType" Type="Int32" />
+          <Property Name="FormatPath" Type="String" MaxLength="255" Unicode="true" FixedLength="false" />
+          <Property Name="PrinterName" Type="String" MaxLength="500" Unicode="true" FixedLength="false" />
+          <Property Name="FormatID" Type="Int32" />
+          <Property Name="DbName" Type="String" MaxLength="100" Unicode="true" FixedLength="false" />
+          <Property Type="Int32" Name="Copies" />
+        </EntityType>
+        <EntityType Name="Language">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="Decimal" Nullable="false" Precision="18" Scale="0" />
+          <Property Name="Name" Type="String" MaxLength="100" Unicode="true" FixedLength="false" />
+          <Property Name="Culture" Type="String" MaxLength="100" Unicode="true" FixedLength="false" />
+          <Property Name="Active" Type="Boolean" />
+        </EntityType>
+        <EntityType Name="LocalSetting">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="Int32" Nullable="false" />
+          <Property Name="SettingsName" Type="String" MaxLength="100" Unicode="true" FixedLength="false" />
+          <Property Name="SettingsCaption" Type="String" MaxLength="100" Unicode="true" FixedLength="false" />
+          <Property Name="Value" Type="Boolean" />
+        </EntityType>
+        <EntityType Name="LocalVariable">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="Int32" Nullable="false" />
+          <Property Name="VariableName" Type="String" MaxLength="50" Unicode="true" FixedLength="false" />
+          <Property Name="LocalValue" Type="String" MaxLength="400" Unicode="true" FixedLength="false" />
+        </EntityType>
+        <EntityType Name="MobileRegistration">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="Int32" Nullable="false" />
+          <Property Name="CDKey" Type="String" MaxLength="50" Unicode="true" FixedLength="false" />
+          <Property Name="Productid" Type="String" MaxLength="100" Unicode="true" FixedLength="false" />
+          <Property Name="RegistrationNo" Type="String" MaxLength="100" Unicode="true" FixedLength="false" />
+          <Property Name="SubscriptionStartDate" Type="DateTime" />
+          <Property Name="SubscriptionDays" Type="Int32" />
+          <Property Name="SubscriptionEndDays" Type="DateTime" />
+          <Property Name="NoofUsers" Type="Int32" />
+          <Property Name="RandomPassword" Type="String" MaxLength="50" Unicode="true" FixedLength="false" />
+        </EntityType>
+        <EntityType Name="PoleDisplay">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="PORTName" Type="String" MaxLength="50" Unicode="true" FixedLength="false" />
+          <Property Name="BaudRate" Type="Int32" />
+          <Property Name="DataBits" Type="Int32" />
+          <Property Name="Parity" Type="String" MaxLength="50" Unicode="true" FixedLength="false" />
+          <Property Name="StopBits" Type="Int32" />
+          <Property Name="ReadBufferSize" Type="Int32" />
+          <Property Name="WriteBufferSize" Type="Int32" />
+          <Property Name="IdleDisplayText1" Type="String" MaxLength="200" Unicode="true" FixedLength="false" />
+          <Property Name="IdleDisplayText2" Type="String" MaxLength="200" Unicode="true" FixedLength="false" />
+          <Property Name="id" Type="Int32" Nullable="false" />
+        </EntityType>
+        <EntityType Name="PrintFormatName">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="FormatName" Type="String" MaxLength="100" Unicode="true" FixedLength="false" />
+        </EntityType>
+        <EntityType Name="Registration">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="Int32" Nullable="false" />
+          <Property Name="CDKey" Type="String" MaxLength="100" Unicode="true" FixedLength="false" />
+          <Property Name="ProductID" Type="String" MaxLength="100" Unicode="true" FixedLength="false" />
+          <Property Name="RegistrationNo" Type="String" MaxLength="100" Unicode="true" FixedLength="false" />
+          <Property Name="RegistrationDate" Type="DateTime" />
+          <Property Name="SubscriptionDays" Type="Int32" />
+          <Property Name="SubscriptionEndDate" Type="DateTime" />
+          <Property Name="FK_RegistrationMode" Type="Int32" />
+          <Property Name="FK_Edition" Type="Int32" />
+          <Property Name="RandomPassword" Type="String" MaxLength="100" Unicode="true" FixedLength="false" />
+          <Property Type="Boolean" Name="isClient" />
+        </EntityType>
+        <EntityType Name="RegistrationMode">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="Int32" Nullable="false" />
+          <Property Name="Name" Type="String" MaxLength="100" Unicode="true" FixedLength="false" />
+        </EntityType>
+        <EntityType Name="ServerDetail">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="Int32" Nullable="false" />
+          <Property Name="ServerUserName" Type="String" MaxLength="50" Unicode="true" FixedLength="false" />
+          <Property Name="ServerPassword" Type="String" MaxLength="50" Unicode="true" FixedLength="false" />
+          <Property Name="DefaultServer" Type="String" MaxLength="100" Unicode="true" FixedLength="false" />
+          <Property Name="DefaultDatabase" Type="String" MaxLength="100" Unicode="true" FixedLength="false" />
+          <Property Name="islocaldb" Type="Boolean" />
+        </EntityType>
+        <EntityType Name="SessionEmail">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="Int32" Nullable="false" />
+          <Property Name="To" Type="String" Nullable="false" MaxLength="200" Unicode="true" FixedLength="false" />
+          <Property Name="Body" Type="String" MaxLength="400" Unicode="true" FixedLength="false" />
+        </EntityType>
+        <EntityType Name="WheighPLUUpdate">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="Int32" Nullable="false" />
+          <Property Name="PLUPath" Type="String" Nullable="false" MaxLength="500" Unicode="true" FixedLength="false" />
+          <Property Name="PLUFormat" Type="String" Nullable="false" MaxLength="500" Unicode="true" FixedLength="false" />
+          <Property Name="PLUFileName" Type="String" Nullable="false" MaxLength="50" Unicode="true" FixedLength="false" />
+        </EntityType>
+        <EntityType Name="WeighScale">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="Int32" Nullable="false" />
+          <Property Name="POSChar" Type="String" MaxLength="100" Unicode="true" FixedLength="false" />
+          <Property Name="PcodeLength" Type="Int32" />
+          <Property Name="WheightWholeLength" Type="Int32" />
+          <Property Name="WeightFractionLength" Type="Int32" />
+          <Property Name="RateWholeLength" Type="Int32" />
+          <Property Name="RateFractionLength" Type="Int32" />
+          <Property Name="CheckDigit" Type="String" MaxLength="6" Unicode="true" FixedLength="false" />
+        </EntityType>
+      </Schema>
+    </edmx:ConceptualModels>
+    <!-- C-S mapping content -->
+    <edmx:Mappings>
+      <Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2008/09/mapping/cs">
+        <EntityContainerMapping StorageEntityContainer="SettingsDbModelStoreContainer" CdmEntityContainer="SettingsDbEntities">
+          <EntitySetMapping Name="ANIDefaultSettings">
+            <EntityTypeMapping TypeName="SettingsDbModel.ANIDefaultSetting">
+              <MappingFragment StoreEntitySet="tblANIDefaultSettings">
+                <ScalarProperty Name="Value2" ColumnName="Value2" />
+                <ScalarProperty Name="id" ColumnName="id" />
+                <ScalarProperty Name="DefaultSettingsType" ColumnName="DefaultSettingsType" />
+                <ScalarProperty Name="Value" ColumnName=" Value" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="AutoBackups">
+            <EntityTypeMapping TypeName="SettingsDbModel.AutoBackup">
+              <MappingFragment StoreEntitySet="tblAutoBackup">
+                <ScalarProperty Name="id" ColumnName="id" />
+                <ScalarProperty Name="BackupPath" ColumnName="BackupPath" />
+                <ScalarProperty Name="BackupWhileLogin" ColumnName="BackupWhileLogin" />
+                <ScalarProperty Name="BackupWhileLogoff" ColumnName="BackupWhileLogoff" />
+                <ScalarProperty Name="BackupLimit" ColumnName="BackupLimit" />
+                <ScalarProperty Name="HideBackupWindow" ColumnName="HideBackupWindow" />
+                <ScalarProperty Name="LocalBackupPath" ColumnName="LocalBackupPath" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="BarcodeSettings">
+            <EntityTypeMapping TypeName="SettingsDbModel.BarcodeSetting">
+              <MappingFragment StoreEntitySet="tblBarcodeSetting">
+                <ScalarProperty Name="id" ColumnName="id" />
+                <ScalarProperty Name="TransactionID" ColumnName="TransactionID" />
+                <ScalarProperty Name="PRNFileName" ColumnName="PRNFileName" />
+                <ScalarProperty Name="PrinterName" ColumnName="PrinterName" />
+                <ScalarProperty Name="PrinterShareName" ColumnName="PrinterShareName" />
+                <ScalarProperty Name="isInternal" ColumnName="isInternal" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="Calendars">
+            <EntityTypeMapping TypeName="SettingsDbModel.Calendar">
+              <MappingFragment StoreEntitySet="tblCalendar">
+                <ScalarProperty Name="id" ColumnName="id" />
+                <ScalarProperty Name="Name" ColumnName="Name" />
+                <ScalarProperty Name="Status" ColumnName="Status" />
+                <ScalarProperty Name="Description" ColumnName="Description" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="Editions">
+            <EntityTypeMapping TypeName="SettingsDbModel.Edition">
+              <MappingFragment StoreEntitySet="tblEdition">
+                <ScalarProperty Name="id" ColumnName="id" />
+                <ScalarProperty Name="Name" ColumnName="Name" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="Favourites">
+            <EntityTypeMapping TypeName="SettingsDbModel.Favourite">
+              <MappingFragment StoreEntitySet="tblFavourite">
+                <ScalarProperty Name="id" ColumnName="id" />
+                <ScalarProperty Name="FavouritePath" ColumnName="FavouritePath" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="GroupWisePrinters">
+            <EntityTypeMapping TypeName="SettingsDbModel.GroupWisePrinter">
+              <MappingFragment StoreEntitySet="tblGroupWisePrinter">
+                <ScalarProperty Name="id" ColumnName="id" />
+                <ScalarProperty Name="DbName" ColumnName="DbName" />
+                <ScalarProperty Name="GroupID" ColumnName="GroupID" />
+                <ScalarProperty Name="PrinterName" ColumnName="PrinterName" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="Installations">
+            <EntityTypeMapping TypeName="SettingsDbModel.Installation">
+              <MappingFragment StoreEntitySet="tblInstallation">
+                <ScalarProperty Name="id" ColumnName="id" />
+                <ScalarProperty Name="InstallationDate" ColumnName="InstallationDate" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="InvoiceDesigners">
+            <EntityTypeMapping TypeName="SettingsDbModel.InvoiceDesigner">
+              <MappingFragment StoreEntitySet="tblInvoiceDesigner">
+                <ScalarProperty Name="Copies" ColumnName="Copies" />
+                <ScalarProperty Name="id" ColumnName="id" />
+                <ScalarProperty Name="TransactionTypeName" ColumnName="TransactionTypeName" />
+                <ScalarProperty Name="SalesOrPurchaseType" ColumnName="SalesOrPurchaseType" />
+                <ScalarProperty Name="ReportType" ColumnName="ReportType" />
+                <ScalarProperty Name="FormatPath" ColumnName="FormatPath" />
+                <ScalarProperty Name="PrinterName" ColumnName="PrinterName" />
+                <ScalarProperty Name="FormatID" ColumnName="FormatID" />
+                <ScalarProperty Name="DbName" ColumnName="DbName" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="Languages">
+            <EntityTypeMapping TypeName="SettingsDbModel.Language">
+              <MappingFragment StoreEntitySet="tblLanguage">
+                <ScalarProperty Name="id" ColumnName="id" />
+                <ScalarProperty Name="Name" ColumnName="Name" />
+                <ScalarProperty Name="Culture" ColumnName="Culture" />
+                <ScalarProperty Name="Active" ColumnName="Active" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="LocalSettings">
+            <EntityTypeMapping TypeName="SettingsDbModel.LocalSetting">
+              <MappingFragment StoreEntitySet="tblLocalSetting">
+                <ScalarProperty Name="id" ColumnName="id" />
+                <ScalarProperty Name="SettingsName" ColumnName="SettingsName" />
+                <ScalarProperty Name="SettingsCaption" ColumnName="SettingsCaption" />
+                <ScalarProperty Name="Value" ColumnName="Value" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="LocalVariables">
+            <EntityTypeMapping TypeName="SettingsDbModel.LocalVariable">
+              <MappingFragment StoreEntitySet="tblLocalVariable">
+                <ScalarProperty Name="id" ColumnName="id" />
+                <ScalarProperty Name="VariableName" ColumnName="VariableName" />
+                <ScalarProperty Name="LocalValue" ColumnName="LocalValue" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="MobileRegistrations">
+            <EntityTypeMapping TypeName="SettingsDbModel.MobileRegistration">
+              <MappingFragment StoreEntitySet="tblMobileRegistration">
+                <ScalarProperty Name="id" ColumnName="id" />
+                <ScalarProperty Name="CDKey" ColumnName="CDKey" />
+                <ScalarProperty Name="Productid" ColumnName="Productid" />
+                <ScalarProperty Name="RegistrationNo" ColumnName="RegistrationNo" />
+                <ScalarProperty Name="SubscriptionStartDate" ColumnName="SubscriptionStartDate" />
+                <ScalarProperty Name="SubscriptionDays" ColumnName="SubscriptionDays" />
+                <ScalarProperty Name="SubscriptionEndDays" ColumnName="SubscriptionEndDays" />
+                <ScalarProperty Name="NoofUsers" ColumnName="NoofUsers" />
+                <ScalarProperty Name="RandomPassword" ColumnName="RandomPassword" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="PoleDisplays">
+            <EntityTypeMapping TypeName="SettingsDbModel.PoleDisplay">
+              <MappingFragment StoreEntitySet="tblPoleDisplay">
+                <ScalarProperty Name="PORTName" ColumnName="PORTName" />
+                <ScalarProperty Name="BaudRate" ColumnName="BaudRate" />
+                <ScalarProperty Name="DataBits" ColumnName="DataBits" />
+                <ScalarProperty Name="Parity" ColumnName="Parity" />
+                <ScalarProperty Name="StopBits" ColumnName="StopBits" />
+                <ScalarProperty Name="ReadBufferSize" ColumnName="ReadBufferSize" />
+                <ScalarProperty Name="WriteBufferSize" ColumnName="WriteBufferSize" />
+                <ScalarProperty Name="IdleDisplayText1" ColumnName="IdleDisplayText1" />
+                <ScalarProperty Name="IdleDisplayText2" ColumnName="IdleDisplayText2" />
+                <ScalarProperty Name="id" ColumnName="id" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="PrintFormatNames">
+            <EntityTypeMapping TypeName="SettingsDbModel.PrintFormatName">
+              <MappingFragment StoreEntitySet="tblPrintFormatName">
+                <ScalarProperty Name="id" ColumnName="id" />
+                <ScalarProperty Name="FormatName" ColumnName="FormatName" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="Registrations">
+            <EntityTypeMapping TypeName="SettingsDbModel.Registration">
+              <MappingFragment StoreEntitySet="tblRegistration">
+                <ScalarProperty Name="isClient" ColumnName="isClient" />
+                <ScalarProperty Name="id" ColumnName="id" />
+                <ScalarProperty Name="CDKey" ColumnName="CDKey" />
+                <ScalarProperty Name="ProductID" ColumnName="ProductID" />
+                <ScalarProperty Name="RegistrationNo" ColumnName="RegistrationNo" />
+                <ScalarProperty Name="RegistrationDate" ColumnName="RegistrationDate" />
+                <ScalarProperty Name="SubscriptionDays" ColumnName="SubscriptionDays" />
+                <ScalarProperty Name="SubscriptionEndDate" ColumnName="SubscriptionEndDate" />
+                <ScalarProperty Name="FK_RegistrationMode" ColumnName="FK_RegistrationMode" />
+                <ScalarProperty Name="FK_Edition" ColumnName="FK_Edition" />
+                <ScalarProperty Name="RandomPassword" ColumnName="RandomPassword" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="RegistrationModes">
+            <EntityTypeMapping TypeName="SettingsDbModel.RegistrationMode">
+              <MappingFragment StoreEntitySet="tblRegistrationMode">
+                <ScalarProperty Name="id" ColumnName="id" />
+                <ScalarProperty Name="Name" ColumnName="Name" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="ServerDetails">
+            <EntityTypeMapping TypeName="SettingsDbModel.ServerDetail">
+              <MappingFragment StoreEntitySet="tblServerDetails">
+                <ScalarProperty Name="id" ColumnName="id" />
+                <ScalarProperty Name="ServerUserName" ColumnName="ServerUserName" />
+                <ScalarProperty Name="ServerPassword" ColumnName="ServerPassword" />
+                <ScalarProperty Name="DefaultServer" ColumnName="DefaultServer" />
+                <ScalarProperty Name="DefaultDatabase" ColumnName="DefaultDatabase" />
+                <ScalarProperty Name="islocaldb" ColumnName="islocaldb" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="SessionEmails">
+            <EntityTypeMapping TypeName="SettingsDbModel.SessionEmail">
+              <MappingFragment StoreEntitySet="tblSessionEmail">
+                <ScalarProperty Name="id" ColumnName="id" />
+                <ScalarProperty Name="To" ColumnName="To" />
+                <ScalarProperty Name="Body" ColumnName="Body" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="WheighPLUUpdates">
+            <EntityTypeMapping TypeName="SettingsDbModel.WheighPLUUpdate">
+              <MappingFragment StoreEntitySet="WheighPLUUpdate">
+                <ScalarProperty Name="id" ColumnName="id" />
+                <ScalarProperty Name="PLUPath" ColumnName="PLUPath" />
+                <ScalarProperty Name="PLUFormat" ColumnName="PLUFormat" />
+                <ScalarProperty Name="PLUFileName" ColumnName="PLUFileName" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="WeighScales">
+            <EntityTypeMapping TypeName="SettingsDbModel.WeighScale">
+              <MappingFragment StoreEntitySet="WheighScale">
+                <ScalarProperty Name="id" ColumnName="id" />
+                <ScalarProperty Name="POSChar" ColumnName="POSChar" />
+                <ScalarProperty Name="PcodeLength" ColumnName="PcodeLength" />
+                <ScalarProperty Name="WheightWholeLength" ColumnName="WheightWholeLength" />
+                <ScalarProperty Name="WeightFractionLength" ColumnName="WeightFractionLength" />
+                <ScalarProperty Name="RateWholeLength" ColumnName="RateWholeLength" />
+                <ScalarProperty Name="RateFractionLength" ColumnName="RateFractionLength" />
+                <ScalarProperty Name="CheckDigit" ColumnName="CheckDigit" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+        </EntityContainerMapping>
+      </Mapping>
+    </edmx:Mappings>
+  </edmx:Runtime>
+  <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <Designer xmlns="http://schemas.microsoft.com/ado/2008/10/edmx">
+    <Connection>
+      <DesignerInfoPropertySet>
+        <DesignerProperty Name="MetadataArtifactProcessing" Value="EmbedInOutputAssembly" />
+      </DesignerInfoPropertySet>
+    </Connection>
+    <Options>
+      <DesignerInfoPropertySet>
+        <DesignerProperty Name="ValidateOnBuild" Value="true" />
+        <DesignerProperty Name="EnablePluralization" Value="True" />
+        <DesignerProperty Name="IncludeForeignKeysInModel" Value="True" />
+      </DesignerInfoPropertySet>
+    </Options>
+    <!-- Diagram content (shape and connector positions) -->
+    <Diagrams>
+      <Diagram Name="LocalORM">
+        <EntityTypeShape EntityType="SettingsDbModel.ANIDefaultSetting" Width="1.5" PointX="0.75" PointY="0.75" Height="1.59568359375" IsExpanded="true" />
+        <EntityTypeShape EntityType="SettingsDbModel.AutoBackup" Width="1.5" PointX="2.75" PointY="0.75" Height="2.3648893229166665" IsExpanded="true" />
+        <EntityTypeShape EntityType="SettingsDbModel.BarcodeSetting" Width="1.5" PointX="4.75" PointY="0.75" Height="2.1725878906249996" IsExpanded="true" />
+        <EntityTypeShape EntityType="SettingsDbModel.Calendar" Width="1.5" PointX="0.75" PointY="4.75" Height="1.7879850260416657" IsExpanded="true" />
+        <EntityTypeShape EntityType="SettingsDbModel.Edition" Width="1.5" PointX="2.75" PointY="4.75" Height="1.4033821614583317" IsExpanded="true" />
+        <EntityTypeShape EntityType="SettingsDbModel.Favourite" Width="1.5" PointX="4.75" PointY="3.75" Height="1.4033821614583322" IsExpanded="true" />
+        <EntityTypeShape EntityType="SettingsDbModel.GroupWisePrinter" Width="1.5" PointX="6.75" PointY="0.75" Height="1.7879850260416674" IsExpanded="true" />
+        <EntityTypeShape EntityType="SettingsDbModel.Installation" Width="1.5" PointX="6.75" PointY="3.75" Height="1.4033821614583317" IsExpanded="true" />
+        <EntityTypeShape EntityType="SettingsDbModel.InvoiceDesigner" Width="1.5" PointX="4.75" PointY="6.75" Height="2.5571907552083317" IsExpanded="true" />
+        <EntityTypeShape EntityType="SettingsDbModel.Language" Width="1.5" PointX="6.75" PointY="6.75" Height="1.7879850260416674" IsExpanded="true" />
+        <EntityTypeShape EntityType="SettingsDbModel.LocalSetting" Width="1.5" PointX="0.75" PointY="7.75" Height="1.7879850260416674" IsExpanded="true" />
+        <EntityTypeShape EntityType="SettingsDbModel.LocalVariable" Width="1.5" PointX="8.75" PointY="0.75" Height="1.5956835937500031" IsExpanded="true" />
+        <EntityTypeShape EntityType="SettingsDbModel.MobileRegistration" Width="1.5" PointX="8.75" PointY="3.75" Height="2.7494921875000031" IsExpanded="true" />
+        <EntityTypeShape EntityType="SettingsDbModel.PoleDisplay" Width="1.5" PointX="8.75" PointY="7.75" Height="2.9417936197916674" IsExpanded="true" />
+        <EntityTypeShape EntityType="SettingsDbModel.PrintFormatName" Width="1.5" PointX="10.75" PointY="0.75" Height="1.4033821614583388" IsExpanded="true" />
+        <EntityTypeShape EntityType="SettingsDbModel.Registration" Width="1.5" PointX="0.75" PointY="10.75" Height="2.9417936197916674" IsExpanded="true" />
+        <EntityTypeShape EntityType="SettingsDbModel.RegistrationMode" Width="1.5" PointX="2.75" PointY="10.75" Height="1.4033821614583388" IsExpanded="true" />
+        <EntityTypeShape EntityType="SettingsDbModel.ServerDetail" Width="1.5" PointX="10.75" PointY="3.75" Height="2.1725878906250031" IsExpanded="true" />
+        <EntityTypeShape EntityType="SettingsDbModel.SessionEmail" Width="1.5" PointX="4.75" PointY="10.75" Height="1.5956835937500031" IsExpanded="true" />
+        <EntityTypeShape EntityType="SettingsDbModel.WheighPLUUpdate" Width="1.5" PointX="10.75" PointY="6.75" Height="1.7879850260416674" IsExpanded="true" />
+        <EntityTypeShape EntityType="SettingsDbModel.WeighScale" Width="1.5" PointX="10.75" PointY="9.75" Height="2.5571907552083317" IsExpanded="true" />
+      </Diagram>
+    </Diagrams>
+  </Designer>
+</edmx:Edmx>

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="64563f1cd8ec47e0bdfbc61218a1e2b6" Name="Diagram1" ZoomLevel="72" >
+        <EntityTypeShape EntityType="DbModel.Branch" Width="1.5" PointX="0.75" PointY="23.125" />
+        <EntityTypeShape EntityType="DbModel.Company" Width="1.5" PointX="0.75" PointY="0.75" />
+        <EntityTypeShape EntityType="DbModel.Employee" Width="1.5" PointX="3" PointY="20.25" />
+        <EntityTypeShape EntityType="DbModel.LoginUser" Width="1.5" PointX="5.25" PointY="64.125" />
+        <EntityTypeShape EntityType="DbModel.Party" Width="1.5" PointX="6" PointY="13.25" />
+        <EntityTypeShape EntityType="DbModel.PartyDTL" Width="1.5" PointX="8.25" PointY="19.625" />
+        <EntityTypeShape EntityType="DbModel.Product" Width="1.5" PointX="3" PointY="13.375" />
+        <EntityTypeShape EntityType="DbModel.ProductGroup" Width="1.5" PointX="0.75" PointY="14.125" />
+        <EntityTypeShape EntityType="DbModel.ProductUnits" Width="1.5" PointX="3" PointY="32.625" />
+        <EntityTypeShape EntityType="DbModel.SalesOrderDTL" Width="1.5" PointX="5.25" PointY="18.75" />
+        <EntityTypeShape EntityType="DbModel.SalesOrderHDR" Width="1.5" PointX="11.25" PointY="19" />
+        <AssociationConnector Association="DbModel.FK__TB_ADM_Em__FK_Br__0BD1B136" />
+        <AssociationConnector Association="DbModel.FK__TB_ADM_Em__FK_De__5EFFD616" />
+        <AssociationConnector Association="DbModel.FK__TB_ANI_Sa__FK_De__542254F0" />
+        <AssociationConnector Association="DbModel.FK__TB_ADM_Em__FK_Co__5DD6A7B3" />
+        <AssociationConnector Association="DbModel.FK__TB_ADM_Em__Previ__041C4C2C" />
+        <AssociationConnector Association="DbModel.FK__TB_ADM_Lo__FK_Em__5DD5DC5C" />
+        <AssociationConnector Association="DbModel.FK__TB_ADM_Pa__FK_Em__1EAF7B80" />
+        <AssociationConnector Association="DbModel.FK_TB_ANI_SalesOrderDTL_TB_ADM_Employee" />
+        <AssociationConnector Association="DbModel.FK_TB_ANI_SalesOrderHDR_TB_ADM_Employee" />
+        <AssociationConnector Association="DbModel.FK_TB_ANI_SalesOrderHDR_TB_ADM_Employee1" />
+        <AssociationConnector Association="DbModel.FK__TB_ADM_Pa__FK_Pa__541767F8" />
+        <AssociationConnector Association="DbModel.FK__TB_ADM_Pr__FK_Fa__16A510BB" />
+        <AssociationConnector Association="DbModel.FK__TB_ADM_Pr__FK_Pr__477C86E9" />
+        <AssociationConnector Association="DbModel.FK__TB_ADM_Pr__FK_Pr__5BB889C0" />
+        <AssociationConnector Association="DbModel.FK_TB_ANI_SalesOrderDTL_TB_ADM_Product" />
+        <AssociationConnector Association="DbModel.FK_ProductGroupFkey" />
+        <AssociationConnector Association="DbModel.FK_TB_ANI_SalesOrderDTL_TB_ADM_ProductUnits" />
+        <AssociationConnector Association="DbModel.FK_SalesOrderHdrid_SalesOrderHdr_id" />
+        <EntityTypeShape EntityType="DbModel.MasterType" Width="1.5" PointX="0.75" PointY="19.625" />
+        <EntityTypeShape EntityType="DbModel.MasterValue" Width="1.5" PointX="3" PointY="14.125" />
+        <EntityTypeShape EntityType="DbModel.AccountGroup" Width="1.5" PointX="6" PointY="37.625" />
+        <EntityTypeShape EntityType="DbModel.AccountLedger" Width="1.5" PointX="8.25" PointY="5.25" />
+        <AssociationConnector Association="DbModel.FK__TB_ADM_Br__FK_Br__3D9E16F4" />
+        <AssociationConnector Association="DbModel.FK_TB_ADM_Branch_TB_ADM_MasterType" />
+        <AssociationConnector Association="DbModel.FK_TB_ADM_Branch_TB_ADM_MasterValue" />
+        <AssociationConnector Association="DbModel.FK__TB_ADM_Co__FK_Co__4CE05A84" />
+        <AssociationConnector Association="DbModel.FK__TB_ADM_Em__FK_Ac__04308F6E" />
+        <AssociationConnector Association="DbModel.FK__TB_ADM_Em__FK_Ba__5D178DA4" />
+        <AssociationConnector Association="DbModel.FK__TB_ADM_Em__FK_Ca__5C23696B" />
+        <AssociationConnector Association="DbModel.FK__TB_ADM_Em__FK_Mo__5E0BB1DD" />
+        <AssociationConnector Association="DbModel.FK__TB_ADM_Em__FK_MV__0CC5D56F" />
+        <AssociationConnector Association="DbModel.FK__TB_ADM_Ma__FK_Ma__002AF460" />
+        <AssociationConnector Association="DbModel.FK__TB_ADM_Pa__FK_MV__3592E0D8" />
+        <AssociationConnector Association="DbModel.FK__TB_ADM_Pa__FK_MV__36870511" />
+        <AssociationConnector Association="DbModel.FK_TB_ANI_AccountLedger_TB_ADM_MasterValue" />
+        <AssociationConnector Association="DbModel.FK_TB_ANI_SalesOrderHDR_TB_ADM_MasterValue" />
+        <AssociationConnector Association="DbModel.FK_TB_ANI_SalesOrderHDR_TB_ADM_SalesType" />
+        <AssociationConnector Association="DbModel.FK__TB_ADM_Pa__FK_Ac__06D7F1EF" />
+        <AssociationConnector Association="DbModel.FK__TB_ADM_Pa__FK_Ac__12E98E70" />
+        <AssociationConnector Association="DbModel.FK__TB_ANI_Ac__FK_Ac__5F1F0650" />
+        <AssociationConnector Association="DbModel.FK__TB_ANI_Sa__FK_Ca__44E01160" />
+        <AssociationConnector Association="DbModel.FK__TB_ANI_Sa__FK_Sa__5BC376B8" />
+        <EntityTypeShape EntityType="DbModel.FinanPeriod" Width="1.5" PointX="3.375" PointY="0.75" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

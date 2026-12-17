@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="DataSetRMSAuditLogReport" targetNamespace="http://tempuri.org/DataSetRMSAuditLogReport.xsd" xmlns:mstns="http://tempuri.org/DataSetRMSAuditLogReport.xsd" xmlns="http://tempuri.org/DataSetRMSAuditLogReport.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="DataSetRMSAuditLogReport" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="DataSetRMSAuditLogReport" msprop:Generator_UserDSName="DataSetRMSAuditLogReport">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="dtRMSAuditLogMasters" msprop:Generator_TableClassName="dtRMSAuditLogMastersDataTable" msprop:Generator_TableVarName="tabledtRMSAuditLogMasters" msprop:Generator_TablePropName="dtRMSAuditLogMasters" msprop:Generator_RowDeletingName="dtRMSAuditLogMastersRowDeleting" msprop:Generator_RowChangingName="dtRMSAuditLogMastersRowChanging" msprop:Generator_RowEvHandlerName="dtRMSAuditLogMastersRowChangeEventHandler" msprop:Generator_RowDeletedName="dtRMSAuditLogMastersRowDeleted" msprop:Generator_UserTableName="dtRMSAuditLogMasters" msprop:Generator_RowChangedName="dtRMSAuditLogMastersRowChanged" msprop:Generator_RowEvArgName="dtRMSAuditLogMastersRowChangeEvent" msprop:Generator_RowClassName="dtRMSAuditLogMastersRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="CreatedDate" msprop:Generator_ColumnVarNameInTable="columnCreatedDate" msprop:Generator_ColumnPropNameInRow="CreatedDate" msprop:Generator_ColumnPropNameInTable="CreatedDateColumn" msprop:Generator_UserColumnName="CreatedDate" type="xs:string" minOccurs="0" />
+              <xs:element name="ModifiedDate" msprop:Generator_ColumnVarNameInTable="columnModifiedDate" msprop:Generator_ColumnPropNameInRow="ModifiedDate" msprop:Generator_ColumnPropNameInTable="ModifiedDateColumn" msprop:Generator_UserColumnName="ModifiedDate" type="xs:string" minOccurs="0" />
+              <xs:element name="UserName" msprop:Generator_ColumnVarNameInTable="columnUserName" msprop:Generator_ColumnPropNameInRow="UserName" msprop:Generator_ColumnPropNameInTable="UserNameColumn" msprop:Generator_UserColumnName="UserName" type="xs:string" minOccurs="0" />
+              <xs:element name="FormType" msprop:Generator_ColumnVarNameInTable="columnFormType" msprop:Generator_ColumnPropNameInRow="FormType" msprop:Generator_ColumnPropNameInTable="FormTypeColumn" msprop:Generator_UserColumnName="FormType" type="xs:string" minOccurs="0" />
+              <xs:element name="Branch" msprop:Generator_ColumnVarNameInTable="columnBranch" msprop:Generator_ColumnPropNameInRow="Branch" msprop:Generator_ColumnPropNameInTable="BranchColumn" msprop:Generator_UserColumnName="Branch" type="xs:string" minOccurs="0" />
+              <xs:element name="Action" msprop:Generator_ColumnVarNameInTable="columnAction" msprop:Generator_ColumnPropNameInRow="Action" msprop:Generator_ColumnPropNameInTable="ActionColumn" msprop:Generator_UserColumnName="Action" type="xs:string" minOccurs="0" />
+              <xs:element name="Description" msprop:Generator_ColumnVarNameInTable="columnDescription" msprop:Generator_ColumnPropNameInRow="Description" msprop:Generator_ColumnPropNameInTable="DescriptionColumn" msprop:Generator_UserColumnName="Description" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

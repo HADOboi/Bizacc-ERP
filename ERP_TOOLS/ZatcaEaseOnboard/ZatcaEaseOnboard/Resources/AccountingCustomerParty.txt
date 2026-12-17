@@ -1,0 +1,24 @@
+<cac:AccountingCustomerParty>
+        <cac:Party>
+            <cac:PartyIdentification>
+                <cbc:ID schemeID="{SCHEME}">{SCHEMEID}</cbc:ID>
+            </cac:PartyIdentification>
+            <cac:PostalAddress>
+                <cbc:StreetName>{STREETNAME}</cbc:StreetName>
+                <cbc:AdditionalStreetName>{ADDITIONALSTREETNAME}</cbc:AdditionalStreetName>
+                <cbc:BuildingNumber>{BUILDINGNO}</cbc:BuildingNumber>
+                <cbc:PlotIdentification>{PLOTIDENTIFICATION}</cbc:PlotIdentification>
+                <cbc:CitySubdivisionName>{CITYSUBDIVISION}</cbc:CitySubdivisionName>
+                <cbc:CityName>{CITY}</cbc:CityName>
+                <cbc:PostalZone>{POSTALZONE}</cbc:PostalZone>
+                <cbc:CountrySubentity>{COUNTRYSUBENTITY}</cbc:CountrySubentity>
+                <cac:Country>
+                    <cbc:IdentificationCode>{COUNTRYCODE}</cbc:IdentificationCode>
+                </cac:Country>
+            </cac:PostalAddress>
+            {PARTYTAXSCHEME}
+            <cac:PartyLegalEntity>
+                <cbc:RegistrationName>{REGISTRATIONNAME}</cbc:RegistrationName>
+            </cac:PartyLegalEntity>
+        </cac:Party>
+    </cac:AccountingCustomerParty>

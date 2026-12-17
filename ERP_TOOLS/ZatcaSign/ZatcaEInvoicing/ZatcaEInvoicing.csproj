@@ -1,0 +1,102 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AllowUnsafeBlocks>False</AllowUnsafeBlocks>
+    <ApplicationIcon>ZATCA-LOGO.ico</ApplicationIcon>
+    <GenerateDocumentationFile>False</GenerateDocumentationFile>
+    <PackageIcon>zatcalogo.png</PackageIcon>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="xsl\SDKNETFrameWorkLib.Data.addQRElement.xsl" />
+    <None Remove="xsl\SDKNETFrameWorkLib.Data.addSignatureElement.xsl" />
+    <None Remove="xsl\SDKNETFrameWorkLib.Data.addUBLElement.xsl" />
+    <None Remove="xsl\SDKNETFrameWorkLib.Data.CEN-EN16931-UBL.xsl" />
+    <None Remove="xsl\SDKNETFrameWorkLib.Data.invoice.xsl" />
+    <None Remove="xsl\SDKNETFrameWorkLib.Data.qr.xml" />
+    <None Remove="xsl\SDKNETFrameWorkLib.Data.removeElements.xsl" />
+    <None Remove="xsl\SDKNETFrameWorkLib.Data.signature.xml" />
+    <None Remove="xsl\SDKNETFrameWorkLib.Data.UBL-Invoice-2.1.xsd" />
+    <None Remove="xsl\SDKNETFrameWorkLib.Data.ubl.xml" />
+    <None Remove="xsl\SDKNETFrameWorkLib.Data.xsd.common.CCTS_CCT_SchemaModule-2.1.xsd" />
+    <None Remove="xsl\SDKNETFrameWorkLib.Data.xsd.common.UBL-CommonAggregateComponents-2.1.xsd" />
+    <None Remove="xsl\SDKNETFrameWorkLib.Data.xsd.common.UBL-CommonBasicComponents-2.1.xsd" />
+    <None Remove="xsl\SDKNETFrameWorkLib.Data.xsd.common.UBL-CommonExtensionComponents-2.1.xsd" />
+    <None Remove="xsl\SDKNETFrameWorkLib.Data.xsd.common.UBL-CommonSignatureComponents-2.1.xsd" />
+    <None Remove="xsl\SDKNETFrameWorkLib.Data.xsd.common.UBL-CoreComponentParameters-2.1.xsd" />
+    <None Remove="xsl\SDKNETFrameWorkLib.Data.xsd.common.UBL-ExtensionContentDataType-2.1.xsd" />
+    <None Remove="xsl\SDKNETFrameWorkLib.Data.xsd.common.UBL-QualifiedDataTypes-2.1.xsd" />
+    <None Remove="xsl\SDKNETFrameWorkLib.Data.xsd.common.UBL-SignatureAggregateComponents-2.1.xsd" />
+    <None Remove="xsl\SDKNETFrameWorkLib.Data.xsd.common.UBL-SignatureBasicComponents-2.1.xsd" />
+    <None Remove="xsl\SDKNETFrameWorkLib.Data.xsd.common.UBL-UnqualifiedDataTypes-2.1.xsd" />
+    <None Remove="xsl\SDKNETFrameWorkLib.Data.xsd.common.UBL-XAdESv132-2.1.xsd" />
+    <None Remove="xsl\SDKNETFrameWorkLib.Data.xsd.common.UBL-XAdESv141-2.1.xsd" />
+    <None Remove="xsl\SDKNETFrameWorkLib.Data.xsd.common.UBL-xmldsig-core-schema-2.1.xsd" />
+    <None Remove="xsl\SDKNETFrameWorkLib.Data.xsd.maindoc.UBL-Invoice-2.1.xsd" />
+    <None Remove="xsl\SDKNETFrameWorkLib.Data.ZATCA_Validation_Rules.xsl" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="ZATCA-LOGO.ico" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="xsl\SDKNETFrameWorkLib.Data.addQRElement.xsl" />
+    <EmbeddedResource Include="xsl\SDKNETFrameWorkLib.Data.addSignatureElement.xsl" />
+    <EmbeddedResource Include="xsl\SDKNETFrameWorkLib.Data.addUBLElement.xsl" />
+    <EmbeddedResource Include="xsl\SDKNETFrameWorkLib.Data.CEN-EN16931-UBL.xsl" />
+    <EmbeddedResource Include="xsl\SDKNETFrameWorkLib.Data.invoice.xsl" />
+    <EmbeddedResource Include="xsl\SDKNETFrameWorkLib.Data.qr.xml" />
+    <EmbeddedResource Include="xsl\SDKNETFrameWorkLib.Data.removeElements.xsl" />
+    <EmbeddedResource Include="xsl\SDKNETFrameWorkLib.Data.signature.xml" />
+    <EmbeddedResource Include="xsl\SDKNETFrameWorkLib.Data.UBL-Invoice-2.1.xsd" />
+    <EmbeddedResource Include="xsl\SDKNETFrameWorkLib.Data.ubl.xml" />
+    <EmbeddedResource Include="xsl\SDKNETFrameWorkLib.Data.xsd.common.CCTS_CCT_SchemaModule-2.1.xsd" />
+    <EmbeddedResource Include="xsl\SDKNETFrameWorkLib.Data.xsd.common.UBL-CommonAggregateComponents-2.1.xsd" />
+    <EmbeddedResource Include="xsl\SDKNETFrameWorkLib.Data.xsd.common.UBL-CommonBasicComponents-2.1.xsd" />
+    <EmbeddedResource Include="xsl\SDKNETFrameWorkLib.Data.xsd.common.UBL-CommonExtensionComponents-2.1.xsd" />
+    <EmbeddedResource Include="xsl\SDKNETFrameWorkLib.Data.xsd.common.UBL-CommonSignatureComponents-2.1.xsd" />
+    <EmbeddedResource Include="xsl\SDKNETFrameWorkLib.Data.xsd.common.UBL-CoreComponentParameters-2.1.xsd" />
+    <EmbeddedResource Include="xsl\SDKNETFrameWorkLib.Data.xsd.common.UBL-ExtensionContentDataType-2.1.xsd" />
+    <EmbeddedResource Include="xsl\SDKNETFrameWorkLib.Data.xsd.common.UBL-QualifiedDataTypes-2.1.xsd" />
+    <EmbeddedResource Include="xsl\SDKNETFrameWorkLib.Data.xsd.common.UBL-SignatureAggregateComponents-2.1.xsd" />
+    <EmbeddedResource Include="xsl\SDKNETFrameWorkLib.Data.xsd.common.UBL-SignatureBasicComponents-2.1.xsd" />
+    <EmbeddedResource Include="xsl\SDKNETFrameWorkLib.Data.xsd.common.UBL-UnqualifiedDataTypes-2.1.xsd" />
+    <EmbeddedResource Include="xsl\SDKNETFrameWorkLib.Data.xsd.common.UBL-XAdESv132-2.1.xsd" />
+    <EmbeddedResource Include="xsl\SDKNETFrameWorkLib.Data.xsd.common.UBL-XAdESv141-2.1.xsd" />
+    <EmbeddedResource Include="xsl\SDKNETFrameWorkLib.Data.xsd.common.UBL-xmldsig-core-schema-2.1.xsd" />
+    <EmbeddedResource Include="xsl\SDKNETFrameWorkLib.Data.xsd.maindoc.UBL-Invoice-2.1.xsd" />
+    <EmbeddedResource Include="xsl\SDKNETFrameWorkLib.Data.ZATCA_Validation_Rules.xsl" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="..\..\..\Users\mithu\Downloads\zatcalogo.png">
+      <Pack>True</Pack>
+      <PackagePath>\</PackagePath>
+    </None>
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="System.Configuration.ConfigurationManager" Version="8.0.0" />
+    <PackageReference Include="System.Security.Cryptography.Xml" Version="8.0.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Update="Properties\Resources.Designer.cs">
+      <DesignTime>True</DesignTime>
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Update="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+  </ItemGroup>
+
+</Project>

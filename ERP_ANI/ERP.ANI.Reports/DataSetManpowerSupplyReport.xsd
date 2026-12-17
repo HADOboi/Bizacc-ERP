@@ -1,0 +1,184 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="DataSetManpowerSupplyReport" targetNamespace="http://tempuri.org/DataSetManpowerSupplyReport.xsd" xmlns:mstns="http://tempuri.org/DataSetManpowerSupplyReport.xsd" xmlns="http://tempuri.org/DataSetManpowerSupplyReport.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections>
+          <Connection ConnectionStringObject="Data Source=HP\SQLEXPRESS_2014;Initial Catalog=company;Integrated Security=True;Encrypt=False" IsAppSettingsProperty="false" Modifier="Assembly" Name="hp\sqlexpress_2014.company.dbo" ParameterPrefix="@" Provider="System.Data.SqlClient" />
+        </Connections>
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="DataSetManpowerSupplyReport" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:Generator_UserDSName="DataSetManpowerSupplyReport" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="DataSetManpowerSupplyReport">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="dsAcquisitionReport" msprop:Generator_RowEvHandlerName="dsAcquisitionReportRowChangeEventHandler" msprop:Generator_RowDeletedName="dsAcquisitionReportRowDeleted" msprop:Generator_RowDeletingName="dsAcquisitionReportRowDeleting" msprop:Generator_RowEvArgName="dsAcquisitionReportRowChangeEvent" msprop:Generator_TablePropName="dsAcquisitionReport" msprop:Generator_RowChangedName="dsAcquisitionReportRowChanged" msprop:Generator_UserTableName="dsAcquisitionReport" msprop:Generator_RowChangingName="dsAcquisitionReportRowChanging" msprop:Generator_RowClassName="dsAcquisitionReportRow" msprop:Generator_TableClassName="dsAcquisitionReportDataTable" msprop:Generator_TableVarName="tabledsAcquisitionReport">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Code" msdata:ReadOnly="true" msprop:Generator_ColumnPropNameInTable="CodeColumn" msprop:Generator_ColumnPropNameInRow="Code" msprop:Generator_UserColumnName="Code" msprop:Generator_ColumnVarNameInTable="columnCode" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="1" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Product" msdata:ReadOnly="true" msprop:Generator_ColumnPropNameInTable="ProductColumn" msprop:Generator_ColumnPropNameInRow="Product" msprop:Generator_UserColumnName="Product" msprop:Generator_ColumnVarNameInTable="columnProduct" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="1" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="ProductGroup" msdata:ReadOnly="true" msprop:Generator_ColumnPropNameInTable="ProductGroupColumn" msprop:Generator_ColumnPropNameInRow="ProductGroup" msprop:Generator_UserColumnName="ProductGroup" msprop:Generator_ColumnVarNameInTable="columnProductGroup" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="1" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Remarks" msdata:ReadOnly="true" msprop:Generator_ColumnPropNameInTable="RemarksColumn" msprop:Generator_ColumnPropNameInRow="Remarks" msprop:Generator_UserColumnName="Remarks" msprop:Generator_ColumnVarNameInTable="columnRemarks" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="1" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Branch" msdata:ReadOnly="true" msprop:Generator_ColumnPropNameInTable="BranchColumn" msprop:Generator_ColumnPropNameInRow="Branch" msprop:Generator_UserColumnName="Branch" msprop:Generator_ColumnVarNameInTable="columnBranch" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="1" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="VoucherDate" msdata:ReadOnly="true" msprop:Generator_ColumnPropNameInTable="VoucherDateColumn" msprop:Generator_ColumnPropNameInRow="VoucherDate" msprop:Generator_UserColumnName="VoucherDate" msprop:Generator_ColumnVarNameInTable="columnVoucherDate" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="VoucherNo" msdata:ReadOnly="true" msprop:Generator_ColumnPropNameInTable="VoucherNoColumn" msprop:Generator_ColumnPropNameInRow="VoucherNo" msprop:Generator_UserColumnName="VoucherNo" msprop:Generator_ColumnVarNameInTable="columnVoucherNo" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="1" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="SupplierName" msdata:ReadOnly="true" msprop:Generator_ColumnPropNameInTable="SupplierNameColumn" msprop:Generator_ColumnPropNameInRow="SupplierName" msprop:Generator_UserColumnName="SupplierName" msprop:Generator_ColumnVarNameInTable="columnSupplierName" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="1" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Status" msdata:ReadOnly="true" msprop:Generator_ColumnPropNameInTable="StatusColumn" msprop:Generator_ColumnPropNameInRow="Status" msprop:Generator_UserColumnName="Status" msprop:Generator_ColumnVarNameInTable="columnStatus" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="1" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="dsPlacementReport" msprop:Generator_RowEvHandlerName="dsPlacementReportRowChangeEventHandler" msprop:Generator_RowDeletedName="dsPlacementReportRowDeleted" msprop:Generator_RowDeletingName="dsPlacementReportRowDeleting" msprop:Generator_RowEvArgName="dsPlacementReportRowChangeEvent" msprop:Generator_TablePropName="dsPlacementReport" msprop:Generator_RowChangedName="dsPlacementReportRowChanged" msprop:Generator_UserTableName="dsPlacementReport" msprop:Generator_RowChangingName="dsPlacementReportRowChanging" msprop:Generator_RowClassName="dsPlacementReportRow" msprop:Generator_TableClassName="dsPlacementReportDataTable" msprop:Generator_TableVarName="tabledsPlacementReport">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Code" msdata:ReadOnly="true" msprop:Generator_ColumnPropNameInTable="CodeColumn" msprop:Generator_ColumnPropNameInRow="Code" msprop:Generator_UserColumnName="Code" msprop:Generator_ColumnVarNameInTable="columnCode" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="1" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Product" msdata:ReadOnly="true" msprop:Generator_ColumnPropNameInTable="ProductColumn" msprop:Generator_ColumnPropNameInRow="Product" msprop:Generator_UserColumnName="Product" msprop:Generator_ColumnVarNameInTable="columnProduct" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="1" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="ProductGroup" msdata:ReadOnly="true" msprop:Generator_ColumnPropNameInTable="ProductGroupColumn" msprop:Generator_ColumnPropNameInRow="ProductGroup" msprop:Generator_UserColumnName="ProductGroup" msprop:Generator_ColumnVarNameInTable="columnProductGroup" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="1" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Remarks" msdata:ReadOnly="true" msprop:Generator_ColumnPropNameInTable="RemarksColumn" msprop:Generator_ColumnPropNameInRow="Remarks" msprop:Generator_UserColumnName="Remarks" msprop:Generator_ColumnVarNameInTable="columnRemarks" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="1" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Branch" msdata:ReadOnly="true" msprop:Generator_ColumnPropNameInTable="BranchColumn" msprop:Generator_ColumnPropNameInRow="Branch" msprop:Generator_UserColumnName="Branch" msprop:Generator_ColumnVarNameInTable="columnBranch" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="1" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="VoucherDate" msdata:ReadOnly="true" msprop:Generator_ColumnPropNameInTable="VoucherDateColumn" msprop:Generator_ColumnPropNameInRow="VoucherDate" msprop:Generator_UserColumnName="VoucherDate" msprop:Generator_ColumnVarNameInTable="columnVoucherDate" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="VoucherNo" msdata:ReadOnly="true" msprop:Generator_ColumnPropNameInTable="VoucherNoColumn" msprop:Generator_ColumnPropNameInRow="VoucherNo" msprop:Generator_UserColumnName="VoucherNo" msprop:Generator_ColumnVarNameInTable="columnVoucherNo" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="1" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="CustomerName" msdata:ReadOnly="true" msdata:Caption="SupplierName" msprop:Generator_ColumnPropNameInTable="CustomerNameColumn" msprop:Generator_ColumnPropNameInRow="CustomerName" msprop:Generator_UserColumnName="CustomerName" msprop:Generator_ColumnVarNameInTable="columnCustomerName" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="1" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Status" msdata:ReadOnly="true" msprop:Generator_ColumnPropNameInTable="StatusColumn" msprop:Generator_ColumnPropNameInRow="Status" msprop:Generator_UserColumnName="Status" msprop:Generator_ColumnVarNameInTable="columnStatus" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="1" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="dsProfileDocumentsReport" msprop:Generator_RowClassName="dsProfileDocumentsReportRow" msprop:Generator_RowEvHandlerName="dsProfileDocumentsReportRowChangeEventHandler" msprop:Generator_RowDeletedName="dsProfileDocumentsReportRowDeleted" msprop:Generator_RowDeletingName="dsProfileDocumentsReportRowDeleting" msprop:Generator_RowEvArgName="dsProfileDocumentsReportRowChangeEvent" msprop:Generator_TablePropName="dsProfileDocumentsReport" msprop:Generator_RowChangedName="dsProfileDocumentsReportRowChanged" msprop:Generator_UserTableName="dsProfileDocumentsReport" msprop:Generator_RowChangingName="dsProfileDocumentsReportRowChanging" msprop:Generator_TableClassName="dsProfileDocumentsReportDataTable" msprop:Generator_TableVarName="tabledsProfileDocumentsReport">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Code" msdata:ReadOnly="true" msprop:Generator_UserColumnName="Code" msprop:Generator_ColumnPropNameInTable="CodeColumn" msprop:Generator_ColumnPropNameInRow="Code" msprop:Generator_ColumnVarNameInTable="columnCode" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="1" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Product" msdata:ReadOnly="true" msprop:Generator_UserColumnName="Product" msprop:Generator_ColumnPropNameInTable="ProductColumn" msprop:Generator_ColumnPropNameInRow="Product" msprop:Generator_ColumnVarNameInTable="columnProduct" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="1" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="ProductGroup" msdata:ReadOnly="true" msprop:Generator_UserColumnName="ProductGroup" msprop:Generator_ColumnPropNameInTable="ProductGroupColumn" msprop:Generator_ColumnPropNameInRow="ProductGroup" msprop:Generator_ColumnVarNameInTable="columnProductGroup" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="1" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="DocType" msdata:ReadOnly="true" msprop:Generator_UserColumnName="DocType" msprop:Generator_ColumnPropNameInTable="DocTypeColumn" msprop:Generator_ColumnPropNameInRow="DocType" msprop:Generator_ColumnVarNameInTable="columnDocType" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="1" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="DocNo" msprop:Generator_ColumnPropNameInRow="DocNo" msprop:Generator_ColumnPropNameInTable="DocNoColumn" msprop:Generator_ColumnVarNameInTable="columnDocNo" msprop:Generator_UserColumnName="DocNo" type="xs:string" minOccurs="0" />
+              <xs:element name="IssueDate" msdata:ReadOnly="true" msprop:Generator_UserColumnName="IssueDate" msprop:Generator_ColumnPropNameInTable="IssueDateColumn" msprop:Generator_ColumnPropNameInRow="IssueDate" msprop:Generator_ColumnVarNameInTable="columnIssueDate" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="ExpiryDate" msdata:ReadOnly="true" msprop:Generator_UserColumnName="ExpiryDate" msprop:Generator_ColumnPropNameInTable="ExpiryDateColumn" msprop:Generator_ColumnPropNameInRow="ExpiryDate" msprop:Generator_ColumnVarNameInTable="columnExpiryDate" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="ExpiryDays" msdata:ReadOnly="true" msprop:Generator_UserColumnName="ExpiryDays" msprop:Generator_ColumnPropNameInTable="ExpiryDaysColumn" msprop:Generator_ColumnPropNameInRow="ExpiryDays" msprop:Generator_ColumnVarNameInTable="columnExpiryDays" type="xs:int" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

@@ -1,0 +1,549 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="MsgAccountShouldbeSelected" xml:space="preserve">
+    <value>ගිණුම තෝරාගත යුතුය</value>
+  </data>
+  <data name="MsgAreYouSureToClose" xml:space="preserve">
+    <value>ඔබ සැඟවීමට වග බලා ගන්න</value>
+  </data>
+  <data name="MsgAtleastOneRowMustbeEntered" xml:space="preserve">
+    <value>එක පේළියකට ඇතුලුවිය යුතුය</value>
+  </data>
+  <data name="MsgBranchTypeMustbeEntered" xml:space="preserve">
+    <value>ශාඛා වර්ගය ඇතුල් කළ යුතුය</value>
+  </data>
+  <data name="MsgBranchUnderShouldbeSelected" xml:space="preserve">
+    <value>ශාඛාව යටතේ ඇතුළත් කළ යුතුය</value>
+  </data>
+  <data name="MsgCalculationBase" xml:space="preserve">
+    <value>ගණනය කිරීමේ පදනම තෝරන්න</value>
+  </data>
+  <data name="MsgCannotBeBlank" xml:space="preserve">
+    <value>අනිවාර්ය ක්ෂේත්ර හිස් විය යුතු නැත</value>
+  </data>
+  <data name="MsgCashAccountShouldbeSelected" xml:space="preserve">
+    <value>මුදල් ගිණුම තෝරාගත යුතුය</value>
+  </data>
+  <data name="MsgChooseBranchType" xml:space="preserve">
+    <value>ශාඛා වර්ගය තෝරන්න</value>
+  </data>
+  <data name="MsgChooseBranchUnder" xml:space="preserve">
+    <value>ශාඛාව තෝරන්න</value>
+  </data>
+  <data name="MsgChooseCountry" xml:space="preserve">
+    <value>රට තෝරන්න</value>
+  </data>
+  <data name="MsgChooseCurrency" xml:space="preserve">
+    <value>මුදල් තෝරාගන්න</value>
+  </data>
+  <data name="MsgChooseEmployee" xml:space="preserve">
+    <value>සේවකයා තෝරා ගන්න</value>
+  </data>
+  <data name="MsgChooseEndingDate" xml:space="preserve">
+    <value>අවසාන දිනය තෝරන්න</value>
+  </data>
+  <data name="MsgChooseProductGroup" xml:space="preserve">
+    <value>නිෂ්පාදන කණ්ඩායමක් තෝරන්න</value>
+  </data>
+  <data name="MsgChooseStartingDate" xml:space="preserve">
+    <value>ආරම්භක දිනය තෝරන්න</value>
+  </data>
+  <data name="MsgChooseUserRole" xml:space="preserve">
+    <value>පරිශීලක කාර්යභාරය තෝරන්න</value>
+  </data>
+  <data name="MsgChooseWindowsLogin" xml:space="preserve">
+    <value>වින්ඩෝස් පිවිසුම තෝරන්න</value>
+  </data>
+  <data name="MsgCodeMustbeEntered" xml:space="preserve">
+    <value>කේතය ඇතුල් කල යුතුය</value>
+  </data>
+  <data name="MsgConfirmPasswordMustbeEntered" xml:space="preserve">
+    <value>මුරපදය තහවුරු කළ යුතුය</value>
+  </data>
+  <data name="MsgCreateNewAccount" xml:space="preserve">
+    <value>නව ගිණුමක් සාදන්න</value>
+  </data>
+  <data name="MsgEmployeeMustbeChosen" xml:space="preserve">
+    <value>සේවකයා තෝරාගත යුතුය</value>
+  </data>
+  <data name="MsgEnterAccountName" xml:space="preserve">
+    <value>ගිණුමේ නම ඇතුළත් කරන්න</value>
+  </data>
+  <data name="MsgEnterAddress1" xml:space="preserve">
+    <value>ලිපිනය ඇතුලත් කරන්න 1</value>
+  </data>
+  <data name="MsgEnterAddress2" xml:space="preserve">
+    <value>ලිපිනය ඇතුලත් කරන්න 2</value>
+  </data>
+  <data name="MsgEnterAddress3" xml:space="preserve">
+    <value>ලිපිනය ඇතුලත් කරන්න 3</value>
+  </data>
+  <data name="MsgEnterAnalysisCode" xml:space="preserve">
+    <value>විශ්ලේෂණ කේතය ඇතුල් කරන්න</value>
+  </data>
+  <data name="MsgEnterAnalysisType" xml:space="preserve">
+    <value>විශ්ලේෂණ වර්ගය ඇතුල් කරන්න</value>
+  </data>
+  <data name="MsgEnterBankName" xml:space="preserve">
+    <value>බැංකු නම ඇතුල් කරන්න</value>
+  </data>
+  <data name="MsgEnterBatch" xml:space="preserve">
+    <value>කණ්ඩායමේ නම ඇතුලත් කරන්න</value>
+  </data>
+  <data name="MsgEnterBranchCode" xml:space="preserve">
+    <value>කාණ්ඩය කේතය ඇතුළත් කරන්න</value>
+  </data>
+  <data name="MsgEnterBranchName" xml:space="preserve">
+    <value>ශාඛා නාමය ඇතුල් කරන්න</value>
+  </data>
+  <data name="MsgEnterCity" xml:space="preserve">
+    <value>නගර නාමය ඇතුළත් කරන්න</value>
+  </data>
+  <data name="MsgEnterCode" xml:space="preserve">
+    <value>කේතය ඇතුලත් කරන්න</value>
+  </data>
+  <data name="MsgEnterConfirmPassword" xml:space="preserve">
+    <value>මුරපදය නැවත ඇතුළත් කරන්න</value>
+  </data>
+  <data name="MsgEnterContactPerson" xml:space="preserve">
+    <value>සම්බන්ධතා පුද්ගලයා ඇතුල් කරන්න</value>
+  </data>
+  <data name="MsgEnterDescription" xml:space="preserve">
+    <value>විස්තරය ඇතුළත් කරන්න</value>
+  </data>
+  <data name="MsgEnterEmail" xml:space="preserve">
+    <value>ඊමේල් ලිපිනය ඇතුල් කරන්න</value>
+  </data>
+  <data name="MsgEnterEmployeeName" xml:space="preserve">
+    <value>සේවක නම ඇතුලත් කරන්න</value>
+  </data>
+  <data name="MsgEnterFinancialPeriod" xml:space="preserve">
+    <value>මූල්ය කාලයට ඇතුල් වන්න</value>
+  </data>
+  <data name="MsgEnterIFSCCode" xml:space="preserve">
+    <value>IFSC කේතය ඇතුල් කරන්න</value>
+  </data>
+  <data name="MsgEnterLicenseNumber" xml:space="preserve">
+    <value>බලපත්ර අංකය ඇතුල් කරන්න</value>
+  </data>
+  <data name="MsgEnterLoginName" xml:space="preserve">
+    <value>පිවිසුම් නාමය ඇතුළත් කරන්න</value>
+  </data>
+  <data name="MsgEnterManufacturer" xml:space="preserve">
+    <value>නිෂ්පාදකයා ඇතුල් කරන්න</value>
+  </data>
+  <data name="MsgEnterMasterType" xml:space="preserve">
+    <value>ප්රධාන වර්ගය ඇතුල් කරන්න</value>
+  </data>
+  <data name="MsgEnterMaximumLimit" xml:space="preserve">
+    <value>උපරිම සීමාව ඇතුල් කරන්න</value>
+  </data>
+  <data name="MsgEnterMICRCode" xml:space="preserve">
+    <value>MICR කේතය ඇතුල් කරන්න</value>
+  </data>
+  <data name="MsgEnterMinimumLimit" xml:space="preserve">
+    <value>අවම සීමාව ඇතුල් කරන්න</value>
+  </data>
+  <data name="MsgEnterMobileNumber" xml:space="preserve">
+    <value>ජංගම අංක ඇතුලත් කරන්න</value>
+  </data>
+  <data name="MsgEnterMultiRateName" xml:space="preserve">
+    <value>බහු අනුපාත නාමය ඇතුළත් කරන්න</value>
+  </data>
+  <data name="MsgEnterPartyName" xml:space="preserve">
+    <value>පක්ෂ නාමය ඇතුල් කරන්න</value>
+  </data>
+  <data name="MsgEnterPassword" xml:space="preserve">
+    <value>රහස්පදය ඇතුළත් කරන්න</value>
+  </data>
+  <data name="MsgEnterPostalCode" xml:space="preserve">
+    <value>තැපැල් කේතය ඇතුලත් කරන්න</value>
+  </data>
+  <data name="MsgEnterProductDescription" xml:space="preserve">
+    <value>නිෂ්පාදන විස්තරය ඇතුළත් කරන්න</value>
+  </data>
+  <data name="MsgEnterProductName" xml:space="preserve">
+    <value>නිෂ්පාදන නාමය ඇතුළත් කරන්න</value>
+  </data>
+  <data name="MsgEnterReorderLimit" xml:space="preserve">
+    <value>රීඩර් සීමාව ඇතුල් කරන්න</value>
+  </data>
+  <data name="MsgEnterState" xml:space="preserve">
+    <value>රාජ්යය ඇතුල් කරන්න</value>
+  </data>
+  <data name="MsgEnterStatus" xml:space="preserve">
+    <value>තත්ත්වය ඇතුල් කරන්න</value>
+  </data>
+  <data name="MsgEnterSupplierName" xml:space="preserve">
+    <value>සැපයුම් නාමය ඇතුලත් කරන්න</value>
+  </data>
+  <data name="MsgEnterTelephoneNumber" xml:space="preserve">
+    <value>දුරකථන අංකය ඇතුළත් කරන්න</value>
+  </data>
+  <data name="MsgEnterUnit" xml:space="preserve">
+    <value>ඒකකය ඇතුල් කරන්න</value>
+  </data>
+  <data name="MsgEnterUserRole" xml:space="preserve">
+    <value>පරිශීලක භූමිකාව ඇතුළත් කරන්න</value>
+  </data>
+  <data name="MsgExchangeRate" xml:space="preserve">
+    <value>හුවමාරු අනුපාතය ඇතුල් කරන්න</value>
+  </data>
+  <data name="MsgGroupCodeMustbeEntered" xml:space="preserve">
+    <value>කණ්ඩායම් කේතය ඇතුළත් කල යුතුය</value>
+  </data>
+  <data name="MsgGroupNameMustbeEntered" xml:space="preserve">
+    <value>කණ්ඩායම් නම ඇතුල් කල යුතුය</value>
+  </data>
+  <data name="MsgLedgerCodeMustbeEntered" xml:space="preserve">
+    <value>ලෙජර් සංග්රහය ඇතුළත් කල යුතුය</value>
+  </data>
+  <data name="MsgLedgerNameMustbeEntered" xml:space="preserve">
+    <value>ලෙජරයේ නම ඇතුළත් කළ යුතුය</value>
+  </data>
+  <data name="MsgLoginNameMustbeEntered" xml:space="preserve">
+    <value>පිවිසුමේ නම ඇතුළත් කළ යුතුය</value>
+  </data>
+  <data name="MsgMasterTypeMustbeSelected" xml:space="preserve">
+    <value>ප්රධාන වර්ගය තෝරාගත යුතුය</value>
+  </data>
+  <data name="MsgMasterValue" xml:space="preserve">
+    <value>ප්රධාන අගය ඇතුල් කරන්න</value>
+  </data>
+  <data name="MsgMustBeEntered" xml:space="preserve">
+    <value>ඇතුළත් කළ යුතුය</value>
+  </data>
+  <data name="MsgMustbeSelected" xml:space="preserve">
+    <value>තෝරා ගත යුතුය</value>
+  </data>
+  <data name="MsgNameMustbeEntered" xml:space="preserve">
+    <value>නම ඇතුළත් කළ යුතුය</value>
+  </data>
+  <data name="MsgPasswordMustbeEntered" xml:space="preserve">
+    <value>මුරපදය ඇතුළත් කළ යුතුය</value>
+  </data>
+  <data name="MsgProductGroupMustbeSelected" xml:space="preserve">
+    <value>නිෂ්පාදන කණ්ඩායම තෝරාගත යුතුය</value>
+  </data>
+  <data name="MsgProductNameMustbeEntered" xml:space="preserve">
+    <value>නිෂ්පාදන නාමය තෝරා ගත යුතුය</value>
+  </data>
+  <data name="MsgRangeFrom" xml:space="preserve">
+    <value>පරාසය දක්වන්න</value>
+  </data>
+  <data name="MsgRangeTo" xml:space="preserve">
+    <value>පරාසය දක්වන්න</value>
+  </data>
+  <data name="MsgShortNameMustbeEntered" xml:space="preserve">
+    <value>කෙටි නම ඇතුළත් කළ යුතුය</value>
+  </data>
+  <data name="MsgSlabType" xml:space="preserve">
+    <value>ස්ලැබ් වර්ගය ඇතුල් කරන්න</value>
+  </data>
+  <data name="MsgTypeMustbeSpecified" xml:space="preserve">
+    <value>වර්ගය නියම කළ යුතුය</value>
+  </data>
+  <data name="MsgUserRoleMustbeChosen" xml:space="preserve">
+    <value>පරිශීලක කාර්යය තෝරා ගත යුතුය</value>
+  </data>
+  <data name="MsgValue" xml:space="preserve">
+    <value>වටිනාකම නියම කළ යුතුය</value>
+  </data>
+  <data name="MsgValueType" xml:space="preserve">
+    <value>අගය වර්ගය නියම කළ යුතුය</value>
+  </data>
+  <data name="MsgVoucherNoMustbeSelected" xml:space="preserve">
+    <value>වවුචර් අංකය සඳහන් කළ යුතුය</value>
+  </data>
+  <data name="MsgBaseUnit" xml:space="preserve">
+    <value>මූලික ඒකකය ලෙස සකසා ගත හැක</value>
+  </data>
+  <data name="MsgChooseAccount" xml:space="preserve">
+    <value>ගිණුම තෝරන්න</value>
+  </data>
+  <data name="MsgChooseBatch" xml:space="preserve">
+    <value>කණ්ඩායම තෝරාගන්න</value>
+  </data>
+  <data name="MsgChooseExpDate" xml:space="preserve">
+    <value>කල් ඉකුත්වන දිනය තෝරන්න</value>
+  </data>
+  <data name="MsgChooseManfDate" xml:space="preserve">
+    <value>නිෂ්පාදන දිනය තෝරන්න</value>
+  </data>
+  <data name="MsgChooseMasterType" xml:space="preserve">
+    <value>මාස්ටර් වර්ගය තෝරන්න</value>
+  </data>
+  <data name="MsgChooseMultiRate" xml:space="preserve">
+    <value>බහු අනුපාතය තෝරන්න</value>
+  </data>
+  <data name="MsgChooseSlab" xml:space="preserve">
+    <value>පල්ලිය</value>
+  </data>
+  <data name="MsgChooseSlabType" xml:space="preserve">
+    <value>ස්ලැබ් වර්ගය තෝරන්න</value>
+  </data>
+  <data name="MsgChooseStatus" xml:space="preserve">
+    <value>තත්වය තෝරන්න</value>
+  </data>
+  <data name="MsgChooseTransactionType" xml:space="preserve">
+    <value>ගනුදෙනුව වර්ගය තෝරන්න</value>
+  </data>
+  <data name="MsgChooseUnit" xml:space="preserve">
+    <value>ඒකකය තෝරන්න</value>
+  </data>
+  <data name="MsgChooseUserField1" xml:space="preserve">
+    <value>පරිශීලක ක්ෂේත්රය 1 තෝරන්න</value>
+  </data>
+  <data name="MsgChooseUserField2" xml:space="preserve">
+    <value>පරිශීලක ක්ෂේත්රය 2 තෝරන්න</value>
+  </data>
+  <data name="MsgChooseUserField3" xml:space="preserve">
+    <value>පරිශීලක ක්ෂේත්රය 3 තෝරන්න</value>
+  </data>
+  <data name="MsgChooseUserField4" xml:space="preserve">
+    <value>පරිශීලක ක්ෂේත්රය 4 තෝරන්න</value>
+  </data>
+  <data name="MsgEnterAnalysisName" xml:space="preserve">
+    <value>විශ්ලේෂණයේ නම ඇතුළත් කරන්න</value>
+  </data>
+  <data name="MsgEnterBarcode" xml:space="preserve">
+    <value>ස්කෑන් හෝ බාර්කෝඩ් ඇතුළු කරන්න</value>
+  </data>
+  <data name="MsgEnterCf" xml:space="preserve">
+    <value>මූලික ඒකකයට අදාල Cf අගය ඇතුල් කරන්න</value>
+  </data>
+  <data name="MsgEnterMinSaleRate" xml:space="preserve">
+    <value>අවම විකුණුම් අනුපාතය ඇතුල් කරන්න</value>
+  </data>
+  <data name="MsgEnterMRP" xml:space="preserve">
+    <value>උපරිම සිල්ලර මිල ඇතුළත් කරන්න</value>
+  </data>
+  <data name="MsgEnterName" xml:space="preserve">
+    <value>නම ඇතුලත් කරන්න</value>
+  </data>
+  <data name="MsgEnterPackingValue" xml:space="preserve">
+    <value>මූලික ඒකකයට අනුරූප ඇසුරුම්කරණ අගය ඇතුල් කරන්න</value>
+  </data>
+  <data name="MsgEnterPurchaseRate" xml:space="preserve">
+    <value>මිලදී ගැනීමේ අනුපාතය ඇතුල් කරන්න</value>
+  </data>
+  <data name="MsgEnterQRcode" xml:space="preserve">
+    <value>ස්කෑන් හෝ QR කේත ඇතුලත් කරන්න</value>
+  </data>
+  <data name="MsgEnterSalesRate" xml:space="preserve">
+    <value>විකුණුම් අනුපාතයක් ඇතුල් කරන්න</value>
+  </data>
+  <data name="MsgEnterShortName" xml:space="preserve">
+    <value>ඒකක කෙටි නම ඇතුල් කරන්න</value>
+  </data>
+  <data name="MsgIsLoginBranch" xml:space="preserve">
+    <value>ඔබගේ ශාඛාව ඔබගේ පිවිසුම් ශාඛාව ලෙස පිහිටුවීමට සක්රීය කරන්න</value>
+  </data>
+  <data name="MsgIsRangeApplicable" xml:space="preserve">
+    <value>නිශ්චිත පරාසය මත පදනම්ව Slab එකතු කිරීමට සබල කරන්න</value>
+  </data>
+  <data name="MsgMerchantAccount" xml:space="preserve">
+    <value>වෙළඳ ගිණුම සක්රීය හෝ අක්රිය කරන්න</value>
+  </data>
+  <data name="MsgStatusActive" xml:space="preserve">
+    <value>ක්රියාකාරීත්වයට තත්වයක් සකසන්න</value>
+  </data>
+  <data name="MsgStatusAdd" xml:space="preserve">
+    <value>ස්ලැබ් එකතු කරන්න</value>
+  </data>
+  <data name="MsgStatusInactive" xml:space="preserve">
+    <value>ක්රියාකාරීත්වය අක්රිය කරන්න</value>
+  </data>
+  <data name="MsgStatusLess" xml:space="preserve">
+    <value>අඩුපාඩු</value>
+  </data>
+  <data name="MsgChooseGroupUnder" xml:space="preserve">
+    <value>යටතේ කාණ්ඩ තෝරන්න</value>
+  </data>
+  <data name="MsgChooseMonth" xml:space="preserve">
+    <value>මාසය නම තෝරන්න</value>
+  </data>
+  <data name="MsgEnterAddress" xml:space="preserve">
+    <value>ලිපිනය ඇතුල් කරන්න</value>
+  </data>
+  <data name="MsgEnableAll" xml:space="preserve">
+    <value>අනුපිළිවෙලින් තොරව සම්පූර්ණ වාර්තාව පූර්ව පරීක්ෂා කිරීම සඳහා සියලු විකල්ප සක්රිය කරන්න</value>
+  </data>
+  <data name="MsgEnterRemarks" xml:space="preserve">
+    <value>අමතර සටහන් ඇතුළත් කරන්න</value>
+  </data>
+  <data name="MsgEnterShippingAddress" xml:space="preserve">
+    <value>නැව්ගත කිරීමේ ලිපිනය ඇතුල් කරන්න</value>
+  </data>
+  <data name="MsgAccountMustBeSelected" xml:space="preserve">
+    <value>ගිණුම තෝරාගත යුතුය</value>
+  </data>
+  <data name="MsgAdministratorCouldnotbeDeleted" xml:space="preserve">
+    <value>පරිපාලකයේ භූමිකාව මකාදැමිය නොහැක</value>
+  </data>
+  <data name="MsgAlreadyExist" xml:space="preserve">
+    <value>දැනටත් පවතිනවා!</value>
+  </data>
+  <data name="MsgAtleastDebitorCreditMustBeEntered" xml:space="preserve">
+    <value>අඩුම වශයෙන් ඩෙබිට් හෝ ණය ප්රමාණය ඇතුළත් කළ යුතුය</value>
+  </data>
+  <data name="MsgCompanyName" xml:space="preserve">
+    <value>සමාගම් නාමය</value>
+  </data>
+  <data name="MsgCreditMustBeNumeric" xml:space="preserve">
+    <value>ණය ප්රමාණය ගණන් ගත යුතුය!</value>
+  </data>
+  <data name="MsgDebitMustBeNumeric" xml:space="preserve">
+    <value>හර පත් අංකය ගණන් ගත යුතුය!</value>
+  </data>
+  <data name="MsgjournalEntryDifferenceIsNotZeroVoucherCannotBeSaved" xml:space="preserve">
+    <value>ජර්නල් ඇතුලත් කිරීමේ වෙනස ශුන්ය නොවේ, වවුචරය සුරැකිය නොහැක</value>
+  </data>
+  <data name="MsgNoofDecimals" xml:space="preserve">
+    <value>දශමස්ථාන ගණන</value>
+  </data>
+  <data name="MsgOpeningBalanceOf" xml:space="preserve">
+    <value>ආරම්භක ශේෂය</value>
+  </data>
+  <data name="MsgParentRoleMustBeSelected" xml:space="preserve">
+    <value>දෙමව්පිය භූමිකාව තෝරා ගත යුතුය</value>
+  </data>
+  <data name="MsgUserRoleMustbeEntered" xml:space="preserve">
+    <value>පරිශීලක භූමිකාව ඇතුල් විය යුතුය</value>
+  </data>
+  <data name="MsgDestinationCurrencyMustBeSelected" xml:space="preserve">
+    <value>ගමනාන්තය මුදල් තෝරා ගත යුතුය</value>
+  </data>
+  <data name="MsgEnterExchangeRate" xml:space="preserve">
+    <value>විනිමය අනුපාතය ඇතුල් කරන්න</value>
+  </data>
+  <data name="MsgSourceCurrencyMustBeSelected" xml:space="preserve">
+    <value>ප්රභව ව්යවහාර මුදල් තෝරා ගත යුතුය.</value>
+  </data>
+  <data name="MsgAnd" xml:space="preserve">
+    <value>සහ</value>
+  </data>
+  <data name="MsgWAC" xml:space="preserve">
+    <value />
+  </data>
+  <data name="MsgWACReportDetail" xml:space="preserve">
+    <value />
+  </data>
+</root>

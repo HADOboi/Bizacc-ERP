@@ -1,0 +1,571 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="rbtInactive.Location" type="System.Drawing.Point, System.Drawing">
+    <value>101, 6</value>
+  </data>
+  <data name="rbtInactive.Size" type="System.Drawing.Size, System.Drawing">
+    <value>54, 19</value>
+  </data>
+  <data name="rbtInactive.Text" xml:space="preserve">
+    <value>निष्क्रिय</value>
+  </data>
+  <data name="lblStatus.Size" type="System.Drawing.Size, System.Drawing">
+    <value>30, 15</value>
+  </data>
+  <data name="lblStatus.Text" xml:space="preserve">
+    <value>स्थिति</value>
+  </data>
+  <data name="lblAccount.Location" type="System.Drawing.Point, System.Drawing">
+    <value>86, 70</value>
+  </data>
+  <data name="lblAccount.Size" type="System.Drawing.Size, System.Drawing">
+    <value>29, 15</value>
+  </data>
+  <data name="lblAccount.Text" xml:space="preserve">
+    <value>लेखा</value>
+  </data>
+  <data name="lblName.Location" type="System.Drawing.Point, System.Drawing">
+    <value>90, 50</value>
+  </data>
+  <data name="lblName.Size" type="System.Drawing.Size, System.Drawing">
+    <value>25, 15</value>
+  </data>
+  <data name="lblName.Text" xml:space="preserve">
+    <value>नाम</value>
+  </data>
+  <data name="lblCode.Location" type="System.Drawing.Point, System.Drawing">
+    <value>86, 30</value>
+  </data>
+  <data name="lblCode.Size" type="System.Drawing.Size, System.Drawing">
+    <value>29, 15</value>
+  </data>
+  <data name="lblCode.Text" xml:space="preserve">
+    <value>कोड</value>
+  </data>
+  <data name="GrpSupplier.Text" xml:space="preserve">
+    <value>संभरक का विवरण</value>
+  </data>
+  <data name="lblCurrency.Location" type="System.Drawing.Point, System.Drawing">
+    <value>90, 91</value>
+  </data>
+  <data name="lblCurrency.Size" type="System.Drawing.Size, System.Drawing">
+    <value>25, 15</value>
+  </data>
+  <data name="lblCurrency.Text" xml:space="preserve">
+    <value>मुद्रा</value>
+  </data>
+  <data name="PnlStatus.Size" type="System.Drawing.Size, System.Drawing">
+    <value>167, 33</value>
+  </data>
+  <data name="rbtActive.Location" type="System.Drawing.Point, System.Drawing">
+    <value>41, 6</value>
+  </data>
+  <data name="rbtActive.Size" type="System.Drawing.Size, System.Drawing">
+    <value>48, 19</value>
+  </data>
+  <data name="rbtActive.Text" xml:space="preserve">
+    <value>सक्रिय</value>
+  </data>
+  <data name="lblExRate.Size" type="System.Drawing.Size, System.Drawing">
+    <value>51, 15</value>
+  </data>
+  <data name="lblExRate.Text" xml:space="preserve">
+    <value>विनिमय दर</value>
+  </data>
+  <data name="lblMandatory1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>78, 30</value>
+  </data>
+  <data name="lblMandatory2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>82, 50</value>
+  </data>
+  <data name="lblMandatory3.Location" type="System.Drawing.Point, System.Drawing">
+    <value>78, 70</value>
+  </data>
+  <data name="lblMandatory4.Location" type="System.Drawing.Point, System.Drawing">
+    <value>82, 90</value>
+  </data>
+  <data name="GrpContactDetails.Text" xml:space="preserve">
+    <value>संपर्क विवरण</value>
+  </data>
+  <data name="lblCountry.Location" type="System.Drawing.Point, System.Drawing">
+    <value>90, 148</value>
+  </data>
+  <data name="lblCountry.Size" type="System.Drawing.Size, System.Drawing">
+    <value>23, 15</value>
+  </data>
+  <data name="lblCountry.Text" xml:space="preserve">
+    <value>देश</value>
+  </data>
+  <data name="txtMobile.Size" type="System.Drawing.Size, System.Drawing">
+    <value>317, 21</value>
+  </data>
+  <data name="txtLicenseNo.Size" type="System.Drawing.Size, System.Drawing">
+    <value>317, 21</value>
+  </data>
+  <data name="lblState.Location" type="System.Drawing.Point, System.Drawing">
+    <value>84, 127</value>
+  </data>
+  <data name="lblState.Size" type="System.Drawing.Size, System.Drawing">
+    <value>29, 15</value>
+  </data>
+  <data name="lblState.Text" xml:space="preserve">
+    <value>राज्य</value>
+  </data>
+  <data name="txtAdd3.Size" type="System.Drawing.Size, System.Drawing">
+    <value>317, 21</value>
+  </data>
+  <data name="lblTelephone.Location" type="System.Drawing.Point, System.Drawing">
+    <value>66, 189</value>
+  </data>
+  <data name="lblTelephone.Size" type="System.Drawing.Size, System.Drawing">
+    <value>47, 15</value>
+  </data>
+  <data name="lblTelephone.Text" xml:space="preserve">
+    <value>टेलीफोन</value>
+  </data>
+  <data name="lblLicenseNo.Location" type="System.Drawing.Point, System.Drawing">
+    <value>39, 249</value>
+  </data>
+  <data name="lblLicenseNo.Size" type="System.Drawing.Size, System.Drawing">
+    <value>74, 15</value>
+  </data>
+  <data name="lblLicenseNo.Text" xml:space="preserve">
+    <value>लाइसेंस संख्या</value>
+  </data>
+  <data name="lblPostalCode.Location" type="System.Drawing.Point, System.Drawing">
+    <value>59, 169</value>
+  </data>
+  <data name="lblPostalCode.Size" type="System.Drawing.Size, System.Drawing">
+    <value>54, 15</value>
+  </data>
+  <data name="lblPostalCode.Text" xml:space="preserve">
+    <value>डाक कोड</value>
+  </data>
+  <data name="txtTelephone.Size" type="System.Drawing.Size, System.Drawing">
+    <value>317, 21</value>
+  </data>
+  <data name="txtPostalCode.Size" type="System.Drawing.Size, System.Drawing">
+    <value>317, 21</value>
+  </data>
+  <data name="txtAdd2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>317, 21</value>
+  </data>
+  <data name="txtContPerson.Size" type="System.Drawing.Size, System.Drawing">
+    <value>317, 21</value>
+  </data>
+  <data name="lblAddress3.Location" type="System.Drawing.Point, System.Drawing">
+    <value>80, 87</value>
+  </data>
+  <data name="lblAddress3.Size" type="System.Drawing.Size, System.Drawing">
+    <value>33, 15</value>
+  </data>
+  <data name="lblAddress3.Text" xml:space="preserve">
+    <value>पता 3</value>
+  </data>
+  <data name="txtAdd1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>317, 21</value>
+  </data>
+  <data name="txtEmail.Size" type="System.Drawing.Size, System.Drawing">
+    <value>317, 21</value>
+  </data>
+  <data name="lblEmail.Location" type="System.Drawing.Point, System.Drawing">
+    <value>82, 229</value>
+  </data>
+  <data name="lblEmail.Size" type="System.Drawing.Size, System.Drawing">
+    <value>31, 15</value>
+  </data>
+  <data name="lblEmail.Text" xml:space="preserve">
+    <value>ईमेल</value>
+  </data>
+  <data name="lblMobileNumber.Location" type="System.Drawing.Point, System.Drawing">
+    <value>69, 209</value>
+  </data>
+  <data name="lblMobileNumber.Size" type="System.Drawing.Size, System.Drawing">
+    <value>44, 15</value>
+  </data>
+  <data name="lblMobileNumber.Text" xml:space="preserve">
+    <value>मोबाइल</value>
+  </data>
+  <data name="txtCity.Size" type="System.Drawing.Size, System.Drawing">
+    <value>317, 21</value>
+  </data>
+  <data name="lblAddress1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>80, 47</value>
+  </data>
+  <data name="lblAddress1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>33, 15</value>
+  </data>
+  <data name="lblAddress1.Text" xml:space="preserve">
+    <value>पता 1</value>
+  </data>
+  <data name="lblCity.Location" type="System.Drawing.Point, System.Drawing">
+    <value>84, 107</value>
+  </data>
+  <data name="lblCity.Size" type="System.Drawing.Size, System.Drawing">
+    <value>29, 15</value>
+  </data>
+  <data name="lblCity.Text" xml:space="preserve">
+    <value>शहर</value>
+  </data>
+  <data name="lblAddress2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>80, 67</value>
+  </data>
+  <data name="lblAddress2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>33, 15</value>
+  </data>
+  <data name="lblAddress2.Text" xml:space="preserve">
+    <value>पता 2</value>
+  </data>
+  <data name="lblContactPerson.Location" type="System.Drawing.Point, System.Drawing">
+    <value>61, 28</value>
+  </data>
+  <data name="lblContactPerson.Size" type="System.Drawing.Size, System.Drawing">
+    <value>52, 15</value>
+  </data>
+  <data name="lblContactPerson.Text" xml:space="preserve">
+    <value>संपर्क सूत्र</value>
+  </data>
+  <data name="txtState.Size" type="System.Drawing.Size, System.Drawing">
+    <value>317, 21</value>
+  </data>
+  <data name="CmbCountry.Size" type="System.Drawing.Size, System.Drawing">
+    <value>317, 23</value>
+  </data>
+  <data name="GrpTransactionDetails.Text" xml:space="preserve">
+    <value>लेनदेन का विवरण</value>
+  </data>
+  <data name="dtOBDate.Location" type="System.Drawing.Point, System.Drawing">
+    <value>316, 26</value>
+  </data>
+  <data name="dtOBDate.Size" type="System.Drawing.Size, System.Drawing">
+    <value>120, 21</value>
+  </data>
+  <data name="CmbOpeningBalanceType.Location" type="System.Drawing.Point, System.Drawing">
+    <value>235, 26</value>
+  </data>
+  <data name="lblDayLimit.Location" type="System.Drawing.Point, System.Drawing">
+    <value>65, 112</value>
+  </data>
+  <data name="lblDayLimit.Size" type="System.Drawing.Size, System.Drawing">
+    <value>50, 15</value>
+  </data>
+  <data name="lblDayLimit.Text" xml:space="preserve">
+    <value>दिन सीमा</value>
+  </data>
+  <data name="lblDueDays.Location" type="System.Drawing.Point, System.Drawing">
+    <value>68, 132</value>
+  </data>
+  <data name="lblDueDays.Size" type="System.Drawing.Size, System.Drawing">
+    <value>47, 15</value>
+  </data>
+  <data name="lblDueDays.Text" xml:space="preserve">
+    <value>देय सीमा</value>
+  </data>
+  <data name="lblCreditLimit.Location" type="System.Drawing.Point, System.Drawing">
+    <value>44, 92</value>
+  </data>
+  <data name="lblCreditLimit.Size" type="System.Drawing.Size, System.Drawing">
+    <value>71, 15</value>
+  </data>
+  <data name="lblCreditLimit.Text" xml:space="preserve">
+    <value>जमा धन सीमा</value>
+  </data>
+  <data name="lblMinimumBalance.Location" type="System.Drawing.Point, System.Drawing">
+    <value>51, 152</value>
+  </data>
+  <data name="lblMinimumBalance.Size" type="System.Drawing.Size, System.Drawing">
+    <value>64, 15</value>
+  </data>
+  <data name="lblMinimumBalance.Text" xml:space="preserve">
+    <value>न्यूनतम राशि</value>
+  </data>
+  <data name="lblDiscountPerc.Location" type="System.Drawing.Point, System.Drawing">
+    <value>81, 172</value>
+  </data>
+  <data name="lblDiscountPerc.Size" type="System.Drawing.Size, System.Drawing">
+    <value>34, 15</value>
+  </data>
+  <data name="lblDiscountPerc.Text" xml:space="preserve">
+    <value>छूट%</value>
+  </data>
+  <data name="lblMultiRate.Location" type="System.Drawing.Point, System.Drawing">
+    <value>78, 71</value>
+  </data>
+  <data name="lblMultiRate.Size" type="System.Drawing.Size, System.Drawing">
+    <value>37, 15</value>
+  </data>
+  <data name="lblMultiRate.Text" xml:space="preserve">
+    <value>बहु दर</value>
+  </data>
+  <data name="lblTax1Number.Location" type="System.Drawing.Point, System.Drawing">
+    <value>83, 192</value>
+  </data>
+  <data name="lblTax1Number.Size" type="System.Drawing.Size, System.Drawing">
+    <value>32, 15</value>
+  </data>
+  <data name="lblTax1Number.Text" xml:space="preserve">
+    <value>कर 1</value>
+  </data>
+  <data name="lblTax2Number.Location" type="System.Drawing.Point, System.Drawing">
+    <value>83, 212</value>
+  </data>
+  <data name="lblTax2Number.Size" type="System.Drawing.Size, System.Drawing">
+    <value>32, 15</value>
+  </data>
+  <data name="lblTax2Number.Text" xml:space="preserve">
+    <value>कर 2</value>
+  </data>
+  <data name="lblCustomerType.Location" type="System.Drawing.Point, System.Drawing">
+    <value>52, 49</value>
+  </data>
+  <data name="lblCustomerType.Size" type="System.Drawing.Size, System.Drawing">
+    <value>63, 15</value>
+  </data>
+  <data name="lblCustomerType.Text" xml:space="preserve">
+    <value>ग्राहक प्रकार</value>
+  </data>
+  <data name="lblTax3Number.Location" type="System.Drawing.Point, System.Drawing">
+    <value>83, 232</value>
+  </data>
+  <data name="lblTax3Number.Size" type="System.Drawing.Size, System.Drawing">
+    <value>32, 15</value>
+  </data>
+  <data name="lblTax3Number.Text" xml:space="preserve">
+    <value>कर 3</value>
+  </data>
+  <data name="lblOpeningBalance.Location" type="System.Drawing.Point, System.Drawing">
+    <value>51, 29</value>
+  </data>
+  <data name="lblOpeningBalance.Size" type="System.Drawing.Size, System.Drawing">
+    <value>64, 15</value>
+  </data>
+  <data name="lblOpeningBalance.Text" xml:space="preserve">
+    <value>प्रारंभिक शेष</value>
+  </data>
+  <data name="txtOpeningBalance.Size" type="System.Drawing.Size, System.Drawing">
+    <value>115, 21</value>
+  </data>
+  <data name="GrpOtherDetails.Text" xml:space="preserve">
+    <value>अन्य जानकारी</value>
+  </data>
+  <data name="lblSupplierGroup.Location" type="System.Drawing.Point, System.Drawing">
+    <value>31, 190</value>
+  </data>
+  <data name="lblSupplierGroup.Size" type="System.Drawing.Size, System.Drawing">
+    <value>84, 15</value>
+  </data>
+  <data name="lblSupplierGroup.Text" xml:space="preserve">
+    <value>आपूर्तिकर्ता समूह</value>
+  </data>
+  <data name="lblUserFiled1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>28, 109</value>
+  </data>
+  <data name="lblUserFiled1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>87, 15</value>
+  </data>
+  <data name="lblUserFiled1.Text" xml:space="preserve">
+    <value>उपयोगकर्ता क्षेत्र 1</value>
+  </data>
+  <data name="lblUserFiled2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>28, 129</value>
+  </data>
+  <data name="lblUserFiled2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>87, 15</value>
+  </data>
+  <data name="lblUserFiled2.Text" xml:space="preserve">
+    <value>उपयोगकर्ता क्षेत्र 2</value>
+  </data>
+  <data name="lblIFSCCode.Location" type="System.Drawing.Point, System.Drawing">
+    <value>17, 89</value>
+  </data>
+  <data name="lblIFSCCode.Size" type="System.Drawing.Size, System.Drawing">
+    <value>98, 15</value>
+  </data>
+  <data name="lblIFSCCode.Text" xml:space="preserve">
+    <value>आईएफएससी कोड</value>
+  </data>
+  <data name="lblUserFiled3.Location" type="System.Drawing.Point, System.Drawing">
+    <value>28, 149</value>
+  </data>
+  <data name="lblUserFiled3.Size" type="System.Drawing.Size, System.Drawing">
+    <value>87, 15</value>
+  </data>
+  <data name="lblUserFiled3.Text" xml:space="preserve">
+    <value>उपयोगकर्ता क्षेत्र 3</value>
+  </data>
+  <data name="lblAccountNumber.Location" type="System.Drawing.Point, System.Drawing">
+    <value>55, 69</value>
+  </data>
+  <data name="lblAccountNumber.Size" type="System.Drawing.Size, System.Drawing">
+    <value>60, 15</value>
+  </data>
+  <data name="lblAccountNumber.Text" xml:space="preserve">
+    <value>खाता संख्या</value>
+  </data>
+  <data name="lblUserFiled4.Location" type="System.Drawing.Point, System.Drawing">
+    <value>28, 169</value>
+  </data>
+  <data name="lblUserFiled4.Size" type="System.Drawing.Size, System.Drawing">
+    <value>87, 15</value>
+  </data>
+  <data name="lblUserFiled4.Text" xml:space="preserve">
+    <value>उपयोगकर्ता क्षेत्र 4</value>
+  </data>
+  <data name="lblAccountName.Location" type="System.Drawing.Point, System.Drawing">
+    <value>51, 49</value>
+  </data>
+  <data name="lblAccountName.Size" type="System.Drawing.Size, System.Drawing">
+    <value>64, 15</value>
+  </data>
+  <data name="lblAccountName.Text" xml:space="preserve">
+    <value>खाते का नाम</value>
+  </data>
+  <data name="lblBankName.Location" type="System.Drawing.Point, System.Drawing">
+    <value>54, 29</value>
+  </data>
+  <data name="lblBankName.Size" type="System.Drawing.Size, System.Drawing">
+    <value>61, 15</value>
+  </data>
+  <data name="lblBankName.Text" xml:space="preserve">
+    <value>बैंक का नाम</value>
+  </data>
+  <data name="lblHeading.Size" type="System.Drawing.Size, System.Drawing">
+    <value>106, 20</value>
+  </data>
+  <data name="lblHeading.Text" xml:space="preserve">
+    <value>संभरक का निर्माण </value>
+  </data>
+  <data name="btnUploadImage.Text" xml:space="preserve">
+    <value>अपलोड</value>
+  </data>
+  <data name="btnOtherDetails.Text" xml:space="preserve">
+    <value>अन्य जानकारी</value>
+  </data>
+  <data name="btnTransactionDetails.Text" xml:space="preserve">
+    <value>लेनदेन का विवरण</value>
+  </data>
+  <data name="btnContactDetails.Text" xml:space="preserve">
+    <value>संपर्क विवरण</value>
+  </data>
+  <data name="$this.Text" xml:space="preserve">
+    <value>संभरक देखना</value>
+  </data>
+</root>

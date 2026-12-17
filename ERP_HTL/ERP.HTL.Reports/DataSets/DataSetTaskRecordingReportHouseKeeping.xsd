@@ -1,0 +1,84 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="DataSetTaskRecordingReportHouseKeeping" targetNamespace="http://tempuri.org/DataSetTaskRecordingReportHouseKeeping.xsd" xmlns:mstns="http://tempuri.org/DataSetTaskRecordingReportHouseKeeping.xsd" xmlns="http://tempuri.org/DataSetTaskRecordingReportHouseKeeping.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections>
+          <Connection ConnectionStringObject="Data Source=localhost;Initial Catalog=hotel;Integrated Security=True" IsAppSettingsProperty="false" Modifier="Assembly" Name="acer-pc.hotel.dbo" ParameterPrefix="@" Provider="System.Data.SqlClient" />
+        </Connections>
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="DataSetTaskRecordingReportHouseKeeping" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="True" msprop:Generator_DataSetName="DataSetTaskRecordingReportHouseKeeping" msprop:Generator_UserDSName="DataSetTaskRecordingReportHouseKeeping">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="SPTaskRecordingReportHouseKeeping" msprop:Generator_TableClassName="SPTaskRecordingReportHouseKeepingDataTable" msprop:Generator_TableVarName="tableSPTaskRecordingReportHouseKeeping" msprop:Generator_RowChangedName="SPTaskRecordingReportHouseKeepingRowChanged" msprop:Generator_TablePropName="SPTaskRecordingReportHouseKeeping" msprop:Generator_RowDeletingName="SPTaskRecordingReportHouseKeepingRowDeleting" msprop:Generator_RowChangingName="SPTaskRecordingReportHouseKeepingRowChanging" msprop:Generator_RowEvHandlerName="SPTaskRecordingReportHouseKeepingRowChangeEventHandler" msprop:Generator_RowDeletedName="SPTaskRecordingReportHouseKeepingRowDeleted" msprop:Generator_RowClassName="SPTaskRecordingReportHouseKeepingRow" msprop:Generator_UserTableName="SPTaskRecordingReportHouseKeeping" msprop:Generator_RowEvArgName="SPTaskRecordingReportHouseKeepingRowChangeEvent">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="VoucherNo" msprop:Generator_ColumnVarNameInTable="columnVoucherNo" msprop:Generator_ColumnPropNameInRow="VoucherNo" msprop:Generator_ColumnPropNameInTable="VoucherNoColumn" msprop:Generator_UserColumnName="VoucherNo" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="VoucherDate" msprop:Generator_ColumnVarNameInTable="columnVoucherDate" msprop:Generator_ColumnPropNameInRow="VoucherDate" msprop:Generator_ColumnPropNameInTable="VoucherDateColumn" msprop:Generator_UserColumnName="VoucherDate" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="RoomStatus" msprop:Generator_ColumnVarNameInTable="columnRoomStatus" msprop:Generator_ColumnPropNameInRow="RoomStatus" msprop:Generator_ColumnPropNameInTable="RoomStatusColumn" msprop:Generator_UserColumnName="RoomStatus" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Room" msprop:Generator_ColumnVarNameInTable="columnRoom" msprop:Generator_ColumnPropNameInRow="Room" msprop:Generator_ColumnPropNameInTable="RoomColumn" msprop:Generator_UserColumnName="Room" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="500" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="RoomDescription" msprop:Generator_ColumnVarNameInTable="columnRoomDescription" msprop:Generator_ColumnPropNameInRow="RoomDescription" msprop:Generator_ColumnPropNameInTable="RoomDescriptionColumn" msprop:Generator_UserColumnName="RoomDescription" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="500" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="RoomType" msprop:Generator_ColumnVarNameInTable="columnRoomType" msprop:Generator_ColumnPropNameInRow="RoomType" msprop:Generator_ColumnPropNameInTable="RoomTypeColumn" msprop:Generator_UserColumnName="RoomType" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="200" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Employee" msprop:Generator_ColumnVarNameInTable="columnEmployee" msprop:Generator_ColumnPropNameInRow="Employee" msprop:Generator_ColumnPropNameInTable="EmployeeColumn" msprop:Generator_UserColumnName="Employee" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="EmployeeDescription" msprop:Generator_ColumnVarNameInTable="columnEmployeeDescription" msprop:Generator_ColumnPropNameInRow="EmployeeDescription" msprop:Generator_ColumnPropNameInTable="EmployeeDescriptionColumn" msprop:Generator_UserColumnName="EmployeeDescription" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Remarks" msprop:Generator_ColumnVarNameInTable="columnRemarks" msprop:Generator_ColumnPropNameInRow="Remarks" msprop:Generator_ColumnPropNameInTable="RemarksColumn" msprop:Generator_UserColumnName="Remarks" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Branch" msprop:Generator_ColumnVarNameInTable="columnBranch" msprop:Generator_ColumnPropNameInRow="Branch" msprop:Generator_ColumnPropNameInTable="BranchColumn" msprop:Generator_UserColumnName="Branch" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

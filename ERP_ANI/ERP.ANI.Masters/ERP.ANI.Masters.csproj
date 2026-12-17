@@ -1,0 +1,211 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{C4181137-A5E8-4004-AE44-7205CE700F33}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>atACC.ANI.Masters</RootNamespace>
+    <AssemblyName>ERP.ANI.Masters</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <SccProjectName>
+    </SccProjectName>
+    <SccLocalPath>
+    </SccLocalPath>
+    <SccAuxPath>
+    </SccAuxPath>
+    <SccProvider>
+    </SccProvider>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>.\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>none</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>X:\</OutputPath>
+    <DefineConstants>
+    </DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="CommonExtensions, Version=1.0.0.0, Culture=neutral, processorArchitecture=x86">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\ERP_COMMON\CommonExtensions\obj\Debug\CommonExtensions.dll</HintPath>
+    </Reference>
+    <Reference Include="ERP.ADM.Masters, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\ERP_ADM\ERP.ADM.Masters\ERP.ADM.Masters.dll</HintPath>
+    </Reference>
+    <Reference Include="ERP.Common, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\ERP_COMMON\ERP.Common\ERP.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="ERP.CommonMessages, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\ERP_COMMON\CommonMessages.cs\ERP.CommonMessages.dll</HintPath>
+    </Reference>
+    <Reference Include="ERPFramework, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\ERP_FrameWork\ERPFramework\bin\Debug\ERPFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\ERP_FrameWork\ERPFramework.UserControls\ERPFramework.UserControls.dll</HintPath>
+    </Reference>
+    <Reference Include="ERPORM, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\ERP_ORM\ERPORM\ERPORM.dll</HintPath>
+    </Reference>
+    <Reference Include="LocalORM, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\ERP_ORM\LocalORM\LocalORM.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.Entity" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="ANI.Masters.Reports\ProductDataSet.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>ProductDataSet.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="BudgetView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="BudgetView.Designer.cs">
+      <DependentUpon>BudgetView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ChartofAccountView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ChartofAccountView.Designer.cs">
+      <DependentUpon>ChartofAccountView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Class\BudgetClass.cs" />
+    <Compile Include="Class\CurrencyClass.cs" />
+    <Compile Include="ProductBarcodePrintView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ProductBarcodePrintView.Designer.cs">
+      <DependentUpon>ProductBarcodePrintView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ProductView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ProductView.designer.cs">
+      <DependentUpon>ProductView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+      <DependentUpon>Settings.settings</DependentUpon>
+    </Compile>
+    <Compile Include="ServiceGroupView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ServiceGroupView.Designer.cs">
+      <DependentUpon>ServiceGroupView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ServiceView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ServiceView.Designer.cs">
+      <DependentUpon>ServiceView.cs</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Scripts\" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="BudgetView.ar-QA.resx">
+      <DependentUpon>BudgetView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BudgetView.fr-FR.resx">
+      <DependentUpon>BudgetView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BudgetView.resx">
+      <DependentUpon>BudgetView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ChartofAccountView.ar-QA.resx">
+      <DependentUpon>ChartofAccountView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ChartofAccountView.resx">
+      <DependentUpon>ChartofAccountView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ProductBarcodePrintView.resx">
+      <DependentUpon>ProductBarcodePrintView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ProductView.ar-QA.resx">
+      <DependentUpon>ProductView.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ProductView.resx">
+      <DependentUpon>ProductView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ServiceGroupView.ar-QA.resx">
+      <DependentUpon>ServiceGroupView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ServiceGroupView.resx">
+      <DependentUpon>ServiceGroupView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ServiceView.ar-QA.resx">
+      <DependentUpon>ServiceView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ServiceView.resx">
+      <DependentUpon>ServiceView.cs</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="ANI.Masters.Reports\ProductDataSet.xsc">
+      <DependentUpon>ProductDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="ANI.Masters.Reports\ProductDataSet.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>ProductDataSet.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="ANI.Masters.Reports\ProductDataSet.xss">
+      <DependentUpon>ProductDataSet.xsd</DependentUpon>
+    </None>
+    <EmbeddedResource Include="ANI.Masters.Reports\Profile.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <None Include="app.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

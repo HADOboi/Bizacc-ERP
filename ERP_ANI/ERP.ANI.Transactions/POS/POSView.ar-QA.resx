@@ -1,0 +1,1903 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="chkPrintWhileSaving.Error" xml:space="preserve">
+    <value />
+  </data>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="chkPrintWhileSaving.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <assembly alias="mscorlib" name="mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="chkPrintWhileSaving.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="txtExRate.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="txtExRate.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="txtExRate.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="txtExRate.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="txtExRate.Location" type="System.Drawing.Point, System.Drawing">
+    <value>339, 121</value>
+  </data>
+  <data name="btnCurrency.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="btnCurrency.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="btnCurrency.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="btnCurrency.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="btnCurrency.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAABGdBTUEAALGPC/xhBQAAAWVJREFUSEvN
+        lE0rRGEcxW9NLIaNmiVmMeU9RbGWtewlsiBbMT6ALyCbWdlMvsRIFqxZsEaRZCGf4fqdOt2brtF97kVO
+        /eqe83+508wzT/QvFMdxBZbgwOi54nI5sagBt3AOe0bPN9BwWzGxoB/uYdNRIrItuIM+R+FiWJ+2bZsR
+        tRPYtQ0Xw6ewYJsRtUXo2IaL4WuYsM1INbiyDZdfMG6bkWrqsQ3XX7zgEuZsM6I2Dxe24WL4CLqeEmpN
+        OLQNF8Oj8AzDjhKR1V0bcVRMLFiFJ0j+UHp2tuKonFj0CDVb+Zoy2/L6tRewRLfoOrxAj2PlvfAKaxB+
+        qzJUhR14gA6MuZSIbBLO3KPeqkvfi0bd9foB2zDluKvomXavZpYdfy0aNkDX86yj3GJmBnR9bzv6LAqD
+        oO86c+bzitkheIO6o1SE+3BsW1jaAU3bVIQteAf9aGXQjpbXpiLUyRn4IfKdqPKKog9ibwOsEKZlYAAA
+        AABJRU5ErkJggg==
+</value>
+  </data>
+  <data name="btnCurrency.Location" type="System.Drawing.Point, System.Drawing">
+    <value>458, 101</value>
+  </data>
+  <data name="btnSeperator10.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="btnSeperator10.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="btnSeperator10.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="txtPartyName.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="txtPartyName.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="txtPartyName.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="txtPartyName.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="txtPartyName.Location" type="System.Drawing.Point, System.Drawing">
+    <value>683, 118</value>
+  </data>
+  <data name="txtPartyName.WaterMark" xml:space="preserve">
+    <value>أدخل اسم الحزب</value>
+  </data>
+  <data name="dtVoucherDate.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="dtVoucherDate.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="dtVoucherDate.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="dtVoucherDate.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="dtVoucherDate.Location" type="System.Drawing.Point, System.Drawing">
+    <value>847, 62</value>
+  </data>
+  <data name="txtVoucherNo.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="txtVoucherNo.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="txtVoucherNo.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="txtVoucherNo.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="txtVoucherNo.Location" type="System.Drawing.Point, System.Drawing">
+    <value>838, 20</value>
+  </data>
+  <data name="btnSalesType.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="btnSalesType.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="btnSalesType.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="btnSalesType.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="btnSalesType.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAABGdBTUEAALGPC/xhBQAAAU5JREFUSEu1
+        lD1Ow0AQhR0qkJBoEQW0aaHiChScAiHlFnALJEqaSBQUdCScgBtQUSF6fhokWL7JPls2693sEvNJr/C8
+        N2M7k3XlQl7QqMqE7DXa0mWITexhLHspyj+hQ5XiEJou4s5NVGpQPcUnOkdragnBnFgSpio1qJ4i6wZj
+        S0L2HnzcPaJ9leIQGiEbbmTtgdwV2tTlcghH9zAINtjPD/cwCAyu9zAEFxrbBePZ+ytzpJFdMP68B3q2
+        0Rd6R+sqd7HByCjeAz2nvtXdqBSCWXweasjfLjqdO1GpHwL1Hkq+SxvoA32jHZX7IVC8B7LHvsU9qBSH
+        UPEeyF76FnemUhxCq5yHA42JQ6j9XSrBdlf0x/hfeJo9dI/s4MzRrqykl40GtJnJSnrZ0PTmexteZSW9
+        bGiyV2/TfoOolw1N9jvPkD3tHfq9g17PU1U/WKVMI2KI5rkAAAAASUVORK5CYII=
+</value>
+  </data>
+  <data name="btnSalesType.Location" type="System.Drawing.Point, System.Drawing">
+    <value>646, 57</value>
+  </data>
+  <data name="btnDepo.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="btnDepo.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="btnDepo.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="btnDepo.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="btnDepo.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAABGdBTUEAALGPC/xhBQAAAM5JREFUSEvt
+        zLENwkAQRNETMQEhET0QUoaboAVSWqAFWqADN0FECQSkSMiMxWcCVtZaPjJ40gSeWV/5LV3Xzfrw+T16
+        dK5slbNyUXbKgnk6PbJU9spV+XRTDsqK8/H001o5Kncl81BOyobfh+moUVplqv7fhuei1009novYq/Fc
+        xF6N5yL2ajwXsRt1inOjjtiN2qgH+zfqiL0az0Xs1XguYjfqFOdGHbEbdYpzo47YjTrFuVFH7Ead4tyo
+        I3ajTnFu1BG7Uac4N+q/MUp5AkV8cHh215CuAAAAAElFTkSuQmCC
+</value>
+  </data>
+  <data name="btnDepo.Location" type="System.Drawing.Point, System.Drawing">
+    <value>457, 57</value>
+  </data>
+  <data name="btnSalesMan.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="btnSalesMan.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="btnSalesMan.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="btnSalesMan.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="btnSalesMan.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAABGdBTUEAALGPC/xhBQAAAWVJREFUSEvN
+        lE0rRGEcxW9NLIaNmiVmMeU9RbGWtewlsiBbMT6ALyCbWdlMvsRIFqxZsEaRZCGf4fqdOt2brtF97kVO
+        /eqe83+508wzT/QvFMdxBZbgwOi54nI5sagBt3AOe0bPN9BwWzGxoB/uYdNRIrItuIM+R+FiWJ+2bZsR
+        tRPYtQ0Xw6ewYJsRtUXo2IaL4WuYsM1INbiyDZdfMG6bkWrqsQ3XX7zgEuZsM6I2Dxe24WL4CLqeEmpN
+        OLQNF8Oj8AzDjhKR1V0bcVRMLFiFJ0j+UHp2tuKonFj0CDVb+Zoy2/L6tRewRLfoOrxAj2PlvfAKaxB+
+        qzJUhR14gA6MuZSIbBLO3KPeqkvfi0bd9foB2zDluKvomXavZpYdfy0aNkDX86yj3GJmBnR9bzv6LAqD
+        oO86c+bzitkheIO6o1SE+3BsW1jaAU3bVIQteAf9aGXQjpbXpiLUyRn4IfKdqPKKog9ibwOsEKZlYAAA
+        AABJRU5ErkJggg==
+</value>
+  </data>
+  <data name="btnSalesMan.Location" type="System.Drawing.Point, System.Drawing">
+    <value>268, 57</value>
+  </data>
+  <data name="btnLookup.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="btnLookup.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="btnLookup.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="btnLookup.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="btnLookup.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAABGdBTUEAALGPC/xhBQAAACBjSFJNAAB6
+        JgAAgIQAAPoAAACA6AAAdTAAAOpgAAA6mAAAF3CculE8AAAACXBIWXMAAA68AAAOvAGVvHJJAAAAB3RJ
+        TUUH4wgVEAQL5CuQHAAAABl0RVh0U29mdHdhcmUAd3d3Lmlua3NjYXBlLm9yZ5vuPBoAAAF6SURBVEhL
+        tdXLK0RhHIfxcSl3oYidlKWyUSQbC6QoskCK2MlCbmVl51KSPTYuKdlgY2ErslBuScglkv/C831fUzPm
+        zHHOmc5Tn3p/M8005/SedyJJykA3tvGA71/3WEc70hCoZtxgFx0oRLQS9OAQF6iDr8Zwi1ozudeER/Sb
+        yUMDOEeRmbxVDl1tm5lcqsQz9AG/VeMFun1J28KwXQZqFst2mVgB3qCdE7Q8vCPTTH/qwoZdptQRGu0y
+        vmlM2GVKLWLQLuNbwJBdptQUJu0yPl2B4xs+W4LjFehIWLPLlDqAHr6EdBRoF6WbKVi5+IDjLlI7cLw8
+        j81g1S6dq4Ke5DIz+UuffUWpmVzSTjpF7On5X/rSK+jU9ZSeh2vUmMm9BjxBT3CFXvBaC+6wiVbkIFo+
+        OrEPHev16IN+1L+3KDbthl7sQTvsE1/Qvda/nI6X2F2ng/ISxWYKqRGcQYdnaI1DG0W3MrTmcIJsM4XU
+        PI6RZaaQWolEIqM/BN88NrRXg0wAAAAASUVORK5CYII=
+</value>
+  </data>
+  <data name="btnLookup.Location" type="System.Drawing.Point, System.Drawing">
+    <value>426, 3</value>
+  </data>
+  <data name="btnLookup.Text" xml:space="preserve">
+    <value>ابحث عن</value>
+  </data>
+  <data name="txtMobileNo.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="txtMobileNo.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="txtMobileNo.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="txtMobileNo.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="txtMobileNo.Location" type="System.Drawing.Point, System.Drawing">
+    <value>249, 23</value>
+  </data>
+  <data name="txtMobileNo.WaterMark" xml:space="preserve">
+    <value>رقم المحمول</value>
+  </data>
+  <data name="btnCustomer.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="btnCustomer.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="btnCustomer.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="btnCustomer.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="btnCustomer.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAABGdBTUEAALGPC/xhBQAAAW9JREFUSEvt
+        lM0uA1EYhtumCdHWnl0voEi4hMaCloWtJjasiUhcB/FXttwAluIOsGPLVqz8LAjjeWfeNqJpO1OWfZIn
+        6XnP951pvzNpqs+/EQRBDqdszvHf4bBh3Mc3bKDPu1hwWW9wgA6/wU88wCrOYd3ZNfb+EJr3fNCsoyZk
+        Fe/tOEoGjZq5RlF31AJ7h/iKQ47iQ5MuU1QdtcCexiUmHcWHpomot+MD5qOSYNxRfGjSiF6w04iO8BmT
+        j0jQuI26yIqjJmR6o7S35Sg5NOdRr6IO0oVqJFLf/AuvMO/y5NCcxhUf9htly5h2eTJoLOA5NjjGBXui
+        wJxisl9BQxYv8R3X8QHvcRFrP9ba+8ALzLq9OxRvoqh5PYZ3YRJxiyXvLYVJEGxo3RUKB/EJzxyFsM5g
+        yWYch7DWKB9xwFF7KJpGMeOoK9Tqf0mUHbWHorWoNhhx1BVqR6OWYNVReygqYhljv36qdU/RUZ+4pFLf
+        Oqn8GL2nObcAAAAASUVORK5CYII=
+</value>
+  </data>
+  <data name="btnCustomer.Location" type="System.Drawing.Point, System.Drawing">
+    <value>49, 5</value>
+  </data>
+  <data name="btnCustomer.Text" xml:space="preserve">
+    <value>حساب نقدي</value>
+  </data>
+  <data name="txtBarcode.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="txtBarcode.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="txtBarcode.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="txtBarcode.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="txtBarcode.Location" type="System.Drawing.Point, System.Drawing">
+    <value>504, 23</value>
+  </data>
+  <data name="txtBarcode.WaterMark" xml:space="preserve">
+    <value>الرمز الشريطي</value>
+  </data>
+  <data name="btnPanelDown.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="btnPanelDown.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="btnPanelDown.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="btnPanelDown.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="btnPanelDown.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAABGdBTUEAALGPC/xhBQAAATFJREFUSEvt
+        kr1KxEAUhaOIlWCzoKXYWIpga+UbKFrpc9imEDa5M2EX1snMsG+whZ21lU+wjZ0s2FjYKRai8dzlmkxY
+        UKMiCPngQObec07IT9TS8o+wRPtO69Gw31+RUWM4yx3QnowqHJF3ShXQrUvTbRl/GZdlmyi+mXagS8YV
+        WBi5AevRKnUoq09hL2fKvNZnsqqw3e4aluPSpNSrV+o0juN5sczAO/awN8iNuUssdYwxSzCcB2bWhU+S
+        ZbGUNPHWKIpiDsYT6CUIXudpuiGWKO/11jGrPS2UfPS0M3iiA4QegpJ7fMjdnGgH13fB/Ak6klgzbJZt
+        ITwJyp5F7+cJe8T+PbzWHRRdBqVT4c+5MkSrYvsZeLcL+FsGZTnRcBTHi7L+PazWxyw5trT8CVH0BvPp
+        9A5bO/8YAAAAAElFTkSuQmCC
+</value>
+  </data>
+  <data name="btnPanelDown.Location" type="System.Drawing.Point, System.Drawing">
+    <value>3, 2</value>
+  </data>
+  <data name="btnPanelUp.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="btnPanelUp.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="btnPanelUp.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="btnPanelUp.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="btnPanelUp.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAO
+        vAAADrwBlbxySQAAATFJREFUSEvtk79KA0EQxk8JVoKNEEuxsRTB1so3iGilz2G7hZC72T0SiHu7S94g
+        hZ21lU9wjZ0EbCzsFAsxl5lj4g1EiGdELO4HH9zOfN8H9y9qaPhbnDHnJD7+HiOl1hzA0GtdkILWA6VU
+        i9fLYQG2nNZ3s3Kh22DMJtt+hkvTfSwai9J31uw8Jg/b64HhM9SbKHvKAA59mh7h9bOYvwSAE44tBp/t
+        KoZi1ESU5Fmvt8OWKEuSXZzdi/0H6qIoihW2fE2I4w003ogg6dpau86WT+p4S1y3u42GXJgn+LVc0h2x
+        ZQ7akYe8IpdTF1sqvDFXwvSKX84prxZCXsqIvOVVhQcI5dKYB3yRezz+Nj5JDjD/WHZgF48rsLiDGg37
+        /TaPakNZ6sCf8phHDQ3/nyiaAuHq9A74S7+pAAAAAElFTkSuQmCC
+</value>
+  </data>
+  <data name="btnPanelUp.Location" type="System.Drawing.Point, System.Drawing">
+    <value>1, 2</value>
+  </data>
+  <data name="txtRemarks.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="txtRemarks.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="txtRemarks.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="txtRemarks.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="txtRemarks.Location" type="System.Drawing.Point, System.Drawing">
+    <value>6, 58</value>
+  </data>
+  <data name="pnlSearch.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="pnlSearch.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="pnlSearch.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="pnlMain.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="pnlMain.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="pnlMain.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblStatus.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblStatus.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblStatus.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblStatus.Location" type="System.Drawing.Point, System.Drawing">
+    <value>437, 3</value>
+  </data>
+  <data name="lblStatus.Size" type="System.Drawing.Size, System.Drawing">
+    <value>89, 26</value>
+  </data>
+  <data name="lblStatus.Text" xml:space="preserve">
+    <value>قسيمة ملغاة</value>
+  </data>
+  <data name="lblsalestype.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="lblsalestype.AutoSize" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="lblsalestype.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblsalestype.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblsalestype.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblsalestype.Location" type="System.Drawing.Point, System.Drawing">
+    <value>199, 7</value>
+  </data>
+  <data name="lblsalestype.Size" type="System.Drawing.Size, System.Drawing">
+    <value>139, 19</value>
+  </data>
+  <data name="lblsalestype.Text" xml:space="preserve">
+    <value>--</value>
+  </data>
+  <data name="lblTypeCap.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="lblTypeCap.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblTypeCap.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblTypeCap.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblTypeCap.Location" type="System.Drawing.Point, System.Drawing">
+    <value>344, 7</value>
+  </data>
+  <data name="lblTypeCap.Size" type="System.Drawing.Size, System.Drawing">
+    <value>43, 19</value>
+  </data>
+  <data name="lblTypeCap.Text" xml:space="preserve">
+    <value>اكتب :</value>
+  </data>
+  <data name="lblcurrentdatetime.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="lblcurrentdatetime.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblcurrentdatetime.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblcurrentdatetime.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblcurrentdatetime.Location" type="System.Drawing.Point, System.Drawing">
+    <value>9, 7</value>
+  </data>
+  <data name="lbluser.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="lbluser.AutoSize" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="lbluser.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lbluser.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lbluser.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lbluser.Location" type="System.Drawing.Point, System.Drawing">
+    <value>570, 7</value>
+  </data>
+  <data name="lbluser.Size" type="System.Drawing.Size, System.Drawing">
+    <value>161, 19</value>
+  </data>
+  <data name="lblUserCaption.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="lblUserCaption.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblUserCaption.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblUserCaption.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblUserCaption.Location" type="System.Drawing.Point, System.Drawing">
+    <value>737, 7</value>
+  </data>
+  <data name="lblUserCaption.Size" type="System.Drawing.Size, System.Drawing">
+    <value>64, 19</value>
+  </data>
+  <data name="lblUserCaption.Text" xml:space="preserve">
+    <value>المستعمل :</value>
+  </data>
+  <data name="lbldepo.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="lbldepo.AutoSize" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="lbldepo.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lbldepo.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lbldepo.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lbldepo.Location" type="System.Drawing.Point, System.Drawing">
+    <value>790, 7</value>
+  </data>
+  <data name="lbldepo.Size" type="System.Drawing.Size, System.Drawing">
+    <value>156, 19</value>
+  </data>
+  <data name="lbldepo.Text" xml:space="preserve">
+    <value>إفتراضي</value>
+  </data>
+  <data name="lblDepotName.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="lblDepotName.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblDepotName.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblDepotName.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblDepotName.Location" type="System.Drawing.Point, System.Drawing">
+    <value>949, 7</value>
+  </data>
+  <data name="lblDepotName.Size" type="System.Drawing.Size, System.Drawing">
+    <value>62, 19</value>
+  </data>
+  <data name="lblDepotName.Text" xml:space="preserve">
+    <value>المستودع:</value>
+  </data>
+  <data name="pnlFooter.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="pnlFooter.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="pnlFooter.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblHoldStatus.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblHoldStatus.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblHoldStatus.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblHoldStatus.Size" type="System.Drawing.Size, System.Drawing">
+    <value>36, 26</value>
+  </data>
+  <data name="lblHoldStatus.Text" xml:space="preserve">
+    <value>عقد</value>
+  </data>
+  <data name="lblReturnMode.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblReturnMode.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblReturnMode.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblReturnMode.Size" type="System.Drawing.Size, System.Drawing">
+    <value>94, 26</value>
+  </data>
+  <data name="lblReturnMode.Text" xml:space="preserve">
+    <value>وضع العودة</value>
+  </data>
+  <data name="button63.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="button63.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="button63.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="pnlSelected1.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="pnlSelected1.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="pnlSelected1.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="btnSettings.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="btnSettings.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="btnSettings.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="btnSettings.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="btnSettings.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAABGdBTUEAALGPC/xhBQAAAj5JREFUSEut
+        lktLG1EYhkNMLUgl+CNEaoVmGaGQovVWof4TXbhM7FoXoWsVL/0RtoL04gWsrbrQjRdaCnVpUX9B+rzD
+        O9OJzkgieeGB837nO2cm5/JNMo2qVqu1Q5d55HDrxKSHcAXXsO1wa6Q39sTZWLvN3c2JgQXYgxGHFOuF
+        Q1v5Y+i2lR8BjSk4lCwlwAVMwim8gzHYgCWnKW8VPsIrqMIZTIHGpj+Ezi2YdvsJLMIHGIZckIRoa8Nf
+        wydYhk7Hp2EzSEoSnS/gN3Q51LAYk4ef8NKhZJEwByu2DYsx72HWNl0kjcOabSD8Y5gBbaSoKObuQPiv
+        MGB7V3RqXfvgMww6HE7+A+ahaBbgO0QPof0GtF9P4f9FxORAl+gGDkCDozNO+y3M20ZyXsU2fBGdrnCu
+        fcipowMuIevcOhHXkhRtIxHrh13bOmku0Jwd4QP+Qrv760T8GzT7AC235gweoCXaAf2sI1iC+BJpQxds
+        IxHTHSnbymuJdJJ0yzXXNkR3Rwlt0AO6PLc3WRuqNddbC01+e5MnYA26Ib1O0Zl2TPVLdk1ZMXcHwn+B
+        9GMaiiTVn0XbhsWYFajaJosE1ZxzCGpLM2KMatcJjDt0V3TqSE66rdqic70OKsfxYqdvgpZSl1Ibm3dc
+        VXgvSEoSnc/hD6gq/gLVpVFQuY6WjbYqqB48BMpRrsbcX64lJcAmlBxS7Bkc2MrrOPfYypdApf7+ydPE
+        wPgnU5fo4Z/MNDFh/KO/43DrxKQP+NuSyfwDIr8d9h942zIAAAAASUVORK5CYII=
+</value>
+  </data>
+  <data name="btnSettings.Location" type="System.Drawing.Point, System.Drawing">
+    <value>121, 1</value>
+  </data>
+  <data name="btnMinimize.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="btnMinimize.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="btnMinimize.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="btnMinimize.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="btnMinimize.Location" type="System.Drawing.Point, System.Drawing">
+    <value>61, 1</value>
+  </data>
+  <data name="button28.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="button28.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="button28.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="btnPageAdd.BackgroundImage" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABGdBTUEAALGPC/xhBQAAAvtJREFUWEfV
+        VztvE0EQNoKCR8vjH/CqgB8ABCpegp8ABEq6dBBEgyKEhBC5OzsBYbBv505XOSLQRkn4ASiIpA1QYjqn
+        iW2Z79sbFBlb5/VhIvJJK918uzszNzs3O1fYUXi0sLCnKHLBN2bSD6Xqicz5Jqrx2XLGjHGNLh8d/Dg+
+        AWNvPCM/fSOtQOQTjM7D+Cs78Gw5zGHUwZWnRY7r9vwoViqHfZFZKG1iLMLIrRdJckine8A5L4xuY8+S
+        3RNKiTp0ejh41fgMlHyHss+eMZeVdkYQRVcQsS/Q8a0YRaeVdgOMXsN5bsCwKZfLe5UeGs+SZF9gJIIT
+        DS8MryqdjfTNzUZgosedTmeX0rlBHTiKKToxMBL2zBF2vvkojP+GdcKYGHq/ZuUQQz/LM2folMoEkvIe
+        h4qZmJl5tx+RWIUjRaW6EVSrx/D2zSCMLyk1EFBY5VBxINLcklYpDE8qtQV+55hcVNEJwzpAwMYyvo7X
+        KqZg9cIECoi5qZQT8jlgxlnQuiomisdFhiYzQfogjwOa6K3panReKZtMD1lKVXRGHgcIOLDimeiBipZ4
+        C0XzKjrjLxx4z5xT0SbgHCrWSxW7gItlAiPpP2Q9Hf3m7JhQNV0Az0uspuJ/4ACUbPMRmA9woKyiJSa3
+        OwlRlO6raB0YA9l+LnJEKSfkcUA/wzbuhbNKFQpJkuwG+YPNhFJOyOOAH0Z3Yave07rxTBCWJRWdkMcB
+        XPMfe0ox4cXxUXi26dw4AMM6gDy7ARtN9phKdQPKSmyj/sV1/LRSOQDja4hAoFQvmCBsGthGjb4hYV2Q
+        9RmRg0r3B9smLGwgGlOjcMIaF3lidRpzSulsMA90Q8xORumhYbug9M0b7JKVdgMjweNAJFbZySjtDOy9
+        DsNrGCjVjm/+J9gfYHMRSvhjsozn8awfDRYy3Ct3+Klh/SYTbuCZu4C/WbZO2K5J2hgriMzWrxmuV8ul
+        c3V+5+wxdfvowIrJToZ1PDCmAuO1dOAyIydyjmt0+U5AofALyzWmHLomqggAAAAASUVORK5CYII=
+</value>
+  </data>
+  <data name="btnPageAdd.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="btnPageAdd.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="btnPageAdd.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="btnPage2.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="btnPage2.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="btnPage2.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="btnPage1.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="btnPage1.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="btnPage1.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="btnClose.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="btnClose.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="btnClose.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="btnClose.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="btnClose.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAABGdBTUEAALGPC/xhBQAAAnpJREFUSEut
+        Vrtu1EAUtQAh4AsACVFQ8RCvVKxnFncRa3vTYD4BSvgEughBwW/wfhQR0EABFLAggoREhwJZe5ckomeF
+        zD3jM7Z3J142EUe60vieM+faM3dG9mZFFuvzWaS+S6xgzPT/QxqpN2KeIwahes301pGG7aNidjuNlWLK
+        QIy/2gIYM22Qhmoui9WtbEEfY2pzGGGkNmiywrQBTJl3CtS4DXgwPY5B2DoxiNQvCnMZPyRlUDNxC4Tq
+        juXgAS9SBfLr3o4s0m8rkX7+Izm3l7QBTC2PMdMG0Mqbv6h4/S5Pkp2ksTT+tYr0P34Lgj2kSsC00owX
+        AEyRSH2yGvmSq4b4khzfLYmMxKhpDYWbWgBY7bROy2b/NppYpfCWiX7HTpSqj6h1AFOrw5hpB8I9tbo0
+        1PNygKS9yon6InUOhJ+tQOxfKnWhvomJz2yiv9A+RJ0D4WcqkHZah2u6JUzs8WGUB8Eu6hwI/4o6xEum
+        HcADXkYXqvcysWzPEdqVOgdprM+K5oNED2OmHRQtzwLijT14UDyo/Gcn2E/dtrE2rw9YP2mg+/j0G1Wi
+        eZNnRX2T5Vws4pDpskCs7lK3beCtywK4MHGk5aHP5J9hV5+kdsvod9tn4AEvOVOr5XWRxv4VFkD0Ju+h
+        WZDGc/twzVgfuREuk2JrxepzRfqPMYH0P1GY6yd2vsSy0/LDC60jIlqviXrDSJ0i3YhiWao3hwe8SI8D
+        mzJRBOt5Tw5MgvZDjyPWuv7BolvMhpo1L0Kv97vap93mMF9SW66JwAHiIXJiufHNJ4H148bb7moMdAs2
+        dNo10wi0GZYNBwbLgT8LBMeL4KZdL57neX8B025KUXAHgyMAAAAASUVORK5CYII=
+</value>
+  </data>
+  <data name="btnClose.Location" type="System.Drawing.Point, System.Drawing">
+    <value>1, 1</value>
+  </data>
+  <data name="picLogo.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="picLogo.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="picLogo.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="picLogo.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="picLogo.Location" type="System.Drawing.Point, System.Drawing">
+    <value>807, -26</value>
+  </data>
+  <data name="pnlHeader.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="pnlHeader.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="pnlHeader.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="$this.RightToLeft" type="System.Windows.Forms.RightToLeft, System.Windows.Forms">
+    <value>Yes</value>
+  </data>
+  <data name="$this.RightToLeftLayout" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="splitContainer1.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="splitContainer1.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="splitContainer1.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblGrossAmountCap.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="lblGrossAmountCap.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblGrossAmountCap.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblGrossAmountCap.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblGrossAmountCap.Location" type="System.Drawing.Point, System.Drawing">
+    <value>464, 41</value>
+  </data>
+  <data name="lblGrossAmountCap.Size" type="System.Drawing.Size, System.Drawing">
+    <value>94, 18</value>
+  </data>
+  <data name="lblGrossAmountCap.Text" xml:space="preserve">
+    <value>المبلغ الإجمالي</value>
+  </data>
+  <data name="lblRoundoff.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="lblRoundoff.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblRoundoff.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblRoundoff.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblRoundoff.Location" type="System.Drawing.Point, System.Drawing">
+    <value>337, 126</value>
+  </data>
+  <data name="lblTotalQty.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="lblTotalQty.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblTotalQty.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblTotalQty.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblTotalQty.Location" type="System.Drawing.Point, System.Drawing">
+    <value>337, 10</value>
+  </data>
+  <data name="lblTotTax.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="lblTotTax.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblTotTax.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblTotTax.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblTotTax.Location" type="System.Drawing.Point, System.Drawing">
+    <value>337, 98</value>
+  </data>
+  <data name="lblTotDiscount.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="lblTotDiscount.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblTotDiscount.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblTotDiscount.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblTotDiscount.Location" type="System.Drawing.Point, System.Drawing">
+    <value>337, 68</value>
+  </data>
+  <data name="lblGross.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="lblGross.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblGross.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblGross.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblGross.Location" type="System.Drawing.Point, System.Drawing">
+    <value>337, 39</value>
+  </data>
+  <data name="lblGrandAmount.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="lblGrandAmount.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblGrandAmount.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblGrandAmount.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblGrandAmount.Location" type="System.Drawing.Point, System.Drawing">
+    <value>17, 96</value>
+  </data>
+  <data name="txtRedeemPoints.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="txtRedeemPoints.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="txtRedeemPoints.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="txtRedeemPoints.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="txtRedeemPoints.Location" type="System.Drawing.Point, System.Drawing">
+    <value>17, 70</value>
+  </data>
+  <data name="txtAddnlRoundoff.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="txtAddnlRoundoff.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="txtAddnlRoundoff.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="txtAddnlRoundoff.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="txtAddnlRoundoff.Location" type="System.Drawing.Point, System.Drawing">
+    <value>17, 41</value>
+  </data>
+  <data name="lblAddnlDiscountPercCap.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="lblAddnlDiscountPercCap.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblAddnlDiscountPercCap.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblAddnlDiscountPercCap.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblAddnlDiscountPercCap.Location" type="System.Drawing.Point, System.Drawing">
+    <value>98, 12</value>
+  </data>
+  <data name="txtAddDisc.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="txtAddDisc.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="txtAddDisc.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="txtAddDisc.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="txtAddDisc.Location" type="System.Drawing.Point, System.Drawing">
+    <value>17, 12</value>
+  </data>
+  <data name="txtAddDiscPerc.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="txtAddDiscPerc.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="txtAddDiscPerc.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="txtAddDiscPerc.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="txtAddDiscPerc.Location" type="System.Drawing.Point, System.Drawing">
+    <value>120, 12</value>
+  </data>
+  <data name="lblRedeedmPoints.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="lblRedeedmPoints.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblRedeedmPoints.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblRedeedmPoints.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblRedeedmPoints.Location" type="System.Drawing.Point, System.Drawing">
+    <value>219, 70</value>
+  </data>
+  <data name="lblRedeedmPoints.Size" type="System.Drawing.Size, System.Drawing">
+    <value>87, 18</value>
+  </data>
+  <data name="lblRedeedmPoints.Text" xml:space="preserve">
+    <value>استبدال النقاط</value>
+  </data>
+  <data name="lblRoundOffCap.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="lblRoundOffCap.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblRoundOffCap.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblRoundOffCap.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblRoundOffCap.Location" type="System.Drawing.Point, System.Drawing">
+    <value>481, 128</value>
+  </data>
+  <data name="lblRoundOffCap.Text" xml:space="preserve">
+    <value>نهاية الجولة</value>
+  </data>
+  <data name="lblTotalQtyCap.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="lblTotalQtyCap.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblTotalQtyCap.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblTotalQtyCap.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblTotalQtyCap.Location" type="System.Drawing.Point, System.Drawing">
+    <value>468, 10</value>
+  </data>
+  <data name="lblTotalQtyCap.Size" type="System.Drawing.Size, System.Drawing">
+    <value>89, 18</value>
+  </data>
+  <data name="lblTotalQtyCap.Text" xml:space="preserve">
+    <value>إجمالي الكمية</value>
+  </data>
+  <data name="lblAddlRoundOff.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="lblAddlRoundOff.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblAddlRoundOff.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblAddlRoundOff.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblAddlRoundOff.Location" type="System.Drawing.Point, System.Drawing">
+    <value>225, 41</value>
+  </data>
+  <data name="lblAddlRoundOff.Size" type="System.Drawing.Size, System.Drawing">
+    <value>78, 18</value>
+  </data>
+  <data name="lblAddlRoundOff.Text" xml:space="preserve">
+    <value>جولة إضافية</value>
+  </data>
+  <data name="lblAddDiscCap.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="lblAddDiscCap.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblAddDiscCap.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblAddDiscCap.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblAddDiscCap.Location" type="System.Drawing.Point, System.Drawing">
+    <value>225, 10</value>
+  </data>
+  <data name="lblAddDiscCap.Size" type="System.Drawing.Size, System.Drawing">
+    <value>78, 18</value>
+  </data>
+  <data name="lblAddDiscCap.Text" xml:space="preserve">
+    <value>خصم إضافي</value>
+  </data>
+  <data name="btnSeperator2.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="btnSeperator2.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="btnSeperator2.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="btnSeperator2.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="btnSeperator2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>322, 9</value>
+  </data>
+  <data name="lblTotalDiscountCap.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="lblTotalDiscountCap.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblTotalDiscountCap.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblTotalDiscountCap.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblTotalDiscountCap.Location" type="System.Drawing.Point, System.Drawing">
+    <value>468, 70</value>
+  </data>
+  <data name="lblTotalDiscountCap.Size" type="System.Drawing.Size, System.Drawing">
+    <value>88, 18</value>
+  </data>
+  <data name="lblTotalDiscountCap.Text" xml:space="preserve">
+    <value>إجمالي الخصم</value>
+  </data>
+  <data name="lblTotalTaxCap.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="lblTotalTaxCap.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblTotalTaxCap.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblTotalTaxCap.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblTotalTaxCap.Location" type="System.Drawing.Point, System.Drawing">
+    <value>464, 100</value>
+  </data>
+  <data name="lblTotalTaxCap.Size" type="System.Drawing.Size, System.Drawing">
+    <value>93, 18</value>
+  </data>
+  <data name="lblTotalTaxCap.Text" xml:space="preserve">
+    <value>مجموع الضريبة</value>
+  </data>
+  <data name="pnlFooeterDet.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="pnlFooeterDet.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="pnlFooeterDet.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="colpcode.HeaderText" xml:space="preserve">
+    <value>كود المنتج</value>
+  </data>
+  <data name="colpname.HeaderText" xml:space="preserve">
+    <value>اسم</value>
+  </data>
+  <data name="col_Batch.HeaderText" xml:space="preserve">
+    <value>دفعة</value>
+  </data>
+  <data name="colQty.HeaderText" xml:space="preserve">
+    <value>الكمية</value>
+  </data>
+  <data name="colUnit.HeaderText" xml:space="preserve">
+    <value>وحدة</value>
+  </data>
+  <data name="colFreeQty.HeaderText" xml:space="preserve">
+    <value>الكمية مجانا</value>
+  </data>
+  <data name="colRate.HeaderText" xml:space="preserve">
+    <value>معدل</value>
+  </data>
+  <data name="colNetAmount.HeaderText" xml:space="preserve">
+    <value>كمية</value>
+  </data>
+  <data name="dgItems.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="dgItems.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="dgItems.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="dgItems.Location" type="System.Drawing.Point, System.Drawing">
+    <value>50, 0</value>
+  </data>
+  <data name="btnLoyaltyClose.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="btnLoyaltyClose.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="btnLoyaltyClose.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="btnLoyaltyClose.Location" type="System.Drawing.Point, System.Drawing">
+    <value>6, 97</value>
+  </data>
+  <data name="btnLoyaltyClose.Text" xml:space="preserve">
+    <value>حسنا</value>
+  </data>
+  <data name="lblLoyaltyDiscountPercentage.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblLoyaltyDiscountPercentage.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblLoyaltyDiscountPercentage.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblLoyaltyDiscountPercentage.Location" type="System.Drawing.Point, System.Drawing">
+    <value>8, 34</value>
+  </data>
+  <data name="lblDiscountPerc.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblDiscountPerc.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblDiscountPerc.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblDiscountPerc.Location" type="System.Drawing.Point, System.Drawing">
+    <value>113, 37</value>
+  </data>
+  <data name="lblDiscountPerc.Size" type="System.Drawing.Size, System.Drawing">
+    <value>41, 18</value>
+  </data>
+  <data name="lblDiscountPerc.Text" xml:space="preserve">
+    <value>خصم ٪</value>
+  </data>
+  <data name="lblLoyaltyDiscount.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblLoyaltyDiscount.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblLoyaltyDiscount.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblLoyaltyDiscount.Location" type="System.Drawing.Point, System.Drawing">
+    <value>8, 63</value>
+  </data>
+  <data name="lblDiscount.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblDiscount.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblDiscount.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblDiscount.Location" type="System.Drawing.Point, System.Drawing">
+    <value>123, 66</value>
+  </data>
+  <data name="lblDiscount.Size" type="System.Drawing.Size, System.Drawing">
+    <value>31, 18</value>
+  </data>
+  <data name="lblDiscount.Text" xml:space="preserve">
+    <value>خصم</value>
+  </data>
+  <data name="lblPreviousBillPoints.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblPreviousBillPoints.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblPreviousBillPoints.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblPreviousBillPoints.Location" type="System.Drawing.Point, System.Drawing">
+    <value>182, 34</value>
+  </data>
+  <data name="lblAvailablePoints.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblAvailablePoints.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblAvailablePoints.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblAvailablePoints.Location" type="System.Drawing.Point, System.Drawing">
+    <value>333, 37</value>
+  </data>
+  <data name="lblAvailablePoints.Size" type="System.Drawing.Size, System.Drawing">
+    <value>56, 18</value>
+  </data>
+  <data name="lblAvailablePoints.Text" xml:space="preserve">
+    <value>متاح نقطة</value>
+  </data>
+  <data name="lblCurrentBillPoints.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblCurrentBillPoints.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblCurrentBillPoints.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblCurrentBillPoints.Location" type="System.Drawing.Point, System.Drawing">
+    <value>182, 63</value>
+  </data>
+  <data name="lblPointsofCurrentBill.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblPointsofCurrentBill.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblPointsofCurrentBill.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblPointsofCurrentBill.Location" type="System.Drawing.Point, System.Drawing">
+    <value>285, 66</value>
+  </data>
+  <data name="lblPointsofCurrentBill.Size" type="System.Drawing.Size, System.Drawing">
+    <value>104, 18</value>
+  </data>
+  <data name="lblPointsofCurrentBill.Text" xml:space="preserve">
+    <value>نقطة الفاتورة الحالية</value>
+  </data>
+  <data name="lblLoyaltyCap.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblLoyaltyCap.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblLoyaltyCap.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblLoyaltyCap.Size" type="System.Drawing.Size, System.Drawing">
+    <value>399, 25</value>
+  </data>
+  <data name="lblLoyaltyCap.Text" xml:space="preserve">
+    <value>تفاصيل الولاء</value>
+  </data>
+  <data name="pnlLoyaltyDetails.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="pnlLoyaltyDetails.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="pnlLoyaltyDetails.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="pnlLoyaltyDetails.Location" type="System.Drawing.Point, System.Drawing">
+    <value>159, 316</value>
+  </data>
+  <data name="pnlLoyaltyDetails.Size" type="System.Drawing.Size, System.Drawing">
+    <value>401, 147</value>
+  </data>
+  <data name="button3.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="button3.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="button3.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="btnReturnMode.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="btnReturnMode.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="btnReturnMode.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="button1.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="button1.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="button1.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="btnItemSearch.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="btnItemSearch.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="btnItemSearch.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="btnItemSearch.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABoAAAAaCAYAAACpSkzOAAAABGdBTUEAALGPC/xhBQAAAk9JREFUSEvN
+        ljtoFEEYx09FRRF8go2VhQgRRFLIkd3JimI4b2ZIikUsbQ4fCIqoUXeWKRQbO8HaQlARn5DGR2NpEUFB
+        FLGSdIKlepiL/5n9ny4me7erp/iDj7v7z/eYx36zV/tviJTdEKhEBtq0ApkeDJvpWBTbVRz+c0alqYfS
+        PA6V+Qab+8U+hyq5GeyzW+henTiOlwQqvZxL2oFNw+4JZR7i8w11Z21M5hBDq4GZXmOS2VClV6OG3cSh
+        H0RNuw3j9+k3F8rkFIfKEShzhMFtnMcE5UJCbU7Tf3ZUp7so92ZPfGY1Aj66QCGTo5T74lbNYtM1axdT
+        LsY9VQx4WSqABM3JtYj55GO1GaFcDA71gXeuut+ge67Y+kuUioHja+cs9HlBqTShTg5zRbcpFQPHGT8r
+        abZTKg3a4YAvpMwTSsUInbxwzkIleymVBnHH/SSVuUWpGCz/Omd1kVJpEON7Cg09SamYQKcxC80MK7uS
+        cl+Cpt2MmK+wzogyQ5SLGW61luIw3/pi0lyh3JPsujKPOMEpyv1x54MAf4kKlV6AtCgbmU89PrECE7rB
+        Ih3c8ls5VA4EuYN1F6lL8Bw9Mu6Sctg3qH9dKPOePt6wsjtuV+hWDiHT/QjOuj2zNrb1Az5dC+RfG19y
+        33+v2O6Js+vd9iHBu3yyLGHyCu1wMhq3a/D75y0OE9rcrVysy059biMS7HBWH7PrKHuGYrtsoMV64Z9Y
+        vBjzxWBTjcax5XQZHP+02ALb+LRK81eiuzK8354N9N/SQriV/bWV9KZW+w71bU6w6QGPZwAAAABJRU5E
+        rkJggg==
+</value>
+  </data>
+  <data name="button67.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="button67.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="button67.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="btnTouchableProductList.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="btnTouchableProductList.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="btnTouchableProductList.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="btnTouchableProductList.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAABGdBTUEAALGPC/xhBQAAAi9JREFUSEut
+        VT1oFEEUvkMFBbXxBxUtFUWwURC9nWExNhd3JpyyhWBlERsRLBRiZpaBVKYINmKRaBWIjaAgFhYKFmph
+        E4tYiIiVYKEkh5BoNH5v7wV0shsmu37wcTNv3/fNzZu3sw0fx9tuq0jsTamyV5G2L0Rirh0dHNzAj+vh
+        ZMftFMp+BL9EykwIbSYx/g6+jlO3mdOqA/98ihaghTjUaCl7GLEudjPCoWpI03QdjOYjZa/QPI7dejkw
+        vI/GQts7QplpGlcG1RkLLEQqO09zobIxzBdFkvWhVBbjmTyxDmDyUir7BMOmTOxdzJewo6fRgDmN8Xgv
+        qwaixMQw+iF0NoqyXKYFwEVx9sbuuO32clo9SGVOwfRhrNxBXmAJsUv8+P8C5h/yRRL7iEM5WtrtwRmd
+        o0agLqu8uyjJbvEuuqI9tAPncxvtehHle9OLm2n8/gTnkKtYFo68g7hMOOwHy+MSzsrE7GdpGLh1v3lG
+        peQOXBtQhvtFZiX8HfW7AywNA+p9ocColHh/DEvDgHbdDuEv36iMOKtnLA0HRO+KzErYhaTZU65EU2h3
+        RJ4xh9DjGylAbzFE7z2T1YmWzt18FBzorDcPY9ECLX19Cx7Or0iuwBPp1U1s+y/olaebU2qjqRuQPOOL
+        A/iJ7cKAK6AD0WfPZDU+Z2k4+jpD23A+9yBe8Mx8vqW7imVrR9zvdkmdORjN/WX6lS7Blh4+xmn1QW0M
+        48f0eV1u52I0Gn8AvvfaKrSwMO4AAAAASUVORK5CYII=
+</value>
+  </data>
+  <data name="button60.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="button60.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="button60.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="button66.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="button66.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="button66.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="button65.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="button65.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="button65.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="button64.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="button64.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="button64.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="btnRemoveRow.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="btnRemoveRow.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="btnRemoveRow.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="btnRemoveRow.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAYAAAByDd+UAAAABGdBTUEAALGPC/xhBQAAAWBJREFUSEvt
+        VrFKxEAUTGchWPkLWlyp4DW78RA5iZdNLKzkKgu76ywEd0NKQX9A8Fus/Y0DA/6Dhb6JT12SnMndrnBF
+        BgbevTc7w+3LhQt62Iii2YZU+Z6YmH0QNXo8Xh0iNUOR6uMalXmWynzYRK9RSx5s9zdCpY+qpqsSXmy7
+        GMMo3xIqewiVeXQhPODFtmsGGd8ehCq7cyE82K4dIjFXTTtZhvBgu3b0gV3oHCiUfpKT7ITqwuoXItaj
+        cmZpQedA+m3dlLPTfJc+I7RAjR5mthZ0DiS+y1ifl3MK+g5Dr5xV9D4CQTLWZywLUH/16lovgfSifpNp
+        PmBZEMZ6h67ztVHrIfBnZ+U1WteLWUXr5aG5wMza2e9OE3Npa0Ef3/CFeE+0d4YaPcxsrbeHpjPXO1Am
+        ZtpkshTJg+3aMVL5Nh2a10y6cw4PtuuG8fh6kw4eNv9BWkycwVm26fHfCIJPUdaffhGFockAAAAASUVO
+        RK5CYII=
+</value>
+  </data>
+  <data name="btnSeperator0.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="btnSeperator0.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="btnSeperator0.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="btnSeperator0.Location" type="System.Drawing.Point, System.Drawing">
+    <value>48, 1</value>
+  </data>
+  <data name="btnMinus.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="btnMinus.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="btnMinus.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="btnPlus.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="btnPlus.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="btnPlus.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="pnlPlusBar.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Left</value>
+  </data>
+  <data name="pnlPlusBar.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="pnlPlusBar.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="pnlPlusBar.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="pnlPlusBar.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
+  </data>
+  <data name="pnlGrid.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="pnlGrid.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="pnlGrid.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="pnlGrid.RightToLeft" type="System.Windows.Forms.RightToLeft, System.Windows.Forms">
+    <value>Yes</value>
+  </data>
+  <data name="splitContainer1.Panel1.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="splitContainer1.Panel1.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="splitContainer1.Panel1.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="splitContainer1.Panel1.RightToLeft" type="System.Windows.Forms.RightToLeft, System.Windows.Forms">
+    <value>Yes</value>
+  </data>
+  <data name="numkeypad.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="numkeypad.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="numkeypad.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="btnDelete.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="btnDelete.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="btnDelete.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="btnDelete.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAABGdBTUEAALGPC/xhBQAAANpJREFUOE/t
+        kzEKwkAURHMVbTxAsPIAsdLeQ+QcNmnsvIK9WCiC6BX0DIaAhZ1YrDPZCS5Zohtt8+DB8v/8aUKiJowx
+        MbzAOmcYKxYOjnbwBhdwLvnmbKtYMwhN4crxDq+1GeWMO3c2UY0FgxQ+4K/wNlVdWZjA5Z8mqnuDYVYL
+        hZjp3AfLAral0LkPlzZTsoEn+zR7STjjriK4cAD55clIEs64q+gKHbi0mZKu8P/CIZzZpxlLwhl3FR8L
+        c5tpRa5zHyzdXyqUtc59sOzDI3wy+QVmDrCncxBFL7mdDJ3e1V06AAAAAElFTkSuQmCC
+</value>
+  </data>
+  <data name="btnDelete.Text" xml:space="preserve">
+    <value>حذف الفاتورة</value>
+  </data>
+  <data name="btnNew.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="btnNew.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="btnNew.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="btnNew.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAABGdBTUEAALGPC/xhBQAAAHRJREFUOE/t
+        lMEJwCAMRTOWblhH6cU5ulX6YyL2kJaS9tCCDz5IDA9CRPo/zJyR1ZKtHAeSgnSKleOIRF2NKbwAzbLN
+        xcmGdOTs9STTDFCsSJRqmoEU9S6EK0yIN05s5DPQPN/hQ0SirsYrwuP3dX+bH4VoB0e+oiB6+7rEAAAA
+        AElFTkSuQmCC
+</value>
+  </data>
+  <data name="btnNew.Text" xml:space="preserve">
+    <value>جديد</value>
+  </data>
+  <data name="btnPrint.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="btnPrint.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="btnPrint.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="btnPrint.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAABGdBTUEAALGPC/xhBQAAATNJREFUOE/N
+        lT1OQkEUhd8GWIAU2BhL3AtLsDW6AxJDRUdoTAglmtBpLcHYaEFBZWNBRUy00RAL4h/jd+ZdETKjjx8L
+        T/Llce6de5IHM0MyK+fcNlzDO2TpDS5h08ZD0byAR6hBNYM6PMOZjYei+QRNs5libRuGZkPRHMGR2Uyx
+        tgV3ZkP9z0AKeTiBW/gAhQ4WRD+KdoRmj2FDgR1YVa/QhbF3zp0rUMVVVba33Eute5FZR9o2OWh4h9YN
+        DBQL7EPsZMS4gTnFApfdNnNS8SH9OJUP5NkDnesYvR8C71U8gIm3qb4CK6AvO0YlEqiMfdXV2IFd0H76
+        LbDkB0x4BepC0WzRyt+iOD16PGOvfOgXmvDh0ZsVzT+/vnSMFLrMBXtq46FobsEVLPoXoBu+YOMoST4B
+        gCnvYYLu5ZoAAAAASUVORK5CYII=
+</value>
+  </data>
+  <data name="btnPrint.Text" xml:space="preserve">
+    <value>طباعة</value>
+  </data>
+  <data name="btnSave.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="btnSave.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="btnSave.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="btnSave.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAABGdBTUEAALGPC/xhBQAAANtJREFUOE/t
+        lD0KwkAQRmOR1pPE2mNYWQl2YmepoBdJozfwBHoBo42dYGNlKdr6w/omswsmIiYm6XzwyM7OzkcIYT1j
+        TAM3+EBhj1J/c4s3DNH3HLbpOGLNtt6g18QR9mw9R2GBdXfIvZmwizc/QH+ox/Qcz6mWMUv0ZfOVIoFC
+        WHbgtexAkzdwgCeMbD3DBOlA+Q362M5gBw+YIB1YmEoDx/GH+gFmJxqRDGzZfm5kViP+gbafG5nViIoC
+        3fVVRuBdirWuTdf2cyOzGmFWUgQY4RnT13xWL0iGCZ56+VLSF0xJywAAAABJRU5ErkJggg==
+</value>
+  </data>
+  <data name="btnSave.Text" xml:space="preserve">
+    <value>حفظ</value>
+  </data>
+  <data name="btnCardPay.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="btnCardPay.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="btnCardPay.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="btnCardPay.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAABGdBTUEAALGPC/xhBQAAAIJJREFUSEtj
+        GAWDA/z//18AiI8DMbUAyCwBqPFgC2LBwtQFMVDjwRZoAnEalbEm1Hg6AKBtIkBsTGUsAjUebAHIS9QG
+        aVDjMSxADkdkfAiISQE4LTiDA78GYlIATguoBUYtIAiGmQU0L+xAxfUxIP4HkqEQgMw4CsT8UONHwYAC
+        BgYAi8fsqEgOpiAAAAAASUVORK5CYII=
+</value>
+  </data>
+  <data name="btnCardPay.Text" xml:space="preserve">
+    <value>بطاقة</value>
+  </data>
+  <data name="btnCashPay.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="btnCashPay.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="btnCashPay.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="btnCashPay.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAABGdBTUEAALGPC/xhBQAAAV9JREFUOE/d
+        0z8oRWEYx/ETqYuSfyXjLSwMFoOuDNem7sJgMVhIKQOLkmyUzb/8Ld2FYmI12E0GciOL1UDIQBzf332f
+        e9Ipt3vOYPCrT+f0vO/z3Hvfc4/3/+L7fjfm0Wml+GFIEi/I4hkNthQvDOjCG2agdNhStNCYxgTa0YJL
+        bNhytNC4BOUVHxiwpeihuQafuEIPlAtbjh6aG92MfFJ2zdlyvDDg0M3xc3adtKXiYWMdpnCCI/RavQLj
+        WEHGak1oRiVaVQtCQU9tDTr0cLZRbVu1tx6reIf+h/dQdnCKWW06U6VIbjCCWugchzCHR4RzrIEZd19S
+        HqCzXMe0CpYvbKJKA8twjXD0ii1jAVs/aFg/DqDcIW2n4kJhLL/k/nNP7jbIOXZRGLgHvSnaqw8MzjgI
+        xQT20YZyDEJNv0U/O2XtpYUGHcUwblGInu4iErYtemjWN+7DKJJW/qt43jcuRXJCdHVaFgAAAABJRU5E
+        rkJggg==
+</value>
+  </data>
+  <data name="btnCashPay.Text" xml:space="preserve">
+    <value>السيولة النقدية</value>
+  </data>
+  <data name="pnlKeysContain.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="pnlKeysContain.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="pnlKeysContain.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="btnFavourite.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="btnFavourite.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="btnFavourite.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="btnFavourite.Text" xml:space="preserve">
+    <value>مفضل</value>
+  </data>
+  <data name="pnlSelected2.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="pnlSelected2.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="pnlSelected2.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="button38.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="button38.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="button38.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="btnMoreOptions.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="btnMoreOptions.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="btnMoreOptions.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="btnMoreOptions.Text" xml:space="preserve">
+    <value>المزيد من الخيارات</value>
+  </data>
+  <data name="pnlMoreOptFavourite.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="pnlMoreOptFavourite.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="pnlMoreOptFavourite.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="paggedMoreOptions.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="paggedMoreOptions.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="paggedMoreOptions.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="tabMoreOptions.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="tabMoreOptions.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="tabMoreOptions.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="tabFavourite.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="tabFavourite.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="tabFavourite.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="tabControl.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="tabControl.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="tabControl.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="pnlOptions.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="pnlOptions.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="pnlOptions.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="splitContainer1.Panel2.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="splitContainer1.Panel2.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="splitContainer1.Panel2.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="splitContainer1.Panel2.RightToLeft" type="System.Windows.Forms.RightToLeft, System.Windows.Forms">
+    <value>Yes</value>
+  </data>
+</root>

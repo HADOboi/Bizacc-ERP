@@ -1,0 +1,768 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{148CB8FE-E2C4-4923-AA22-ABBF7C82F579}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>atACC.CRM.Transactions</RootNamespace>
+    <AssemblyName>ERP.CRM.Transactions</AssemblyName>
+    <TargetFrameworkVersion>v4.5.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>X:\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="ERP.ADM.Masters, Version=1.0.0.0, Culture=neutral, processorArchitecture=x86">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>X:\ERP.ADM.Masters.dll</HintPath>
+    </Reference>
+    <Reference Include="ERP.ANI.Transactions, Version=1.0.0.0, Culture=neutral, processorArchitecture=x86">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>X:\ERP.ANI.Transactions.dll</HintPath>
+    </Reference>
+    <Reference Include="ERP.Common, Version=1.0.0.0, Culture=neutral, processorArchitecture=x86">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>X:\\ERP.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="ERP.CommonMessages, Version=1.0.0.0, Culture=neutral, processorArchitecture=x86">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>X:\\ERP.CommonMessages.dll</HintPath>
+    </Reference>
+    <Reference Include="ERP.CRM.Masters, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>X:\\ERP.CRM.Masters.dll</HintPath>
+    </Reference>
+    <Reference Include="ERP.CRM.ORM, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>X:\\ERP.CRM.ORM.dll</HintPath>
+    </Reference>
+    <Reference Include="ERP.CRM.UI, Version=1.0.0.0, Culture=neutral, processorArchitecture=x86">
+      <SpecificVersion>False</SpecificVersion>
+      <ExecutableExtension>.exe</ExecutableExtension>
+      <HintPath>X:\ERP.CRM.UI.exe</HintPath>
+    </Reference>
+    <Reference Include="ERPFramework, Version=1.0.0.0, Culture=neutral, processorArchitecture=x86">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>X:\\ERPFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>X:\ERPFramework.UserControls.dll</HintPath>
+    </Reference>
+    <Reference Include="ERPORM, Version=1.0.0.0, Culture=neutral, processorArchitecture=x86">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>X:\ERPORM.dll</HintPath>
+    </Reference>
+    <Reference Include="CommonExtensions, Version=1.0.0.0, Culture=neutral, processorArchitecture=x86">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>X:\\CommonExtensions.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.CrystalReports.Engine, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>X:\\CrystalDecisions.CrystalReports.Engine.dll</HintPath>
+    </Reference>
+    <Reference Include="DotmatrixPrint, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>X:\\DotmatrixPrint.DLL</HintPath>
+    </Reference>
+    <Reference Include="LocalORM, Version=1.0.2.1, Culture=neutral, processorArchitecture=x86">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>X:\\LocalORM.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.WinForms, Version=10.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>X:\Microsoft.ReportViewer.WinForms.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.Entity" />
+    <Reference Include="System.Data.Linq" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+    <Reference Include="zxing, Version=0.16.6.0, Culture=neutral, PublicKeyToken=4e88037ac681fe60, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>X:\\zxing.DLL</HintPath>
+    </Reference>
+    <Reference Include="zxing.presentation, Version=0.16.6.0, Culture=neutral, PublicKeyToken=4e88037ac681fe60, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>X:\\zxing.presentation.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Common Classes\CRMPrintInvoiceHelper.cs" />
+    <Compile Include="CRM.PrintFormats\DataSets\DataSetCRMDealAdvancePayment1.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetCRMDealAdvancePayment.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="CRM.PrintFormats\DataSets\DataSetCRMNewDeal1.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetCRMNewDeal.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="CRM.PrintFormats\DataSets\DataSetCRMNewLead1.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetCRMNewLead.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="CRM.PrintFormats\DataSets\DataSetCRMSalesEstimation1.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetCRMSalesEstimation.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="CRM.PrintFormats\DataSets\DataSetCRMSalesInvoice1.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetCRMSalesInvoice.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="CRM.PrintFormats\DataSets\DataSetCRMSupportEntry.cs">
+      <DependentUpon>DataSetCRMSupportEntry.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="CRM.PrintFormats\DataSets\DataSetCRMSupportEntry.Designer.cs">
+      <DependentUpon>DataSetCRMSupportEntry.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CRM.PrintFormats\DataSets\DataSetCRMSupportEntry1.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetCRMSupportEntry.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="CRM.PrintFormats\DataSets\DataSetCRMSupportPayment.cs">
+      <DependentUpon>DataSetCRMSupportPayment.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="CRM.PrintFormats\DataSets\DataSetCRMSupportPayment.Designer.cs">
+      <DependentUpon>DataSetCRMSupportPayment.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CRM.PrintFormats\DataSets\DataSetCRMSupportPayment1.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetCRMSupportPayment.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="CRM.PrintFormats\DataSets\DataSetCRMWarrantyRenewal.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetCRMWarrantyRenewal.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Deal\Classes\DealProductOrService.cs" />
+    <Compile Include="Deal\MainForms\frmAdvancePayment.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Deal\MainForms\frmAdvancePayment.Designer.cs">
+      <DependentUpon>frmAdvancePayment.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Deal\MainForms\frmDealDemo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Deal\MainForms\frmDealDemo.Designer.cs">
+      <DependentUpon>frmDealDemo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Deal\MainForms\frmDealMeeting.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Deal\MainForms\frmDealMeeting.Designer.cs">
+      <DependentUpon>frmDealMeeting.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Deal\MainForms\frmDealTransfer.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Deal\MainForms\frmDealTransfer.Designer.cs">
+      <DependentUpon>frmDealTransfer.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Deal\MainForms\frmNewDeal.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Deal\MainForms\frmNewDeal.Designer.cs">
+      <DependentUpon>frmNewDeal.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Deal\MainForms\frmSalesEstimation.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Deal\MainForms\frmSalesEstimation.Designer.cs">
+      <DependentUpon>frmSalesEstimation.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Deal\MainForms\frmDealStatus.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Deal\MainForms\frmDealStatus.Designer.cs">
+      <DependentUpon>frmDealStatus.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Deal\MainForms\frmStageUpdate.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Deal\MainForms\frmStageUpdate.Designer.cs">
+      <DependentUpon>frmStageUpdate.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Deal\SubForms\frmDealMiscellaneous.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Deal\SubForms\frmDealMiscellaneous.Designer.cs">
+      <DependentUpon>frmDealMiscellaneous.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Deal\SubForms\frmDealProductOrService.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Deal\SubForms\frmDealProductOrService.Designer.cs">
+      <DependentUpon>frmDealProductOrService.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Lead\Classes\EmailHelper.cs" />
+    <Compile Include="Lead\Classes\LeadProductOrService.cs" />
+    <Compile Include="Lead\Main Forms\frmLeadDemo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Lead\Main Forms\frmLeadDemo.Designer.cs">
+      <DependentUpon>frmLeadDemo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Lead\Main Forms\frmLeadEmailSubmission.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Lead\Main Forms\frmLeadEmailSubmission.Designer.cs">
+      <DependentUpon>frmLeadEmailSubmission.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Lead\Main Forms\frmLeadMeeting.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Lead\Main Forms\frmLeadMeeting.Designer.cs">
+      <DependentUpon>frmLeadMeeting.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Lead\Main Forms\frmLeadTransfer.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Lead\Main Forms\frmLeadTransfer.Designer.cs">
+      <DependentUpon>frmLeadTransfer.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Lead\Main Forms\frmNewLead.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Lead\Main Forms\frmNewLead.Designer.cs">
+      <DependentUpon>frmNewLead.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Lead\Main Forms\frmLeadStatus.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Lead\Main Forms\frmLeadStatus.Designer.cs">
+      <DependentUpon>frmLeadStatus.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Lead\Sub Forms\frmLeadEmailSubmissionAttachments.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Lead\Sub Forms\frmLeadEmailSubmissionAttachments.Designer.cs">
+      <DependentUpon>frmLeadEmailSubmissionAttachments.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Lead\Sub Forms\frmLeadProductOrService.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Lead\Sub Forms\frmLeadProductOrService.Designer.cs">
+      <DependentUpon>frmLeadProductOrService.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Lead\Sub Forms\frmLeadMiscellaneous.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Lead\Sub Forms\frmLeadMiscellaneous.Designer.cs">
+      <DependentUpon>frmLeadMiscellaneous.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Sales\Main Forms\frmSalesInvoice.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Sales\Main Forms\frmSalesInvoice.Designer.cs">
+      <DependentUpon>frmSalesInvoice.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Sales\Sub Forms\frmSalesPaymentView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Sales\Sub Forms\frmSalesPaymentView.Designer.cs">
+      <DependentUpon>frmSalesPaymentView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Sub Forms\EmailConfirmationView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Sub Forms\EmailConfirmationView.Designer.cs">
+      <DependentUpon>EmailConfirmationView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Support\Main Forms\frmSupportEntry.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Support\Main Forms\frmSupportEntry.Designer.cs">
+      <DependentUpon>frmSupportEntry.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Support\Main Forms\frmSupportPayment.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Support\Main Forms\frmSupportPayment.Designer.cs">
+      <DependentUpon>frmSupportPayment.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Support\Main Forms\frmSupportStageUpdate.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Support\Main Forms\frmSupportStageUpdate.Designer.cs">
+      <DependentUpon>frmSupportStageUpdate.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Support\Main Forms\frmSupportStatus.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Support\Main Forms\frmSupportStatus.Designer.cs">
+      <DependentUpon>frmSupportStatus.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Support\Main Forms\frmSupportTransfer.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Support\Main Forms\frmSupportTransfer.Designer.cs">
+      <DependentUpon>frmSupportTransfer.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Support\Sub Forms\frmCheckHistory.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Support\Sub Forms\frmCheckHistory.Designer.cs">
+      <DependentUpon>frmCheckHistory.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Support\Sub Forms\frmSupportMiscellaneous.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Support\Sub Forms\frmSupportMiscellaneous.Designer.cs">
+      <DependentUpon>frmSupportMiscellaneous.cs</DependentUpon>
+    </Compile>
+    <Compile Include="User Controls\atDealInfo.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="User Controls\atDealInfo.Designer.cs">
+      <DependentUpon>atDealInfo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="User Controls\atLeadInfo.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="User Controls\atLeadInfo.Designer.cs">
+      <DependentUpon>atLeadInfo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="User Controls\atStarRating.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="User Controls\atStarRating.Designer.cs">
+      <DependentUpon>atStarRating.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Warranty\Main Forms\frmOpeningWarranty.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Warranty\Main Forms\frmOpeningWarranty.Designer.cs">
+      <DependentUpon>frmOpeningWarranty.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Warranty\Main Forms\frmWarrantyRenewal.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Warranty\Main Forms\frmWarrantyRenewal.Designer.cs">
+      <DependentUpon>frmWarrantyRenewal.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Warranty\Sub Forms\frmWarrantyRenewalPayment.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Warranty\Sub Forms\frmWarrantyRenewalPayment.Designer.cs">
+      <DependentUpon>frmWarrantyRenewalPayment.cs</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="CRM.PrintFormats\RDLC\PrintCRMWarrantyRenewal.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <EmbeddedResource Include="Deal\MainForms\frmAdvancePayment.ar-QA.resx">
+      <DependentUpon>frmAdvancePayment.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Deal\MainForms\frmDealDemo.ar-QA.resx">
+      <DependentUpon>frmDealDemo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Deal\MainForms\frmDealMeeting.ar-QA.resx">
+      <DependentUpon>frmDealMeeting.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Deal\MainForms\frmDealStatus.ar-QA.resx">
+      <DependentUpon>frmDealStatus.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Deal\MainForms\frmDealTransfer.ar-QA.resx">
+      <DependentUpon>frmDealTransfer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Deal\MainForms\frmNewDeal.ar-QA.resx">
+      <DependentUpon>frmNewDeal.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Deal\MainForms\frmSalesEstimation.ar-QA.resx">
+      <DependentUpon>frmSalesEstimation.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Deal\MainForms\frmStageUpdate.ar-QA.resx">
+      <DependentUpon>frmStageUpdate.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Deal\SubForms\frmDealMiscellaneous.ar-QA.resx">
+      <DependentUpon>frmDealMiscellaneous.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Deal\SubForms\frmDealProductOrService.ar-QA.resx">
+      <DependentUpon>frmDealProductOrService.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Lead\Main Forms\frmLeadDemo.ar-QA.resx">
+      <DependentUpon>frmLeadDemo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Lead\Main Forms\frmLeadEmailSubmission.ar-QA.resx">
+      <DependentUpon>frmLeadEmailSubmission.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Lead\Main Forms\frmLeadMeeting.ar-QA.resx">
+      <DependentUpon>frmLeadMeeting.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Lead\Main Forms\frmLeadStatus.ar-QA.resx">
+      <DependentUpon>frmLeadStatus.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Lead\Main Forms\frmLeadTransfer.ar-QA.resx">
+      <DependentUpon>frmLeadTransfer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Lead\Main Forms\frmNewLead.ar-QA.resx">
+      <DependentUpon>frmNewLead.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Lead\Sub Forms\frmLeadEmailSubmissionAttachments.ar-QA.resx">
+      <DependentUpon>frmLeadEmailSubmissionAttachments.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Lead\Sub Forms\frmLeadMiscellaneous.ar-QA.resx">
+      <DependentUpon>frmLeadMiscellaneous.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Lead\Sub Forms\frmLeadProductOrService.ar-QA.resx">
+      <DependentUpon>frmLeadProductOrService.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\Main Forms\frmSalesInvoice.ar-QA.resx">
+      <DependentUpon>frmSalesInvoice.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\Sub Forms\frmSalesPaymentView.ar-QA.resx">
+      <DependentUpon>frmSalesPaymentView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Support\Main Forms\frmSupportEntry.ar-QA.resx">
+      <DependentUpon>frmSupportEntry.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Support\Main Forms\frmSupportPayment.ar-QA.resx">
+      <DependentUpon>frmSupportPayment.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Support\Main Forms\frmSupportStageUpdate.ar-QA.resx">
+      <DependentUpon>frmSupportStageUpdate.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Support\Main Forms\frmSupportStatus.ar-QA.resx">
+      <DependentUpon>frmSupportStatus.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Support\Main Forms\frmSupportTransfer.ar-QA.resx">
+      <DependentUpon>frmSupportTransfer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Support\Sub Forms\frmCheckHistory.ar-QA.resx">
+      <DependentUpon>frmCheckHistory.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Support\Sub Forms\frmSupportMiscellaneous.ar-QA.resx">
+      <DependentUpon>frmSupportMiscellaneous.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Warranty\Main Forms\frmOpeningWarranty.ar-QA.resx">
+      <DependentUpon>frmOpeningWarranty.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Warranty\Main Forms\frmOpeningWarranty.resx">
+      <DependentUpon>frmOpeningWarranty.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Warranty\Main Forms\frmWarrantyRenewal.ar-QA.resx">
+      <DependentUpon>frmWarrantyRenewal.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Warranty\Main Forms\frmWarrantyRenewal.resx">
+      <DependentUpon>frmWarrantyRenewal.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Warranty\Sub Forms\frmWarrantyRenewalPayment.ar-QA.resx">
+      <DependentUpon>frmWarrantyRenewalPayment.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Warranty\Sub Forms\frmWarrantyRenewalPayment.resx">
+      <DependentUpon>frmWarrantyRenewalPayment.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="CRM.PrintFormats\Crystal Report\PrintCRMAdvancePayment.rpt">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="CRM.PrintFormats\Crystal Report\PrintCRMNewDeal.rpt">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="CRM.PrintFormats\Crystal Report\PrintCRMNewLead.rpt">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="CRM.PrintFormats\Crystal Report\PrintCRMSalesEstimation.rpt">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="CRM.PrintFormats\Crystal Report\PrintCRMSalesInvoice.rpt">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="CRM.PrintFormats\Crystal Report\PrintCRMSupportEntry.rpt">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="CRM.PrintFormats\Crystal Report\PrintCRMSupportPayment.rpt">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="CRM.PrintFormats\Crystal Report\PrintCRMWarrantyRenewal.rpt">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="CRM.PrintFormats\RDLC\PrintCRMAdvancePayment.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="CRM.PrintFormats\RDLC\PrintCRMNewDeal.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="CRM.PrintFormats\RDLC\PrintCRMNewLead.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="CRM.PrintFormats\RDLC\PrintCRMSalesEstimation.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="CRM.PrintFormats\RDLC\PrintCRMSalesInvoice.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="CRM.PrintFormats\RDLC\PrintCRMSupportEntry.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="CRM.PrintFormats\RDLC\PrintCRMSupportPayment.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <EmbeddedResource Include="Deal\MainForms\frmAdvancePayment.resx">
+      <DependentUpon>frmAdvancePayment.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Deal\MainForms\frmDealDemo.resx">
+      <DependentUpon>frmDealDemo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Deal\MainForms\frmDealMeeting.resx">
+      <DependentUpon>frmDealMeeting.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Deal\MainForms\frmDealTransfer.resx">
+      <DependentUpon>frmDealTransfer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Deal\MainForms\frmNewDeal.resx">
+      <DependentUpon>frmNewDeal.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Deal\MainForms\frmSalesEstimation.resx">
+      <DependentUpon>frmSalesEstimation.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Deal\MainForms\frmDealStatus.resx">
+      <DependentUpon>frmDealStatus.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Deal\MainForms\frmStageUpdate.resx">
+      <DependentUpon>frmStageUpdate.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Deal\SubForms\frmDealMiscellaneous.resx">
+      <DependentUpon>frmDealMiscellaneous.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Deal\SubForms\frmDealProductOrService.resx">
+      <DependentUpon>frmDealProductOrService.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Lead\Main Forms\frmLeadDemo.resx">
+      <DependentUpon>frmLeadDemo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Lead\Main Forms\frmLeadEmailSubmission.resx">
+      <DependentUpon>frmLeadEmailSubmission.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Lead\Main Forms\frmLeadMeeting.resx">
+      <DependentUpon>frmLeadMeeting.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Lead\Main Forms\frmLeadTransfer.resx">
+      <DependentUpon>frmLeadTransfer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Lead\Main Forms\frmNewLead.resx">
+      <DependentUpon>frmNewLead.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Lead\Main Forms\frmLeadStatus.resx">
+      <DependentUpon>frmLeadStatus.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Lead\Sub Forms\frmLeadEmailSubmissionAttachments.resx">
+      <DependentUpon>frmLeadEmailSubmissionAttachments.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Lead\Sub Forms\frmLeadProductOrService.resx">
+      <DependentUpon>frmLeadProductOrService.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Lead\Sub Forms\frmLeadMiscellaneous.resx">
+      <DependentUpon>frmLeadMiscellaneous.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\Main Forms\frmSalesInvoice.resx">
+      <DependentUpon>frmSalesInvoice.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\Sub Forms\frmSalesPaymentView.resx">
+      <DependentUpon>frmSalesPaymentView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sub Forms\EmailConfirmationView.ar-QA.resx">
+      <DependentUpon>EmailConfirmationView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sub Forms\EmailConfirmationView.resx">
+      <DependentUpon>EmailConfirmationView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Support\Main Forms\frmSupportEntry.resx">
+      <DependentUpon>frmSupportEntry.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Support\Main Forms\frmSupportPayment.resx">
+      <DependentUpon>frmSupportPayment.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Support\Main Forms\frmSupportStageUpdate.resx">
+      <DependentUpon>frmSupportStageUpdate.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Support\Main Forms\frmSupportStatus.resx">
+      <DependentUpon>frmSupportStatus.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Support\Main Forms\frmSupportTransfer.resx">
+      <DependentUpon>frmSupportTransfer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Support\Sub Forms\frmCheckHistory.resx">
+      <DependentUpon>frmCheckHistory.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Support\Sub Forms\frmSupportMiscellaneous.resx">
+      <DependentUpon>frmSupportMiscellaneous.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="User Controls\atDealInfo.ar-QA.resx">
+      <DependentUpon>atDealInfo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="User Controls\atDealInfo.resx">
+      <DependentUpon>atDealInfo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="User Controls\atLeadInfo.ar-QA.resx">
+      <DependentUpon>atLeadInfo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="User Controls\atLeadInfo.resx">
+      <DependentUpon>atLeadInfo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="User Controls\atStarRating.resx">
+      <DependentUpon>atStarRating.cs</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="CRM.PrintFormats\DataSets\DataSetCRMDealAdvancePayment.xsc">
+      <DependentUpon>DataSetCRMDealAdvancePayment.xsd</DependentUpon>
+    </None>
+    <None Include="CRM.PrintFormats\DataSets\DataSetCRMDealAdvancePayment.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetCRMDealAdvancePayment1.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="CRM.PrintFormats\DataSets\DataSetCRMDealAdvancePayment.xss">
+      <DependentUpon>DataSetCRMDealAdvancePayment.xsd</DependentUpon>
+    </None>
+    <None Include="CRM.PrintFormats\DataSets\DataSetCRMNewDeal.xsc">
+      <DependentUpon>DataSetCRMNewDeal.xsd</DependentUpon>
+    </None>
+    <None Include="CRM.PrintFormats\DataSets\DataSetCRMNewDeal.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetCRMNewDeal1.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="CRM.PrintFormats\DataSets\DataSetCRMNewDeal.xss">
+      <DependentUpon>DataSetCRMNewDeal.xsd</DependentUpon>
+    </None>
+    <None Include="CRM.PrintFormats\DataSets\DataSetCRMNewLead.xsc">
+      <DependentUpon>DataSetCRMNewLead.xsd</DependentUpon>
+    </None>
+    <None Include="CRM.PrintFormats\DataSets\DataSetCRMNewLead.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetCRMNewLead1.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="CRM.PrintFormats\DataSets\DataSetCRMNewLead.xss">
+      <DependentUpon>DataSetCRMNewLead.xsd</DependentUpon>
+    </None>
+    <None Include="CRM.PrintFormats\DataSets\DataSetCRMSalesEstimation.xsc">
+      <DependentUpon>DataSetCRMSalesEstimation.xsd</DependentUpon>
+    </None>
+    <None Include="CRM.PrintFormats\DataSets\DataSetCRMSalesEstimation.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetCRMSalesEstimation1.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="CRM.PrintFormats\DataSets\DataSetCRMSalesEstimation.xss">
+      <DependentUpon>DataSetCRMSalesEstimation.xsd</DependentUpon>
+    </None>
+    <None Include="CRM.PrintFormats\DataSets\DataSetCRMSalesInvoice.xsc">
+      <DependentUpon>DataSetCRMSalesInvoice.xsd</DependentUpon>
+    </None>
+    <None Include="CRM.PrintFormats\DataSets\DataSetCRMSalesInvoice.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetCRMSalesInvoice1.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="CRM.PrintFormats\DataSets\DataSetCRMSalesInvoice.xss">
+      <DependentUpon>DataSetCRMSalesInvoice.xsd</DependentUpon>
+    </None>
+    <None Include="CRM.PrintFormats\DataSets\DataSetCRMSupportEntry.xsc">
+      <DependentUpon>DataSetCRMSupportEntry.xsd</DependentUpon>
+    </None>
+    <None Include="CRM.PrintFormats\DataSets\DataSetCRMSupportEntry.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetCRMSupportEntry1.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="CRM.PrintFormats\DataSets\DataSetCRMSupportEntry.xss">
+      <DependentUpon>DataSetCRMSupportEntry.xsd</DependentUpon>
+    </None>
+    <None Include="CRM.PrintFormats\DataSets\DataSetCRMSupportPayment.xsc">
+      <DependentUpon>DataSetCRMSupportPayment.xsd</DependentUpon>
+    </None>
+    <None Include="CRM.PrintFormats\DataSets\DataSetCRMSupportPayment.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetCRMSupportPayment1.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="CRM.PrintFormats\DataSets\DataSetCRMSupportPayment.xss">
+      <DependentUpon>DataSetCRMSupportPayment.xsd</DependentUpon>
+    </None>
+    <None Include="CRM.PrintFormats\DataSets\DataSetCRMWarrantyRenewal.xsc">
+      <DependentUpon>DataSetCRMWarrantyRenewal.xsd</DependentUpon>
+    </None>
+    <None Include="CRM.PrintFormats\DataSets\DataSetCRMWarrantyRenewal.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetCRMWarrantyRenewal.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="CRM.PrintFormats\DataSets\DataSetCRMWarrantyRenewal.xss">
+      <DependentUpon>DataSetCRMWarrantyRenewal.xsd</DependentUpon>
+    </None>
+    <None Include="Resources\Star1.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Star2.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <None Include="Resources\Copy.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\SMS.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

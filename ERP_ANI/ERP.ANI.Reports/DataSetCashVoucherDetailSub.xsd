@@ -1,0 +1,69 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="DataSetCashVoucherDetailSub" targetNamespace="http://tempuri.org/DataSetCashVoucherDetailSub.xsd" xmlns:mstns="http://tempuri.org/DataSetCashVoucherDetailSub.xsd" xmlns="http://tempuri.org/DataSetCashVoucherDetailSub.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections>
+          <Connection AppSettingsObjectName="Settings" AppSettingsPropertyName="DevelopmentDbConnectionString" ConnectionStringObject="" IsAppSettingsProperty="true" Modifier="Assembly" Name="DevelopmentDbConnectionString (Settings)" ParameterPrefix="@" PropertyReference="ApplicationSettings.atACC.ANI.Reports.Properties.Settings.GlobalReference.Default.DevelopmentDbConnectionString" Provider="System.Data.SqlClient" />
+        </Connections>
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="DataSetCashVoucherDetailSub" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="True" msprop:Generator_DataSetName="DataSetCashVoucherDetailSub" msprop:Generator_UserDSName="DataSetCashVoucherDetailSub">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="SPCashVoucherDetailSub" msprop:Generator_TableClassName="SPCashVoucherDetailSubDataTable" msprop:Generator_TableVarName="tableSPCashVoucherDetailSub" msprop:Generator_TablePropName="SPCashVoucherDetailSub" msprop:Generator_RowDeletingName="SPCashVoucherDetailSubRowDeleting" msprop:Generator_RowChangingName="SPCashVoucherDetailSubRowChanging" msprop:Generator_RowEvHandlerName="SPCashVoucherDetailSubRowChangeEventHandler" msprop:Generator_RowDeletedName="SPCashVoucherDetailSubRowDeleted" msprop:Generator_UserTableName="SPCashVoucherDetailSub" msprop:Generator_RowChangedName="SPCashVoucherDetailSubRowChanged" msprop:Generator_RowEvArgName="SPCashVoucherDetailSubRowChangeEvent" msprop:Generator_RowClassName="SPCashVoucherDetailSubRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="AccountName" msprop:Generator_ColumnVarNameInTable="columnAccountName" msprop:Generator_ColumnPropNameInRow="AccountName" msprop:Generator_ColumnPropNameInTable="AccountNameColumn" msprop:Generator_UserColumnName="AccountName" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Amount" msprop:Generator_ColumnVarNameInTable="columnAmount" msprop:Generator_ColumnPropNameInRow="Amount" msprop:Generator_ColumnPropNameInTable="AmountColumn" msprop:Generator_UserColumnName="Amount" type="xs:decimal" minOccurs="0" />
+              <xs:element name="Narration" msprop:Generator_ColumnVarNameInTable="columnNarration" msprop:Generator_ColumnPropNameInRow="Narration" msprop:Generator_ColumnPropNameInTable="NarrationColumn" msprop:Generator_UserColumnName="Narration" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Remarks" msprop:Generator_ColumnVarNameInTable="columnRemarks" msprop:Generator_ColumnPropNameInRow="Remarks" msprop:Generator_ColumnPropNameInTable="RemarksColumn" msprop:Generator_UserColumnName="Remarks" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Oldbalance" msprop:Generator_ColumnVarNameInTable="columnOldbalance" msprop:Generator_ColumnPropNameInRow="Oldbalance" msprop:Generator_ColumnPropNameInTable="OldbalanceColumn" msprop:Generator_UserColumnName="Oldbalance" type="xs:decimal" minOccurs="0" />
+              <xs:element name="TAX1Perc" msprop:Generator_ColumnVarNameInTable="columnTAX1Perc" msprop:Generator_ColumnPropNameInRow="TAX1Perc" msprop:Generator_ColumnPropNameInTable="TAX1PercColumn" msprop:Generator_UserColumnName="TAX1Perc" type="xs:decimal" minOccurs="0" />
+              <xs:element name="TAX2Perc" msprop:Generator_ColumnVarNameInTable="columnTAX2Perc" msprop:Generator_ColumnPropNameInRow="TAX2Perc" msprop:Generator_ColumnPropNameInTable="TAX2PercColumn" msprop:Generator_UserColumnName="TAX2Perc" type="xs:decimal" minOccurs="0" />
+              <xs:element name="TAX3Perc" msprop:Generator_ColumnVarNameInTable="columnTAX3Perc" msprop:Generator_ColumnPropNameInRow="TAX3Perc" msprop:Generator_ColumnPropNameInTable="TAX3PercColumn" msprop:Generator_UserColumnName="TAX3Perc" type="xs:decimal" minOccurs="0" />
+              <xs:element name="VATPerc" msprop:Generator_ColumnVarNameInTable="columnVATPerc" msprop:Generator_ColumnPropNameInRow="VATPerc" msprop:Generator_ColumnPropNameInTable="VATPercColumn" msprop:Generator_UserColumnName="VATPerc" type="xs:decimal" minOccurs="0" />
+              <xs:element name="CGSTPerc" msprop:Generator_ColumnVarNameInTable="columnCGSTPerc" msprop:Generator_ColumnPropNameInRow="CGSTPerc" msprop:Generator_ColumnPropNameInTable="CGSTPercColumn" msprop:Generator_UserColumnName="CGSTPerc" type="xs:decimal" minOccurs="0" />
+              <xs:element name="SGSTPerc" msprop:Generator_ColumnVarNameInTable="columnSGSTPerc" msprop:Generator_ColumnPropNameInRow="SGSTPerc" msprop:Generator_ColumnPropNameInTable="SGSTPercColumn" msprop:Generator_UserColumnName="SGSTPerc" type="xs:decimal" minOccurs="0" />
+              <xs:element name="IGSTPerc" msprop:Generator_ColumnVarNameInTable="columnIGSTPerc" msprop:Generator_ColumnPropNameInRow="IGSTPerc" msprop:Generator_ColumnPropNameInTable="IGSTPercColumn" msprop:Generator_UserColumnName="IGSTPerc" type="xs:decimal" minOccurs="0" />
+              <xs:element name="TAX1Amount" msprop:Generator_ColumnVarNameInTable="columnTAX1Amount" msprop:Generator_ColumnPropNameInRow="TAX1Amount" msprop:Generator_ColumnPropNameInTable="TAX1AmountColumn" msprop:Generator_UserColumnName="TAX1Amount" type="xs:decimal" minOccurs="0" />
+              <xs:element name="TAX2Amount" msprop:Generator_ColumnVarNameInTable="columnTAX2Amount" msprop:Generator_ColumnPropNameInRow="TAX2Amount" msprop:Generator_ColumnPropNameInTable="TAX2AmountColumn" msprop:Generator_UserColumnName="TAX2Amount" type="xs:decimal" minOccurs="0" />
+              <xs:element name="TAX3Amount" msprop:Generator_ColumnVarNameInTable="columnTAX3Amount" msprop:Generator_ColumnPropNameInRow="TAX3Amount" msprop:Generator_ColumnPropNameInTable="TAX3AmountColumn" msprop:Generator_UserColumnName="TAX3Amount" type="xs:decimal" minOccurs="0" />
+              <xs:element name="VATAmount" msprop:Generator_ColumnVarNameInTable="columnVATAmount" msprop:Generator_ColumnPropNameInRow="VATAmount" msprop:Generator_ColumnPropNameInTable="VATAmountColumn" msprop:Generator_UserColumnName="VATAmount" type="xs:decimal" minOccurs="0" />
+              <xs:element name="CGSTAmount" msprop:Generator_ColumnVarNameInTable="columnCGSTAmount" msprop:Generator_ColumnPropNameInRow="CGSTAmount" msprop:Generator_ColumnPropNameInTable="CGSTAmountColumn" msprop:Generator_UserColumnName="CGSTAmount" type="xs:decimal" minOccurs="0" />
+              <xs:element name="SGSTAmount" msprop:Generator_ColumnVarNameInTable="columnSGSTAmount" msprop:Generator_ColumnPropNameInRow="SGSTAmount" msprop:Generator_ColumnPropNameInTable="SGSTAmountColumn" msprop:Generator_UserColumnName="SGSTAmount" type="xs:decimal" minOccurs="0" />
+              <xs:element name="IGSTAmount" msprop:Generator_ColumnVarNameInTable="columnIGSTAmount" msprop:Generator_ColumnPropNameInRow="IGSTAmount" msprop:Generator_ColumnPropNameInTable="IGSTAmountColumn" msprop:Generator_UserColumnName="IGSTAmount" type="xs:decimal" minOccurs="0" />
+              <xs:element name="TotalGST" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnTotalGST" msprop:Generator_ColumnPropNameInRow="TotalGST" msprop:Generator_ColumnPropNameInTable="TotalGSTColumn" msprop:Generator_UserColumnName="TotalGST" type="xs:decimal" minOccurs="0" />
+              <xs:element name="TotalTaxAmount" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnTotalTaxAmount" msprop:Generator_ColumnPropNameInRow="TotalTaxAmount" msprop:Generator_ColumnPropNameInTable="TotalTaxAmountColumn" msprop:Generator_UserColumnName="TotalTaxAmount" type="xs:decimal" minOccurs="0" />
+              <xs:element name="InclAmount" msprop:Generator_ColumnVarNameInTable="columnInclAmount" msprop:Generator_ColumnPropNameInRow="InclAmount" msprop:Generator_ColumnPropNameInTable="InclAmountColumn" msprop:Generator_UserColumnName="InclAmount" type="xs:decimal" minOccurs="0" />
+              <xs:element name="DiscAmount" msprop:Generator_ColumnVarNameInTable="columnDiscAmount" msprop:Generator_ColumnPropNameInRow="DiscAmount" msprop:Generator_ColumnPropNameInTable="DiscAmountColumn" msprop:Generator_UserColumnName="DiscAmount" type="xs:decimal" minOccurs="0" />
+              <xs:element name="NetAmount" msprop:Generator_ColumnVarNameInTable="columnNetAmount" msprop:Generator_ColumnPropNameInRow="NetAmount" msprop:Generator_ColumnPropNameInTable="NetAmountColumn" msprop:Generator_UserColumnName="NetAmount" type="xs:decimal" minOccurs="0" />
+              <xs:element name="ExRate" msprop:Generator_ColumnVarNameInTable="columnExRate" msprop:Generator_ColumnPropNameInRow="ExRate" msprop:Generator_ColumnPropNameInTable="ExRateColumn" msprop:Generator_UserColumnName="ExRate" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

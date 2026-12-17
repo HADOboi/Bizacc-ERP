@@ -1,0 +1,950 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="lstItemSearch.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Bottom, Left, Right</value>
+  </data>
+  <data name="hdrid.Text" xml:space="preserve">
+    <value>Id</value>
+  </data>
+  <assembly alias="mscorlib" name="mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="hdrid.Width" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="hdrName.Text" xml:space="preserve">
+    <value>Name</value>
+  </data>
+  <data name="hdrName.Width" type="System.Int32, mscorlib">
+    <value>300</value>
+  </data>
+  <data name="hdrCode.Text" xml:space="preserve">
+    <value>Code</value>
+  </data>
+  <data name="hdrCode.Width" type="System.Int32, mscorlib">
+    <value>120</value>
+  </data>
+  <data name="hdrStock.Text" xml:space="preserve">
+    <value>Stock</value>
+  </data>
+  <data name="hdrPrate.Text" xml:space="preserve">
+    <value>P.Rate</value>
+  </data>
+  <data name="hdrPrate.Width" type="System.Int32, mscorlib">
+    <value>70</value>
+  </data>
+  <data name="hdrSrate.Text" xml:space="preserve">
+    <value>S.Rate</value>
+  </data>
+  <data name="hdrSrate.Width" type="System.Int32, mscorlib">
+    <value>70</value>
+  </data>
+  <data name="hdrDescription.Text" xml:space="preserve">
+    <value>Description</value>
+  </data>
+  <data name="hdrDescription.Width" type="System.Int32, mscorlib">
+    <value>150</value>
+  </data>
+  <data name="hdrPriceCode.Text" xml:space="preserve">
+    <value>Price Code</value>
+  </data>
+  <data name="hdrPriceCode.Width" type="System.Int32, mscorlib">
+    <value>80</value>
+  </data>
+  <data name="hdrInterBarcode.Text" xml:space="preserve">
+    <value>Inter. Barcode</value>
+  </data>
+  <data name="hdrInterBarcode.Width" type="System.Int32, mscorlib">
+    <value>120</value>
+  </data>
+  <data name="hdrUserField1.Text" xml:space="preserve">
+    <value>User Field 1</value>
+  </data>
+  <data name="hdrUserField1.Width" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="hdrUserField2.Text" xml:space="preserve">
+    <value>User Field 2</value>
+  </data>
+  <data name="hdrUserField2.Width" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="hdrUserField3.Text" xml:space="preserve">
+    <value>User Field 3</value>
+  </data>
+  <data name="hdrUserField3.Width" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="hdrUserField4.Text" xml:space="preserve">
+    <value>User Field 4</value>
+  </data>
+  <data name="hdrUserField4.Width" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="hdrUserField5.Text" xml:space="preserve">
+    <value>User Field 5</value>
+  </data>
+  <data name="hdrUserField5.Width" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="hdrUserField6.Text" xml:space="preserve">
+    <value>User Field 6</value>
+  </data>
+  <data name="hdrUserField6.Width" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="hdrUserField7.Text" xml:space="preserve">
+    <value>User Field 7</value>
+  </data>
+  <data name="hdrUserField7.Width" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="hdrUserField8.Text" xml:space="preserve">
+    <value>User Field 8</value>
+  </data>
+  <data name="hdrUserField8.Width" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="hdrUserField9.Text" xml:space="preserve">
+    <value>User Field 9</value>
+  </data>
+  <data name="hdrUserField9.Width" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="hdrUserField10.Text" xml:space="preserve">
+    <value>User Field 10</value>
+  </data>
+  <data name="hdrUserField10.Width" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="hdrwaccost.Text" xml:space="preserve">
+    <value>Wac Cost</value>
+  </data>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="lstItemSearch.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="lstItemSearch.Location" type="System.Drawing.Point, System.Drawing">
+    <value>18, 46</value>
+  </data>
+  <data name="lstItemSearch.Size" type="System.Drawing.Size, System.Drawing">
+    <value>780, 515</value>
+  </data>
+  <data name="lstItemSearch.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;lstItemSearch.Name" xml:space="preserve">
+    <value>lstItemSearch</value>
+  </data>
+  <data name="&gt;&gt;lstItemSearch.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ListView, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lstItemSearch.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;lstItemSearch.ZOrder" xml:space="preserve">
+    <value>14</value>
+  </data>
+  <data name="picProduct.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Bottom, Left</value>
+  </data>
+  <data name="picProduct.BackgroundImageLayout" type="System.Windows.Forms.ImageLayout, System.Windows.Forms">
+    <value>Stretch</value>
+  </data>
+  <data name="picProduct.Location" type="System.Drawing.Point, System.Drawing">
+    <value>10, 469</value>
+  </data>
+  <data name="picProduct.Size" type="System.Drawing.Size, System.Drawing">
+    <value>140, 120</value>
+  </data>
+  <data name="picProduct.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="&gt;&gt;picProduct.Name" xml:space="preserve">
+    <value>picProduct</value>
+  </data>
+  <data name="&gt;&gt;picProduct.Type" xml:space="preserve">
+    <value>System.Windows.Forms.PictureBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;picProduct.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;picProduct.ZOrder" xml:space="preserve">
+    <value>8</value>
+  </data>
+  <data name="lblProductName.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Bottom, Left</value>
+  </data>
+  <data name="lblProductName.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans SemiBold, 12pt, style=Bold</value>
+  </data>
+  <data name="lblProductName.Location" type="System.Drawing.Point, System.Drawing">
+    <value>156, 565</value>
+  </data>
+  <data name="lblProductName.Size" type="System.Drawing.Size, System.Drawing">
+    <value>413, 23</value>
+  </data>
+  <data name="lblProductName.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="lblProductName.Text" xml:space="preserve">
+    <value>--</value>
+  </data>
+  <data name="&gt;&gt;lblProductName.Name" xml:space="preserve">
+    <value>lblProductName</value>
+  </data>
+  <data name="&gt;&gt;lblProductName.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lblProductName.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;lblProductName.ZOrder" xml:space="preserve">
+    <value>12</value>
+  </data>
+  <data name="lblStockLimit.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Bottom, Right</value>
+  </data>
+  <data name="lblStockLimit.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 11.25pt, style=Bold</value>
+  </data>
+  <data name="lblStockLimit.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblStockLimit.Location" type="System.Drawing.Point, System.Drawing">
+    <value>809, 566</value>
+  </data>
+  <data name="lblStockLimit.Size" type="System.Drawing.Size, System.Drawing">
+    <value>182, 24</value>
+  </data>
+  <data name="lblStockLimit.TabIndex" type="System.Int32, mscorlib">
+    <value>4</value>
+  </data>
+  <data name="lblStockLimit.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleCenter</value>
+  </data>
+  <data name="&gt;&gt;lblStockLimit.Name" xml:space="preserve">
+    <value>lblStockLimit</value>
+  </data>
+  <data name="&gt;&gt;lblStockLimit.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lblStockLimit.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;lblStockLimit.ZOrder" xml:space="preserve">
+    <value>11</value>
+  </data>
+  <data name="btnClose.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="btnClose.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="btnClose.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Verdana, 14pt</value>
+  </data>
+  <data name="btnClose.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="btnClose.Location" type="System.Drawing.Point, System.Drawing">
+    <value>971, 1</value>
+  </data>
+  <data name="btnClose.Size" type="System.Drawing.Size, System.Drawing">
+    <value>28, 34</value>
+  </data>
+  <data name="btnClose.TabIndex" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
+  <data name="btnClose.Text" xml:space="preserve">
+    <value>x</value>
+  </data>
+  <data name="btnClose.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>TopCenter</value>
+  </data>
+  <data name="&gt;&gt;btnClose.Name" xml:space="preserve">
+    <value>btnClose</value>
+  </data>
+  <data name="&gt;&gt;btnClose.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;btnClose.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;btnClose.ZOrder" xml:space="preserve">
+    <value>10</value>
+  </data>
+  <data name="pcSearch.BackgroundImage" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAABGdBTUEAALGPC/xhBQAAACBjSFJNAAB6
+        JgAAgIQAAPoAAACA6AAAdTAAAOpgAAA6mAAAF3CculE8AAAACXBIWXMAAA69AAAOvQFH+5CtAAAAB3RJ
+        TUUH4wgVEAQL5CuQHAAAABl0RVh0U29mdHdhcmUAd3d3Lmlua3NjYXBlLm9yZ5vuPBoAAAF6SURBVEhL
+        tdXLK0RhHIfxcSl3oYidlKWyUSQbC6QoskCK2MlCbmVl51KSPTYuKdlgY2ErslBuScglkv/C831fUzPm
+        zHHOmc5Tn3p/M8005/SedyJJykA3tvGA71/3WEc70hCoZtxgFx0oRLQS9OAQF6iDr8Zwi1ozudeER/Sb
+        yUMDOEeRmbxVDl1tm5lcqsQz9AG/VeMFun1J28KwXQZqFst2mVgB3qCdE7Q8vCPTTH/qwoZdptQRGu0y
+        vmlM2GVKLWLQLuNbwJBdptQUJu0yPl2B4xs+W4LjFehIWLPLlDqAHr6EdBRoF6WbKVi5+IDjLlI7cLw8
+        j81g1S6dq4Ke5DIz+UuffUWpmVzSTjpF7On5X/rSK+jU9ZSeh2vUmMm9BjxBT3CFXvBaC+6wiVbkIFo+
+        OrEPHev16IN+1L+3KDbthl7sQTvsE1/Qvda/nI6X2F2ng/ISxWYKqRGcQYdnaI1DG0W3MrTmcIJsM4XU
+        PI6RZaaQWolEIqM/BN88NrRXg0wAAAAASUVORK5CYII=
+</value>
+  </data>
+  <data name="pcSearch.BackgroundImageLayout" type="System.Windows.Forms.ImageLayout, System.Windows.Forms">
+    <value>Zoom</value>
+  </data>
+  <data name="pcSearch.Location" type="System.Drawing.Point, System.Drawing">
+    <value>29, 15</value>
+  </data>
+  <data name="pcSearch.Size" type="System.Drawing.Size, System.Drawing">
+    <value>16, 23</value>
+  </data>
+  <data name="pcSearch.TabIndex" type="System.Int32, mscorlib">
+    <value>7</value>
+  </data>
+  <data name="&gt;&gt;pcSearch.Name" xml:space="preserve">
+    <value>pcSearch</value>
+  </data>
+  <data name="&gt;&gt;pcSearch.Type" xml:space="preserve">
+    <value>System.Windows.Forms.PictureBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;pcSearch.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;pcSearch.ZOrder" xml:space="preserve">
+    <value>9</value>
+  </data>
+  <data name="lstpurchase.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Bottom, Left, Right</value>
+  </data>
+  <data name="hdrpiunit.Text" xml:space="preserve">
+    <value>Unit</value>
+  </data>
+  <data name="hdrpirate.Text" xml:space="preserve">
+    <value>Purchase Rate</value>
+  </data>
+  <data name="hdrpirate.TextAlign" type="System.Windows.Forms.HorizontalAlignment, System.Windows.Forms">
+    <value>Right</value>
+  </data>
+  <data name="hdrpirate.Width" type="System.Int32, mscorlib">
+    <value>100</value>
+  </data>
+  <data name="lstpurchase.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="lstpurchase.Location" type="System.Drawing.Point, System.Drawing">
+    <value>7, 20</value>
+  </data>
+  <data name="lstpurchase.Size" type="System.Drawing.Size, System.Drawing">
+    <value>172, 121</value>
+  </data>
+  <data name="lstpurchase.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="&gt;&gt;lstpurchase.Name" xml:space="preserve">
+    <value>lstpurchase</value>
+  </data>
+  <data name="&gt;&gt;lstpurchase.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ListView, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lstpurchase.Parent" xml:space="preserve">
+    <value>grppurchase</value>
+  </data>
+  <data name="&gt;&gt;lstpurchase.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="grppurchase.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="grppurchase.Location" type="System.Drawing.Point, System.Drawing">
+    <value>806, 46</value>
+  </data>
+  <data name="grppurchase.Size" type="System.Drawing.Size, System.Drawing">
+    <value>185, 151</value>
+  </data>
+  <data name="grppurchase.TabIndex" type="System.Int32, mscorlib">
+    <value>8</value>
+  </data>
+  <data name="grppurchase.Text" xml:space="preserve">
+    <value>Purchase</value>
+  </data>
+  <data name="&gt;&gt;grppurchase.Name" xml:space="preserve">
+    <value>grppurchase</value>
+  </data>
+  <data name="&gt;&gt;grppurchase.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atGroupBox, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;grppurchase.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;grppurchase.ZOrder" xml:space="preserve">
+    <value>7</value>
+  </data>
+  <data name="lstsalesrates.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Bottom, Left, Right</value>
+  </data>
+  <data name="hdrsiunit.Text" xml:space="preserve">
+    <value>Unit</value>
+  </data>
+  <data name="hdrsisrate.Text" xml:space="preserve">
+    <value>Sales Rate</value>
+  </data>
+  <data name="hdrsisrate.TextAlign" type="System.Windows.Forms.HorizontalAlignment, System.Windows.Forms">
+    <value>Right</value>
+  </data>
+  <data name="hdrsisrate.Width" type="System.Int32, mscorlib">
+    <value>100</value>
+  </data>
+  <data name="lstsalesrates.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="lstsalesrates.Location" type="System.Drawing.Point, System.Drawing">
+    <value>6, 24</value>
+  </data>
+  <data name="lstsalesrates.Size" type="System.Drawing.Size, System.Drawing">
+    <value>172, 121</value>
+  </data>
+  <data name="lstsalesrates.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="&gt;&gt;lstsalesrates.Name" xml:space="preserve">
+    <value>lstsalesrates</value>
+  </data>
+  <data name="&gt;&gt;lstsalesrates.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ListView, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lstsalesrates.Parent" xml:space="preserve">
+    <value>grpsales</value>
+  </data>
+  <data name="&gt;&gt;lstsalesrates.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="grpsales.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="grpsales.Location" type="System.Drawing.Point, System.Drawing">
+    <value>806, 197</value>
+  </data>
+  <data name="grpsales.Size" type="System.Drawing.Size, System.Drawing">
+    <value>185, 168</value>
+  </data>
+  <data name="grpsales.TabIndex" type="System.Int32, mscorlib">
+    <value>9</value>
+  </data>
+  <data name="grpsales.Text" xml:space="preserve">
+    <value>Sales</value>
+  </data>
+  <data name="&gt;&gt;grpsales.Name" xml:space="preserve">
+    <value>grpsales</value>
+  </data>
+  <data name="&gt;&gt;grpsales.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atGroupBox, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;grpsales.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;grpsales.ZOrder" xml:space="preserve">
+    <value>6</value>
+  </data>
+  <data name="lblLastSalesRate.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 8.5pt</value>
+  </data>
+  <data name="lblLastSalesRate.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblLastSalesRate.Location" type="System.Drawing.Point, System.Drawing">
+    <value>888, 402</value>
+  </data>
+  <data name="lblLastSalesRate.Size" type="System.Drawing.Size, System.Drawing">
+    <value>103, 22</value>
+  </data>
+  <data name="lblLastSalesRate.TabIndex" type="System.Int32, mscorlib">
+    <value>49</value>
+  </data>
+  <data name="lblLastSalesRate.Text" xml:space="preserve">
+    <value>--</value>
+  </data>
+  <data name="lblLastSalesRate.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleRight</value>
+  </data>
+  <data name="&gt;&gt;lblLastSalesRate.Name" xml:space="preserve">
+    <value>lblLastSalesRate</value>
+  </data>
+  <data name="&gt;&gt;lblLastSalesRate.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;lblLastSalesRate.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;lblLastSalesRate.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="lblLastSalesRateCap.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblLastSalesRateCap.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="lblLastSalesRateCap.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblLastSalesRateCap.Location" type="System.Drawing.Point, System.Drawing">
+    <value>808, 404</value>
+  </data>
+  <data name="lblLastSalesRateCap.Size" type="System.Drawing.Size, System.Drawing">
+    <value>79, 18</value>
+  </data>
+  <data name="lblLastSalesRateCap.TabIndex" type="System.Int32, mscorlib">
+    <value>48</value>
+  </data>
+  <data name="lblLastSalesRateCap.Text" xml:space="preserve">
+    <value>Last S.Rate :</value>
+  </data>
+  <data name="&gt;&gt;lblLastSalesRateCap.Name" xml:space="preserve">
+    <value>lblLastSalesRateCap</value>
+  </data>
+  <data name="&gt;&gt;lblLastSalesRateCap.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;lblLastSalesRateCap.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;lblLastSalesRateCap.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="lblLastPurchaseRate.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="lblLastPurchaseRate.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblLastPurchaseRate.Location" type="System.Drawing.Point, System.Drawing">
+    <value>888, 371</value>
+  </data>
+  <data name="lblLastPurchaseRate.Size" type="System.Drawing.Size, System.Drawing">
+    <value>103, 22</value>
+  </data>
+  <data name="lblLastPurchaseRate.TabIndex" type="System.Int32, mscorlib">
+    <value>47</value>
+  </data>
+  <data name="lblLastPurchaseRate.Text" xml:space="preserve">
+    <value>--</value>
+  </data>
+  <data name="lblLastPurchaseRate.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleRight</value>
+  </data>
+  <data name="&gt;&gt;lblLastPurchaseRate.Name" xml:space="preserve">
+    <value>lblLastPurchaseRate</value>
+  </data>
+  <data name="&gt;&gt;lblLastPurchaseRate.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;lblLastPurchaseRate.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;lblLastPurchaseRate.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="lbllastpratecap.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lbllastpratecap.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="lbllastpratecap.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lbllastpratecap.Location" type="System.Drawing.Point, System.Drawing">
+    <value>807, 373</value>
+  </data>
+  <data name="lbllastpratecap.Size" type="System.Drawing.Size, System.Drawing">
+    <value>80, 18</value>
+  </data>
+  <data name="lbllastpratecap.TabIndex" type="System.Int32, mscorlib">
+    <value>46</value>
+  </data>
+  <data name="lbllastpratecap.Text" xml:space="preserve">
+    <value>Last P.Rate :</value>
+  </data>
+  <data name="&gt;&gt;lbllastpratecap.Name" xml:space="preserve">
+    <value>lbllastpratecap</value>
+  </data>
+  <data name="&gt;&gt;lbllastpratecap.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;lbllastpratecap.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;lbllastpratecap.ZOrder" xml:space="preserve">
+    <value>5</value>
+  </data>
+  <data name="btnSeperator0.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="btnSeperator0.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="btnSeperator0.Location" type="System.Drawing.Point, System.Drawing">
+    <value>802, 50</value>
+  </data>
+  <data name="btnSeperator0.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1, 541</value>
+  </data>
+  <data name="btnSeperator0.TabIndex" type="System.Int32, mscorlib">
+    <value>50</value>
+  </data>
+  <data name="&gt;&gt;btnSeperator0.Name" xml:space="preserve">
+    <value>btnSeperator0</value>
+  </data>
+  <data name="&gt;&gt;btnSeperator0.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;btnSeperator0.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;btnSeperator0.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="btnSelectedItem.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="btnSelectedItem.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Verdana, 14.25pt, style=Bold</value>
+  </data>
+  <data name="btnSelectedItem.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="btnSelectedItem.Location" type="System.Drawing.Point, System.Drawing">
+    <value>-1, 46</value>
+  </data>
+  <data name="btnSelectedItem.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>0, 0, 0, 0</value>
+  </data>
+  <data name="btnSelectedItem.Size" type="System.Drawing.Size, System.Drawing">
+    <value>26, 23</value>
+  </data>
+  <data name="btnSelectedItem.TabIndex" type="System.Int32, mscorlib">
+    <value>51</value>
+  </data>
+  <data name="btnSelectedItem.Text" xml:space="preserve">
+    <value>▶</value>
+  </data>
+  <data name="&gt;&gt;btnSelectedItem.Name" xml:space="preserve">
+    <value>btnSelectedItem</value>
+  </data>
+  <data name="&gt;&gt;btnSelectedItem.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;btnSelectedItem.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;btnSelectedItem.ZOrder" xml:space="preserve">
+    <value>13</value>
+  </data>
+  <data name="txtItem.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 12pt</value>
+  </data>
+  <data name="txtItem.Location" type="System.Drawing.Point, System.Drawing">
+    <value>51, 15</value>
+  </data>
+  <data name="txtItem.Size" type="System.Drawing.Size, System.Drawing">
+    <value>901, 22</value>
+  </data>
+  <data name="txtItem.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="txtItem.WaterMark" xml:space="preserve">
+    <value> Search</value>
+  </data>
+  <data name="&gt;&gt;txtItem.Name" xml:space="preserve">
+    <value>txtItem</value>
+  </data>
+  <data name="&gt;&gt;txtItem.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.TextBoxItemSearch, atACCFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;txtItem.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;txtItem.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <metadata name="$this.Localizable" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <data name="$this.AutoScaleDimensions" type="System.Drawing.SizeF, System.Drawing">
+    <value>6, 13</value>
+  </data>
+  <data name="$this.ClientSize" type="System.Drawing.Size, System.Drawing">
+    <value>1000, 600</value>
+  </data>
+  <data name="$this.StartPosition" type="System.Windows.Forms.FormStartPosition, System.Windows.Forms">
+    <value>CenterParent</value>
+  </data>
+  <data name="$this.Text" xml:space="preserve">
+    <value>Item Search</value>
+  </data>
+  <data name="&gt;&gt;hdrid.Name" xml:space="preserve">
+    <value>hdrid</value>
+  </data>
+  <data name="&gt;&gt;hdrid.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ColumnHeader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;hdrName.Name" xml:space="preserve">
+    <value>hdrName</value>
+  </data>
+  <data name="&gt;&gt;hdrName.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ColumnHeader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;hdrCode.Name" xml:space="preserve">
+    <value>hdrCode</value>
+  </data>
+  <data name="&gt;&gt;hdrCode.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ColumnHeader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;hdrStock.Name" xml:space="preserve">
+    <value>hdrStock</value>
+  </data>
+  <data name="&gt;&gt;hdrStock.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ColumnHeader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;hdrPrate.Name" xml:space="preserve">
+    <value>hdrPrate</value>
+  </data>
+  <data name="&gt;&gt;hdrPrate.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ColumnHeader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;hdrSrate.Name" xml:space="preserve">
+    <value>hdrSrate</value>
+  </data>
+  <data name="&gt;&gt;hdrSrate.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ColumnHeader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;hdrDescription.Name" xml:space="preserve">
+    <value>hdrDescription</value>
+  </data>
+  <data name="&gt;&gt;hdrDescription.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ColumnHeader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;hdrPriceCode.Name" xml:space="preserve">
+    <value>hdrPriceCode</value>
+  </data>
+  <data name="&gt;&gt;hdrPriceCode.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ColumnHeader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;hdrInterBarcode.Name" xml:space="preserve">
+    <value>hdrInterBarcode</value>
+  </data>
+  <data name="&gt;&gt;hdrInterBarcode.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ColumnHeader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;hdrUserField1.Name" xml:space="preserve">
+    <value>hdrUserField1</value>
+  </data>
+  <data name="&gt;&gt;hdrUserField1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ColumnHeader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;hdrUserField2.Name" xml:space="preserve">
+    <value>hdrUserField2</value>
+  </data>
+  <data name="&gt;&gt;hdrUserField2.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ColumnHeader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;hdrUserField3.Name" xml:space="preserve">
+    <value>hdrUserField3</value>
+  </data>
+  <data name="&gt;&gt;hdrUserField3.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ColumnHeader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;hdrUserField4.Name" xml:space="preserve">
+    <value>hdrUserField4</value>
+  </data>
+  <data name="&gt;&gt;hdrUserField4.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ColumnHeader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;hdrUserField5.Name" xml:space="preserve">
+    <value>hdrUserField5</value>
+  </data>
+  <data name="&gt;&gt;hdrUserField5.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ColumnHeader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;hdrUserField6.Name" xml:space="preserve">
+    <value>hdrUserField6</value>
+  </data>
+  <data name="&gt;&gt;hdrUserField6.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ColumnHeader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;hdrUserField7.Name" xml:space="preserve">
+    <value>hdrUserField7</value>
+  </data>
+  <data name="&gt;&gt;hdrUserField7.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ColumnHeader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;hdrUserField8.Name" xml:space="preserve">
+    <value>hdrUserField8</value>
+  </data>
+  <data name="&gt;&gt;hdrUserField8.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ColumnHeader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;hdrUserField9.Name" xml:space="preserve">
+    <value>hdrUserField9</value>
+  </data>
+  <data name="&gt;&gt;hdrUserField9.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ColumnHeader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;hdrUserField10.Name" xml:space="preserve">
+    <value>hdrUserField10</value>
+  </data>
+  <data name="&gt;&gt;hdrUserField10.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ColumnHeader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;hdrwaccost.Name" xml:space="preserve">
+    <value>hdrwaccost</value>
+  </data>
+  <data name="&gt;&gt;hdrwaccost.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ColumnHeader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;hdrpiunit.Name" xml:space="preserve">
+    <value>hdrpiunit</value>
+  </data>
+  <data name="&gt;&gt;hdrpiunit.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ColumnHeader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;hdrpirate.Name" xml:space="preserve">
+    <value>hdrpirate</value>
+  </data>
+  <data name="&gt;&gt;hdrpirate.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ColumnHeader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;hdrsiunit.Name" xml:space="preserve">
+    <value>hdrsiunit</value>
+  </data>
+  <data name="&gt;&gt;hdrsiunit.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ColumnHeader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;hdrsisrate.Name" xml:space="preserve">
+    <value>hdrsisrate</value>
+  </data>
+  <data name="&gt;&gt;hdrsisrate.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ColumnHeader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;$this.Name" xml:space="preserve">
+    <value>ItemSearchView</value>
+  </data>
+  <data name="&gt;&gt;$this.Type" xml:space="preserve">
+    <value>atACCFramework.BaseClasses.FormBase, atACCFramework, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+</root>

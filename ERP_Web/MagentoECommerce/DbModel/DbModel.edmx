@@ -1,0 +1,2885 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+  <!-- EF Runtime content -->
+  <edmx:Runtime>
+    <!-- SSDL content -->
+    <edmx:StorageModels>
+    <Schema Namespace="DbModel.Store" Provider="System.Data.SqlClient" ProviderManifestToken="2008" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
+        <EntityType Name="TB_ADM_Branch">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="iVersion" Type="int" />
+          <Property Name="cAction" Type="char" MaxLength="10" />
+          <Property Name="CreatedDate" Type="datetime" />
+          <Property Name="ModifiedDate" Type="datetime" />
+          <Property Name="ContextID" Type="int" />
+          <Property Name="LoginUserID" Type="int" />
+          <Property Name="LocationID" Type="int" />
+          <Property Name="Code" Type="varchar" MaxLength="50" />
+          <Property Name="Name" Type="nvarchar" MaxLength="100" />
+          <Property Name="Description" Type="nvarchar" MaxLength="100" />
+          <Property Name="FK_BranchType" Type="int" Nullable="false" />
+          <Property Name="Status" Type="bit" />
+          <Property Name="isLoginBranch" Type="bit" />
+          <Property Name="FK_Under" Type="int" />
+          <Property Name="FK_MTAnalysisType" Type="int" />
+          <Property Name="FK_MVAnalysisValue" Type="int" />
+        </EntityType>
+        <EntityType Name="TB_ADM_Company">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="iVersion" Type="int" />
+          <Property Name="cAction" Type="char" MaxLength="10" />
+          <Property Name="CreatedDate" Type="datetime" />
+          <Property Name="ModifiedDate" Type="datetime" />
+          <Property Name="ContextID" Type="int" />
+          <Property Name="LoginUserID" Type="int" />
+          <Property Name="LocationID" Type="int" />
+          <Property Name="CompanyName" Type="nvarchar" MaxLength="100" />
+          <Property Name="Address1" Type="nvarchar" MaxLength="100" />
+          <Property Name="Address2" Type="nvarchar" MaxLength="100" />
+          <Property Name="Address3" Type="nvarchar" MaxLength="100" />
+          <Property Name="City" Type="nvarchar" MaxLength="100" />
+          <Property Name="State" Type="nvarchar" MaxLength="100" />
+          <Property Name="FK_Country" Type="int" />
+          <Property Name="PostalCode" Type="nvarchar" MaxLength="100" />
+          <Property Name="Telephone" Type="varchar" MaxLength="50" />
+          <Property Name="Mobile" Type="varchar" MaxLength="50" />
+          <Property Name="Fax" Type="varchar" MaxLength="50" />
+          <Property Name="Email" Type="nvarchar" MaxLength="100" />
+          <Property Name="WebSite" Type="nvarchar" MaxLength="100" />
+          <Property Name="FK_Currency" Type="int" />
+          <Property Name="NoofDecimals" Type="int" />
+          <Property Name="Version" Type="varchar" MaxLength="10" />
+          <Property Name="VersionID" Type="int" />
+          <Property Name="Tax1Number" Type="varchar" MaxLength="50" />
+          <Property Name="Tax2Number" Type="varchar" MaxLength="50" />
+          <Property Name="Tax3Number" Type="varchar" MaxLength="50" />
+          <Property Name="GSTNumber" Type="varchar" MaxLength="50" />
+          <Property Name="VATNumber" Type="varchar" MaxLength="50" />
+          <Property Name="AccountNumber" Type="varchar" MaxLength="50" />
+          <Property Name="NoofDecimalinQty" Type="smallint" />
+          <Property Name="CompanyLogo" Type="image" />
+          <Property Name="EmailPassword" Type="varchar" MaxLength="50" />
+          <Property Name="FirebasePath" Type="varchar" MaxLength="500" />
+          <Property Name="FirebaseCompany" Type="varchar" MaxLength="50" />
+        </EntityType>
+        <EntityType Name="TB_ADM_Employee">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="iVersion" Type="int" />
+          <Property Name="cAction" Type="char" MaxLength="10" />
+          <Property Name="CreatedDate" Type="datetime" />
+          <Property Name="ModifiedDate" Type="datetime" />
+          <Property Name="ContextID" Type="int" />
+          <Property Name="LoginUserID" Type="int" />
+          <Property Name="LocationID" Type="int" />
+          <Property Name="Code" Type="varchar" MaxLength="50" />
+          <Property Name="Name" Type="nvarchar" MaxLength="100" />
+          <Property Name="Description" Type="nvarchar" MaxLength="100" />
+          <Property Name="Status" Type="int" />
+          <Property Name="FK_MVEmployeeTypeID" Type="int" />
+          <Property Name="FK_Account" Type="int" />
+          <Property Name="FK_UserRoleID" Type="int" />
+          <Property Name="FK_BranchID" Type="int" />
+          <Property Name="mobileLogin" Type="bit" />
+          <Property Name="RateEdit" Type="bit" />
+          <Property Name="DateEdit" Type="bit" />
+          <Property Name="Receipt" Type="bit" />
+          <Property Name="SalesReport" Type="bit" />
+          <Property Name="StockVisiblity" Type="bit" />
+          <Property Name="FK_CashAccountID" Type="int" />
+          <Property Name="FK_BankAccountID" Type="int" />
+          <Property Name="FK_MobilePrevilage" Type="int" />
+          <Property Name="FK_DepotID" Type="int" />
+          <Property Name="FK_CommissionSlabID" Type="int" />
+          <Property Name="HidePurchaseRate" Type="bit" />
+          <Property Name="SalesManWiseCustomers" Type="bit" />
+          <Property Name="ArabicPrint" Type="bit" />
+          <Property Name="ImageSelection" Type="bit" />
+          <Property Name="SalesRateLessThanPurchaseRate" Type="bit" />
+          <Property Name="blockNegativeStock" Type="bit" />
+          <Property Name="BlockSalesRateLessThanMinimumSalesRate" Type="bit" />
+          <Property Name="PreviousEmployeeID" Type="int" />
+          <Property Name="HideCashReceived" Type="bit" />
+          <Property Name="HideCardReceived" Type="bit" />
+          <Property Name="HideRoundoff" Type="bit" />
+          <Property Name="HideTotalStock" Type="bit" />
+        </EntityType>
+        <EntityType Name="TB_ADM_FinanPeriod">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="iVersion" Type="int" />
+          <Property Name="cAction" Type="nchar" MaxLength="10" />
+          <Property Name="CreatedDate" Type="datetime" />
+          <Property Name="ModifiedDate" Type="datetime" />
+          <Property Name="ContextID" Type="int" />
+          <Property Name="LoginUserID" Type="int" />
+          <Property Name="LocationID" Type="int" />
+          <Property Name="Name" Type="nvarchar" MaxLength="100" />
+          <Property Name="Description" Type="nvarchar" MaxLength="100" />
+          <Property Name="FromDate" Type="datetime" />
+          <Property Name="ToDate" Type="datetime" />
+          <Property Name="Status" Type="int" />
+        </EntityType>
+        <EntityType Name="TB_ADM_LoginUser">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="iVersion" Type="int" />
+          <Property Name="cAction" Type="char" MaxLength="10" />
+          <Property Name="CreatedDate" Type="datetime" />
+          <Property Name="ModifiedDate" Type="datetime" />
+          <Property Name="ContextID" Type="int" />
+          <Property Name="LoginUserID" Type="int" />
+          <Property Name="LocationID" Type="int" />
+          <Property Name="UserName" Type="nvarchar" MaxLength="100" />
+          <Property Name="Password" Type="nvarchar" MaxLength="100" />
+          <Property Name="FK_EmployeeID" Type="int" />
+          <Property Name="FK_RoleID" Type="int" />
+          <Property Name="Status" Type="bit" />
+          <Property Name="DiscountPercentage" Type="decimal" Precision="24" Scale="8" />
+          <Property Name="issupervisor" Type="bit" />
+          <Property Name="PINNumber" Type="int" />
+        </EntityType>
+        <EntityType Name="TB_ADM_MasterType">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="iVersion" Type="int" />
+          <Property Name="cAction" Type="char" MaxLength="10" />
+          <Property Name="CreatedDate" Type="datetime" />
+          <Property Name="ModifiedDate" Type="datetime" />
+          <Property Name="ContextID" Type="int" />
+          <Property Name="LoginUserID" Type="int" />
+          <Property Name="LocationID" Type="int" />
+          <Property Name="Name" Type="nvarchar" MaxLength="50" />
+          <Property Name="Description" Type="nvarchar" MaxLength="50" />
+          <Property Name="isUserDefined" Type="bit" />
+        </EntityType>
+        <EntityType Name="TB_ADM_MasterValue">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="iVersion" Type="int" />
+          <Property Name="cAction" Type="nchar" MaxLength="10" />
+          <Property Name="CreatedDate" Type="datetime" />
+          <Property Name="ModifiedDate" Type="datetime" />
+          <Property Name="ContextID" Type="int" />
+          <Property Name="LoginUserID" Type="int" />
+          <Property Name="LocationID" Type="int" />
+          <Property Name="Name" Type="nvarchar" MaxLength="100" />
+          <Property Name="Description" Type="nvarchar" MaxLength="100" />
+          <Property Name="isUserDefined" Type="bit" />
+          <Property Name="FK_MasterTypeID" Type="int" />
+        </EntityType>
+        <EntityType Name="TB_ADM_Party">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="iVersion" Type="int" />
+          <Property Name="cAction" Type="nchar" MaxLength="10" />
+          <Property Name="CreatedDate" Type="datetime" />
+          <Property Name="ModifiedDate" Type="datetime" />
+          <Property Name="ContextID" Type="int" />
+          <Property Name="LoginUserID" Type="int" />
+          <Property Name="LocationID" Type="int" />
+          <Property Name="Code" Type="varchar" MaxLength="50" />
+          <Property Name="Name" Type="nvarchar" MaxLength="100" />
+          <Property Name="Status" Type="int" />
+          <Property Name="FK_Account" Type="int" />
+          <Property Name="FK_CurrencyHDRID" Type="int" />
+          <Property Name="ExRate" Type="decimal" Precision="24" Scale="8" />
+          <Property Name="FK_VoucherHDRID" Type="int" />
+          <Property Name="FK_AccountGroupID" Type="int" />
+          <Property Name="PartyName2" Type="nvarchar" MaxLength="200" />
+          <Property Name="ServiceProvider" Type="bit" />
+        </EntityType>
+        <EntityType Name="TB_ADM_PartyDTL">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="iVersion" Type="int" />
+          <Property Name="cAction" Type="nchar" MaxLength="10" />
+          <Property Name="CreatedDate" Type="datetime" />
+          <Property Name="ModifiedDate" Type="datetime" />
+          <Property Name="ContextID" Type="int" />
+          <Property Name="LoginUserID" Type="int" />
+          <Property Name="LocationID" Type="int" />
+          <Property Name="ContactPerson" Type="nvarchar" MaxLength="100" />
+          <Property Name="Address1" Type="nvarchar" MaxLength="100" />
+          <Property Name="Address2" Type="nvarchar" MaxLength="100" />
+          <Property Name="Address3" Type="nvarchar" MaxLength="100" />
+          <Property Name="City" Type="nvarchar" MaxLength="100" />
+          <Property Name="PostalCode" Type="nvarchar" MaxLength="100" />
+          <Property Name="TelephoneNumber" Type="varchar" MaxLength="50" />
+          <Property Name="MobileNumber" Type="varchar" MaxLength="50" />
+          <Property Name="Email" Type="nvarchar" MaxLength="100" />
+          <Property Name="FK_PartyID" Type="int" />
+          <Property Name="State" Type="nvarchar" MaxLength="100" />
+          <Property Name="Country" Type="nvarchar" MaxLength="100" />
+          <Property Name="ShippingContactPerson" Type="nvarchar" MaxLength="100" />
+          <Property Name="ShippingAddress1" Type="nvarchar" MaxLength="100" />
+          <Property Name="ShippingPhoneNumber" Type="nvarchar" MaxLength="100" />
+          <Property Name="ShippingCountry" Type="nvarchar" MaxLength="100" />
+          <Property Name="ShippingRemarks" Type="nvarchar" MaxLength="100" />
+          <Property Name="OpeningBalance" Type="decimal" Precision="24" Scale="8" />
+          <Property Name="FK_MVOBType" Type="int" />
+          <Property Name="FK_MVCustomerType" Type="int" />
+          <Property Name="FK_Multirate" Type="int" />
+          <Property Name="CreditLimit" Type="decimal" Precision="24" Scale="8" />
+          <Property Name="DayLimit" Type="decimal" Precision="24" Scale="8" />
+          <Property Name="DueDays" Type="int" />
+          <Property Name="MinimumBalance" Type="decimal" Precision="24" Scale="8" />
+          <Property Name="DiscountPercentage" Type="decimal" Precision="24" Scale="8" />
+          <Property Name="FK_EmployeeSalesRep" Type="int" />
+          <Property Name="Tax1No" Type="nvarchar" MaxLength="100" />
+          <Property Name="Tax2No" Type="nvarchar" MaxLength="100" />
+          <Property Name="Tax3No" Type="nvarchar" MaxLength="100" />
+          <Property Name="UserField1" Type="nvarchar" MaxLength="100" />
+          <Property Name="UserField2" Type="nvarchar" MaxLength="100" />
+          <Property Name="userField3" Type="nvarchar" MaxLength="100" />
+          <Property Name="userfield4" Type="nvarchar" MaxLength="100" />
+          <Property Name="BankName" Type="nvarchar" MaxLength="100" />
+          <Property Name="BankAccountName" Type="nvarchar" MaxLength="100" />
+          <Property Name="BankAccountNo" Type="nvarchar" MaxLength="100" />
+          <Property Name="IFSCCode" Type="nvarchar" MaxLength="100" />
+          <Property Name="PartyGroup" Type="nvarchar" MaxLength="100" />
+          <Property Name="ShippingAddress2" Type="nvarchar" MaxLength="100" />
+          <Property Name="ShippingAddress3" Type="nvarchar" MaxLength="100" />
+          <Property Name="OBDate" Type="datetime" />
+          <Property Name="PartyImage" Type="image" />
+          <Property Name="FK_StateCode" Type="int" />
+          <Property Name="FK_AgentID" Type="int" />
+          <Property Name="Commission" Type="decimal" Precision="24" Scale="8" />
+        </EntityType>
+        <EntityType Name="TB_ADM_Product">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="iVersion" Type="int" />
+          <Property Name="cAction" Type="char" MaxLength="10" />
+          <Property Name="CreatedDate" Type="datetime" />
+          <Property Name="ModifiedDate" Type="datetime" />
+          <Property Name="ContextID" Type="int" />
+          <Property Name="LoginUserID" Type="int" />
+          <Property Name="LocationID" Type="int" />
+          <Property Name="Code" Type="varchar" MaxLength="50" />
+          <Property Name="Name" Type="nvarchar" MaxLength="100" />
+          <Property Name="Description" Type="nvarchar" MaxLength="250" />
+          <Property Name="FK_ProductGroupID" Type="int" />
+          <Property Name="Status" Type="int" />
+          <Property Name="InterNationalBarcode" Type="varchar" MaxLength="20" />
+          <Property Name="Serialized" Type="bit" />
+          <Property Name="FK_Family" Type="int" />
+          <Property Name="POSFavourite" Type="bit" />
+          <Property Name="MenuItem" Type="bit" />
+        </EntityType>
+        <EntityType Name="TB_ADM_ProductGroup">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="iVersion" Type="int" />
+          <Property Name="cAction" Type="char" MaxLength="10" />
+          <Property Name="CreatedDate" Type="datetime" />
+          <Property Name="ModifiedDate" Type="datetime" />
+          <Property Name="ContextID" Type="int" />
+          <Property Name="LoginUserID" Type="int" />
+          <Property Name="LocationID" Type="int" />
+          <Property Name="Code" Type="varchar" MaxLength="50" />
+          <Property Name="Name" Type="nvarchar" MaxLength="100" />
+          <Property Name="FK_Under" Type="int" />
+          <Property Name="PrinterName" Type="nvarchar" MaxLength="255" />
+          <Property Name="HSNCode" Type="varchar" MaxLength="50" />
+        </EntityType>
+        <EntityType Name="TB_ADM_ProductUnits">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="iVersion" Type="int" />
+          <Property Name="cAction" Type="char" MaxLength="10" />
+          <Property Name="CreatedDate" Type="datetime" />
+          <Property Name="ModifiedDate" Type="datetime" />
+          <Property Name="ContextID" Type="int" />
+          <Property Name="LoginUserID" Type="int" />
+          <Property Name="LocationID" Type="int" />
+          <Property Name="ShortName" Type="nvarchar" MaxLength="100" />
+          <Property Name="Name" Type="nvarchar" MaxLength="100" />
+          <Property Name="FK_ProductID" Type="int" />
+          <Property Name="isBaseUnit" Type="int" />
+          <Property Name="CF" Type="decimal" Precision="24" Scale="8" />
+          <Property Name="RevCF" Type="decimal" Precision="24" Scale="8" />
+        </EntityType>
+        <EntityType Name="TB_ANI_AccountGroup">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="iVersion" Type="int" />
+          <Property Name="cAction" Type="char" MaxLength="10" />
+          <Property Name="CreatedDate" Type="datetime" />
+          <Property Name="ModifiedDate" Type="datetime" />
+          <Property Name="ContextID" Type="int" />
+          <Property Name="LoginUserID" Type="int" />
+          <Property Name="LocationID" Type="int" />
+          <Property Name="Code" Type="varchar" MaxLength="50" />
+          <Property Name="GroupName" Type="nvarchar" MaxLength="100" />
+          <Property Name="Under" Type="int" />
+          <Property Name="Status" Type="int" />
+          <Property Name="BuiltIn" Type="bit" />
+          <Property Name="GroupName2" Type="nvarchar" MaxLength="200" />
+          <Property Name="ExternalID" Type="int" />
+        </EntityType>
+        <EntityType Name="TB_ANI_AccountLedger">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="iVersion" Type="int" />
+          <Property Name="cAction" Type="char" MaxLength="10" />
+          <Property Name="CreatedDate" Type="datetime" />
+          <Property Name="ModifiedDate" Type="datetime" />
+          <Property Name="ContextID" Type="int" />
+          <Property Name="LoginUserID" Type="int" />
+          <Property Name="LocationID" Type="int" />
+          <Property Name="LedgerCode" Type="varchar" MaxLength="50" />
+          <Property Name="LedgerName" Type="nvarchar" MaxLength="100" />
+          <Property Name="Status" Type="int" />
+          <Property Name="FK_AccountGroupID" Type="int" Nullable="false" />
+          <Property Name="BuiltIn" Type="bit" />
+          <Property Name="FK_CurrencyHDRID" Type="int" />
+          <Property Name="ExRate" Type="decimal" Precision="24" Scale="8" />
+          <Property Name="DisplayPosition" Type="int" />
+          <Property Name="TaxAccount" Type="bit" />
+          <Property Name="TaxableAccount" Type="bit" />
+          <Property Name="TaxRate" Type="decimal" Precision="24" Scale="8" />
+          <Property Name="LedgerName2" Type="nvarchar" MaxLength="200" />
+          <Property Name="ExternalID" Type="int" />
+          <Property Name="FK_VoucherHDRID" Type="int" />
+          <Property Name="OpeningBalance" Type="decimal" Precision="24" Scale="8" />
+          <Property Name="FK_MVOBType" Type="int" />
+        </EntityType>
+        <EntityType Name="TB_ANI_SalesOrderDTL">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="iVersion" Type="int" />
+          <Property Name="cAction" Type="char" MaxLength="10" />
+          <Property Name="CreatedDate" Type="datetime" />
+          <Property Name="ModifiedDate" Type="datetime" />
+          <Property Name="ContextID" Type="int" />
+          <Property Name="LoginUserID" Type="int" />
+          <Property Name="LocationID" Type="int" />
+          <Property Name="SlNo" Type="int" />
+          <Property Name="FK_SalesOrderHDRID" Type="int" />
+          <Property Name="FK_ProductID" Type="int" />
+          <Property Name="ItemNote" Type="nvarchar" MaxLength="500" />
+          <Property Name="FK_BatchID" Type="int" />
+          <Property Name="FK_UnitID" Type="int" />
+          <Property Name="FK_RateID" Type="int" />
+          <Property Name="UserType1" Type="nvarchar" MaxLength="50" />
+          <Property Name="UserType2" Type="nvarchar" MaxLength="50" />
+          <Property Name="UserType3" Type="nvarchar" MaxLength="50" />
+          <Property Name="UserType4" Type="nvarchar" MaxLength="50" />
+          <Property Name="Rate" Type="decimal" Precision="24" Scale="8" />
+          <Property Name="Qty" Type="decimal" Precision="24" Scale="8" />
+          <Property Name="Amount" Type="decimal" Precision="24" Scale="8" />
+          <Property Name="SlabDiscountPerc" Type="decimal" Precision="24" Scale="8" />
+          <Property Name="SlabDiscount" Type="decimal" Precision="24" Scale="8" />
+          <Property Name="SpcialDiscount" Type="decimal" Precision="24" Scale="8" />
+          <Property Name="AddnlDiscount" Type="decimal" Precision="24" Scale="8" />
+          <Property Name="TaxableAmount" Type="decimal" Precision="24" Scale="8" />
+          <Property Name="CGSTPerc" Type="decimal" Precision="24" Scale="8" />
+          <Property Name="CGSTAmount" Type="decimal" Precision="24" Scale="8" />
+          <Property Name="SGSTPerc" Type="decimal" Precision="24" Scale="8" />
+          <Property Name="SGSTAmount" Type="decimal" Precision="24" Scale="8" />
+          <Property Name="IGSTPerc" Type="decimal" Precision="24" Scale="8" />
+          <Property Name="IGSTAmount" Type="decimal" Precision="24" Scale="8" />
+          <Property Name="VATPerc" Type="decimal" Precision="24" Scale="8" />
+          <Property Name="VATAmount" Type="decimal" Precision="24" Scale="8" />
+          <Property Name="ExcisePerc" Type="decimal" Precision="24" Scale="8" />
+          <Property Name="ExciseAmount" Type="decimal" Precision="24" Scale="8" />
+          <Property Name="Tax1Perc" Type="decimal" Precision="24" Scale="8" />
+          <Property Name="Tax1Amount" Type="decimal" Precision="24" Scale="8" />
+          <Property Name="Tax2Perc" Type="decimal" Precision="24" Scale="8" />
+          <Property Name="Tax2Amount" Type="decimal" Precision="24" Scale="8" />
+          <Property Name="Tax3Perc" Type="decimal" Precision="24" Scale="8" />
+          <Property Name="Tax3Amount" Type="decimal" Precision="24" Scale="8" />
+          <Property Name="AddnlTaxPerc" Type="decimal" Precision="24" Scale="8" />
+          <Property Name="AddnlTaxAmount" Type="decimal" Precision="24" Scale="8" />
+          <Property Name="InclusiveRate" Type="decimal" Precision="24" Scale="8" />
+          <Property Name="NetAmount" Type="decimal" Precision="24" Scale="8" />
+          <Property Name="DiscountPerc" Type="decimal" Precision="24" Scale="8" />
+          <Property Name="AddnlDiscPerc" Type="decimal" Precision="24" Scale="8" />
+          <Property Name="FreeQty" Type="decimal" Precision="24" Scale="8" />
+          <Property Name="FK_SalesManID" Type="int" />
+          <Property Name="FK_TAX1SlabID" Type="int" />
+          <Property Name="FK_TAX2SlabID" Type="int" />
+          <Property Name="FK_TAX3SlabID" Type="int" />
+          <Property Name="FK_AddnlTaxSlabID" Type="int" />
+          <Property Name="FK_VATSlabID" Type="int" />
+          <Property Name="FK_DiscountSlabID" Type="int" />
+          <Property Name="FK_ExciseSlabID" Type="int" />
+          <Property Name="FK_GSTSlabID" Type="int" />
+          <Property Name="AddnlAmount" Type="decimal" Precision="24" Scale="8" />
+          <Property Name="InclAddnlAmount" Type="decimal" Precision="24" Scale="8" />
+        </EntityType>
+        <EntityType Name="TB_ANI_SalesOrderHDR">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="iVersion" Type="int" />
+          <Property Name="cAction" Type="char" MaxLength="10" />
+          <Property Name="CreatedDate" Type="datetime" />
+          <Property Name="ModifiedDate" Type="datetime" />
+          <Property Name="ContextID" Type="int" />
+          <Property Name="LoginUserID" Type="int" />
+          <Property Name="LocationID" Type="int" />
+          <Property Name="VoucherNo" Type="varchar" MaxLength="50" />
+          <Property Name="VoucherDate" Type="datetime" />
+          <Property Name="FK_DepoBranchID" Type="int" />
+          <Property Name="FK_CashAccountID" Type="int" />
+          <Property Name="FK_SalesAccountID" Type="int" />
+          <Property Name="FK_CurrencyHdrID" Type="int" />
+          <Property Name="ExRate" Type="decimal" Precision="24" Scale="8" />
+          <Property Name="DueDays" Type="decimal" Precision="24" Scale="8" />
+          <Property Name="PartysName" Type="nvarchar" MaxLength="50" />
+          <Property Name="Remarks" Type="nvarchar" MaxLength="50" />
+          <Property Name="InvoiceDate" Type="datetime" />
+          <Property Name="FK_SalesType" Type="int" />
+          <Property Name="FK_VoucherHdrID" Type="int" />
+          <Property Name="Sanctioned" Type="bit" />
+          <Property Name="AddnlDiscountPerc" Type="decimal" Precision="24" Scale="8" />
+          <Property Name="AddnlDiscount" Type="decimal" Precision="24" Scale="8" />
+          <Property Name="GrandTotal" Type="decimal" Precision="24" Scale="8" />
+          <Property Name="AddnlRoundoff" Type="decimal" Precision="24" Scale="8" />
+          <Property Name="Cancelled" Type="bit" />
+          <Property Name="FK_SalesmanID" Type="int" />
+          <Property Name="FK_AgentID" Type="int" />
+          <Property Name="FK_DoctorID" Type="int" />
+          <Property Name="MobileNumber" Type="varchar" MaxLength="50" />
+          <Property Name="CardNumber" Type="varchar" MaxLength="50" />
+          <Property Name="CashReceivedAmount" Type="decimal" Precision="24" Scale="8" />
+          <Property Name="PartyBalance" Type="decimal" Precision="24" Scale="8" />
+          <Property Name="DeliveryDate" Type="datetime" />
+          <Property Name="FK_StateCode" Type="int" />
+          <Property Name="Mode" Type="nvarchar" MaxLength="50" />
+          <Property Name="Transport" Type="nvarchar" MaxLength="50" />
+          <Property Name="RRMRNO" Type="nvarchar" MaxLength="50" />
+          <Property Name="Cases" Type="nvarchar" MaxLength="50" />
+          <Property Name="DocThru" Type="nvarchar" MaxLength="50" />
+          <Property Name="Note1" Type="nvarchar" MaxLength="200" />
+          <Property Name="Note2" Type="nvarchar" MaxLength="200" />
+          <Property Name="Note3" Type="nvarchar" MaxLength="200" />
+          <Property Name="Note4" Type="nvarchar" MaxLength="200" />
+          <Property Name="Note5" Type="nvarchar" MaxLength="200" />
+          <Property Name="Notes" Type="nvarchar" MaxLength="500" />
+          <Property Name="ShippingContactPerson" Type="nvarchar" MaxLength="50" />
+          <Property Name="ShippingAddress1" Type="nvarchar" MaxLength="50" />
+          <Property Name="ShippingAddress2" Type="nvarchar" MaxLength="50" />
+          <Property Name="ShippingAddress3" Type="nvarchar" MaxLength="50" />
+          <Property Name="FK_MVCountryID" Type="int" />
+          <Property Name="ShippingRemarks" Type="nvarchar" MaxLength="255" />
+          <Property Name="ShippingPhoneNumber" Type="varchar" MaxLength="50" />
+          <Property Name="Attachment1" Type="image" />
+          <Property Name="Attachment2" Type="image" />
+          <Property Name="Attachment3" Type="image" />
+          <Property Name="FinancialPeriodID" Type="int" />
+          <Property Name="VANSalesVoucherNo" Type="varchar" MaxLength="50" />
+        </EntityType>
+        <Association Name="FK__TB_ADM_Br__FK_Br__3D9E16F4">
+          <End Role="TB_ADM_MasterValue" Type="Self.TB_ADM_MasterValue" Multiplicity="1" />
+          <End Role="TB_ADM_Branch" Type="Self.TB_ADM_Branch" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TB_ADM_MasterValue">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="TB_ADM_Branch">
+              <PropertyRef Name="FK_BranchType" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__TB_ADM_Co__FK_Co__4CE05A84">
+          <End Role="TB_ADM_MasterValue" Type="Self.TB_ADM_MasterValue" Multiplicity="0..1" />
+          <End Role="TB_ADM_Company" Type="Self.TB_ADM_Company" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TB_ADM_MasterValue">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="TB_ADM_Company">
+              <PropertyRef Name="FK_Country" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__TB_ADM_Em__FK_Ac__04308F6E">
+          <End Role="TB_ANI_AccountLedger" Type="Self.TB_ANI_AccountLedger" Multiplicity="0..1" />
+          <End Role="TB_ADM_Employee" Type="Self.TB_ADM_Employee" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TB_ANI_AccountLedger">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="TB_ADM_Employee">
+              <PropertyRef Name="FK_Account" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__TB_ADM_Em__FK_Ba__5D178DA4">
+          <End Role="TB_ANI_AccountLedger" Type="Self.TB_ANI_AccountLedger" Multiplicity="0..1" />
+          <End Role="TB_ADM_Employee" Type="Self.TB_ADM_Employee" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TB_ANI_AccountLedger">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="TB_ADM_Employee">
+              <PropertyRef Name="FK_BankAccountID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__TB_ADM_Em__FK_Br__0BD1B136">
+          <End Role="TB_ADM_Branch" Type="Self.TB_ADM_Branch" Multiplicity="0..1" />
+          <End Role="TB_ADM_Employee" Type="Self.TB_ADM_Employee" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TB_ADM_Branch">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="TB_ADM_Employee">
+              <PropertyRef Name="FK_BranchID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__TB_ADM_Em__FK_Ca__5C23696B">
+          <End Role="TB_ANI_AccountLedger" Type="Self.TB_ANI_AccountLedger" Multiplicity="0..1" />
+          <End Role="TB_ADM_Employee" Type="Self.TB_ADM_Employee" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TB_ANI_AccountLedger">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="TB_ADM_Employee">
+              <PropertyRef Name="FK_CashAccountID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__TB_ADM_Em__FK_Co__5DD6A7B3">
+          <End Role="TB_ADM_Employee" Type="Self.TB_ADM_Employee" Multiplicity="0..1" />
+          <End Role="TB_ADM_Employee1" Type="Self.TB_ADM_Employee" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TB_ADM_Employee">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="TB_ADM_Employee1">
+              <PropertyRef Name="FK_CommissionSlabID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__TB_ADM_Em__FK_De__5EFFD616">
+          <End Role="TB_ADM_Branch" Type="Self.TB_ADM_Branch" Multiplicity="0..1" />
+          <End Role="TB_ADM_Employee" Type="Self.TB_ADM_Employee" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TB_ADM_Branch">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="TB_ADM_Employee">
+              <PropertyRef Name="FK_DepotID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__TB_ADM_Em__FK_Mo__5E0BB1DD">
+          <End Role="TB_ADM_MasterValue" Type="Self.TB_ADM_MasterValue" Multiplicity="0..1" />
+          <End Role="TB_ADM_Employee" Type="Self.TB_ADM_Employee" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TB_ADM_MasterValue">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="TB_ADM_Employee">
+              <PropertyRef Name="FK_MobilePrevilage" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__TB_ADM_Em__FK_MV__0CC5D56F">
+          <End Role="TB_ADM_MasterValue" Type="Self.TB_ADM_MasterValue" Multiplicity="0..1" />
+          <End Role="TB_ADM_Employee" Type="Self.TB_ADM_Employee" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TB_ADM_MasterValue">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="TB_ADM_Employee">
+              <PropertyRef Name="FK_MVEmployeeTypeID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__TB_ADM_Em__Previ__041C4C2C">
+          <End Role="TB_ADM_Employee" Type="Self.TB_ADM_Employee" Multiplicity="0..1" />
+          <End Role="TB_ADM_Employee1" Type="Self.TB_ADM_Employee" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TB_ADM_Employee">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="TB_ADM_Employee1">
+              <PropertyRef Name="PreviousEmployeeID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__TB_ADM_Lo__FK_Em__5DD5DC5C">
+          <End Role="TB_ADM_Employee" Type="Self.TB_ADM_Employee" Multiplicity="0..1" />
+          <End Role="TB_ADM_LoginUser" Type="Self.TB_ADM_LoginUser" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TB_ADM_Employee">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="TB_ADM_LoginUser">
+              <PropertyRef Name="FK_EmployeeID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__TB_ADM_Ma__FK_Ma__002AF460">
+          <End Role="TB_ADM_MasterType" Type="Self.TB_ADM_MasterType" Multiplicity="0..1" />
+          <End Role="TB_ADM_MasterValue" Type="Self.TB_ADM_MasterValue" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TB_ADM_MasterType">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="TB_ADM_MasterValue">
+              <PropertyRef Name="FK_MasterTypeID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__TB_ADM_Pa__FK_Ac__06D7F1EF">
+          <End Role="TB_ANI_AccountLedger" Type="Self.TB_ANI_AccountLedger" Multiplicity="0..1" />
+          <End Role="TB_ADM_Party" Type="Self.TB_ADM_Party" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TB_ANI_AccountLedger">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="TB_ADM_Party">
+              <PropertyRef Name="FK_Account" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__TB_ADM_Pa__FK_Ac__12E98E70">
+          <End Role="TB_ANI_AccountGroup" Type="Self.TB_ANI_AccountGroup" Multiplicity="0..1" />
+          <End Role="TB_ADM_Party" Type="Self.TB_ADM_Party" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TB_ANI_AccountGroup">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="TB_ADM_Party">
+              <PropertyRef Name="FK_AccountGroupID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__TB_ADM_Pa__FK_Em__1EAF7B80">
+          <End Role="TB_ADM_Employee" Type="Self.TB_ADM_Employee" Multiplicity="0..1" />
+          <End Role="TB_ADM_PartyDTL" Type="Self.TB_ADM_PartyDTL" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TB_ADM_Employee">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="TB_ADM_PartyDTL">
+              <PropertyRef Name="FK_EmployeeSalesRep" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__TB_ADM_Pa__FK_MV__3592E0D8">
+          <End Role="TB_ADM_MasterValue" Type="Self.TB_ADM_MasterValue" Multiplicity="0..1" />
+          <End Role="TB_ADM_PartyDTL" Type="Self.TB_ADM_PartyDTL" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TB_ADM_MasterValue">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="TB_ADM_PartyDTL">
+              <PropertyRef Name="FK_MVOBType" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__TB_ADM_Pa__FK_MV__36870511">
+          <End Role="TB_ADM_MasterValue" Type="Self.TB_ADM_MasterValue" Multiplicity="0..1" />
+          <End Role="TB_ADM_PartyDTL" Type="Self.TB_ADM_PartyDTL" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TB_ADM_MasterValue">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="TB_ADM_PartyDTL">
+              <PropertyRef Name="FK_MVCustomerType" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__TB_ADM_Pa__FK_Pa__541767F8">
+          <End Role="TB_ADM_Party" Type="Self.TB_ADM_Party" Multiplicity="0..1" />
+          <End Role="TB_ADM_PartyDTL" Type="Self.TB_ADM_PartyDTL" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TB_ADM_Party">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="TB_ADM_PartyDTL">
+              <PropertyRef Name="FK_PartyID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__TB_ADM_Pr__FK_Fa__16A510BB">
+          <End Role="TB_ADM_Product" Type="Self.TB_ADM_Product" Multiplicity="0..1" />
+          <End Role="TB_ADM_Product1" Type="Self.TB_ADM_Product" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TB_ADM_Product">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="TB_ADM_Product1">
+              <PropertyRef Name="FK_Family" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__TB_ADM_Pr__FK_Pr__477C86E9">
+          <End Role="TB_ADM_Product" Type="Self.TB_ADM_Product" Multiplicity="0..1" />
+          <End Role="TB_ADM_ProductUnits" Type="Self.TB_ADM_ProductUnits" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TB_ADM_Product">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="TB_ADM_ProductUnits">
+              <PropertyRef Name="FK_ProductID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__TB_ADM_Pr__FK_Pr__5BB889C0">
+          <End Role="TB_ADM_ProductGroup" Type="Self.TB_ADM_ProductGroup" Multiplicity="0..1" />
+          <End Role="TB_ADM_Product" Type="Self.TB_ADM_Product" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TB_ADM_ProductGroup">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="TB_ADM_Product">
+              <PropertyRef Name="FK_ProductGroupID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__TB_ANI_Ac__FK_Ac__5F1F0650">
+          <End Role="TB_ANI_AccountGroup" Type="Self.TB_ANI_AccountGroup" Multiplicity="1" />
+          <End Role="TB_ANI_AccountLedger" Type="Self.TB_ANI_AccountLedger" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TB_ANI_AccountGroup">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="TB_ANI_AccountLedger">
+              <PropertyRef Name="FK_AccountGroupID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__TB_ANI_Sa__FK_Ca__44E01160">
+          <End Role="TB_ANI_AccountLedger" Type="Self.TB_ANI_AccountLedger" Multiplicity="0..1" />
+          <End Role="TB_ANI_SalesOrderHDR" Type="Self.TB_ANI_SalesOrderHDR" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TB_ANI_AccountLedger">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="TB_ANI_SalesOrderHDR">
+              <PropertyRef Name="FK_CashAccountID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__TB_ANI_Sa__FK_De__542254F0">
+          <End Role="TB_ADM_Branch" Type="Self.TB_ADM_Branch" Multiplicity="0..1" />
+          <End Role="TB_ANI_SalesOrderHDR" Type="Self.TB_ANI_SalesOrderHDR" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TB_ADM_Branch">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="TB_ANI_SalesOrderHDR">
+              <PropertyRef Name="FK_DepoBranchID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__TB_ANI_Sa__FK_Sa__5BC376B8">
+          <End Role="TB_ANI_AccountLedger" Type="Self.TB_ANI_AccountLedger" Multiplicity="0..1" />
+          <End Role="TB_ANI_SalesOrderHDR" Type="Self.TB_ANI_SalesOrderHDR" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TB_ANI_AccountLedger">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="TB_ANI_SalesOrderHDR">
+              <PropertyRef Name="FK_SalesAccountID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_ProductGroupFkey">
+          <End Role="TB_ADM_ProductGroup" Type="Self.TB_ADM_ProductGroup" Multiplicity="0..1" />
+          <End Role="TB_ADM_ProductGroup1" Type="Self.TB_ADM_ProductGroup" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TB_ADM_ProductGroup">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="TB_ADM_ProductGroup1">
+              <PropertyRef Name="FK_Under" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_SalesOrderHdrid_SalesOrderHdr_id">
+          <End Role="TB_ANI_SalesOrderHDR" Type="Self.TB_ANI_SalesOrderHDR" Multiplicity="0..1" />
+          <End Role="TB_ANI_SalesOrderDTL" Type="Self.TB_ANI_SalesOrderDTL" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TB_ANI_SalesOrderHDR">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="TB_ANI_SalesOrderDTL">
+              <PropertyRef Name="FK_SalesOrderHDRID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_TB_ADM_Branch_TB_ADM_MasterType">
+          <End Role="TB_ADM_MasterType" Type="Self.TB_ADM_MasterType" Multiplicity="0..1" />
+          <End Role="TB_ADM_Branch" Type="Self.TB_ADM_Branch" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TB_ADM_MasterType">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="TB_ADM_Branch">
+              <PropertyRef Name="FK_MTAnalysisType" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_TB_ADM_Branch_TB_ADM_MasterValue">
+          <End Role="TB_ADM_MasterValue" Type="Self.TB_ADM_MasterValue" Multiplicity="0..1" />
+          <End Role="TB_ADM_Branch" Type="Self.TB_ADM_Branch" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TB_ADM_MasterValue">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="TB_ADM_Branch">
+              <PropertyRef Name="FK_MVAnalysisValue" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_TB_ANI_AccountLedger_TB_ADM_MasterValue">
+          <End Role="TB_ADM_MasterValue" Type="Self.TB_ADM_MasterValue" Multiplicity="0..1" />
+          <End Role="TB_ANI_AccountLedger" Type="Self.TB_ANI_AccountLedger" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TB_ADM_MasterValue">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="TB_ANI_AccountLedger">
+              <PropertyRef Name="FK_MVOBType" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_TB_ANI_SalesOrderDTL_TB_ADM_Employee">
+          <End Role="TB_ADM_Employee" Type="Self.TB_ADM_Employee" Multiplicity="0..1" />
+          <End Role="TB_ANI_SalesOrderDTL" Type="Self.TB_ANI_SalesOrderDTL" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TB_ADM_Employee">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="TB_ANI_SalesOrderDTL">
+              <PropertyRef Name="FK_SalesManID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_TB_ANI_SalesOrderDTL_TB_ADM_Product">
+          <End Role="TB_ADM_Product" Type="Self.TB_ADM_Product" Multiplicity="0..1" />
+          <End Role="TB_ANI_SalesOrderDTL" Type="Self.TB_ANI_SalesOrderDTL" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TB_ADM_Product">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="TB_ANI_SalesOrderDTL">
+              <PropertyRef Name="FK_ProductID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_TB_ANI_SalesOrderDTL_TB_ADM_ProductUnits">
+          <End Role="TB_ADM_ProductUnits" Type="Self.TB_ADM_ProductUnits" Multiplicity="0..1" />
+          <End Role="TB_ANI_SalesOrderDTL" Type="Self.TB_ANI_SalesOrderDTL" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TB_ADM_ProductUnits">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="TB_ANI_SalesOrderDTL">
+              <PropertyRef Name="FK_UnitID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_TB_ANI_SalesOrderHDR_TB_ADM_Employee">
+          <End Role="TB_ADM_Employee" Type="Self.TB_ADM_Employee" Multiplicity="0..1" />
+          <End Role="TB_ANI_SalesOrderHDR" Type="Self.TB_ANI_SalesOrderHDR" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TB_ADM_Employee">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="TB_ANI_SalesOrderHDR">
+              <PropertyRef Name="FK_SalesmanID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_TB_ANI_SalesOrderHDR_TB_ADM_Employee1">
+          <End Role="TB_ADM_Employee" Type="Self.TB_ADM_Employee" Multiplicity="0..1" />
+          <End Role="TB_ANI_SalesOrderHDR" Type="Self.TB_ANI_SalesOrderHDR" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TB_ADM_Employee">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="TB_ANI_SalesOrderHDR">
+              <PropertyRef Name="FK_DoctorID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_TB_ANI_SalesOrderHDR_TB_ADM_MasterValue">
+          <End Role="TB_ADM_MasterValue" Type="Self.TB_ADM_MasterValue" Multiplicity="0..1" />
+          <End Role="TB_ANI_SalesOrderHDR" Type="Self.TB_ANI_SalesOrderHDR" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TB_ADM_MasterValue">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="TB_ANI_SalesOrderHDR">
+              <PropertyRef Name="FK_StateCode" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_TB_ANI_SalesOrderHDR_TB_ADM_SalesType">
+          <End Role="TB_ADM_MasterValue" Type="Self.TB_ADM_MasterValue" Multiplicity="0..1" />
+          <End Role="TB_ANI_SalesOrderHDR" Type="Self.TB_ANI_SalesOrderHDR" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TB_ADM_MasterValue">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="TB_ANI_SalesOrderHDR">
+              <PropertyRef Name="FK_SalesType" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <EntityContainer Name="DbModelStoreContainer">
+          <EntitySet Name="TB_ADM_Branch" EntityType="Self.TB_ADM_Branch" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="TB_ADM_Company" EntityType="Self.TB_ADM_Company" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="TB_ADM_Employee" EntityType="Self.TB_ADM_Employee" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="TB_ADM_FinanPeriod" EntityType="Self.TB_ADM_FinanPeriod" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="TB_ADM_LoginUser" EntityType="Self.TB_ADM_LoginUser" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="TB_ADM_MasterType" EntityType="Self.TB_ADM_MasterType" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="TB_ADM_MasterValue" EntityType="Self.TB_ADM_MasterValue" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="TB_ADM_Party" EntityType="Self.TB_ADM_Party" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="TB_ADM_PartyDTL" EntityType="Self.TB_ADM_PartyDTL" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="TB_ADM_Product" EntityType="Self.TB_ADM_Product" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="TB_ADM_ProductGroup" EntityType="Self.TB_ADM_ProductGroup" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="TB_ADM_ProductUnits" EntityType="Self.TB_ADM_ProductUnits" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="TB_ANI_AccountGroup" EntityType="Self.TB_ANI_AccountGroup" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="TB_ANI_AccountLedger" EntityType="Self.TB_ANI_AccountLedger" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="TB_ANI_SalesOrderDTL" EntityType="Self.TB_ANI_SalesOrderDTL" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="TB_ANI_SalesOrderHDR" EntityType="Self.TB_ANI_SalesOrderHDR" Schema="dbo" store:Type="Tables" />
+          <AssociationSet Name="FK__TB_ADM_Br__FK_Br__3D9E16F4" Association="Self.FK__TB_ADM_Br__FK_Br__3D9E16F4">
+            <End Role="TB_ADM_MasterValue" EntitySet="TB_ADM_MasterValue" />
+            <End Role="TB_ADM_Branch" EntitySet="TB_ADM_Branch" />
+          </AssociationSet>
+          <AssociationSet Name="FK__TB_ADM_Co__FK_Co__4CE05A84" Association="Self.FK__TB_ADM_Co__FK_Co__4CE05A84">
+            <End Role="TB_ADM_MasterValue" EntitySet="TB_ADM_MasterValue" />
+            <End Role="TB_ADM_Company" EntitySet="TB_ADM_Company" />
+          </AssociationSet>
+          <AssociationSet Name="FK__TB_ADM_Em__FK_Ac__04308F6E" Association="Self.FK__TB_ADM_Em__FK_Ac__04308F6E">
+            <End Role="TB_ANI_AccountLedger" EntitySet="TB_ANI_AccountLedger" />
+            <End Role="TB_ADM_Employee" EntitySet="TB_ADM_Employee" />
+          </AssociationSet>
+          <AssociationSet Name="FK__TB_ADM_Em__FK_Ba__5D178DA4" Association="Self.FK__TB_ADM_Em__FK_Ba__5D178DA4">
+            <End Role="TB_ANI_AccountLedger" EntitySet="TB_ANI_AccountLedger" />
+            <End Role="TB_ADM_Employee" EntitySet="TB_ADM_Employee" />
+          </AssociationSet>
+          <AssociationSet Name="FK__TB_ADM_Em__FK_Br__0BD1B136" Association="Self.FK__TB_ADM_Em__FK_Br__0BD1B136">
+            <End Role="TB_ADM_Branch" EntitySet="TB_ADM_Branch" />
+            <End Role="TB_ADM_Employee" EntitySet="TB_ADM_Employee" />
+          </AssociationSet>
+          <AssociationSet Name="FK__TB_ADM_Em__FK_Ca__5C23696B" Association="Self.FK__TB_ADM_Em__FK_Ca__5C23696B">
+            <End Role="TB_ANI_AccountLedger" EntitySet="TB_ANI_AccountLedger" />
+            <End Role="TB_ADM_Employee" EntitySet="TB_ADM_Employee" />
+          </AssociationSet>
+          <AssociationSet Name="FK__TB_ADM_Em__FK_Co__5DD6A7B3" Association="Self.FK__TB_ADM_Em__FK_Co__5DD6A7B3">
+            <End Role="TB_ADM_Employee" EntitySet="TB_ADM_Employee" />
+            <End Role="TB_ADM_Employee1" EntitySet="TB_ADM_Employee" />
+          </AssociationSet>
+          <AssociationSet Name="FK__TB_ADM_Em__FK_De__5EFFD616" Association="Self.FK__TB_ADM_Em__FK_De__5EFFD616">
+            <End Role="TB_ADM_Branch" EntitySet="TB_ADM_Branch" />
+            <End Role="TB_ADM_Employee" EntitySet="TB_ADM_Employee" />
+          </AssociationSet>
+          <AssociationSet Name="FK__TB_ADM_Em__FK_Mo__5E0BB1DD" Association="Self.FK__TB_ADM_Em__FK_Mo__5E0BB1DD">
+            <End Role="TB_ADM_MasterValue" EntitySet="TB_ADM_MasterValue" />
+            <End Role="TB_ADM_Employee" EntitySet="TB_ADM_Employee" />
+          </AssociationSet>
+          <AssociationSet Name="FK__TB_ADM_Em__FK_MV__0CC5D56F" Association="Self.FK__TB_ADM_Em__FK_MV__0CC5D56F">
+            <End Role="TB_ADM_MasterValue" EntitySet="TB_ADM_MasterValue" />
+            <End Role="TB_ADM_Employee" EntitySet="TB_ADM_Employee" />
+          </AssociationSet>
+          <AssociationSet Name="FK__TB_ADM_Em__Previ__041C4C2C" Association="Self.FK__TB_ADM_Em__Previ__041C4C2C">
+            <End Role="TB_ADM_Employee" EntitySet="TB_ADM_Employee" />
+            <End Role="TB_ADM_Employee1" EntitySet="TB_ADM_Employee" />
+          </AssociationSet>
+          <AssociationSet Name="FK__TB_ADM_Lo__FK_Em__5DD5DC5C" Association="Self.FK__TB_ADM_Lo__FK_Em__5DD5DC5C">
+            <End Role="TB_ADM_Employee" EntitySet="TB_ADM_Employee" />
+            <End Role="TB_ADM_LoginUser" EntitySet="TB_ADM_LoginUser" />
+          </AssociationSet>
+          <AssociationSet Name="FK__TB_ADM_Ma__FK_Ma__002AF460" Association="Self.FK__TB_ADM_Ma__FK_Ma__002AF460">
+            <End Role="TB_ADM_MasterType" EntitySet="TB_ADM_MasterType" />
+            <End Role="TB_ADM_MasterValue" EntitySet="TB_ADM_MasterValue" />
+          </AssociationSet>
+          <AssociationSet Name="FK__TB_ADM_Pa__FK_Ac__06D7F1EF" Association="Self.FK__TB_ADM_Pa__FK_Ac__06D7F1EF">
+            <End Role="TB_ANI_AccountLedger" EntitySet="TB_ANI_AccountLedger" />
+            <End Role="TB_ADM_Party" EntitySet="TB_ADM_Party" />
+          </AssociationSet>
+          <AssociationSet Name="FK__TB_ADM_Pa__FK_Ac__12E98E70" Association="Self.FK__TB_ADM_Pa__FK_Ac__12E98E70">
+            <End Role="TB_ANI_AccountGroup" EntitySet="TB_ANI_AccountGroup" />
+            <End Role="TB_ADM_Party" EntitySet="TB_ADM_Party" />
+          </AssociationSet>
+          <AssociationSet Name="FK__TB_ADM_Pa__FK_Em__1EAF7B80" Association="Self.FK__TB_ADM_Pa__FK_Em__1EAF7B80">
+            <End Role="TB_ADM_Employee" EntitySet="TB_ADM_Employee" />
+            <End Role="TB_ADM_PartyDTL" EntitySet="TB_ADM_PartyDTL" />
+          </AssociationSet>
+          <AssociationSet Name="FK__TB_ADM_Pa__FK_MV__3592E0D8" Association="Self.FK__TB_ADM_Pa__FK_MV__3592E0D8">
+            <End Role="TB_ADM_MasterValue" EntitySet="TB_ADM_MasterValue" />
+            <End Role="TB_ADM_PartyDTL" EntitySet="TB_ADM_PartyDTL" />
+          </AssociationSet>
+          <AssociationSet Name="FK__TB_ADM_Pa__FK_MV__36870511" Association="Self.FK__TB_ADM_Pa__FK_MV__36870511">
+            <End Role="TB_ADM_MasterValue" EntitySet="TB_ADM_MasterValue" />
+            <End Role="TB_ADM_PartyDTL" EntitySet="TB_ADM_PartyDTL" />
+          </AssociationSet>
+          <AssociationSet Name="FK__TB_ADM_Pa__FK_Pa__541767F8" Association="Self.FK__TB_ADM_Pa__FK_Pa__541767F8">
+            <End Role="TB_ADM_Party" EntitySet="TB_ADM_Party" />
+            <End Role="TB_ADM_PartyDTL" EntitySet="TB_ADM_PartyDTL" />
+          </AssociationSet>
+          <AssociationSet Name="FK__TB_ADM_Pr__FK_Fa__16A510BB" Association="Self.FK__TB_ADM_Pr__FK_Fa__16A510BB">
+            <End Role="TB_ADM_Product" EntitySet="TB_ADM_Product" />
+            <End Role="TB_ADM_Product1" EntitySet="TB_ADM_Product" />
+          </AssociationSet>
+          <AssociationSet Name="FK__TB_ADM_Pr__FK_Pr__477C86E9" Association="Self.FK__TB_ADM_Pr__FK_Pr__477C86E9">
+            <End Role="TB_ADM_Product" EntitySet="TB_ADM_Product" />
+            <End Role="TB_ADM_ProductUnits" EntitySet="TB_ADM_ProductUnits" />
+          </AssociationSet>
+          <AssociationSet Name="FK__TB_ADM_Pr__FK_Pr__5BB889C0" Association="Self.FK__TB_ADM_Pr__FK_Pr__5BB889C0">
+            <End Role="TB_ADM_ProductGroup" EntitySet="TB_ADM_ProductGroup" />
+            <End Role="TB_ADM_Product" EntitySet="TB_ADM_Product" />
+          </AssociationSet>
+          <AssociationSet Name="FK__TB_ANI_Ac__FK_Ac__5F1F0650" Association="Self.FK__TB_ANI_Ac__FK_Ac__5F1F0650">
+            <End Role="TB_ANI_AccountGroup" EntitySet="TB_ANI_AccountGroup" />
+            <End Role="TB_ANI_AccountLedger" EntitySet="TB_ANI_AccountLedger" />
+          </AssociationSet>
+          <AssociationSet Name="FK__TB_ANI_Sa__FK_Ca__44E01160" Association="Self.FK__TB_ANI_Sa__FK_Ca__44E01160">
+            <End Role="TB_ANI_AccountLedger" EntitySet="TB_ANI_AccountLedger" />
+            <End Role="TB_ANI_SalesOrderHDR" EntitySet="TB_ANI_SalesOrderHDR" />
+          </AssociationSet>
+          <AssociationSet Name="FK__TB_ANI_Sa__FK_De__542254F0" Association="Self.FK__TB_ANI_Sa__FK_De__542254F0">
+            <End Role="TB_ADM_Branch" EntitySet="TB_ADM_Branch" />
+            <End Role="TB_ANI_SalesOrderHDR" EntitySet="TB_ANI_SalesOrderHDR" />
+          </AssociationSet>
+          <AssociationSet Name="FK__TB_ANI_Sa__FK_Sa__5BC376B8" Association="Self.FK__TB_ANI_Sa__FK_Sa__5BC376B8">
+            <End Role="TB_ANI_AccountLedger" EntitySet="TB_ANI_AccountLedger" />
+            <End Role="TB_ANI_SalesOrderHDR" EntitySet="TB_ANI_SalesOrderHDR" />
+          </AssociationSet>
+          <AssociationSet Name="FK_ProductGroupFkey" Association="Self.FK_ProductGroupFkey">
+            <End Role="TB_ADM_ProductGroup" EntitySet="TB_ADM_ProductGroup" />
+            <End Role="TB_ADM_ProductGroup1" EntitySet="TB_ADM_ProductGroup" />
+          </AssociationSet>
+          <AssociationSet Name="FK_SalesOrderHdrid_SalesOrderHdr_id" Association="Self.FK_SalesOrderHdrid_SalesOrderHdr_id">
+            <End Role="TB_ANI_SalesOrderHDR" EntitySet="TB_ANI_SalesOrderHDR" />
+            <End Role="TB_ANI_SalesOrderDTL" EntitySet="TB_ANI_SalesOrderDTL" />
+          </AssociationSet>
+          <AssociationSet Name="FK_TB_ADM_Branch_TB_ADM_MasterType" Association="Self.FK_TB_ADM_Branch_TB_ADM_MasterType">
+            <End Role="TB_ADM_MasterType" EntitySet="TB_ADM_MasterType" />
+            <End Role="TB_ADM_Branch" EntitySet="TB_ADM_Branch" />
+          </AssociationSet>
+          <AssociationSet Name="FK_TB_ADM_Branch_TB_ADM_MasterValue" Association="Self.FK_TB_ADM_Branch_TB_ADM_MasterValue">
+            <End Role="TB_ADM_MasterValue" EntitySet="TB_ADM_MasterValue" />
+            <End Role="TB_ADM_Branch" EntitySet="TB_ADM_Branch" />
+          </AssociationSet>
+          <AssociationSet Name="FK_TB_ANI_AccountLedger_TB_ADM_MasterValue" Association="Self.FK_TB_ANI_AccountLedger_TB_ADM_MasterValue">
+            <End Role="TB_ADM_MasterValue" EntitySet="TB_ADM_MasterValue" />
+            <End Role="TB_ANI_AccountLedger" EntitySet="TB_ANI_AccountLedger" />
+          </AssociationSet>
+          <AssociationSet Name="FK_TB_ANI_SalesOrderDTL_TB_ADM_Employee" Association="Self.FK_TB_ANI_SalesOrderDTL_TB_ADM_Employee">
+            <End Role="TB_ADM_Employee" EntitySet="TB_ADM_Employee" />
+            <End Role="TB_ANI_SalesOrderDTL" EntitySet="TB_ANI_SalesOrderDTL" />
+          </AssociationSet>
+          <AssociationSet Name="FK_TB_ANI_SalesOrderDTL_TB_ADM_Product" Association="Self.FK_TB_ANI_SalesOrderDTL_TB_ADM_Product">
+            <End Role="TB_ADM_Product" EntitySet="TB_ADM_Product" />
+            <End Role="TB_ANI_SalesOrderDTL" EntitySet="TB_ANI_SalesOrderDTL" />
+          </AssociationSet>
+          <AssociationSet Name="FK_TB_ANI_SalesOrderDTL_TB_ADM_ProductUnits" Association="Self.FK_TB_ANI_SalesOrderDTL_TB_ADM_ProductUnits">
+            <End Role="TB_ADM_ProductUnits" EntitySet="TB_ADM_ProductUnits" />
+            <End Role="TB_ANI_SalesOrderDTL" EntitySet="TB_ANI_SalesOrderDTL" />
+          </AssociationSet>
+          <AssociationSet Name="FK_TB_ANI_SalesOrderHDR_TB_ADM_Employee" Association="Self.FK_TB_ANI_SalesOrderHDR_TB_ADM_Employee">
+            <End Role="TB_ADM_Employee" EntitySet="TB_ADM_Employee" />
+            <End Role="TB_ANI_SalesOrderHDR" EntitySet="TB_ANI_SalesOrderHDR" />
+          </AssociationSet>
+          <AssociationSet Name="FK_TB_ANI_SalesOrderHDR_TB_ADM_Employee1" Association="Self.FK_TB_ANI_SalesOrderHDR_TB_ADM_Employee1">
+            <End Role="TB_ADM_Employee" EntitySet="TB_ADM_Employee" />
+            <End Role="TB_ANI_SalesOrderHDR" EntitySet="TB_ANI_SalesOrderHDR" />
+          </AssociationSet>
+          <AssociationSet Name="FK_TB_ANI_SalesOrderHDR_TB_ADM_MasterValue" Association="Self.FK_TB_ANI_SalesOrderHDR_TB_ADM_MasterValue">
+            <End Role="TB_ADM_MasterValue" EntitySet="TB_ADM_MasterValue" />
+            <End Role="TB_ANI_SalesOrderHDR" EntitySet="TB_ANI_SalesOrderHDR" />
+          </AssociationSet>
+          <AssociationSet Name="FK_TB_ANI_SalesOrderHDR_TB_ADM_SalesType" Association="Self.FK_TB_ANI_SalesOrderHDR_TB_ADM_SalesType">
+            <End Role="TB_ADM_MasterValue" EntitySet="TB_ADM_MasterValue" />
+            <End Role="TB_ANI_SalesOrderHDR" EntitySet="TB_ANI_SalesOrderHDR" />
+          </AssociationSet>
+        </EntityContainer>
+      </Schema></edmx:StorageModels>
+    <!-- CSDL content -->
+    <edmx:ConceptualModels>
+      <Schema Namespace="DbModel" Alias="Self" annotation:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm">
+        <EntityContainer Name="DbEntities" annotation:LazyLoadingEnabled="true" >
+          <EntitySet Name="Branches" EntityType="DbModel.Branch" />
+          <EntitySet Name="Companies" EntityType="DbModel.Company" />
+          <EntitySet Name="Employees" EntityType="DbModel.Employee" />
+          <EntitySet Name="LoginUsers" EntityType="DbModel.LoginUser" />
+          <EntitySet Name="Parties" EntityType="DbModel.Party" />
+          <EntitySet Name="PartyDTLs" EntityType="DbModel.PartyDTL" />
+          <EntitySet Name="Products" EntityType="DbModel.Product" />
+          <EntitySet Name="ProductGroups" EntityType="DbModel.ProductGroup" />
+          <EntitySet Name="ProductUnits" EntityType="DbModel.ProductUnits" />
+          <EntitySet Name="SalesOrderDTLs" EntityType="DbModel.SalesOrderDTL" />
+          <EntitySet Name="SalesOrderHDRs" EntityType="DbModel.SalesOrderHDR" />
+          <AssociationSet Name="FK__TB_ADM_Em__FK_Br__0BD1B136" Association="DbModel.FK__TB_ADM_Em__FK_Br__0BD1B136">
+            <End Role="TB_ADM_Branch" EntitySet="Branches" />
+            <End Role="TB_ADM_Employee" EntitySet="Employees" />
+          </AssociationSet>
+          <AssociationSet Name="FK__TB_ADM_Em__FK_De__5EFFD616" Association="DbModel.FK__TB_ADM_Em__FK_De__5EFFD616">
+            <End Role="TB_ADM_Branch" EntitySet="Branches" />
+            <End Role="TB_ADM_Employee" EntitySet="Employees" />
+          </AssociationSet>
+          <AssociationSet Name="FK__TB_ANI_Sa__FK_De__542254F0" Association="DbModel.FK__TB_ANI_Sa__FK_De__542254F0">
+            <End Role="TB_ADM_Branch" EntitySet="Branches" />
+            <End Role="TB_ANI_SalesOrderHDR" EntitySet="SalesOrderHDRs" />
+          </AssociationSet>
+          <AssociationSet Name="FK__TB_ADM_Em__FK_Co__5DD6A7B3" Association="DbModel.FK__TB_ADM_Em__FK_Co__5DD6A7B3">
+            <End Role="TB_ADM_Employee" EntitySet="Employees" />
+            <End Role="TB_ADM_Employee1" EntitySet="Employees" />
+          </AssociationSet>
+          <AssociationSet Name="FK__TB_ADM_Em__Previ__041C4C2C" Association="DbModel.FK__TB_ADM_Em__Previ__041C4C2C">
+            <End Role="TB_ADM_Employee" EntitySet="Employees" />
+            <End Role="TB_ADM_Employee1" EntitySet="Employees" />
+          </AssociationSet>
+          <AssociationSet Name="FK__TB_ADM_Lo__FK_Em__5DD5DC5C" Association="DbModel.FK__TB_ADM_Lo__FK_Em__5DD5DC5C">
+            <End Role="TB_ADM_Employee" EntitySet="Employees" />
+            <End Role="TB_ADM_LoginUser" EntitySet="LoginUsers" />
+          </AssociationSet>
+          <AssociationSet Name="FK__TB_ADM_Pa__FK_Em__1EAF7B80" Association="DbModel.FK__TB_ADM_Pa__FK_Em__1EAF7B80">
+            <End Role="TB_ADM_Employee" EntitySet="Employees" />
+            <End Role="TB_ADM_PartyDTL" EntitySet="PartyDTLs" />
+          </AssociationSet>
+          <AssociationSet Name="FK_TB_ANI_SalesOrderDTL_TB_ADM_Employee" Association="DbModel.FK_TB_ANI_SalesOrderDTL_TB_ADM_Employee">
+            <End Role="TB_ADM_Employee" EntitySet="Employees" />
+            <End Role="TB_ANI_SalesOrderDTL" EntitySet="SalesOrderDTLs" />
+          </AssociationSet>
+          <AssociationSet Name="FK_TB_ANI_SalesOrderHDR_TB_ADM_Employee" Association="DbModel.FK_TB_ANI_SalesOrderHDR_TB_ADM_Employee">
+            <End Role="TB_ADM_Employee" EntitySet="Employees" />
+            <End Role="TB_ANI_SalesOrderHDR" EntitySet="SalesOrderHDRs" />
+          </AssociationSet>
+          <AssociationSet Name="FK_TB_ANI_SalesOrderHDR_TB_ADM_Employee1" Association="DbModel.FK_TB_ANI_SalesOrderHDR_TB_ADM_Employee1">
+            <End Role="TB_ADM_Employee" EntitySet="Employees" />
+            <End Role="TB_ANI_SalesOrderHDR" EntitySet="SalesOrderHDRs" />
+          </AssociationSet>
+          <AssociationSet Name="FK__TB_ADM_Pa__FK_Pa__541767F8" Association="DbModel.FK__TB_ADM_Pa__FK_Pa__541767F8">
+            <End Role="TB_ADM_Party" EntitySet="Parties" />
+            <End Role="TB_ADM_PartyDTL" EntitySet="PartyDTLs" />
+          </AssociationSet>
+          <AssociationSet Name="FK__TB_ADM_Pr__FK_Fa__16A510BB" Association="DbModel.FK__TB_ADM_Pr__FK_Fa__16A510BB">
+            <End Role="TB_ADM_Product" EntitySet="Products" />
+            <End Role="TB_ADM_Product1" EntitySet="Products" />
+          </AssociationSet>
+          <AssociationSet Name="FK__TB_ADM_Pr__FK_Pr__477C86E9" Association="DbModel.FK__TB_ADM_Pr__FK_Pr__477C86E9">
+            <End Role="TB_ADM_Product" EntitySet="Products" />
+            <End Role="TB_ADM_ProductUnits" EntitySet="ProductUnits" />
+          </AssociationSet>
+          <AssociationSet Name="FK__TB_ADM_Pr__FK_Pr__5BB889C0" Association="DbModel.FK__TB_ADM_Pr__FK_Pr__5BB889C0">
+            <End Role="TB_ADM_ProductGroup" EntitySet="ProductGroups" />
+            <End Role="TB_ADM_Product" EntitySet="Products" />
+          </AssociationSet>
+          <AssociationSet Name="FK_TB_ANI_SalesOrderDTL_TB_ADM_Product" Association="DbModel.FK_TB_ANI_SalesOrderDTL_TB_ADM_Product">
+            <End Role="TB_ADM_Product" EntitySet="Products" />
+            <End Role="TB_ANI_SalesOrderDTL" EntitySet="SalesOrderDTLs" />
+          </AssociationSet>
+          <AssociationSet Name="FK_ProductGroupFkey" Association="DbModel.FK_ProductGroupFkey">
+            <End Role="TB_ADM_ProductGroup" EntitySet="ProductGroups" />
+            <End Role="TB_ADM_ProductGroup1" EntitySet="ProductGroups" />
+          </AssociationSet>
+          <AssociationSet Name="FK_TB_ANI_SalesOrderDTL_TB_ADM_ProductUnits" Association="DbModel.FK_TB_ANI_SalesOrderDTL_TB_ADM_ProductUnits">
+            <End Role="TB_ADM_ProductUnits" EntitySet="ProductUnits" />
+            <End Role="TB_ANI_SalesOrderDTL" EntitySet="SalesOrderDTLs" />
+          </AssociationSet>
+          <AssociationSet Name="FK_SalesOrderHdrid_SalesOrderHdr_id" Association="DbModel.FK_SalesOrderHdrid_SalesOrderHdr_id">
+            <End Role="TB_ANI_SalesOrderHDR" EntitySet="SalesOrderHDRs" />
+            <End Role="TB_ANI_SalesOrderDTL" EntitySet="SalesOrderDTLs" />
+          </AssociationSet>
+          <EntitySet Name="MasterTypes" EntityType="DbModel.MasterType" />
+          <EntitySet Name="MasterValues" EntityType="DbModel.MasterValue" />
+          <EntitySet Name="AccountGroups" EntityType="DbModel.AccountGroup" />
+          <EntitySet Name="AccountLedgers" EntityType="DbModel.AccountLedger" />
+          <AssociationSet Name="FK__TB_ADM_Br__FK_Br__3D9E16F4" Association="DbModel.FK__TB_ADM_Br__FK_Br__3D9E16F4">
+            <End Role="TB_ADM_MasterValue" EntitySet="MasterValues" />
+            <End Role="Branch" EntitySet="Branches" />
+          </AssociationSet>
+          <AssociationSet Name="FK_TB_ADM_Branch_TB_ADM_MasterType" Association="DbModel.FK_TB_ADM_Branch_TB_ADM_MasterType">
+            <End Role="TB_ADM_MasterType" EntitySet="MasterTypes" />
+            <End Role="Branch" EntitySet="Branches" />
+          </AssociationSet>
+          <AssociationSet Name="FK_TB_ADM_Branch_TB_ADM_MasterValue" Association="DbModel.FK_TB_ADM_Branch_TB_ADM_MasterValue">
+            <End Role="TB_ADM_MasterValue" EntitySet="MasterValues" />
+            <End Role="Branch" EntitySet="Branches" />
+          </AssociationSet>
+          <AssociationSet Name="FK__TB_ADM_Co__FK_Co__4CE05A84" Association="DbModel.FK__TB_ADM_Co__FK_Co__4CE05A84">
+            <End Role="TB_ADM_MasterValue" EntitySet="MasterValues" />
+            <End Role="Company" EntitySet="Companies" />
+          </AssociationSet>
+          <AssociationSet Name="FK__TB_ADM_Em__FK_Ac__04308F6E" Association="DbModel.FK__TB_ADM_Em__FK_Ac__04308F6E">
+            <End Role="TB_ANI_AccountLedger" EntitySet="AccountLedgers" />
+            <End Role="Employee" EntitySet="Employees" />
+          </AssociationSet>
+          <AssociationSet Name="FK__TB_ADM_Em__FK_Ba__5D178DA4" Association="DbModel.FK__TB_ADM_Em__FK_Ba__5D178DA4">
+            <End Role="TB_ANI_AccountLedger" EntitySet="AccountLedgers" />
+            <End Role="Employee" EntitySet="Employees" />
+          </AssociationSet>
+          <AssociationSet Name="FK__TB_ADM_Em__FK_Ca__5C23696B" Association="DbModel.FK__TB_ADM_Em__FK_Ca__5C23696B">
+            <End Role="TB_ANI_AccountLedger" EntitySet="AccountLedgers" />
+            <End Role="Employee" EntitySet="Employees" />
+          </AssociationSet>
+          <AssociationSet Name="FK__TB_ADM_Em__FK_Mo__5E0BB1DD" Association="DbModel.FK__TB_ADM_Em__FK_Mo__5E0BB1DD">
+            <End Role="TB_ADM_MasterValue" EntitySet="MasterValues" />
+            <End Role="Employee" EntitySet="Employees" />
+          </AssociationSet>
+          <AssociationSet Name="FK__TB_ADM_Em__FK_MV__0CC5D56F" Association="DbModel.FK__TB_ADM_Em__FK_MV__0CC5D56F">
+            <End Role="TB_ADM_MasterValue" EntitySet="MasterValues" />
+            <End Role="Employee" EntitySet="Employees" />
+          </AssociationSet>
+          <AssociationSet Name="FK__TB_ADM_Ma__FK_Ma__002AF460" Association="DbModel.FK__TB_ADM_Ma__FK_Ma__002AF460">
+            <End Role="TB_ADM_MasterType" EntitySet="MasterTypes" />
+            <End Role="TB_ADM_MasterValue" EntitySet="MasterValues" />
+          </AssociationSet>
+          <AssociationSet Name="FK__TB_ADM_Pa__FK_MV__3592E0D8" Association="DbModel.FK__TB_ADM_Pa__FK_MV__3592E0D8">
+            <End Role="TB_ADM_MasterValue" EntitySet="MasterValues" />
+            <End Role="PartyDTL" EntitySet="PartyDTLs" />
+          </AssociationSet>
+          <AssociationSet Name="FK__TB_ADM_Pa__FK_MV__36870511" Association="DbModel.FK__TB_ADM_Pa__FK_MV__36870511">
+            <End Role="TB_ADM_MasterValue" EntitySet="MasterValues" />
+            <End Role="PartyDTL" EntitySet="PartyDTLs" />
+          </AssociationSet>
+          <AssociationSet Name="FK_TB_ANI_AccountLedger_TB_ADM_MasterValue" Association="DbModel.FK_TB_ANI_AccountLedger_TB_ADM_MasterValue">
+            <End Role="TB_ADM_MasterValue" EntitySet="MasterValues" />
+            <End Role="TB_ANI_AccountLedger" EntitySet="AccountLedgers" />
+          </AssociationSet>
+          <AssociationSet Name="FK_TB_ANI_SalesOrderHDR_TB_ADM_MasterValue" Association="DbModel.FK_TB_ANI_SalesOrderHDR_TB_ADM_MasterValue">
+            <End Role="TB_ADM_MasterValue" EntitySet="MasterValues" />
+            <End Role="SalesOrderHDR" EntitySet="SalesOrderHDRs" />
+          </AssociationSet>
+          <AssociationSet Name="FK_TB_ANI_SalesOrderHDR_TB_ADM_SalesType" Association="DbModel.FK_TB_ANI_SalesOrderHDR_TB_ADM_SalesType">
+            <End Role="TB_ADM_MasterValue" EntitySet="MasterValues" />
+            <End Role="SalesOrderHDR" EntitySet="SalesOrderHDRs" />
+          </AssociationSet>
+          <AssociationSet Name="FK__TB_ADM_Pa__FK_Ac__06D7F1EF" Association="DbModel.FK__TB_ADM_Pa__FK_Ac__06D7F1EF">
+            <End Role="TB_ANI_AccountLedger" EntitySet="AccountLedgers" />
+            <End Role="Party" EntitySet="Parties" />
+          </AssociationSet>
+          <AssociationSet Name="FK__TB_ADM_Pa__FK_Ac__12E98E70" Association="DbModel.FK__TB_ADM_Pa__FK_Ac__12E98E70">
+            <End Role="TB_ANI_AccountGroup" EntitySet="AccountGroups" />
+            <End Role="Party" EntitySet="Parties" />
+          </AssociationSet>
+          <AssociationSet Name="FK__TB_ANI_Ac__FK_Ac__5F1F0650" Association="DbModel.FK__TB_ANI_Ac__FK_Ac__5F1F0650">
+            <End Role="TB_ANI_AccountGroup" EntitySet="AccountGroups" />
+            <End Role="TB_ANI_AccountLedger" EntitySet="AccountLedgers" />
+          </AssociationSet>
+          <AssociationSet Name="FK__TB_ANI_Sa__FK_Ca__44E01160" Association="DbModel.FK__TB_ANI_Sa__FK_Ca__44E01160">
+            <End Role="TB_ANI_AccountLedger" EntitySet="AccountLedgers" />
+            <End Role="SalesOrderHDR" EntitySet="SalesOrderHDRs" />
+          </AssociationSet>
+          <AssociationSet Name="FK__TB_ANI_Sa__FK_Sa__5BC376B8" Association="DbModel.FK__TB_ANI_Sa__FK_Sa__5BC376B8">
+            <End Role="TB_ANI_AccountLedger" EntitySet="AccountLedgers" />
+            <End Role="SalesOrderHDR" EntitySet="SalesOrderHDRs" />
+          </AssociationSet>
+          <EntitySet Name="FinanPeriods" EntityType="DbModel.FinanPeriod" />
+        </EntityContainer>
+        <EntityType Name="Branch">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="iVersion" Type="Int32" />
+          <Property Name="cAction" Type="String" MaxLength="10" FixedLength="true" Unicode="false" />
+          <Property Name="CreatedDate" Type="DateTime" Precision="3" />
+          <Property Name="ModifiedDate" Type="DateTime" Precision="3" />
+          <Property Name="ContextID" Type="Int32" />
+          <Property Name="LoginUserID" Type="Int32" />
+          <Property Name="LocationID" Type="Int32" />
+          <Property Name="Code" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="Name" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="Description" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="FK_BranchType" Type="Int32" Nullable="false" />
+          <Property Name="Status" Type="Boolean" />
+          <Property Name="isLoginBranch" Type="Boolean" />
+          <Property Name="FK_Under" Type="Int32" />
+          <Property Name="FK_MTAnalysisType" Type="Int32" />
+          <Property Name="FK_MVAnalysisValue" Type="Int32" />
+          <NavigationProperty Name="TB_ADM_Employee" Relationship="DbModel.FK__TB_ADM_Em__FK_Br__0BD1B136" FromRole="TB_ADM_Branch" ToRole="TB_ADM_Employee" />
+          <NavigationProperty Name="TB_ADM_Employee1" Relationship="DbModel.FK__TB_ADM_Em__FK_De__5EFFD616" FromRole="TB_ADM_Branch" ToRole="TB_ADM_Employee" />
+          <NavigationProperty Name="TB_ANI_SalesOrderHDR" Relationship="DbModel.FK__TB_ANI_Sa__FK_De__542254F0" FromRole="TB_ADM_Branch" ToRole="TB_ANI_SalesOrderHDR" />
+          <NavigationProperty Name="TB_ADM_MasterValue" Relationship="DbModel.FK__TB_ADM_Br__FK_Br__3D9E16F4" FromRole="Branch" ToRole="TB_ADM_MasterValue" />
+          <NavigationProperty Name="TB_ADM_MasterType" Relationship="DbModel.FK_TB_ADM_Branch_TB_ADM_MasterType" FromRole="Branch" ToRole="TB_ADM_MasterType" />
+          <NavigationProperty Name="TB_ADM_MasterValue1" Relationship="DbModel.FK_TB_ADM_Branch_TB_ADM_MasterValue" FromRole="Branch" ToRole="TB_ADM_MasterValue" />
+        </EntityType>
+        <EntityType Name="Company">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="iVersion" Type="Int32" />
+          <Property Name="cAction" Type="String" MaxLength="10" FixedLength="true" Unicode="false" />
+          <Property Name="CreatedDate" Type="DateTime" Precision="3" />
+          <Property Name="ModifiedDate" Type="DateTime" Precision="3" />
+          <Property Name="ContextID" Type="Int32" />
+          <Property Name="LoginUserID" Type="Int32" />
+          <Property Name="LocationID" Type="Int32" />
+          <Property Name="CompanyName" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="Address1" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="Address2" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="Address3" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="City" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="State" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="FK_Country" Type="Int32" />
+          <Property Name="PostalCode" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="Telephone" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="Mobile" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="Fax" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="Email" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="WebSite" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="FK_Currency" Type="Int32" />
+          <Property Name="NoofDecimals" Type="Int32" />
+          <Property Name="Version" Type="String" MaxLength="10" FixedLength="false" Unicode="false" />
+          <Property Name="VersionID" Type="Int32" />
+          <Property Name="Tax1Number" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="Tax2Number" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="Tax3Number" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="GSTNumber" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="VATNumber" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="AccountNumber" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="NoofDecimalinQty" Type="Int16" />
+          <Property Name="CompanyLogo" Type="Binary" MaxLength="Max" FixedLength="false" />
+          <Property Name="EmailPassword" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="FirebasePath" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+          <Property Name="FirebaseCompany" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <NavigationProperty Name="TB_ADM_MasterValue" Relationship="DbModel.FK__TB_ADM_Co__FK_Co__4CE05A84" FromRole="Company" ToRole="TB_ADM_MasterValue" />
+        </EntityType>
+        <EntityType Name="Employee">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="iVersion" Type="Int32" />
+          <Property Name="cAction" Type="String" MaxLength="10" FixedLength="true" Unicode="false" />
+          <Property Name="CreatedDate" Type="DateTime" Precision="3" />
+          <Property Name="ModifiedDate" Type="DateTime" Precision="3" />
+          <Property Name="ContextID" Type="Int32" />
+          <Property Name="LoginUserID" Type="Int32" />
+          <Property Name="LocationID" Type="Int32" />
+          <Property Name="Code" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="Name" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="Description" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="Status" Type="Int32" />
+          <Property Name="FK_MVEmployeeTypeID" Type="Int32" />
+          <Property Name="FK_Account" Type="Int32" />
+          <Property Name="FK_UserRoleID" Type="Int32" />
+          <Property Name="FK_BranchID" Type="Int32" />
+          <Property Name="mobileLogin" Type="Boolean" />
+          <Property Name="RateEdit" Type="Boolean" />
+          <Property Name="DateEdit" Type="Boolean" />
+          <Property Name="Receipt" Type="Boolean" />
+          <Property Name="SalesReport" Type="Boolean" />
+          <Property Name="StockVisiblity" Type="Boolean" />
+          <Property Name="FK_CashAccountID" Type="Int32" />
+          <Property Name="FK_BankAccountID" Type="Int32" />
+          <Property Name="FK_MobilePrevilage" Type="Int32" />
+          <Property Name="FK_DepotID" Type="Int32" />
+          <Property Name="FK_CommissionSlabID" Type="Int32" />
+          <Property Name="HidePurchaseRate" Type="Boolean" />
+          <Property Name="SalesManWiseCustomers" Type="Boolean" />
+          <Property Name="ArabicPrint" Type="Boolean" />
+          <Property Name="ImageSelection" Type="Boolean" />
+          <Property Name="SalesRateLessThanPurchaseRate" Type="Boolean" />
+          <Property Name="blockNegativeStock" Type="Boolean" />
+          <Property Name="BlockSalesRateLessThanMinimumSalesRate" Type="Boolean" />
+          <Property Name="PreviousEmployeeID" Type="Int32" />
+          <Property Name="HideCashReceived" Type="Boolean" />
+          <Property Name="HideCardReceived" Type="Boolean" />
+          <Property Name="HideRoundoff" Type="Boolean" />
+          <Property Name="HideTotalStock" Type="Boolean" />
+          <NavigationProperty Name="TB_ADM_Branch" Relationship="DbModel.FK__TB_ADM_Em__FK_Br__0BD1B136" FromRole="TB_ADM_Employee" ToRole="TB_ADM_Branch" />
+          <NavigationProperty Name="TB_ADM_Branch1" Relationship="DbModel.FK__TB_ADM_Em__FK_De__5EFFD616" FromRole="TB_ADM_Employee" ToRole="TB_ADM_Branch" />
+          <NavigationProperty Name="TB_ADM_Employee1" Relationship="DbModel.FK__TB_ADM_Em__FK_Co__5DD6A7B3" FromRole="TB_ADM_Employee" ToRole="TB_ADM_Employee1" />
+          <NavigationProperty Name="TB_ADM_Employee2" Relationship="DbModel.FK__TB_ADM_Em__FK_Co__5DD6A7B3" FromRole="TB_ADM_Employee1" ToRole="TB_ADM_Employee" />
+          <NavigationProperty Name="TB_ADM_Employee11" Relationship="DbModel.FK__TB_ADM_Em__Previ__041C4C2C" FromRole="TB_ADM_Employee" ToRole="TB_ADM_Employee1" />
+          <NavigationProperty Name="TB_ADM_Employee3" Relationship="DbModel.FK__TB_ADM_Em__Previ__041C4C2C" FromRole="TB_ADM_Employee1" ToRole="TB_ADM_Employee" />
+          <NavigationProperty Name="TB_ADM_LoginUser" Relationship="DbModel.FK__TB_ADM_Lo__FK_Em__5DD5DC5C" FromRole="TB_ADM_Employee" ToRole="TB_ADM_LoginUser" />
+          <NavigationProperty Name="TB_ADM_PartyDTL" Relationship="DbModel.FK__TB_ADM_Pa__FK_Em__1EAF7B80" FromRole="TB_ADM_Employee" ToRole="TB_ADM_PartyDTL" />
+          <NavigationProperty Name="TB_ANI_SalesOrderDTL" Relationship="DbModel.FK_TB_ANI_SalesOrderDTL_TB_ADM_Employee" FromRole="TB_ADM_Employee" ToRole="TB_ANI_SalesOrderDTL" />
+          <NavigationProperty Name="TB_ANI_SalesOrderHDR" Relationship="DbModel.FK_TB_ANI_SalesOrderHDR_TB_ADM_Employee" FromRole="TB_ADM_Employee" ToRole="TB_ANI_SalesOrderHDR" />
+          <NavigationProperty Name="TB_ANI_SalesOrderHDR1" Relationship="DbModel.FK_TB_ANI_SalesOrderHDR_TB_ADM_Employee1" FromRole="TB_ADM_Employee" ToRole="TB_ANI_SalesOrderHDR" />
+          <NavigationProperty Name="TB_ANI_AccountLedger" Relationship="DbModel.FK__TB_ADM_Em__FK_Ac__04308F6E" FromRole="Employee" ToRole="TB_ANI_AccountLedger" />
+          <NavigationProperty Name="TB_ANI_AccountLedger1" Relationship="DbModel.FK__TB_ADM_Em__FK_Ba__5D178DA4" FromRole="Employee" ToRole="TB_ANI_AccountLedger" />
+          <NavigationProperty Name="TB_ANI_AccountLedger2" Relationship="DbModel.FK__TB_ADM_Em__FK_Ca__5C23696B" FromRole="Employee" ToRole="TB_ANI_AccountLedger" />
+          <NavigationProperty Name="TB_ADM_MasterValue" Relationship="DbModel.FK__TB_ADM_Em__FK_Mo__5E0BB1DD" FromRole="Employee" ToRole="TB_ADM_MasterValue" />
+          <NavigationProperty Name="TB_ADM_MasterValue1" Relationship="DbModel.FK__TB_ADM_Em__FK_MV__0CC5D56F" FromRole="Employee" ToRole="TB_ADM_MasterValue" />
+        </EntityType>
+        <EntityType Name="LoginUser">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="iVersion" Type="Int32" />
+          <Property Name="cAction" Type="String" MaxLength="10" FixedLength="true" Unicode="false" />
+          <Property Name="CreatedDate" Type="DateTime" Precision="3" />
+          <Property Name="ModifiedDate" Type="DateTime" Precision="3" />
+          <Property Name="ContextID" Type="Int32" />
+          <Property Name="LoginUserID" Type="Int32" />
+          <Property Name="LocationID" Type="Int32" />
+          <Property Name="UserName" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="Password" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="FK_EmployeeID" Type="Int32" />
+          <Property Name="FK_RoleID" Type="Int32" />
+          <Property Name="Status" Type="Boolean" />
+          <Property Name="DiscountPercentage" Type="Decimal" Precision="24" Scale="8" />
+          <Property Name="issupervisor" Type="Boolean" />
+          <Property Name="PINNumber" Type="Int32" />
+          <NavigationProperty Name="TB_ADM_Employee" Relationship="DbModel.FK__TB_ADM_Lo__FK_Em__5DD5DC5C" FromRole="TB_ADM_LoginUser" ToRole="TB_ADM_Employee" />
+        </EntityType>
+        <EntityType Name="Party">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="iVersion" Type="Int32" />
+          <Property Name="cAction" Type="String" MaxLength="10" FixedLength="true" Unicode="true" />
+          <Property Name="CreatedDate" Type="DateTime" Precision="3" />
+          <Property Name="ModifiedDate" Type="DateTime" Precision="3" />
+          <Property Name="ContextID" Type="Int32" />
+          <Property Name="LoginUserID" Type="Int32" />
+          <Property Name="LocationID" Type="Int32" />
+          <Property Name="Code" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="Name" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="Status" Type="Int32" />
+          <Property Name="FK_Account" Type="Int32" />
+          <Property Name="FK_CurrencyHDRID" Type="Int32" />
+          <Property Name="ExRate" Type="Decimal" Precision="24" Scale="8" />
+          <Property Name="FK_VoucherHDRID" Type="Int32" />
+          <Property Name="FK_AccountGroupID" Type="Int32" />
+          <Property Name="PartyName2" Type="String" MaxLength="200" FixedLength="false" Unicode="true" />
+          <Property Name="ServiceProvider" Type="Boolean" />
+          <NavigationProperty Name="TB_ADM_PartyDTL" Relationship="DbModel.FK__TB_ADM_Pa__FK_Pa__541767F8" FromRole="TB_ADM_Party" ToRole="TB_ADM_PartyDTL" />
+          <NavigationProperty Name="TB_ANI_AccountLedger" Relationship="DbModel.FK__TB_ADM_Pa__FK_Ac__06D7F1EF" FromRole="Party" ToRole="TB_ANI_AccountLedger" />
+          <NavigationProperty Name="TB_ANI_AccountGroup" Relationship="DbModel.FK__TB_ADM_Pa__FK_Ac__12E98E70" FromRole="Party" ToRole="TB_ANI_AccountGroup" />
+        </EntityType>
+        <EntityType Name="PartyDTL">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="iVersion" Type="Int32" />
+          <Property Name="cAction" Type="String" MaxLength="10" FixedLength="true" Unicode="true" />
+          <Property Name="CreatedDate" Type="DateTime" Precision="3" />
+          <Property Name="ModifiedDate" Type="DateTime" Precision="3" />
+          <Property Name="ContextID" Type="Int32" />
+          <Property Name="LoginUserID" Type="Int32" />
+          <Property Name="LocationID" Type="Int32" />
+          <Property Name="ContactPerson" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="Address1" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="Address2" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="Address3" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="City" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="PostalCode" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="TelephoneNumber" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="MobileNumber" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="Email" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="FK_PartyID" Type="Int32" />
+          <Property Name="State" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="Country" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="ShippingContactPerson" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="ShippingAddress1" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="ShippingPhoneNumber" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="ShippingCountry" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="ShippingRemarks" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="OpeningBalance" Type="Decimal" Precision="24" Scale="8" />
+          <Property Name="FK_MVOBType" Type="Int32" />
+          <Property Name="FK_MVCustomerType" Type="Int32" />
+          <Property Name="FK_Multirate" Type="Int32" />
+          <Property Name="CreditLimit" Type="Decimal" Precision="24" Scale="8" />
+          <Property Name="DayLimit" Type="Decimal" Precision="24" Scale="8" />
+          <Property Name="DueDays" Type="Int32" />
+          <Property Name="MinimumBalance" Type="Decimal" Precision="24" Scale="8" />
+          <Property Name="DiscountPercentage" Type="Decimal" Precision="24" Scale="8" />
+          <Property Name="FK_EmployeeSalesRep" Type="Int32" />
+          <Property Name="Tax1No" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="Tax2No" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="Tax3No" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="UserField1" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="UserField2" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="userField3" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="userfield4" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="BankName" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="BankAccountName" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="BankAccountNo" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="IFSCCode" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="PartyGroup" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="ShippingAddress2" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="ShippingAddress3" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="OBDate" Type="DateTime" Precision="3" />
+          <Property Name="PartyImage" Type="Binary" MaxLength="Max" FixedLength="false" />
+          <Property Name="FK_StateCode" Type="Int32" />
+          <Property Name="FK_AgentID" Type="Int32" />
+          <Property Name="Commission" Type="Decimal" Precision="24" Scale="8" />
+          <NavigationProperty Name="TB_ADM_Employee" Relationship="DbModel.FK__TB_ADM_Pa__FK_Em__1EAF7B80" FromRole="TB_ADM_PartyDTL" ToRole="TB_ADM_Employee" />
+          <NavigationProperty Name="TB_ADM_Party" Relationship="DbModel.FK__TB_ADM_Pa__FK_Pa__541767F8" FromRole="TB_ADM_PartyDTL" ToRole="TB_ADM_Party" />
+          <NavigationProperty Name="TB_ADM_MasterValue" Relationship="DbModel.FK__TB_ADM_Pa__FK_MV__3592E0D8" FromRole="PartyDTL" ToRole="TB_ADM_MasterValue" />
+          <NavigationProperty Name="TB_ADM_MasterValue1" Relationship="DbModel.FK__TB_ADM_Pa__FK_MV__36870511" FromRole="PartyDTL" ToRole="TB_ADM_MasterValue" />
+        </EntityType>
+        <EntityType Name="Product">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="iVersion" Type="Int32" />
+          <Property Name="cAction" Type="String" MaxLength="10" FixedLength="true" Unicode="false" />
+          <Property Name="CreatedDate" Type="DateTime" Precision="3" />
+          <Property Name="ModifiedDate" Type="DateTime" Precision="3" />
+          <Property Name="ContextID" Type="Int32" />
+          <Property Name="LoginUserID" Type="Int32" />
+          <Property Name="LocationID" Type="Int32" />
+          <Property Name="Code" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="Name" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="Description" Type="String" MaxLength="250" FixedLength="false" Unicode="true" />
+          <Property Name="FK_ProductGroupID" Type="Int32" />
+          <Property Name="Status" Type="Int32" />
+          <Property Name="InterNationalBarcode" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+          <Property Name="Serialized" Type="Boolean" />
+          <Property Name="FK_Family" Type="Int32" />
+          <Property Name="POSFavourite" Type="Boolean" />
+          <Property Name="MenuItem" Type="Boolean" />
+          <NavigationProperty Name="TB_ADM_Product1" Relationship="DbModel.FK__TB_ADM_Pr__FK_Fa__16A510BB" FromRole="TB_ADM_Product" ToRole="TB_ADM_Product1" />
+          <NavigationProperty Name="TB_ADM_Product2" Relationship="DbModel.FK__TB_ADM_Pr__FK_Fa__16A510BB" FromRole="TB_ADM_Product1" ToRole="TB_ADM_Product" />
+          <NavigationProperty Name="TB_ADM_ProductUnits" Relationship="DbModel.FK__TB_ADM_Pr__FK_Pr__477C86E9" FromRole="TB_ADM_Product" ToRole="TB_ADM_ProductUnits" />
+          <NavigationProperty Name="TB_ADM_ProductGroup" Relationship="DbModel.FK__TB_ADM_Pr__FK_Pr__5BB889C0" FromRole="TB_ADM_Product" ToRole="TB_ADM_ProductGroup" />
+          <NavigationProperty Name="TB_ANI_SalesOrderDTL" Relationship="DbModel.FK_TB_ANI_SalesOrderDTL_TB_ADM_Product" FromRole="TB_ADM_Product" ToRole="TB_ANI_SalesOrderDTL" />
+        </EntityType>
+        <EntityType Name="ProductGroup">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="iVersion" Type="Int32" />
+          <Property Name="cAction" Type="String" MaxLength="10" FixedLength="true" Unicode="false" />
+          <Property Name="CreatedDate" Type="DateTime" Precision="3" />
+          <Property Name="ModifiedDate" Type="DateTime" Precision="3" />
+          <Property Name="ContextID" Type="Int32" />
+          <Property Name="LoginUserID" Type="Int32" />
+          <Property Name="LocationID" Type="Int32" />
+          <Property Name="Code" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="Name" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="FK_Under" Type="Int32" />
+          <Property Name="PrinterName" Type="String" MaxLength="255" FixedLength="false" Unicode="true" />
+          <Property Name="HSNCode" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <NavigationProperty Name="TB_ADM_Product" Relationship="DbModel.FK__TB_ADM_Pr__FK_Pr__5BB889C0" FromRole="TB_ADM_ProductGroup" ToRole="TB_ADM_Product" />
+          <NavigationProperty Name="TB_ADM_ProductGroup1" Relationship="DbModel.FK_ProductGroupFkey" FromRole="TB_ADM_ProductGroup" ToRole="TB_ADM_ProductGroup1" />
+          <NavigationProperty Name="TB_ADM_ProductGroup2" Relationship="DbModel.FK_ProductGroupFkey" FromRole="TB_ADM_ProductGroup1" ToRole="TB_ADM_ProductGroup" />
+        </EntityType>
+        <EntityType Name="ProductUnits">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="iVersion" Type="Int32" />
+          <Property Name="cAction" Type="String" MaxLength="10" FixedLength="true" Unicode="false" />
+          <Property Name="CreatedDate" Type="DateTime" Precision="3" />
+          <Property Name="ModifiedDate" Type="DateTime" Precision="3" />
+          <Property Name="ContextID" Type="Int32" />
+          <Property Name="LoginUserID" Type="Int32" />
+          <Property Name="LocationID" Type="Int32" />
+          <Property Name="ShortName" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="Name" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="FK_ProductID" Type="Int32" />
+          <Property Name="isBaseUnit" Type="Int32" />
+          <Property Name="CF" Type="Decimal" Precision="24" Scale="8" />
+          <Property Name="RevCF" Type="Decimal" Precision="24" Scale="8" />
+          <NavigationProperty Name="TB_ADM_Product" Relationship="DbModel.FK__TB_ADM_Pr__FK_Pr__477C86E9" FromRole="TB_ADM_ProductUnits" ToRole="TB_ADM_Product" />
+          <NavigationProperty Name="TB_ANI_SalesOrderDTL" Relationship="DbModel.FK_TB_ANI_SalesOrderDTL_TB_ADM_ProductUnits" FromRole="TB_ADM_ProductUnits" ToRole="TB_ANI_SalesOrderDTL" />
+        </EntityType>
+        <EntityType Name="SalesOrderDTL">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="iVersion" Type="Int32" />
+          <Property Name="cAction" Type="String" MaxLength="10" FixedLength="true" Unicode="false" />
+          <Property Name="CreatedDate" Type="DateTime" Precision="3" />
+          <Property Name="ModifiedDate" Type="DateTime" Precision="3" />
+          <Property Name="ContextID" Type="Int32" />
+          <Property Name="LoginUserID" Type="Int32" />
+          <Property Name="LocationID" Type="Int32" />
+          <Property Name="SlNo" Type="Int32" />
+          <Property Name="FK_SalesOrderHDRID" Type="Int32" />
+          <Property Name="FK_ProductID" Type="Int32" />
+          <Property Name="ItemNote" Type="String" MaxLength="500" FixedLength="false" Unicode="true" />
+          <Property Name="FK_BatchID" Type="Int32" />
+          <Property Name="FK_UnitID" Type="Int32" />
+          <Property Name="FK_RateID" Type="Int32" />
+          <Property Name="UserType1" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="UserType2" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="UserType3" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="UserType4" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="Rate" Type="Decimal" Precision="24" Scale="8" />
+          <Property Name="Qty" Type="Decimal" Precision="24" Scale="8" />
+          <Property Name="Amount" Type="Decimal" Precision="24" Scale="8" />
+          <Property Name="SlabDiscountPerc" Type="Decimal" Precision="24" Scale="8" />
+          <Property Name="SlabDiscount" Type="Decimal" Precision="24" Scale="8" />
+          <Property Name="SpcialDiscount" Type="Decimal" Precision="24" Scale="8" />
+          <Property Name="AddnlDiscount" Type="Decimal" Precision="24" Scale="8" />
+          <Property Name="TaxableAmount" Type="Decimal" Precision="24" Scale="8" />
+          <Property Name="CGSTPerc" Type="Decimal" Precision="24" Scale="8" />
+          <Property Name="CGSTAmount" Type="Decimal" Precision="24" Scale="8" />
+          <Property Name="SGSTPerc" Type="Decimal" Precision="24" Scale="8" />
+          <Property Name="SGSTAmount" Type="Decimal" Precision="24" Scale="8" />
+          <Property Name="IGSTPerc" Type="Decimal" Precision="24" Scale="8" />
+          <Property Name="IGSTAmount" Type="Decimal" Precision="24" Scale="8" />
+          <Property Name="VATPerc" Type="Decimal" Precision="24" Scale="8" />
+          <Property Name="VATAmount" Type="Decimal" Precision="24" Scale="8" />
+          <Property Name="ExcisePerc" Type="Decimal" Precision="24" Scale="8" />
+          <Property Name="ExciseAmount" Type="Decimal" Precision="24" Scale="8" />
+          <Property Name="Tax1Perc" Type="Decimal" Precision="24" Scale="8" />
+          <Property Name="Tax1Amount" Type="Decimal" Precision="24" Scale="8" />
+          <Property Name="Tax2Perc" Type="Decimal" Precision="24" Scale="8" />
+          <Property Name="Tax2Amount" Type="Decimal" Precision="24" Scale="8" />
+          <Property Name="Tax3Perc" Type="Decimal" Precision="24" Scale="8" />
+          <Property Name="Tax3Amount" Type="Decimal" Precision="24" Scale="8" />
+          <Property Name="AddnlTaxPerc" Type="Decimal" Precision="24" Scale="8" />
+          <Property Name="AddnlTaxAmount" Type="Decimal" Precision="24" Scale="8" />
+          <Property Name="InclusiveRate" Type="Decimal" Precision="24" Scale="8" />
+          <Property Name="NetAmount" Type="Decimal" Precision="24" Scale="8" />
+          <Property Name="DiscountPerc" Type="Decimal" Precision="24" Scale="8" />
+          <Property Name="AddnlDiscPerc" Type="Decimal" Precision="24" Scale="8" />
+          <Property Name="FreeQty" Type="Decimal" Precision="24" Scale="8" />
+          <Property Name="FK_SalesManID" Type="Int32" />
+          <Property Name="FK_TAX1SlabID" Type="Int32" />
+          <Property Name="FK_TAX2SlabID" Type="Int32" />
+          <Property Name="FK_TAX3SlabID" Type="Int32" />
+          <Property Name="FK_AddnlTaxSlabID" Type="Int32" />
+          <Property Name="FK_VATSlabID" Type="Int32" />
+          <Property Name="FK_DiscountSlabID" Type="Int32" />
+          <Property Name="FK_ExciseSlabID" Type="Int32" />
+          <Property Name="FK_GSTSlabID" Type="Int32" />
+          <Property Name="AddnlAmount" Type="Decimal" Precision="24" Scale="8" />
+          <Property Name="InclAddnlAmount" Type="Decimal" Precision="24" Scale="8" />
+          <NavigationProperty Name="TB_ADM_Employee" Relationship="DbModel.FK_TB_ANI_SalesOrderDTL_TB_ADM_Employee" FromRole="TB_ANI_SalesOrderDTL" ToRole="TB_ADM_Employee" />
+          <NavigationProperty Name="TB_ADM_Product" Relationship="DbModel.FK_TB_ANI_SalesOrderDTL_TB_ADM_Product" FromRole="TB_ANI_SalesOrderDTL" ToRole="TB_ADM_Product" />
+          <NavigationProperty Name="TB_ADM_ProductUnits" Relationship="DbModel.FK_TB_ANI_SalesOrderDTL_TB_ADM_ProductUnits" FromRole="TB_ANI_SalesOrderDTL" ToRole="TB_ADM_ProductUnits" />
+          <NavigationProperty Name="TB_ANI_SalesOrderHDR" Relationship="DbModel.FK_SalesOrderHdrid_SalesOrderHdr_id" FromRole="TB_ANI_SalesOrderDTL" ToRole="TB_ANI_SalesOrderHDR" />
+        </EntityType>
+        <EntityType Name="SalesOrderHDR">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="iVersion" Type="Int32" />
+          <Property Name="cAction" Type="String" MaxLength="10" FixedLength="true" Unicode="false" />
+          <Property Name="CreatedDate" Type="DateTime" Precision="3" />
+          <Property Name="ModifiedDate" Type="DateTime" Precision="3" />
+          <Property Name="ContextID" Type="Int32" />
+          <Property Name="LoginUserID" Type="Int32" />
+          <Property Name="LocationID" Type="Int32" />
+          <Property Name="VoucherNo" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="VoucherDate" Type="DateTime" Precision="3" />
+          <Property Name="FK_DepoBranchID" Type="Int32" />
+          <Property Name="FK_CashAccountID" Type="Int32" />
+          <Property Name="FK_SalesAccountID" Type="Int32" />
+          <Property Name="FK_CurrencyHdrID" Type="Int32" />
+          <Property Name="ExRate" Type="Decimal" Precision="24" Scale="8" />
+          <Property Name="DueDays" Type="Decimal" Precision="24" Scale="8" />
+          <Property Name="PartysName" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="Remarks" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="InvoiceDate" Type="DateTime" Precision="3" />
+          <Property Name="FK_SalesType" Type="Int32" />
+          <Property Name="FK_VoucherHdrID" Type="Int32" />
+          <Property Name="Sanctioned" Type="Boolean" />
+          <Property Name="AddnlDiscountPerc" Type="Decimal" Precision="24" Scale="8" />
+          <Property Name="AddnlDiscount" Type="Decimal" Precision="24" Scale="8" />
+          <Property Name="GrandTotal" Type="Decimal" Precision="24" Scale="8" />
+          <Property Name="AddnlRoundoff" Type="Decimal" Precision="24" Scale="8" />
+          <Property Name="Cancelled" Type="Boolean" />
+          <Property Name="FK_SalesmanID" Type="Int32" />
+          <Property Name="FK_AgentID" Type="Int32" />
+          <Property Name="FK_DoctorID" Type="Int32" />
+          <Property Name="MobileNumber" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="CardNumber" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="CashReceivedAmount" Type="Decimal" Precision="24" Scale="8" />
+          <Property Name="PartyBalance" Type="Decimal" Precision="24" Scale="8" />
+          <Property Name="DeliveryDate" Type="DateTime" Precision="3" />
+          <Property Name="FK_StateCode" Type="Int32" />
+          <Property Name="Mode" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="Transport" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="RRMRNO" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="Cases" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="DocThru" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="Note1" Type="String" MaxLength="200" FixedLength="false" Unicode="true" />
+          <Property Name="Note2" Type="String" MaxLength="200" FixedLength="false" Unicode="true" />
+          <Property Name="Note3" Type="String" MaxLength="200" FixedLength="false" Unicode="true" />
+          <Property Name="Note4" Type="String" MaxLength="200" FixedLength="false" Unicode="true" />
+          <Property Name="Note5" Type="String" MaxLength="200" FixedLength="false" Unicode="true" />
+          <Property Name="Notes" Type="String" MaxLength="500" FixedLength="false" Unicode="true" />
+          <Property Name="ShippingContactPerson" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="ShippingAddress1" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="ShippingAddress2" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="ShippingAddress3" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="FK_MVCountryID" Type="Int32" />
+          <Property Name="ShippingRemarks" Type="String" MaxLength="255" FixedLength="false" Unicode="true" />
+          <Property Name="ShippingPhoneNumber" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="Attachment1" Type="Binary" MaxLength="Max" FixedLength="false" />
+          <Property Name="Attachment2" Type="Binary" MaxLength="Max" FixedLength="false" />
+          <Property Name="Attachment3" Type="Binary" MaxLength="Max" FixedLength="false" />
+          <Property Name="FinancialPeriodID" Type="Int32" />
+          <Property Name="VANSalesVoucherNo" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <NavigationProperty Name="TB_ADM_Branch" Relationship="DbModel.FK__TB_ANI_Sa__FK_De__542254F0" FromRole="TB_ANI_SalesOrderHDR" ToRole="TB_ADM_Branch" />
+          <NavigationProperty Name="TB_ADM_Employee" Relationship="DbModel.FK_TB_ANI_SalesOrderHDR_TB_ADM_Employee" FromRole="TB_ANI_SalesOrderHDR" ToRole="TB_ADM_Employee" />
+          <NavigationProperty Name="TB_ADM_Employee1" Relationship="DbModel.FK_TB_ANI_SalesOrderHDR_TB_ADM_Employee1" FromRole="TB_ANI_SalesOrderHDR" ToRole="TB_ADM_Employee" />
+          <NavigationProperty Name="TB_ANI_SalesOrderDTL" Relationship="DbModel.FK_SalesOrderHdrid_SalesOrderHdr_id" FromRole="TB_ANI_SalesOrderHDR" ToRole="TB_ANI_SalesOrderDTL" />
+          <NavigationProperty Name="TB_ADM_MasterValue" Relationship="DbModel.FK_TB_ANI_SalesOrderHDR_TB_ADM_MasterValue" FromRole="SalesOrderHDR" ToRole="TB_ADM_MasterValue" />
+          <NavigationProperty Name="TB_ADM_MasterValue1" Relationship="DbModel.FK_TB_ANI_SalesOrderHDR_TB_ADM_SalesType" FromRole="SalesOrderHDR" ToRole="TB_ADM_MasterValue" />
+          <NavigationProperty Name="TB_ANI_AccountLedger" Relationship="DbModel.FK__TB_ANI_Sa__FK_Ca__44E01160" FromRole="SalesOrderHDR" ToRole="TB_ANI_AccountLedger" />
+          <NavigationProperty Name="TB_ANI_AccountLedger1" Relationship="DbModel.FK__TB_ANI_Sa__FK_Sa__5BC376B8" FromRole="SalesOrderHDR" ToRole="TB_ANI_AccountLedger" />
+        </EntityType>
+        <Association Name="FK__TB_ADM_Em__FK_Br__0BD1B136">
+          <End Type="DbModel.Branch" Role="TB_ADM_Branch" Multiplicity="0..1" />
+          <End Type="DbModel.Employee" Role="TB_ADM_Employee" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TB_ADM_Branch">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="TB_ADM_Employee">
+              <PropertyRef Name="FK_BranchID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__TB_ADM_Em__FK_De__5EFFD616">
+          <End Type="DbModel.Branch" Role="TB_ADM_Branch" Multiplicity="0..1" />
+          <End Type="DbModel.Employee" Role="TB_ADM_Employee" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TB_ADM_Branch">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="TB_ADM_Employee">
+              <PropertyRef Name="FK_DepotID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__TB_ANI_Sa__FK_De__542254F0">
+          <End Type="DbModel.Branch" Role="TB_ADM_Branch" Multiplicity="0..1" />
+          <End Type="DbModel.SalesOrderHDR" Role="TB_ANI_SalesOrderHDR" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TB_ADM_Branch">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="TB_ANI_SalesOrderHDR">
+              <PropertyRef Name="FK_DepoBranchID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__TB_ADM_Em__FK_Co__5DD6A7B3">
+          <End Type="DbModel.Employee" Role="TB_ADM_Employee" Multiplicity="0..1" />
+          <End Type="DbModel.Employee" Role="TB_ADM_Employee1" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TB_ADM_Employee">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="TB_ADM_Employee1">
+              <PropertyRef Name="FK_CommissionSlabID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__TB_ADM_Em__Previ__041C4C2C">
+          <End Type="DbModel.Employee" Role="TB_ADM_Employee" Multiplicity="0..1" />
+          <End Type="DbModel.Employee" Role="TB_ADM_Employee1" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TB_ADM_Employee">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="TB_ADM_Employee1">
+              <PropertyRef Name="PreviousEmployeeID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__TB_ADM_Lo__FK_Em__5DD5DC5C">
+          <End Type="DbModel.Employee" Role="TB_ADM_Employee" Multiplicity="0..1" />
+          <End Type="DbModel.LoginUser" Role="TB_ADM_LoginUser" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TB_ADM_Employee">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="TB_ADM_LoginUser">
+              <PropertyRef Name="FK_EmployeeID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__TB_ADM_Pa__FK_Em__1EAF7B80">
+          <End Type="DbModel.Employee" Role="TB_ADM_Employee" Multiplicity="0..1" />
+          <End Type="DbModel.PartyDTL" Role="TB_ADM_PartyDTL" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TB_ADM_Employee">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="TB_ADM_PartyDTL">
+              <PropertyRef Name="FK_EmployeeSalesRep" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_TB_ANI_SalesOrderDTL_TB_ADM_Employee">
+          <End Type="DbModel.Employee" Role="TB_ADM_Employee" Multiplicity="0..1" />
+          <End Type="DbModel.SalesOrderDTL" Role="TB_ANI_SalesOrderDTL" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TB_ADM_Employee">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="TB_ANI_SalesOrderDTL">
+              <PropertyRef Name="FK_SalesManID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_TB_ANI_SalesOrderHDR_TB_ADM_Employee">
+          <End Type="DbModel.Employee" Role="TB_ADM_Employee" Multiplicity="0..1" />
+          <End Type="DbModel.SalesOrderHDR" Role="TB_ANI_SalesOrderHDR" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TB_ADM_Employee">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="TB_ANI_SalesOrderHDR">
+              <PropertyRef Name="FK_SalesmanID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_TB_ANI_SalesOrderHDR_TB_ADM_Employee1">
+          <End Type="DbModel.Employee" Role="TB_ADM_Employee" Multiplicity="0..1" />
+          <End Type="DbModel.SalesOrderHDR" Role="TB_ANI_SalesOrderHDR" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TB_ADM_Employee">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="TB_ANI_SalesOrderHDR">
+              <PropertyRef Name="FK_DoctorID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__TB_ADM_Pa__FK_Pa__541767F8">
+          <End Type="DbModel.Party" Role="TB_ADM_Party" Multiplicity="0..1" />
+          <End Type="DbModel.PartyDTL" Role="TB_ADM_PartyDTL" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TB_ADM_Party">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="TB_ADM_PartyDTL">
+              <PropertyRef Name="FK_PartyID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__TB_ADM_Pr__FK_Fa__16A510BB">
+          <End Type="DbModel.Product" Role="TB_ADM_Product" Multiplicity="0..1" />
+          <End Type="DbModel.Product" Role="TB_ADM_Product1" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TB_ADM_Product">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="TB_ADM_Product1">
+              <PropertyRef Name="FK_Family" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__TB_ADM_Pr__FK_Pr__477C86E9">
+          <End Type="DbModel.Product" Role="TB_ADM_Product" Multiplicity="0..1" />
+          <End Type="DbModel.ProductUnits" Role="TB_ADM_ProductUnits" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TB_ADM_Product">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="TB_ADM_ProductUnits">
+              <PropertyRef Name="FK_ProductID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__TB_ADM_Pr__FK_Pr__5BB889C0">
+          <End Type="DbModel.ProductGroup" Role="TB_ADM_ProductGroup" Multiplicity="0..1" />
+          <End Type="DbModel.Product" Role="TB_ADM_Product" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TB_ADM_ProductGroup">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="TB_ADM_Product">
+              <PropertyRef Name="FK_ProductGroupID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_TB_ANI_SalesOrderDTL_TB_ADM_Product">
+          <End Type="DbModel.Product" Role="TB_ADM_Product" Multiplicity="0..1" />
+          <End Type="DbModel.SalesOrderDTL" Role="TB_ANI_SalesOrderDTL" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TB_ADM_Product">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="TB_ANI_SalesOrderDTL">
+              <PropertyRef Name="FK_ProductID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_ProductGroupFkey">
+          <End Type="DbModel.ProductGroup" Role="TB_ADM_ProductGroup" Multiplicity="0..1" />
+          <End Type="DbModel.ProductGroup" Role="TB_ADM_ProductGroup1" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TB_ADM_ProductGroup">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="TB_ADM_ProductGroup1">
+              <PropertyRef Name="FK_Under" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_TB_ANI_SalesOrderDTL_TB_ADM_ProductUnits">
+          <End Type="DbModel.ProductUnits" Role="TB_ADM_ProductUnits" Multiplicity="0..1" />
+          <End Type="DbModel.SalesOrderDTL" Role="TB_ANI_SalesOrderDTL" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TB_ADM_ProductUnits">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="TB_ANI_SalesOrderDTL">
+              <PropertyRef Name="FK_UnitID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_SalesOrderHdrid_SalesOrderHdr_id">
+          <End Type="DbModel.SalesOrderHDR" Role="TB_ANI_SalesOrderHDR" Multiplicity="0..1" />
+          <End Type="DbModel.SalesOrderDTL" Role="TB_ANI_SalesOrderDTL" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TB_ANI_SalesOrderHDR">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="TB_ANI_SalesOrderDTL">
+              <PropertyRef Name="FK_SalesOrderHDRID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <EntityType Name="MasterType">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="iVersion" Type="Int32" />
+          <Property Name="cAction" Type="String" MaxLength="10" FixedLength="true" Unicode="false" />
+          <Property Name="CreatedDate" Type="DateTime" Precision="3" />
+          <Property Name="ModifiedDate" Type="DateTime" Precision="3" />
+          <Property Name="ContextID" Type="Int32" />
+          <Property Name="LoginUserID" Type="Int32" />
+          <Property Name="LocationID" Type="Int32" />
+          <Property Name="Name" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="Description" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="isUserDefined" Type="Boolean" />
+          <NavigationProperty Name="TB_ADM_Branch" Relationship="DbModel.FK_TB_ADM_Branch_TB_ADM_MasterType" FromRole="TB_ADM_MasterType" ToRole="Branch" />
+          <NavigationProperty Name="TB_ADM_MasterValue" Relationship="DbModel.FK__TB_ADM_Ma__FK_Ma__002AF460" FromRole="TB_ADM_MasterType" ToRole="TB_ADM_MasterValue" />
+        </EntityType>
+        <EntityType Name="MasterValue">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="iVersion" Type="Int32" />
+          <Property Name="cAction" Type="String" MaxLength="10" FixedLength="true" Unicode="true" />
+          <Property Name="CreatedDate" Type="DateTime" Precision="3" />
+          <Property Name="ModifiedDate" Type="DateTime" Precision="3" />
+          <Property Name="ContextID" Type="Int32" />
+          <Property Name="LoginUserID" Type="Int32" />
+          <Property Name="LocationID" Type="Int32" />
+          <Property Name="Name" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="Description" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="isUserDefined" Type="Boolean" />
+          <Property Name="FK_MasterTypeID" Type="Int32" />
+          <NavigationProperty Name="TB_ADM_Branch" Relationship="DbModel.FK__TB_ADM_Br__FK_Br__3D9E16F4" FromRole="TB_ADM_MasterValue" ToRole="Branch" />
+          <NavigationProperty Name="TB_ADM_Branch1" Relationship="DbModel.FK_TB_ADM_Branch_TB_ADM_MasterValue" FromRole="TB_ADM_MasterValue" ToRole="Branch" />
+          <NavigationProperty Name="TB_ADM_Company" Relationship="DbModel.FK__TB_ADM_Co__FK_Co__4CE05A84" FromRole="TB_ADM_MasterValue" ToRole="Company" />
+          <NavigationProperty Name="TB_ADM_Employee" Relationship="DbModel.FK__TB_ADM_Em__FK_Mo__5E0BB1DD" FromRole="TB_ADM_MasterValue" ToRole="Employee" />
+          <NavigationProperty Name="TB_ADM_Employee1" Relationship="DbModel.FK__TB_ADM_Em__FK_MV__0CC5D56F" FromRole="TB_ADM_MasterValue" ToRole="Employee" />
+          <NavigationProperty Name="TB_ADM_MasterType" Relationship="DbModel.FK__TB_ADM_Ma__FK_Ma__002AF460" FromRole="TB_ADM_MasterValue" ToRole="TB_ADM_MasterType" />
+          <NavigationProperty Name="TB_ADM_PartyDTL" Relationship="DbModel.FK__TB_ADM_Pa__FK_MV__3592E0D8" FromRole="TB_ADM_MasterValue" ToRole="PartyDTL" />
+          <NavigationProperty Name="TB_ADM_PartyDTL1" Relationship="DbModel.FK__TB_ADM_Pa__FK_MV__36870511" FromRole="TB_ADM_MasterValue" ToRole="PartyDTL" />
+          <NavigationProperty Name="TB_ANI_AccountLedger" Relationship="DbModel.FK_TB_ANI_AccountLedger_TB_ADM_MasterValue" FromRole="TB_ADM_MasterValue" ToRole="TB_ANI_AccountLedger" />
+          <NavigationProperty Name="TB_ANI_SalesOrderHDR" Relationship="DbModel.FK_TB_ANI_SalesOrderHDR_TB_ADM_MasterValue" FromRole="TB_ADM_MasterValue" ToRole="SalesOrderHDR" />
+          <NavigationProperty Name="TB_ANI_SalesOrderHDR1" Relationship="DbModel.FK_TB_ANI_SalesOrderHDR_TB_ADM_SalesType" FromRole="TB_ADM_MasterValue" ToRole="SalesOrderHDR" />
+        </EntityType>
+        <EntityType Name="AccountGroup">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="iVersion" Type="Int32" />
+          <Property Name="cAction" Type="String" MaxLength="10" FixedLength="true" Unicode="false" />
+          <Property Name="CreatedDate" Type="DateTime" Precision="3" />
+          <Property Name="ModifiedDate" Type="DateTime" Precision="3" />
+          <Property Name="ContextID" Type="Int32" />
+          <Property Name="LoginUserID" Type="Int32" />
+          <Property Name="LocationID" Type="Int32" />
+          <Property Name="Code" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="GroupName" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="Under" Type="Int32" />
+          <Property Name="Status" Type="Int32" />
+          <Property Name="BuiltIn" Type="Boolean" />
+          <Property Name="GroupName2" Type="String" MaxLength="200" FixedLength="false" Unicode="true" />
+          <Property Name="ExternalID" Type="Int32" />
+          <NavigationProperty Name="TB_ADM_Party" Relationship="DbModel.FK__TB_ADM_Pa__FK_Ac__12E98E70" FromRole="TB_ANI_AccountGroup" ToRole="Party" />
+          <NavigationProperty Name="TB_ANI_AccountLedger" Relationship="DbModel.FK__TB_ANI_Ac__FK_Ac__5F1F0650" FromRole="TB_ANI_AccountGroup" ToRole="TB_ANI_AccountLedger" />
+        </EntityType>
+        <EntityType Name="AccountLedger">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="iVersion" Type="Int32" />
+          <Property Name="cAction" Type="String" MaxLength="10" FixedLength="true" Unicode="false" />
+          <Property Name="CreatedDate" Type="DateTime" Precision="3" />
+          <Property Name="ModifiedDate" Type="DateTime" Precision="3" />
+          <Property Name="ContextID" Type="Int32" />
+          <Property Name="LoginUserID" Type="Int32" />
+          <Property Name="LocationID" Type="Int32" />
+          <Property Name="LedgerCode" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="LedgerName" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="Status" Type="Int32" />
+          <Property Name="FK_AccountGroupID" Type="Int32" Nullable="false" />
+          <Property Name="BuiltIn" Type="Boolean" />
+          <Property Name="FK_CurrencyHDRID" Type="Int32" />
+          <Property Name="ExRate" Type="Decimal" Precision="24" Scale="8" />
+          <Property Name="DisplayPosition" Type="Int32" />
+          <Property Name="TaxAccount" Type="Boolean" />
+          <Property Name="TaxableAccount" Type="Boolean" />
+          <Property Name="TaxRate" Type="Decimal" Precision="24" Scale="8" />
+          <Property Name="LedgerName2" Type="String" MaxLength="200" FixedLength="false" Unicode="true" />
+          <Property Name="ExternalID" Type="Int32" />
+          <Property Name="FK_VoucherHDRID" Type="Int32" />
+          <Property Name="OpeningBalance" Type="Decimal" Precision="24" Scale="8" />
+          <Property Name="FK_MVOBType" Type="Int32" />
+          <NavigationProperty Name="TB_ADM_Employee" Relationship="DbModel.FK__TB_ADM_Em__FK_Ac__04308F6E" FromRole="TB_ANI_AccountLedger" ToRole="Employee" />
+          <NavigationProperty Name="TB_ADM_Employee1" Relationship="DbModel.FK__TB_ADM_Em__FK_Ba__5D178DA4" FromRole="TB_ANI_AccountLedger" ToRole="Employee" />
+          <NavigationProperty Name="TB_ADM_Employee2" Relationship="DbModel.FK__TB_ADM_Em__FK_Ca__5C23696B" FromRole="TB_ANI_AccountLedger" ToRole="Employee" />
+          <NavigationProperty Name="TB_ADM_MasterValue" Relationship="DbModel.FK_TB_ANI_AccountLedger_TB_ADM_MasterValue" FromRole="TB_ANI_AccountLedger" ToRole="TB_ADM_MasterValue" />
+          <NavigationProperty Name="TB_ADM_Party" Relationship="DbModel.FK__TB_ADM_Pa__FK_Ac__06D7F1EF" FromRole="TB_ANI_AccountLedger" ToRole="Party" />
+          <NavigationProperty Name="TB_ANI_AccountGroup" Relationship="DbModel.FK__TB_ANI_Ac__FK_Ac__5F1F0650" FromRole="TB_ANI_AccountLedger" ToRole="TB_ANI_AccountGroup" />
+          <NavigationProperty Name="TB_ANI_SalesOrderHDR" Relationship="DbModel.FK__TB_ANI_Sa__FK_Ca__44E01160" FromRole="TB_ANI_AccountLedger" ToRole="SalesOrderHDR" />
+          <NavigationProperty Name="TB_ANI_SalesOrderHDR1" Relationship="DbModel.FK__TB_ANI_Sa__FK_Sa__5BC376B8" FromRole="TB_ANI_AccountLedger" ToRole="SalesOrderHDR" />
+        </EntityType>
+        <Association Name="FK__TB_ADM_Br__FK_Br__3D9E16F4">
+          <End Type="DbModel.MasterValue" Role="TB_ADM_MasterValue" Multiplicity="1" />
+          <End Type="DbModel.Branch" Role="Branch" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TB_ADM_MasterValue">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="Branch">
+              <PropertyRef Name="FK_BranchType" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_TB_ADM_Branch_TB_ADM_MasterType">
+          <End Type="DbModel.MasterType" Role="TB_ADM_MasterType" Multiplicity="0..1" />
+          <End Type="DbModel.Branch" Role="Branch" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TB_ADM_MasterType">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="Branch">
+              <PropertyRef Name="FK_MTAnalysisType" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_TB_ADM_Branch_TB_ADM_MasterValue">
+          <End Type="DbModel.MasterValue" Role="TB_ADM_MasterValue" Multiplicity="0..1" />
+          <End Type="DbModel.Branch" Role="Branch" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TB_ADM_MasterValue">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="Branch">
+              <PropertyRef Name="FK_MVAnalysisValue" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__TB_ADM_Co__FK_Co__4CE05A84">
+          <End Type="DbModel.MasterValue" Role="TB_ADM_MasterValue" Multiplicity="0..1" />
+          <End Type="DbModel.Company" Role="Company" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TB_ADM_MasterValue">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="Company">
+              <PropertyRef Name="FK_Country" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__TB_ADM_Em__FK_Ac__04308F6E">
+          <End Type="DbModel.AccountLedger" Role="TB_ANI_AccountLedger" Multiplicity="0..1" />
+          <End Type="DbModel.Employee" Role="Employee" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TB_ANI_AccountLedger">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="Employee">
+              <PropertyRef Name="FK_Account" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__TB_ADM_Em__FK_Ba__5D178DA4">
+          <End Type="DbModel.AccountLedger" Role="TB_ANI_AccountLedger" Multiplicity="0..1" />
+          <End Type="DbModel.Employee" Role="Employee" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TB_ANI_AccountLedger">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="Employee">
+              <PropertyRef Name="FK_BankAccountID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__TB_ADM_Em__FK_Ca__5C23696B">
+          <End Type="DbModel.AccountLedger" Role="TB_ANI_AccountLedger" Multiplicity="0..1" />
+          <End Type="DbModel.Employee" Role="Employee" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TB_ANI_AccountLedger">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="Employee">
+              <PropertyRef Name="FK_CashAccountID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__TB_ADM_Em__FK_Mo__5E0BB1DD">
+          <End Type="DbModel.MasterValue" Role="TB_ADM_MasterValue" Multiplicity="0..1" />
+          <End Type="DbModel.Employee" Role="Employee" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TB_ADM_MasterValue">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="Employee">
+              <PropertyRef Name="FK_MobilePrevilage" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__TB_ADM_Em__FK_MV__0CC5D56F">
+          <End Type="DbModel.MasterValue" Role="TB_ADM_MasterValue" Multiplicity="0..1" />
+          <End Type="DbModel.Employee" Role="Employee" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TB_ADM_MasterValue">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="Employee">
+              <PropertyRef Name="FK_MVEmployeeTypeID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__TB_ADM_Ma__FK_Ma__002AF460">
+          <End Type="DbModel.MasterType" Role="TB_ADM_MasterType" Multiplicity="0..1" />
+          <End Type="DbModel.MasterValue" Role="TB_ADM_MasterValue" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TB_ADM_MasterType">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="TB_ADM_MasterValue">
+              <PropertyRef Name="FK_MasterTypeID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__TB_ADM_Pa__FK_MV__3592E0D8">
+          <End Type="DbModel.MasterValue" Role="TB_ADM_MasterValue" Multiplicity="0..1" />
+          <End Type="DbModel.PartyDTL" Role="PartyDTL" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TB_ADM_MasterValue">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="PartyDTL">
+              <PropertyRef Name="FK_MVOBType" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__TB_ADM_Pa__FK_MV__36870511">
+          <End Type="DbModel.MasterValue" Role="TB_ADM_MasterValue" Multiplicity="0..1" />
+          <End Type="DbModel.PartyDTL" Role="PartyDTL" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TB_ADM_MasterValue">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="PartyDTL">
+              <PropertyRef Name="FK_MVCustomerType" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_TB_ANI_AccountLedger_TB_ADM_MasterValue">
+          <End Type="DbModel.MasterValue" Role="TB_ADM_MasterValue" Multiplicity="0..1" />
+          <End Type="DbModel.AccountLedger" Role="TB_ANI_AccountLedger" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TB_ADM_MasterValue">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="TB_ANI_AccountLedger">
+              <PropertyRef Name="FK_MVOBType" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_TB_ANI_SalesOrderHDR_TB_ADM_MasterValue">
+          <End Type="DbModel.MasterValue" Role="TB_ADM_MasterValue" Multiplicity="0..1" />
+          <End Type="DbModel.SalesOrderHDR" Role="SalesOrderHDR" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TB_ADM_MasterValue">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="SalesOrderHDR">
+              <PropertyRef Name="FK_StateCode" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_TB_ANI_SalesOrderHDR_TB_ADM_SalesType">
+          <End Type="DbModel.MasterValue" Role="TB_ADM_MasterValue" Multiplicity="0..1" />
+          <End Type="DbModel.SalesOrderHDR" Role="SalesOrderHDR" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TB_ADM_MasterValue">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="SalesOrderHDR">
+              <PropertyRef Name="FK_SalesType" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__TB_ADM_Pa__FK_Ac__06D7F1EF">
+          <End Type="DbModel.AccountLedger" Role="TB_ANI_AccountLedger" Multiplicity="0..1" />
+          <End Type="DbModel.Party" Role="Party" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TB_ANI_AccountLedger">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="Party">
+              <PropertyRef Name="FK_Account" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__TB_ADM_Pa__FK_Ac__12E98E70">
+          <End Type="DbModel.AccountGroup" Role="TB_ANI_AccountGroup" Multiplicity="0..1" />
+          <End Type="DbModel.Party" Role="Party" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TB_ANI_AccountGroup">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="Party">
+              <PropertyRef Name="FK_AccountGroupID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__TB_ANI_Ac__FK_Ac__5F1F0650">
+          <End Type="DbModel.AccountGroup" Role="TB_ANI_AccountGroup" Multiplicity="1" />
+          <End Type="DbModel.AccountLedger" Role="TB_ANI_AccountLedger" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TB_ANI_AccountGroup">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="TB_ANI_AccountLedger">
+              <PropertyRef Name="FK_AccountGroupID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__TB_ANI_Sa__FK_Ca__44E01160">
+          <End Type="DbModel.AccountLedger" Role="TB_ANI_AccountLedger" Multiplicity="0..1" />
+          <End Type="DbModel.SalesOrderHDR" Role="SalesOrderHDR" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TB_ANI_AccountLedger">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="SalesOrderHDR">
+              <PropertyRef Name="FK_CashAccountID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__TB_ANI_Sa__FK_Sa__5BC376B8">
+          <End Type="DbModel.AccountLedger" Role="TB_ANI_AccountLedger" Multiplicity="0..1" />
+          <End Type="DbModel.SalesOrderHDR" Role="SalesOrderHDR" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TB_ANI_AccountLedger">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="SalesOrderHDR">
+              <PropertyRef Name="FK_SalesAccountID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <EntityType Name="FinanPeriod">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="iVersion" Type="Int32" />
+          <Property Name="cAction" Type="String" MaxLength="10" FixedLength="true" Unicode="true" />
+          <Property Name="CreatedDate" Type="DateTime" Precision="3" />
+          <Property Name="ModifiedDate" Type="DateTime" Precision="3" />
+          <Property Name="ContextID" Type="Int32" />
+          <Property Name="LoginUserID" Type="Int32" />
+          <Property Name="LocationID" Type="Int32" />
+          <Property Name="Name" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="Description" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="FromDate" Type="DateTime" Precision="3" />
+          <Property Name="ToDate" Type="DateTime" Precision="3" />
+          <Property Name="Status" Type="Int32" />
+        </EntityType>
+      </Schema>
+    </edmx:ConceptualModels>
+    <!-- C-S mapping content -->
+    <edmx:Mappings>
+      <Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+        <EntityContainerMapping StorageEntityContainer="DbModelStoreContainer" CdmEntityContainer="DbEntities" >
+          <EntitySetMapping Name="Branches">
+            <EntityTypeMapping TypeName="DbModel.Branch">
+              <MappingFragment StoreEntitySet="TB_ADM_Branch">
+                <ScalarProperty Name="FK_MVAnalysisValue" ColumnName="FK_MVAnalysisValue" />
+                <ScalarProperty Name="FK_MTAnalysisType" ColumnName="FK_MTAnalysisType" />
+                <ScalarProperty Name="FK_Under" ColumnName="FK_Under" />
+                <ScalarProperty Name="isLoginBranch" ColumnName="isLoginBranch" />
+                <ScalarProperty Name="Status" ColumnName="Status" />
+                <ScalarProperty Name="FK_BranchType" ColumnName="FK_BranchType" />
+                <ScalarProperty Name="Description" ColumnName="Description" />
+                <ScalarProperty Name="Name" ColumnName="Name" />
+                <ScalarProperty Name="Code" ColumnName="Code" />
+                <ScalarProperty Name="LocationID" ColumnName="LocationID" />
+                <ScalarProperty Name="LoginUserID" ColumnName="LoginUserID" />
+                <ScalarProperty Name="ContextID" ColumnName="ContextID" />
+                <ScalarProperty Name="ModifiedDate" ColumnName="ModifiedDate" />
+                <ScalarProperty Name="CreatedDate" ColumnName="CreatedDate" />
+                <ScalarProperty Name="cAction" ColumnName="cAction" />
+                <ScalarProperty Name="iVersion" ColumnName="iVersion" />
+                <ScalarProperty Name="id" ColumnName="id" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="Companies">
+            <EntityTypeMapping TypeName="DbModel.Company">
+              <MappingFragment StoreEntitySet="TB_ADM_Company">
+                <ScalarProperty Name="FirebaseCompany" ColumnName="FirebaseCompany" />
+                <ScalarProperty Name="FirebasePath" ColumnName="FirebasePath" />
+                <ScalarProperty Name="EmailPassword" ColumnName="EmailPassword" />
+                <ScalarProperty Name="CompanyLogo" ColumnName="CompanyLogo" />
+                <ScalarProperty Name="NoofDecimalinQty" ColumnName="NoofDecimalinQty" />
+                <ScalarProperty Name="AccountNumber" ColumnName="AccountNumber" />
+                <ScalarProperty Name="VATNumber" ColumnName="VATNumber" />
+                <ScalarProperty Name="GSTNumber" ColumnName="GSTNumber" />
+                <ScalarProperty Name="Tax3Number" ColumnName="Tax3Number" />
+                <ScalarProperty Name="Tax2Number" ColumnName="Tax2Number" />
+                <ScalarProperty Name="Tax1Number" ColumnName="Tax1Number" />
+                <ScalarProperty Name="VersionID" ColumnName="VersionID" />
+                <ScalarProperty Name="Version" ColumnName="Version" />
+                <ScalarProperty Name="NoofDecimals" ColumnName="NoofDecimals" />
+                <ScalarProperty Name="FK_Currency" ColumnName="FK_Currency" />
+                <ScalarProperty Name="WebSite" ColumnName="WebSite" />
+                <ScalarProperty Name="Email" ColumnName="Email" />
+                <ScalarProperty Name="Fax" ColumnName="Fax" />
+                <ScalarProperty Name="Mobile" ColumnName="Mobile" />
+                <ScalarProperty Name="Telephone" ColumnName="Telephone" />
+                <ScalarProperty Name="PostalCode" ColumnName="PostalCode" />
+                <ScalarProperty Name="FK_Country" ColumnName="FK_Country" />
+                <ScalarProperty Name="State" ColumnName="State" />
+                <ScalarProperty Name="City" ColumnName="City" />
+                <ScalarProperty Name="Address3" ColumnName="Address3" />
+                <ScalarProperty Name="Address2" ColumnName="Address2" />
+                <ScalarProperty Name="Address1" ColumnName="Address1" />
+                <ScalarProperty Name="CompanyName" ColumnName="CompanyName" />
+                <ScalarProperty Name="LocationID" ColumnName="LocationID" />
+                <ScalarProperty Name="LoginUserID" ColumnName="LoginUserID" />
+                <ScalarProperty Name="ContextID" ColumnName="ContextID" />
+                <ScalarProperty Name="ModifiedDate" ColumnName="ModifiedDate" />
+                <ScalarProperty Name="CreatedDate" ColumnName="CreatedDate" />
+                <ScalarProperty Name="cAction" ColumnName="cAction" />
+                <ScalarProperty Name="iVersion" ColumnName="iVersion" />
+                <ScalarProperty Name="id" ColumnName="id" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="Employees">
+            <EntityTypeMapping TypeName="DbModel.Employee">
+              <MappingFragment StoreEntitySet="TB_ADM_Employee">
+                <ScalarProperty Name="HideTotalStock" ColumnName="HideTotalStock" />
+                <ScalarProperty Name="HideRoundoff" ColumnName="HideRoundoff" />
+                <ScalarProperty Name="HideCardReceived" ColumnName="HideCardReceived" />
+                <ScalarProperty Name="HideCashReceived" ColumnName="HideCashReceived" />
+                <ScalarProperty Name="PreviousEmployeeID" ColumnName="PreviousEmployeeID" />
+                <ScalarProperty Name="BlockSalesRateLessThanMinimumSalesRate" ColumnName="BlockSalesRateLessThanMinimumSalesRate" />
+                <ScalarProperty Name="blockNegativeStock" ColumnName="blockNegativeStock" />
+                <ScalarProperty Name="SalesRateLessThanPurchaseRate" ColumnName="SalesRateLessThanPurchaseRate" />
+                <ScalarProperty Name="ImageSelection" ColumnName="ImageSelection" />
+                <ScalarProperty Name="ArabicPrint" ColumnName="ArabicPrint" />
+                <ScalarProperty Name="SalesManWiseCustomers" ColumnName="SalesManWiseCustomers" />
+                <ScalarProperty Name="HidePurchaseRate" ColumnName="HidePurchaseRate" />
+                <ScalarProperty Name="FK_CommissionSlabID" ColumnName="FK_CommissionSlabID" />
+                <ScalarProperty Name="FK_DepotID" ColumnName="FK_DepotID" />
+                <ScalarProperty Name="FK_MobilePrevilage" ColumnName="FK_MobilePrevilage" />
+                <ScalarProperty Name="FK_BankAccountID" ColumnName="FK_BankAccountID" />
+                <ScalarProperty Name="FK_CashAccountID" ColumnName="FK_CashAccountID" />
+                <ScalarProperty Name="StockVisiblity" ColumnName="StockVisiblity" />
+                <ScalarProperty Name="SalesReport" ColumnName="SalesReport" />
+                <ScalarProperty Name="Receipt" ColumnName="Receipt" />
+                <ScalarProperty Name="DateEdit" ColumnName="DateEdit" />
+                <ScalarProperty Name="RateEdit" ColumnName="RateEdit" />
+                <ScalarProperty Name="mobileLogin" ColumnName="mobileLogin" />
+                <ScalarProperty Name="FK_BranchID" ColumnName="FK_BranchID" />
+                <ScalarProperty Name="FK_UserRoleID" ColumnName="FK_UserRoleID" />
+                <ScalarProperty Name="FK_Account" ColumnName="FK_Account" />
+                <ScalarProperty Name="FK_MVEmployeeTypeID" ColumnName="FK_MVEmployeeTypeID" />
+                <ScalarProperty Name="Status" ColumnName="Status" />
+                <ScalarProperty Name="Description" ColumnName="Description" />
+                <ScalarProperty Name="Name" ColumnName="Name" />
+                <ScalarProperty Name="Code" ColumnName="Code" />
+                <ScalarProperty Name="LocationID" ColumnName="LocationID" />
+                <ScalarProperty Name="LoginUserID" ColumnName="LoginUserID" />
+                <ScalarProperty Name="ContextID" ColumnName="ContextID" />
+                <ScalarProperty Name="ModifiedDate" ColumnName="ModifiedDate" />
+                <ScalarProperty Name="CreatedDate" ColumnName="CreatedDate" />
+                <ScalarProperty Name="cAction" ColumnName="cAction" />
+                <ScalarProperty Name="iVersion" ColumnName="iVersion" />
+                <ScalarProperty Name="id" ColumnName="id" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="LoginUsers">
+            <EntityTypeMapping TypeName="DbModel.LoginUser">
+              <MappingFragment StoreEntitySet="TB_ADM_LoginUser">
+                <ScalarProperty Name="PINNumber" ColumnName="PINNumber" />
+                <ScalarProperty Name="issupervisor" ColumnName="issupervisor" />
+                <ScalarProperty Name="DiscountPercentage" ColumnName="DiscountPercentage" />
+                <ScalarProperty Name="Status" ColumnName="Status" />
+                <ScalarProperty Name="FK_RoleID" ColumnName="FK_RoleID" />
+                <ScalarProperty Name="FK_EmployeeID" ColumnName="FK_EmployeeID" />
+                <ScalarProperty Name="Password" ColumnName="Password" />
+                <ScalarProperty Name="UserName" ColumnName="UserName" />
+                <ScalarProperty Name="LocationID" ColumnName="LocationID" />
+                <ScalarProperty Name="LoginUserID" ColumnName="LoginUserID" />
+                <ScalarProperty Name="ContextID" ColumnName="ContextID" />
+                <ScalarProperty Name="ModifiedDate" ColumnName="ModifiedDate" />
+                <ScalarProperty Name="CreatedDate" ColumnName="CreatedDate" />
+                <ScalarProperty Name="cAction" ColumnName="cAction" />
+                <ScalarProperty Name="iVersion" ColumnName="iVersion" />
+                <ScalarProperty Name="id" ColumnName="id" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="Parties">
+            <EntityTypeMapping TypeName="DbModel.Party">
+              <MappingFragment StoreEntitySet="TB_ADM_Party">
+                <ScalarProperty Name="ServiceProvider" ColumnName="ServiceProvider" />
+                <ScalarProperty Name="PartyName2" ColumnName="PartyName2" />
+                <ScalarProperty Name="FK_AccountGroupID" ColumnName="FK_AccountGroupID" />
+                <ScalarProperty Name="FK_VoucherHDRID" ColumnName="FK_VoucherHDRID" />
+                <ScalarProperty Name="ExRate" ColumnName="ExRate" />
+                <ScalarProperty Name="FK_CurrencyHDRID" ColumnName="FK_CurrencyHDRID" />
+                <ScalarProperty Name="FK_Account" ColumnName="FK_Account" />
+                <ScalarProperty Name="Status" ColumnName="Status" />
+                <ScalarProperty Name="Name" ColumnName="Name" />
+                <ScalarProperty Name="Code" ColumnName="Code" />
+                <ScalarProperty Name="LocationID" ColumnName="LocationID" />
+                <ScalarProperty Name="LoginUserID" ColumnName="LoginUserID" />
+                <ScalarProperty Name="ContextID" ColumnName="ContextID" />
+                <ScalarProperty Name="ModifiedDate" ColumnName="ModifiedDate" />
+                <ScalarProperty Name="CreatedDate" ColumnName="CreatedDate" />
+                <ScalarProperty Name="cAction" ColumnName="cAction" />
+                <ScalarProperty Name="iVersion" ColumnName="iVersion" />
+                <ScalarProperty Name="id" ColumnName="id" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="PartyDTLs">
+            <EntityTypeMapping TypeName="DbModel.PartyDTL">
+              <MappingFragment StoreEntitySet="TB_ADM_PartyDTL">
+                <ScalarProperty Name="Commission" ColumnName="Commission" />
+                <ScalarProperty Name="FK_AgentID" ColumnName="FK_AgentID" />
+                <ScalarProperty Name="FK_StateCode" ColumnName="FK_StateCode" />
+                <ScalarProperty Name="PartyImage" ColumnName="PartyImage" />
+                <ScalarProperty Name="OBDate" ColumnName="OBDate" />
+                <ScalarProperty Name="ShippingAddress3" ColumnName="ShippingAddress3" />
+                <ScalarProperty Name="ShippingAddress2" ColumnName="ShippingAddress2" />
+                <ScalarProperty Name="PartyGroup" ColumnName="PartyGroup" />
+                <ScalarProperty Name="IFSCCode" ColumnName="IFSCCode" />
+                <ScalarProperty Name="BankAccountNo" ColumnName="BankAccountNo" />
+                <ScalarProperty Name="BankAccountName" ColumnName="BankAccountName" />
+                <ScalarProperty Name="BankName" ColumnName="BankName" />
+                <ScalarProperty Name="userfield4" ColumnName="userfield4" />
+                <ScalarProperty Name="userField3" ColumnName="userField3" />
+                <ScalarProperty Name="UserField2" ColumnName="UserField2" />
+                <ScalarProperty Name="UserField1" ColumnName="UserField1" />
+                <ScalarProperty Name="Tax3No" ColumnName="Tax3No" />
+                <ScalarProperty Name="Tax2No" ColumnName="Tax2No" />
+                <ScalarProperty Name="Tax1No" ColumnName="Tax1No" />
+                <ScalarProperty Name="FK_EmployeeSalesRep" ColumnName="FK_EmployeeSalesRep" />
+                <ScalarProperty Name="DiscountPercentage" ColumnName="DiscountPercentage" />
+                <ScalarProperty Name="MinimumBalance" ColumnName="MinimumBalance" />
+                <ScalarProperty Name="DueDays" ColumnName="DueDays" />
+                <ScalarProperty Name="DayLimit" ColumnName="DayLimit" />
+                <ScalarProperty Name="CreditLimit" ColumnName="CreditLimit" />
+                <ScalarProperty Name="FK_Multirate" ColumnName="FK_Multirate" />
+                <ScalarProperty Name="FK_MVCustomerType" ColumnName="FK_MVCustomerType" />
+                <ScalarProperty Name="FK_MVOBType" ColumnName="FK_MVOBType" />
+                <ScalarProperty Name="OpeningBalance" ColumnName="OpeningBalance" />
+                <ScalarProperty Name="ShippingRemarks" ColumnName="ShippingRemarks" />
+                <ScalarProperty Name="ShippingCountry" ColumnName="ShippingCountry" />
+                <ScalarProperty Name="ShippingPhoneNumber" ColumnName="ShippingPhoneNumber" />
+                <ScalarProperty Name="ShippingAddress1" ColumnName="ShippingAddress1" />
+                <ScalarProperty Name="ShippingContactPerson" ColumnName="ShippingContactPerson" />
+                <ScalarProperty Name="Country" ColumnName="Country" />
+                <ScalarProperty Name="State" ColumnName="State" />
+                <ScalarProperty Name="FK_PartyID" ColumnName="FK_PartyID" />
+                <ScalarProperty Name="Email" ColumnName="Email" />
+                <ScalarProperty Name="MobileNumber" ColumnName="MobileNumber" />
+                <ScalarProperty Name="TelephoneNumber" ColumnName="TelephoneNumber" />
+                <ScalarProperty Name="PostalCode" ColumnName="PostalCode" />
+                <ScalarProperty Name="City" ColumnName="City" />
+                <ScalarProperty Name="Address3" ColumnName="Address3" />
+                <ScalarProperty Name="Address2" ColumnName="Address2" />
+                <ScalarProperty Name="Address1" ColumnName="Address1" />
+                <ScalarProperty Name="ContactPerson" ColumnName="ContactPerson" />
+                <ScalarProperty Name="LocationID" ColumnName="LocationID" />
+                <ScalarProperty Name="LoginUserID" ColumnName="LoginUserID" />
+                <ScalarProperty Name="ContextID" ColumnName="ContextID" />
+                <ScalarProperty Name="ModifiedDate" ColumnName="ModifiedDate" />
+                <ScalarProperty Name="CreatedDate" ColumnName="CreatedDate" />
+                <ScalarProperty Name="cAction" ColumnName="cAction" />
+                <ScalarProperty Name="iVersion" ColumnName="iVersion" />
+                <ScalarProperty Name="id" ColumnName="id" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="Products">
+            <EntityTypeMapping TypeName="DbModel.Product">
+              <MappingFragment StoreEntitySet="TB_ADM_Product">
+                <ScalarProperty Name="MenuItem" ColumnName="MenuItem" />
+                <ScalarProperty Name="POSFavourite" ColumnName="POSFavourite" />
+                <ScalarProperty Name="FK_Family" ColumnName="FK_Family" />
+                <ScalarProperty Name="Serialized" ColumnName="Serialized" />
+                <ScalarProperty Name="InterNationalBarcode" ColumnName="InterNationalBarcode" />
+                <ScalarProperty Name="Status" ColumnName="Status" />
+                <ScalarProperty Name="FK_ProductGroupID" ColumnName="FK_ProductGroupID" />
+                <ScalarProperty Name="Description" ColumnName="Description" />
+                <ScalarProperty Name="Name" ColumnName="Name" />
+                <ScalarProperty Name="Code" ColumnName="Code" />
+                <ScalarProperty Name="LocationID" ColumnName="LocationID" />
+                <ScalarProperty Name="LoginUserID" ColumnName="LoginUserID" />
+                <ScalarProperty Name="ContextID" ColumnName="ContextID" />
+                <ScalarProperty Name="ModifiedDate" ColumnName="ModifiedDate" />
+                <ScalarProperty Name="CreatedDate" ColumnName="CreatedDate" />
+                <ScalarProperty Name="cAction" ColumnName="cAction" />
+                <ScalarProperty Name="iVersion" ColumnName="iVersion" />
+                <ScalarProperty Name="id" ColumnName="id" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="ProductGroups">
+            <EntityTypeMapping TypeName="DbModel.ProductGroup">
+              <MappingFragment StoreEntitySet="TB_ADM_ProductGroup">
+                <ScalarProperty Name="HSNCode" ColumnName="HSNCode" />
+                <ScalarProperty Name="PrinterName" ColumnName="PrinterName" />
+                <ScalarProperty Name="FK_Under" ColumnName="FK_Under" />
+                <ScalarProperty Name="Name" ColumnName="Name" />
+                <ScalarProperty Name="Code" ColumnName="Code" />
+                <ScalarProperty Name="LocationID" ColumnName="LocationID" />
+                <ScalarProperty Name="LoginUserID" ColumnName="LoginUserID" />
+                <ScalarProperty Name="ContextID" ColumnName="ContextID" />
+                <ScalarProperty Name="ModifiedDate" ColumnName="ModifiedDate" />
+                <ScalarProperty Name="CreatedDate" ColumnName="CreatedDate" />
+                <ScalarProperty Name="cAction" ColumnName="cAction" />
+                <ScalarProperty Name="iVersion" ColumnName="iVersion" />
+                <ScalarProperty Name="id" ColumnName="id" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="ProductUnits">
+            <EntityTypeMapping TypeName="DbModel.ProductUnits">
+              <MappingFragment StoreEntitySet="TB_ADM_ProductUnits">
+                <ScalarProperty Name="RevCF" ColumnName="RevCF" />
+                <ScalarProperty Name="CF" ColumnName="CF" />
+                <ScalarProperty Name="isBaseUnit" ColumnName="isBaseUnit" />
+                <ScalarProperty Name="FK_ProductID" ColumnName="FK_ProductID" />
+                <ScalarProperty Name="Name" ColumnName="Name" />
+                <ScalarProperty Name="ShortName" ColumnName="ShortName" />
+                <ScalarProperty Name="LocationID" ColumnName="LocationID" />
+                <ScalarProperty Name="LoginUserID" ColumnName="LoginUserID" />
+                <ScalarProperty Name="ContextID" ColumnName="ContextID" />
+                <ScalarProperty Name="ModifiedDate" ColumnName="ModifiedDate" />
+                <ScalarProperty Name="CreatedDate" ColumnName="CreatedDate" />
+                <ScalarProperty Name="cAction" ColumnName="cAction" />
+                <ScalarProperty Name="iVersion" ColumnName="iVersion" />
+                <ScalarProperty Name="id" ColumnName="id" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="SalesOrderDTLs">
+            <EntityTypeMapping TypeName="DbModel.SalesOrderDTL">
+              <MappingFragment StoreEntitySet="TB_ANI_SalesOrderDTL">
+                <ScalarProperty Name="InclAddnlAmount" ColumnName="InclAddnlAmount" />
+                <ScalarProperty Name="AddnlAmount" ColumnName="AddnlAmount" />
+                <ScalarProperty Name="FK_GSTSlabID" ColumnName="FK_GSTSlabID" />
+                <ScalarProperty Name="FK_ExciseSlabID" ColumnName="FK_ExciseSlabID" />
+                <ScalarProperty Name="FK_DiscountSlabID" ColumnName="FK_DiscountSlabID" />
+                <ScalarProperty Name="FK_VATSlabID" ColumnName="FK_VATSlabID" />
+                <ScalarProperty Name="FK_AddnlTaxSlabID" ColumnName="FK_AddnlTaxSlabID" />
+                <ScalarProperty Name="FK_TAX3SlabID" ColumnName="FK_TAX3SlabID" />
+                <ScalarProperty Name="FK_TAX2SlabID" ColumnName="FK_TAX2SlabID" />
+                <ScalarProperty Name="FK_TAX1SlabID" ColumnName="FK_TAX1SlabID" />
+                <ScalarProperty Name="FK_SalesManID" ColumnName="FK_SalesManID" />
+                <ScalarProperty Name="FreeQty" ColumnName="FreeQty" />
+                <ScalarProperty Name="AddnlDiscPerc" ColumnName="AddnlDiscPerc" />
+                <ScalarProperty Name="DiscountPerc" ColumnName="DiscountPerc" />
+                <ScalarProperty Name="NetAmount" ColumnName="NetAmount" />
+                <ScalarProperty Name="InclusiveRate" ColumnName="InclusiveRate" />
+                <ScalarProperty Name="AddnlTaxAmount" ColumnName="AddnlTaxAmount" />
+                <ScalarProperty Name="AddnlTaxPerc" ColumnName="AddnlTaxPerc" />
+                <ScalarProperty Name="Tax3Amount" ColumnName="Tax3Amount" />
+                <ScalarProperty Name="Tax3Perc" ColumnName="Tax3Perc" />
+                <ScalarProperty Name="Tax2Amount" ColumnName="Tax2Amount" />
+                <ScalarProperty Name="Tax2Perc" ColumnName="Tax2Perc" />
+                <ScalarProperty Name="Tax1Amount" ColumnName="Tax1Amount" />
+                <ScalarProperty Name="Tax1Perc" ColumnName="Tax1Perc" />
+                <ScalarProperty Name="ExciseAmount" ColumnName="ExciseAmount" />
+                <ScalarProperty Name="ExcisePerc" ColumnName="ExcisePerc" />
+                <ScalarProperty Name="VATAmount" ColumnName="VATAmount" />
+                <ScalarProperty Name="VATPerc" ColumnName="VATPerc" />
+                <ScalarProperty Name="IGSTAmount" ColumnName="IGSTAmount" />
+                <ScalarProperty Name="IGSTPerc" ColumnName="IGSTPerc" />
+                <ScalarProperty Name="SGSTAmount" ColumnName="SGSTAmount" />
+                <ScalarProperty Name="SGSTPerc" ColumnName="SGSTPerc" />
+                <ScalarProperty Name="CGSTAmount" ColumnName="CGSTAmount" />
+                <ScalarProperty Name="CGSTPerc" ColumnName="CGSTPerc" />
+                <ScalarProperty Name="TaxableAmount" ColumnName="TaxableAmount" />
+                <ScalarProperty Name="AddnlDiscount" ColumnName="AddnlDiscount" />
+                <ScalarProperty Name="SpcialDiscount" ColumnName="SpcialDiscount" />
+                <ScalarProperty Name="SlabDiscount" ColumnName="SlabDiscount" />
+                <ScalarProperty Name="SlabDiscountPerc" ColumnName="SlabDiscountPerc" />
+                <ScalarProperty Name="Amount" ColumnName="Amount" />
+                <ScalarProperty Name="Qty" ColumnName="Qty" />
+                <ScalarProperty Name="Rate" ColumnName="Rate" />
+                <ScalarProperty Name="UserType4" ColumnName="UserType4" />
+                <ScalarProperty Name="UserType3" ColumnName="UserType3" />
+                <ScalarProperty Name="UserType2" ColumnName="UserType2" />
+                <ScalarProperty Name="UserType1" ColumnName="UserType1" />
+                <ScalarProperty Name="FK_RateID" ColumnName="FK_RateID" />
+                <ScalarProperty Name="FK_UnitID" ColumnName="FK_UnitID" />
+                <ScalarProperty Name="FK_BatchID" ColumnName="FK_BatchID" />
+                <ScalarProperty Name="ItemNote" ColumnName="ItemNote" />
+                <ScalarProperty Name="FK_ProductID" ColumnName="FK_ProductID" />
+                <ScalarProperty Name="FK_SalesOrderHDRID" ColumnName="FK_SalesOrderHDRID" />
+                <ScalarProperty Name="SlNo" ColumnName="SlNo" />
+                <ScalarProperty Name="LocationID" ColumnName="LocationID" />
+                <ScalarProperty Name="LoginUserID" ColumnName="LoginUserID" />
+                <ScalarProperty Name="ContextID" ColumnName="ContextID" />
+                <ScalarProperty Name="ModifiedDate" ColumnName="ModifiedDate" />
+                <ScalarProperty Name="CreatedDate" ColumnName="CreatedDate" />
+                <ScalarProperty Name="cAction" ColumnName="cAction" />
+                <ScalarProperty Name="iVersion" ColumnName="iVersion" />
+                <ScalarProperty Name="id" ColumnName="id" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="SalesOrderHDRs">
+            <EntityTypeMapping TypeName="DbModel.SalesOrderHDR">
+              <MappingFragment StoreEntitySet="TB_ANI_SalesOrderHDR">
+                <ScalarProperty Name="VANSalesVoucherNo" ColumnName="VANSalesVoucherNo" />
+                <ScalarProperty Name="FinancialPeriodID" ColumnName="FinancialPeriodID" />
+                <ScalarProperty Name="Attachment3" ColumnName="Attachment3" />
+                <ScalarProperty Name="Attachment2" ColumnName="Attachment2" />
+                <ScalarProperty Name="Attachment1" ColumnName="Attachment1" />
+                <ScalarProperty Name="ShippingPhoneNumber" ColumnName="ShippingPhoneNumber" />
+                <ScalarProperty Name="ShippingRemarks" ColumnName="ShippingRemarks" />
+                <ScalarProperty Name="FK_MVCountryID" ColumnName="FK_MVCountryID" />
+                <ScalarProperty Name="ShippingAddress3" ColumnName="ShippingAddress3" />
+                <ScalarProperty Name="ShippingAddress2" ColumnName="ShippingAddress2" />
+                <ScalarProperty Name="ShippingAddress1" ColumnName="ShippingAddress1" />
+                <ScalarProperty Name="ShippingContactPerson" ColumnName="ShippingContactPerson" />
+                <ScalarProperty Name="Notes" ColumnName="Notes" />
+                <ScalarProperty Name="Note5" ColumnName="Note5" />
+                <ScalarProperty Name="Note4" ColumnName="Note4" />
+                <ScalarProperty Name="Note3" ColumnName="Note3" />
+                <ScalarProperty Name="Note2" ColumnName="Note2" />
+                <ScalarProperty Name="Note1" ColumnName="Note1" />
+                <ScalarProperty Name="DocThru" ColumnName="DocThru" />
+                <ScalarProperty Name="Cases" ColumnName="Cases" />
+                <ScalarProperty Name="RRMRNO" ColumnName="RRMRNO" />
+                <ScalarProperty Name="Transport" ColumnName="Transport" />
+                <ScalarProperty Name="Mode" ColumnName="Mode" />
+                <ScalarProperty Name="FK_StateCode" ColumnName="FK_StateCode" />
+                <ScalarProperty Name="DeliveryDate" ColumnName="DeliveryDate" />
+                <ScalarProperty Name="PartyBalance" ColumnName="PartyBalance" />
+                <ScalarProperty Name="CashReceivedAmount" ColumnName="CashReceivedAmount" />
+                <ScalarProperty Name="CardNumber" ColumnName="CardNumber" />
+                <ScalarProperty Name="MobileNumber" ColumnName="MobileNumber" />
+                <ScalarProperty Name="FK_DoctorID" ColumnName="FK_DoctorID" />
+                <ScalarProperty Name="FK_AgentID" ColumnName="FK_AgentID" />
+                <ScalarProperty Name="FK_SalesmanID" ColumnName="FK_SalesmanID" />
+                <ScalarProperty Name="Cancelled" ColumnName="Cancelled" />
+                <ScalarProperty Name="AddnlRoundoff" ColumnName="AddnlRoundoff" />
+                <ScalarProperty Name="GrandTotal" ColumnName="GrandTotal" />
+                <ScalarProperty Name="AddnlDiscount" ColumnName="AddnlDiscount" />
+                <ScalarProperty Name="AddnlDiscountPerc" ColumnName="AddnlDiscountPerc" />
+                <ScalarProperty Name="Sanctioned" ColumnName="Sanctioned" />
+                <ScalarProperty Name="FK_VoucherHdrID" ColumnName="FK_VoucherHdrID" />
+                <ScalarProperty Name="FK_SalesType" ColumnName="FK_SalesType" />
+                <ScalarProperty Name="InvoiceDate" ColumnName="InvoiceDate" />
+                <ScalarProperty Name="Remarks" ColumnName="Remarks" />
+                <ScalarProperty Name="PartysName" ColumnName="PartysName" />
+                <ScalarProperty Name="DueDays" ColumnName="DueDays" />
+                <ScalarProperty Name="ExRate" ColumnName="ExRate" />
+                <ScalarProperty Name="FK_CurrencyHdrID" ColumnName="FK_CurrencyHdrID" />
+                <ScalarProperty Name="FK_SalesAccountID" ColumnName="FK_SalesAccountID" />
+                <ScalarProperty Name="FK_CashAccountID" ColumnName="FK_CashAccountID" />
+                <ScalarProperty Name="FK_DepoBranchID" ColumnName="FK_DepoBranchID" />
+                <ScalarProperty Name="VoucherDate" ColumnName="VoucherDate" />
+                <ScalarProperty Name="VoucherNo" ColumnName="VoucherNo" />
+                <ScalarProperty Name="LocationID" ColumnName="LocationID" />
+                <ScalarProperty Name="LoginUserID" ColumnName="LoginUserID" />
+                <ScalarProperty Name="ContextID" ColumnName="ContextID" />
+                <ScalarProperty Name="ModifiedDate" ColumnName="ModifiedDate" />
+                <ScalarProperty Name="CreatedDate" ColumnName="CreatedDate" />
+                <ScalarProperty Name="cAction" ColumnName="cAction" />
+                <ScalarProperty Name="iVersion" ColumnName="iVersion" />
+                <ScalarProperty Name="id" ColumnName="id" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="MasterTypes">
+            <EntityTypeMapping TypeName="DbModel.MasterType">
+              <MappingFragment StoreEntitySet="TB_ADM_MasterType">
+                <ScalarProperty Name="isUserDefined" ColumnName="isUserDefined" />
+                <ScalarProperty Name="Description" ColumnName="Description" />
+                <ScalarProperty Name="Name" ColumnName="Name" />
+                <ScalarProperty Name="LocationID" ColumnName="LocationID" />
+                <ScalarProperty Name="LoginUserID" ColumnName="LoginUserID" />
+                <ScalarProperty Name="ContextID" ColumnName="ContextID" />
+                <ScalarProperty Name="ModifiedDate" ColumnName="ModifiedDate" />
+                <ScalarProperty Name="CreatedDate" ColumnName="CreatedDate" />
+                <ScalarProperty Name="cAction" ColumnName="cAction" />
+                <ScalarProperty Name="iVersion" ColumnName="iVersion" />
+                <ScalarProperty Name="id" ColumnName="id" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="MasterValues">
+            <EntityTypeMapping TypeName="DbModel.MasterValue">
+              <MappingFragment StoreEntitySet="TB_ADM_MasterValue">
+                <ScalarProperty Name="FK_MasterTypeID" ColumnName="FK_MasterTypeID" />
+                <ScalarProperty Name="isUserDefined" ColumnName="isUserDefined" />
+                <ScalarProperty Name="Description" ColumnName="Description" />
+                <ScalarProperty Name="Name" ColumnName="Name" />
+                <ScalarProperty Name="LocationID" ColumnName="LocationID" />
+                <ScalarProperty Name="LoginUserID" ColumnName="LoginUserID" />
+                <ScalarProperty Name="ContextID" ColumnName="ContextID" />
+                <ScalarProperty Name="ModifiedDate" ColumnName="ModifiedDate" />
+                <ScalarProperty Name="CreatedDate" ColumnName="CreatedDate" />
+                <ScalarProperty Name="cAction" ColumnName="cAction" />
+                <ScalarProperty Name="iVersion" ColumnName="iVersion" />
+                <ScalarProperty Name="id" ColumnName="id" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="AccountGroups">
+            <EntityTypeMapping TypeName="DbModel.AccountGroup">
+              <MappingFragment StoreEntitySet="TB_ANI_AccountGroup">
+                <ScalarProperty Name="ExternalID" ColumnName="ExternalID" />
+                <ScalarProperty Name="GroupName2" ColumnName="GroupName2" />
+                <ScalarProperty Name="BuiltIn" ColumnName="BuiltIn" />
+                <ScalarProperty Name="Status" ColumnName="Status" />
+                <ScalarProperty Name="Under" ColumnName="Under" />
+                <ScalarProperty Name="GroupName" ColumnName="GroupName" />
+                <ScalarProperty Name="Code" ColumnName="Code" />
+                <ScalarProperty Name="LocationID" ColumnName="LocationID" />
+                <ScalarProperty Name="LoginUserID" ColumnName="LoginUserID" />
+                <ScalarProperty Name="ContextID" ColumnName="ContextID" />
+                <ScalarProperty Name="ModifiedDate" ColumnName="ModifiedDate" />
+                <ScalarProperty Name="CreatedDate" ColumnName="CreatedDate" />
+                <ScalarProperty Name="cAction" ColumnName="cAction" />
+                <ScalarProperty Name="iVersion" ColumnName="iVersion" />
+                <ScalarProperty Name="id" ColumnName="id" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="AccountLedgers">
+            <EntityTypeMapping TypeName="DbModel.AccountLedger">
+              <MappingFragment StoreEntitySet="TB_ANI_AccountLedger">
+                <ScalarProperty Name="FK_MVOBType" ColumnName="FK_MVOBType" />
+                <ScalarProperty Name="OpeningBalance" ColumnName="OpeningBalance" />
+                <ScalarProperty Name="FK_VoucherHDRID" ColumnName="FK_VoucherHDRID" />
+                <ScalarProperty Name="ExternalID" ColumnName="ExternalID" />
+                <ScalarProperty Name="LedgerName2" ColumnName="LedgerName2" />
+                <ScalarProperty Name="TaxRate" ColumnName="TaxRate" />
+                <ScalarProperty Name="TaxableAccount" ColumnName="TaxableAccount" />
+                <ScalarProperty Name="TaxAccount" ColumnName="TaxAccount" />
+                <ScalarProperty Name="DisplayPosition" ColumnName="DisplayPosition" />
+                <ScalarProperty Name="ExRate" ColumnName="ExRate" />
+                <ScalarProperty Name="FK_CurrencyHDRID" ColumnName="FK_CurrencyHDRID" />
+                <ScalarProperty Name="BuiltIn" ColumnName="BuiltIn" />
+                <ScalarProperty Name="FK_AccountGroupID" ColumnName="FK_AccountGroupID" />
+                <ScalarProperty Name="Status" ColumnName="Status" />
+                <ScalarProperty Name="LedgerName" ColumnName="LedgerName" />
+                <ScalarProperty Name="LedgerCode" ColumnName="LedgerCode" />
+                <ScalarProperty Name="LocationID" ColumnName="LocationID" />
+                <ScalarProperty Name="LoginUserID" ColumnName="LoginUserID" />
+                <ScalarProperty Name="ContextID" ColumnName="ContextID" />
+                <ScalarProperty Name="ModifiedDate" ColumnName="ModifiedDate" />
+                <ScalarProperty Name="CreatedDate" ColumnName="CreatedDate" />
+                <ScalarProperty Name="cAction" ColumnName="cAction" />
+                <ScalarProperty Name="iVersion" ColumnName="iVersion" />
+                <ScalarProperty Name="id" ColumnName="id" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="FinanPeriods">
+            <EntityTypeMapping TypeName="DbModel.FinanPeriod">
+              <MappingFragment StoreEntitySet="TB_ADM_FinanPeriod">
+                <ScalarProperty Name="Status" ColumnName="Status" />
+                <ScalarProperty Name="ToDate" ColumnName="ToDate" />
+                <ScalarProperty Name="FromDate" ColumnName="FromDate" />
+                <ScalarProperty Name="Description" ColumnName="Description" />
+                <ScalarProperty Name="Name" ColumnName="Name" />
+                <ScalarProperty Name="LocationID" ColumnName="LocationID" />
+                <ScalarProperty Name="LoginUserID" ColumnName="LoginUserID" />
+                <ScalarProperty Name="ContextID" ColumnName="ContextID" />
+                <ScalarProperty Name="ModifiedDate" ColumnName="ModifiedDate" />
+                <ScalarProperty Name="CreatedDate" ColumnName="CreatedDate" />
+                <ScalarProperty Name="cAction" ColumnName="cAction" />
+                <ScalarProperty Name="iVersion" ColumnName="iVersion" />
+                <ScalarProperty Name="id" ColumnName="id" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+        </EntityContainerMapping>
+      </Mapping>
+    </edmx:Mappings>
+  </edmx:Runtime>
+  <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <Connection>
+      <DesignerInfoPropertySet>
+        <DesignerProperty Name="MetadataArtifactProcessing" Value="EmbedInOutputAssembly" />
+      </DesignerInfoPropertySet>
+    </Connection>
+    <Options>
+      <DesignerInfoPropertySet>
+        <DesignerProperty Name="ValidateOnBuild" Value="true" />
+        <DesignerProperty Name="EnablePluralization" Value="true" />
+        <DesignerProperty Name="IncludeForeignKeysInModel" Value="true" />
+        <DesignerProperty Name="UseLegacyProvider" Value="true" />
+        <DesignerProperty Name="CodeGenerationStrategy" Value="Default" />
+      </DesignerInfoPropertySet>
+    </Options>
+    <!-- Diagram content (shape and connector positions) -->
+    <Diagrams></Diagrams>
+  </Designer>
+</edmx:Edmx>

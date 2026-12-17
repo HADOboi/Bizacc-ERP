@@ -1,0 +1,519 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="txtMaximumLimit.Location" type="System.Drawing.Point, System.Drawing">
+    <value>726, 27</value>
+  </data>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="atLabel7.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="atLabel7.Location" type="System.Drawing.Point, System.Drawing">
+    <value>657, 29</value>
+  </data>
+  <data name="txtReOrderLimit.Location" type="System.Drawing.Point, System.Drawing">
+    <value>453, 27</value>
+  </data>
+  <data name="atLabel6.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="atLabel6.Location" type="System.Drawing.Point, System.Drawing">
+    <value>324, 29</value>
+  </data>
+  <data name="atLabel6.Size" type="System.Drawing.Size, System.Drawing">
+    <value>123, 15</value>
+  </data>
+  <data name="atLabel6.Text" xml:space="preserve">
+    <value>réapprovisionnement</value>
+  </data>
+  <data name="txtMinLimit.Location" type="System.Drawing.Point, System.Drawing">
+    <value>125, 27</value>
+  </data>
+  <data name="atLabel5.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="atLabel5.Location" type="System.Drawing.Point, System.Drawing">
+    <value>59, 29</value>
+  </data>
+  <data name="GrpStockLevel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>983, 360</value>
+  </data>
+  <data name="GrpStockLevel.Text" xml:space="preserve">
+    <value>Niveau de stock</value>
+  </data>
+  <data name="comboBoxExt2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>856, 25</value>
+  </data>
+  <data name="comboBoxExt2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>109, 23</value>
+  </data>
+  <data name="comboBoxExt1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>527, 25</value>
+  </data>
+  <data name="comboBoxExt1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>109, 23</value>
+  </data>
+  <data name="atLabel10.Location" type="System.Drawing.Point, System.Drawing">
+    <value>640, 28</value>
+  </data>
+  <data name="atLabel10.Size" type="System.Drawing.Size, System.Drawing">
+    <value>210, 15</value>
+  </data>
+  <data name="atLabel10.Text" xml:space="preserve">
+    <value>Unité supplémentaire dans le rapport</value>
+  </data>
+  <data name="atLabel9.Location" type="System.Drawing.Point, System.Drawing">
+    <value>403, 28</value>
+  </data>
+  <data name="atLabel9.Size" type="System.Drawing.Size, System.Drawing">
+    <value>121, 15</value>
+  </data>
+  <data name="atLabel9.Text" xml:space="preserve">
+    <value>Unité dans le rapport</value>
+  </data>
+  <data name="cmbSaleUnit.Location" type="System.Drawing.Point, System.Drawing">
+    <value>288, 25</value>
+  </data>
+  <data name="cmbSaleUnit.Size" type="System.Drawing.Size, System.Drawing">
+    <value>109, 23</value>
+  </data>
+  <data name="atLabel34.Location" type="System.Drawing.Point, System.Drawing">
+    <value>201, 28</value>
+  </data>
+  <data name="atLabel34.Size" type="System.Drawing.Size, System.Drawing">
+    <value>85, 15</value>
+  </data>
+  <data name="atLabel34.Text" xml:space="preserve">
+    <value>Unité de vente</value>
+  </data>
+  <data name="atLabel33.Location" type="System.Drawing.Point, System.Drawing">
+    <value>6, 28</value>
+  </data>
+  <data name="atLabel33.Size" type="System.Drawing.Size, System.Drawing">
+    <value>79, 15</value>
+  </data>
+  <data name="atLabel33.Text" xml:space="preserve">
+    <value>Unité d'achat</value>
+  </data>
+  <data name="cmbPurUnit.Location" type="System.Drawing.Point, System.Drawing">
+    <value>86, 25</value>
+  </data>
+  <data name="cmbPurUnit.Size" type="System.Drawing.Size, System.Drawing">
+    <value>109, 23</value>
+  </data>
+  <data name="grpDefaultUnit.Size" type="System.Drawing.Size, System.Drawing">
+    <value>983, 54</value>
+  </data>
+  <data name="grpDefaultUnit.Text" xml:space="preserve">
+    <value>Unité par défaut</value>
+  </data>
+  <data name="col_BatchName.HeaderText" xml:space="preserve">
+    <value>Nom de fournées</value>
+  </data>
+  <data name="col_ManufDate.HeaderText" xml:space="preserve">
+    <value>Date de fabrication</value>
+  </data>
+  <data name="col_ExpiryDate.HeaderText" xml:space="preserve">
+    <value>Date de péremption</value>
+  </data>
+  <data name="dgBatches.Size" type="System.Drawing.Size, System.Drawing">
+    <value>960, 122</value>
+  </data>
+  <data name="grpBatches.Size" type="System.Drawing.Size, System.Drawing">
+    <value>983, 151</value>
+  </data>
+  <data name="grpBatches.Text" xml:space="preserve">
+    <value>Lot</value>
+  </data>
+  <data name="col_UnitShortName.HeaderText" xml:space="preserve">
+    <value>Unité</value>
+  </data>
+  <data name="col_isBaseUnit.HeaderText" xml:space="preserve">
+    <value>Unité de base</value>
+  </data>
+  <data name="col_CF.HeaderText" xml:space="preserve">
+    <value>Facteur de conversion</value>
+  </data>
+  <data name="col_RevCF.HeaderText" xml:space="preserve">
+    <value>Facteur de conversion inverse</value>
+  </data>
+  <data name="dgUnits.Size" type="System.Drawing.Size, System.Drawing">
+    <value>960, 126</value>
+  </data>
+  <data name="grpUnits.Size" type="System.Drawing.Size, System.Drawing">
+    <value>983, 153</value>
+  </data>
+  <data name="grpUnits.Text" xml:space="preserve">
+    <value>Unités</value>
+  </data>
+  <data name="col_MVTransactionType.HeaderText" xml:space="preserve">
+    <value>Type de transaction</value>
+  </data>
+  <data name="col_SlabType.HeaderText" xml:space="preserve">
+    <value>Type de règles</value>
+  </data>
+  <data name="col_Slab.HeaderText" xml:space="preserve">
+    <value>Règles</value>
+  </data>
+  <data name="dgProductSlab.Size" type="System.Drawing.Size, System.Drawing">
+    <value>959, 331</value>
+  </data>
+  <data name="GrpProductSlab.Size" type="System.Drawing.Size, System.Drawing">
+    <value>974, 358</value>
+  </data>
+  <data name="GrpProductSlab.Text" xml:space="preserve">
+    <value>Règles appliquées au produits</value>
+  </data>
+  <data name="col_PratesBatchID.HeaderText" xml:space="preserve">
+    <value>Lot</value>
+  </data>
+  <data name="col_PrateUnit.HeaderText" xml:space="preserve">
+    <value>Unité</value>
+  </data>
+  <data name="col_prateMultiRate.HeaderText" xml:space="preserve">
+    <value>Différent prix</value>
+  </data>
+  <data name="col_UserType1.HeaderText" xml:space="preserve">
+    <value>Information libre 1</value>
+  </data>
+  <data name="col_UserType2.HeaderText" xml:space="preserve">
+    <value>Information libre 2</value>
+  </data>
+  <data name="col_UserType3.HeaderText" xml:space="preserve">
+    <value>Information libre 3</value>
+  </data>
+  <data name="col_UserType4.HeaderText" xml:space="preserve">
+    <value>Information libre 4</value>
+  </data>
+  <data name="col_PurchaseRate.HeaderText" xml:space="preserve">
+    <value>Prix d'achat</value>
+  </data>
+  <data name="col_SalesRate.HeaderText" xml:space="preserve">
+    <value>Prix de vente</value>
+  </data>
+  <data name="col_MRPRate.HeaderText" xml:space="preserve">
+    <value>Prix de vente maximum</value>
+  </data>
+  <data name="col_MinimumSalesRate.HeaderText" xml:space="preserve">
+    <value>Prix de vente minimal</value>
+  </data>
+  <data name="col_BarCode.HeaderText" xml:space="preserve">
+    <value>Code à barre</value>
+  </data>
+  <data name="dgProductRates.Size" type="System.Drawing.Size, System.Drawing">
+    <value>959, 331</value>
+  </data>
+  <data name="GrpProductRates.Size" type="System.Drawing.Size, System.Drawing">
+    <value>983, 360</value>
+  </data>
+  <data name="GrpProductRates.Text" xml:space="preserve">
+    <value>Tarifs de produits</value>
+  </data>
+  <data name="txtUserField4.Size" type="System.Drawing.Size, System.Drawing">
+    <value>841, 21</value>
+  </data>
+  <data name="lblUserField1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>6, 28</value>
+  </data>
+  <data name="lblUserField1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>106, 15</value>
+  </data>
+  <data name="lblUserField1.Text" xml:space="preserve">
+    <value>Information libre 1</value>
+  </data>
+  <data name="txtUserField2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>841, 21</value>
+  </data>
+  <data name="lblAddress3.Location" type="System.Drawing.Point, System.Drawing">
+    <value>6, 88</value>
+  </data>
+  <data name="lblAddress3.Size" type="System.Drawing.Size, System.Drawing">
+    <value>106, 15</value>
+  </data>
+  <data name="lblAddress3.Text" xml:space="preserve">
+    <value>Information libre 4</value>
+  </data>
+  <data name="txtUserField3.Size" type="System.Drawing.Size, System.Drawing">
+    <value>841, 21</value>
+  </data>
+  <data name="lblUserField3.Location" type="System.Drawing.Point, System.Drawing">
+    <value>6, 68</value>
+  </data>
+  <data name="lblUserField3.Size" type="System.Drawing.Size, System.Drawing">
+    <value>106, 15</value>
+  </data>
+  <data name="lblUserField3.Text" xml:space="preserve">
+    <value>Information libre 3</value>
+  </data>
+  <data name="txtUserField1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>841, 21</value>
+  </data>
+  <data name="lblUserField2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>6, 48</value>
+  </data>
+  <data name="lblUserField2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>106, 15</value>
+  </data>
+  <data name="lblUserField2.Text" xml:space="preserve">
+    <value>Information libre 2</value>
+  </data>
+  <data name="GrpUserFields.Size" type="System.Drawing.Size, System.Drawing">
+    <value>983, 360</value>
+  </data>
+  <data name="GrpUserFields.Text" xml:space="preserve">
+    <value>Information libre</value>
+  </data>
+  <data name="chkWeighingScale.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="chkWeighingScale.Location" type="System.Drawing.Point, System.Drawing">
+    <value>252, 108</value>
+  </data>
+  <data name="chkWeighingScale.Size" type="System.Drawing.Size, System.Drawing">
+    <value>132, 19</value>
+  </data>
+  <data name="chkWeighingScale.Text" xml:space="preserve">
+    <value>Balance de pesage</value>
+  </data>
+  <data name="chkNonStockItem.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="chkNonStockItem.Size" type="System.Drawing.Size, System.Drawing">
+    <value>121, 19</value>
+  </data>
+  <data name="chkNonStockItem.Text" xml:space="preserve">
+    <value>Article non stocké</value>
+  </data>
+  <data name="cbProductGroup.Size" type="System.Drawing.Size, System.Drawing">
+    <value>839, 23</value>
+  </data>
+  <data name="atLabel4.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="atLabel4.Location" type="System.Drawing.Point, System.Drawing">
+    <value>15, 86</value>
+  </data>
+  <data name="atLabel4.Size" type="System.Drawing.Size, System.Drawing">
+    <value>104, 15</value>
+  </data>
+  <data name="atLabel4.Text" xml:space="preserve">
+    <value>Nom de la famille</value>
+  </data>
+  <data name="txtCode.Size" type="System.Drawing.Size, System.Drawing">
+    <value>839, 21</value>
+  </data>
+  <data name="txtDescription.Size" type="System.Drawing.Size, System.Drawing">
+    <value>839, 21</value>
+  </data>
+  <data name="atLabel1.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="atLabel1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>83, 25</value>
+  </data>
+  <data name="atLabel3.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="atLabel3.Location" type="System.Drawing.Point, System.Drawing">
+    <value>50, 65</value>
+  </data>
+  <data name="atLabel2.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="atLabel2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>85, 45</value>
+  </data>
+  <data name="atLabel2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>34, 15</value>
+  </data>
+  <data name="atLabel2.Text" xml:space="preserve">
+    <value>Nom</value>
+  </data>
+  <data name="txtProductName.Size" type="System.Drawing.Size, System.Drawing">
+    <value>839, 21</value>
+  </data>
+  <data name="btnUserFileds.Location" type="System.Drawing.Point, System.Drawing">
+    <value>-1, 282</value>
+  </data>
+  <data name="btnUserFileds.Text" xml:space="preserve">
+    <value>Information libre</value>
+  </data>
+  <data name="btnProductRates.Location" type="System.Drawing.Point, System.Drawing">
+    <value>-1, 252</value>
+  </data>
+  <data name="btnProductRates.Text" xml:space="preserve">
+    <value>Tarifs de produits</value>
+  </data>
+  <data name="btnProductSlab.Location" type="System.Drawing.Point, System.Drawing">
+    <value>-1, 216</value>
+  </data>
+  <data name="btnProductSlab.Size" type="System.Drawing.Size, System.Drawing">
+    <value>134, 36</value>
+  </data>
+  <data name="btnProductSlab.Text" xml:space="preserve">
+    <value>Règles appliquées
+au produits</value>
+  </data>
+  <data name="btnUnitandBatches.Location" type="System.Drawing.Point, System.Drawing">
+    <value>-1, 186</value>
+  </data>
+  <data name="btnUnitandBatches.Text" xml:space="preserve">
+    <value>Unité et lots</value>
+  </data>
+  <data name="btnStockLevel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>-1, 156</value>
+  </data>
+  <data name="btnStockLevel.Text" xml:space="preserve">
+    <value>Niveau de stock</value>
+  </data>
+  <data name="btnUpload.Location" type="System.Drawing.Point, System.Drawing">
+    <value>26, 112</value>
+  </data>
+  <data name="btnUpload.Size" type="System.Drawing.Size, System.Drawing">
+    <value>84, 38</value>
+  </data>
+  <data name="btnUpload.Text" xml:space="preserve">
+    <value>Importer une image</value>
+  </data>
+  <data name="atLabel8.Size" type="System.Drawing.Size, System.Drawing">
+    <value>163, 20</value>
+  </data>
+  <data name="atLabel8.Text" xml:space="preserve">
+    <value>Création de produit</value>
+  </data>
+  <data name="lblMandatory1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>75, 25</value>
+  </data>
+  <data name="lblMandatory2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>77, 45</value>
+  </data>
+  <data name="lblMandatory3.Location" type="System.Drawing.Point, System.Drawing">
+    <value>5, 86</value>
+  </data>
+  <data name="GrpProductDetails.Size" type="System.Drawing.Size, System.Drawing">
+    <value>981, 133</value>
+  </data>
+  <data name="GrpProductDetails.Text" xml:space="preserve">
+    <value>détails du produit</value>
+  </data>
+  <data name="$this.Text" xml:space="preserve">
+    <value>Produit</value>
+  </data>
+</root>

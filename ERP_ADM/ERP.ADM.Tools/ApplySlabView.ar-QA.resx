@@ -1,0 +1,519 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="btnSelected.Location" type="System.Drawing.Point, System.Drawing">
+    <value>675, 61</value>
+  </data>
+  <data name="rbtAll.Location" type="System.Drawing.Point, System.Drawing">
+    <value>675, 39</value>
+  </data>
+  <data name="rbtAll.Size" type="System.Drawing.Size, System.Drawing">
+    <value>47, 22</value>
+  </data>
+  <data name="rbtAll.Text" xml:space="preserve">
+    <value>الكل</value>
+  </data>
+  <data name="rbtGroupwise.Location" type="System.Drawing.Point, System.Drawing">
+    <value>458, 39</value>
+  </data>
+  <data name="rbtGroupwise.Size" type="System.Drawing.Size, System.Drawing">
+    <value>110, 22</value>
+  </data>
+  <data name="rbtGroupwise.Text" xml:space="preserve">
+    <value>المجموعة الحكيمة</value>
+  </data>
+  <data name="txtProductName.Location" type="System.Drawing.Point, System.Drawing">
+    <value>16, 21</value>
+  </data>
+  <data name="lblProductName.Location" type="System.Drawing.Point, System.Drawing">
+    <value>354, 21</value>
+  </data>
+  <data name="lblProductName.Size" type="System.Drawing.Size, System.Drawing">
+    <value>57, 18</value>
+  </data>
+  <data name="lblProductName.Text" xml:space="preserve">
+    <value>اسم المنتج</value>
+  </data>
+  <data name="grpProductwise.Location" type="System.Drawing.Point, System.Drawing">
+    <value>293, 72</value>
+  </data>
+  <data name="lblSalesExciseDuty.Location" type="System.Drawing.Point, System.Drawing">
+    <value>191, 309</value>
+  </data>
+  <data name="lblSalesExciseDuty.Text" xml:space="preserve">
+    <value>رسوم الاستهلاك</value>
+  </data>
+  <data name="lblPurExciseDuty.Location" type="System.Drawing.Point, System.Drawing">
+    <value>599, 309</value>
+  </data>
+  <data name="lblPurExciseDuty.Text" xml:space="preserve">
+    <value>رسوم الاستهلاك</value>
+  </data>
+  <data name="lblSalesDiscount.Location" type="System.Drawing.Point, System.Drawing">
+    <value>242, 279</value>
+  </data>
+  <data name="lblSalesDiscount.Size" type="System.Drawing.Size, System.Drawing">
+    <value>31, 18</value>
+  </data>
+  <data name="lblSalesDiscount.Text" xml:space="preserve">
+    <value>خصم</value>
+  </data>
+  <data name="lblSalesAddnlTax.Location" type="System.Drawing.Point, System.Drawing">
+    <value>199, 429</value>
+  </data>
+  <data name="lblSalesAddnlTax.Size" type="System.Drawing.Size, System.Drawing">
+    <value>74, 18</value>
+  </data>
+  <data name="lblSalesAddnlTax.Text" xml:space="preserve">
+    <value>ضريبة إضافية</value>
+  </data>
+  <data name="button4.Location" type="System.Drawing.Point, System.Drawing">
+    <value>157, 266</value>
+  </data>
+  <data name="lblSalesGST.Location" type="System.Drawing.Point, System.Drawing">
+    <value>236, 489</value>
+  </data>
+  <data name="lblPurAddnlTax.Location" type="System.Drawing.Point, System.Drawing">
+    <value>607, 429</value>
+  </data>
+  <data name="lblPurAddnlTax.Size" type="System.Drawing.Size, System.Drawing">
+    <value>74, 18</value>
+  </data>
+  <data name="lblPurAddnlTax.Text" xml:space="preserve">
+    <value>ضريبة إضافية</value>
+  </data>
+  <data name="lblSalesTax3.Location" type="System.Drawing.Point, System.Drawing">
+    <value>220, 399</value>
+  </data>
+  <data name="lblSalesTax3.Size" type="System.Drawing.Size, System.Drawing">
+    <value>53, 18</value>
+  </data>
+  <data name="lblSalesTax3.Text" xml:space="preserve">
+    <value>الضريبة ٣</value>
+  </data>
+  <data name="atLabel4.Location" type="System.Drawing.Point, System.Drawing">
+    <value>249, 239</value>
+  </data>
+  <data name="atLabel4.Size" type="System.Drawing.Size, System.Drawing">
+    <value>78, 20</value>
+  </data>
+  <data name="atLabel4.Text" xml:space="preserve">
+    <value>لوحة المبيعات</value>
+  </data>
+  <data name="lblSalesVAT.Location" type="System.Drawing.Point, System.Drawing">
+    <value>236, 459</value>
+  </data>
+  <data name="lblSalesVAT.Text" xml:space="preserve">
+    <value>ضريبة</value>
+  </data>
+  <data name="lblPurTax3.Location" type="System.Drawing.Point, System.Drawing">
+    <value>628, 399</value>
+  </data>
+  <data name="lblPurTax3.Size" type="System.Drawing.Size, System.Drawing">
+    <value>53, 18</value>
+  </data>
+  <data name="lblPurTax3.Text" xml:space="preserve">
+    <value>الضريبة ٣</value>
+  </data>
+  <data name="lblSalesTax2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>220, 369</value>
+  </data>
+  <data name="lblSalesTax2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>53, 18</value>
+  </data>
+  <data name="lblSalesTax2.Text" xml:space="preserve">
+    <value>الضريبة ٢</value>
+  </data>
+  <data name="button3.Location" type="System.Drawing.Point, System.Drawing">
+    <value>543, 266</value>
+  </data>
+  <data name="cmbSalesDiscount.Location" type="System.Drawing.Point, System.Drawing">
+    <value>32, 275</value>
+  </data>
+  <data name="cmbSalesDiscount.Size" type="System.Drawing.Size, System.Drawing">
+    <value>155, 26</value>
+  </data>
+  <data name="lblPurTax2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>628, 369</value>
+  </data>
+  <data name="lblPurTax2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>53, 18</value>
+  </data>
+  <data name="lblPurTax2.Text" xml:space="preserve">
+    <value>الضريبة ٢</value>
+  </data>
+  <data name="lblSalesTax1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>220, 339</value>
+  </data>
+  <data name="lblSalesTax1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>53, 18</value>
+  </data>
+  <data name="lblSalesTax1.Text" xml:space="preserve">
+    <value>الضريبة ١</value>
+  </data>
+  <data name="atLabel3.Location" type="System.Drawing.Point, System.Drawing">
+    <value>646, 239</value>
+  </data>
+  <data name="atLabel3.Size" type="System.Drawing.Size, System.Drawing">
+    <value>67, 20</value>
+  </data>
+  <data name="atLabel3.Text" xml:space="preserve">
+    <value>شراء بلاطة</value>
+  </data>
+  <data name="cmbSalesGST.Location" type="System.Drawing.Point, System.Drawing">
+    <value>32, 485</value>
+  </data>
+  <data name="cmbSalesGST.Size" type="System.Drawing.Size, System.Drawing">
+    <value>155, 26</value>
+  </data>
+  <data name="lblPurTax1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>628, 339</value>
+  </data>
+  <data name="lblPurTax1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>53, 18</value>
+  </data>
+  <data name="lblPurTax1.Text" xml:space="preserve">
+    <value>الضريبة ١</value>
+  </data>
+  <data name="cmbSalesTax3.Location" type="System.Drawing.Point, System.Drawing">
+    <value>32, 395</value>
+  </data>
+  <data name="cmbSalesTax3.Size" type="System.Drawing.Size, System.Drawing">
+    <value>155, 26</value>
+  </data>
+  <data name="cmbSalesVAT.Location" type="System.Drawing.Point, System.Drawing">
+    <value>32, 455</value>
+  </data>
+  <data name="cmbSalesVAT.Size" type="System.Drawing.Size, System.Drawing">
+    <value>155, 26</value>
+  </data>
+  <data name="cmbPurTax3.Location" type="System.Drawing.Point, System.Drawing">
+    <value>378, 395</value>
+  </data>
+  <data name="cmbSalesTax2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>32, 365</value>
+  </data>
+  <data name="cmbSalesTax2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>155, 26</value>
+  </data>
+  <data name="cmbSalesTax1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>32, 335</value>
+  </data>
+  <data name="cmbSalesTax1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>155, 26</value>
+  </data>
+  <data name="cmbPurAddnlTax.Location" type="System.Drawing.Point, System.Drawing">
+    <value>378, 425</value>
+  </data>
+  <data name="cmbSalesAddnlTax.Location" type="System.Drawing.Point, System.Drawing">
+    <value>32, 425</value>
+  </data>
+  <data name="cmbSalesAddnlTax.Size" type="System.Drawing.Size, System.Drawing">
+    <value>155, 26</value>
+  </data>
+  <data name="cmbSalesExiceDuty.Location" type="System.Drawing.Point, System.Drawing">
+    <value>32, 305</value>
+  </data>
+  <data name="cmbSalesExiceDuty.Size" type="System.Drawing.Size, System.Drawing">
+    <value>155, 26</value>
+  </data>
+  <data name="cmbPurTax2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>378, 365</value>
+  </data>
+  <data name="cmbPurTax1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>378, 335</value>
+  </data>
+  <data name="cmbPurExciseDuty.Location" type="System.Drawing.Point, System.Drawing">
+    <value>378, 305</value>
+  </data>
+  <data name="lblPurDiscount.Location" type="System.Drawing.Point, System.Drawing">
+    <value>650, 279</value>
+  </data>
+  <data name="lblPurDiscount.Size" type="System.Drawing.Size, System.Drawing">
+    <value>31, 18</value>
+  </data>
+  <data name="lblPurDiscount.Text" xml:space="preserve">
+    <value>خصم</value>
+  </data>
+  <data name="lblPurGST.Location" type="System.Drawing.Point, System.Drawing">
+    <value>644, 489</value>
+  </data>
+  <data name="lblPurVAT.Location" type="System.Drawing.Point, System.Drawing">
+    <value>644, 459</value>
+  </data>
+  <data name="lblPurVAT.Text" xml:space="preserve">
+    <value>ضريبة</value>
+  </data>
+  <data name="cmbPurDiscount.Location" type="System.Drawing.Point, System.Drawing">
+    <value>378, 275</value>
+  </data>
+  <data name="cmbPurGST.Location" type="System.Drawing.Point, System.Drawing">
+    <value>378, 485</value>
+  </data>
+  <data name="cmbPurVAT.Location" type="System.Drawing.Point, System.Drawing">
+    <value>378, 455</value>
+  </data>
+  <data name="btnSeperator2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>554, 31</value>
+  </data>
+  <data name="lblByProducts.Location" type="System.Drawing.Point, System.Drawing">
+    <value>637, 9</value>
+  </data>
+  <data name="lblByProducts.Size" type="System.Drawing.Size, System.Drawing">
+    <value>84, 20</value>
+  </data>
+  <data name="lblByProducts.Text" xml:space="preserve">
+    <value>بناء على المنتج</value>
+  </data>
+  <data name="lblSalesRateTo.Location" type="System.Drawing.Point, System.Drawing">
+    <value>193, 185</value>
+  </data>
+  <data name="lblSalesRateTo.Size" type="System.Drawing.Size, System.Drawing">
+    <value>25, 18</value>
+  </data>
+  <data name="lblSalesRateTo.Text" xml:space="preserve">
+    <value>إلى</value>
+  </data>
+  <data name="lblPurchaseRateTo.Location" type="System.Drawing.Point, System.Drawing">
+    <value>193, 91</value>
+  </data>
+  <data name="lblPurchaseRateTo.Size" type="System.Drawing.Size, System.Drawing">
+    <value>25, 18</value>
+  </data>
+  <data name="lblPurchaseRateTo.Text" xml:space="preserve">
+    <value>إلى</value>
+  </data>
+  <data name="lblSalesRateFrom.Location" type="System.Drawing.Point, System.Drawing">
+    <value>178, 159</value>
+  </data>
+  <data name="lblSalesRateFrom.Size" type="System.Drawing.Size, System.Drawing">
+    <value>40, 18</value>
+  </data>
+  <data name="lblSalesRateFrom.Text" xml:space="preserve">
+    <value>من عند</value>
+  </data>
+  <data name="atLabel2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>190, 126</value>
+  </data>
+  <data name="atLabel2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>80, 20</value>
+  </data>
+  <data name="atLabel2.Text" xml:space="preserve">
+    <value>معدل المبيعات</value>
+  </data>
+  <data name="txtSalesRateTo.Location" type="System.Drawing.Point, System.Drawing">
+    <value>11, 185</value>
+  </data>
+  <data name="txtSalesRateFrom.Location" type="System.Drawing.Point, System.Drawing">
+    <value>11, 159</value>
+  </data>
+  <data name="lblPurchaseRateFrom.Location" type="System.Drawing.Point, System.Drawing">
+    <value>178, 65</value>
+  </data>
+  <data name="lblPurchaseRateFrom.Size" type="System.Drawing.Size, System.Drawing">
+    <value>40, 18</value>
+  </data>
+  <data name="lblPurchaseRateFrom.Text" xml:space="preserve">
+    <value>من عند</value>
+  </data>
+  <data name="atLabel1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>202, 35</value>
+  </data>
+  <data name="atLabel1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>68, 20</value>
+  </data>
+  <data name="atLabel1.Text" xml:space="preserve">
+    <value>سعر الشراء</value>
+  </data>
+  <data name="txtPurchaseRateTo.Location" type="System.Drawing.Point, System.Drawing">
+    <value>11, 91</value>
+  </data>
+  <data name="txtPurchaseRateFrom.Location" type="System.Drawing.Point, System.Drawing">
+    <value>11, 65</value>
+  </data>
+  <data name="lblByProductRates.Location" type="System.Drawing.Point, System.Drawing">
+    <value>165, 8</value>
+  </data>
+  <data name="lblByProductRates.Size" type="System.Drawing.Size, System.Drawing">
+    <value>110, 20</value>
+  </data>
+  <data name="lblByProductRates.Text" xml:space="preserve">
+    <value>بناء على سعر المنتج</value>
+  </data>
+  <data name="button1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>87, 30</value>
+  </data>
+  <data name="pnlBasedOnRate.Location" type="System.Drawing.Point, System.Drawing">
+    <value>2, 4</value>
+  </data>
+  <data name="CmbProductGroup.Location" type="System.Drawing.Point, System.Drawing">
+    <value>16, 17</value>
+  </data>
+  <data name="lblProductGroup.Location" type="System.Drawing.Point, System.Drawing">
+    <value>333, 21</value>
+  </data>
+  <data name="lblProductGroup.Size" type="System.Drawing.Size, System.Drawing">
+    <value>78, 18</value>
+  </data>
+  <data name="lblProductGroup.Text" xml:space="preserve">
+    <value>مجموعة المنتج</value>
+  </data>
+  <data name="rbtApplySubGroupInside.Location" type="System.Drawing.Point, System.Drawing">
+    <value>86, 76</value>
+  </data>
+  <data name="rbtApplySubGroupInside.Size" type="System.Drawing.Size, System.Drawing">
+    <value>325, 22</value>
+  </data>
+  <data name="rbtApplySubGroupInside.Text" xml:space="preserve">
+    <value>تطبيق التغييرات على المجموعات الفرعية داخل المجموعة المحددة</value>
+  </data>
+  <data name="rbtApplySelectedGrp.Location" type="System.Drawing.Point, System.Drawing">
+    <value>183, 49</value>
+  </data>
+  <data name="rbtApplySelectedGrp.Size" type="System.Drawing.Size, System.Drawing">
+    <value>228, 22</value>
+  </data>
+  <data name="rbtApplySelectedGrp.Text" xml:space="preserve">
+    <value>تطبيق التغييرات على المجموعة المحددة فقط</value>
+  </data>
+  <data name="grpGroupwise.Location" type="System.Drawing.Point, System.Drawing">
+    <value>293, 122</value>
+  </data>
+  <data name="rbtProductwise.Location" type="System.Drawing.Point, System.Drawing">
+    <value>575, 39</value>
+  </data>
+  <data name="rbtProductwise.Size" type="System.Drawing.Size, System.Drawing">
+    <value>89, 22</value>
+  </data>
+  <data name="rbtProductwise.Text" xml:space="preserve">
+    <value>المنتج الحكيم</value>
+  </data>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="$this.RightToLeft" type="System.Windows.Forms.RightToLeft, System.Windows.Forms">
+    <value>Yes</value>
+  </data>
+  <assembly alias="mscorlib" name="mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="$this.RightToLeftLayout" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="$this.Text" xml:space="preserve">
+    <value>تطبيق بلاطات</value>
+  </data>
+</root>

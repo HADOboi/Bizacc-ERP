@@ -1,0 +1,42 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="DataSetVATReturnSAR" targetNamespace="http://tempuri.org/DataSetVATReturnSAR.xsd" xmlns:mstns="http://tempuri.org/DataSetVATReturnSAR.xsd" xmlns="http://tempuri.org/DataSetVATReturnSAR.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections>
+          <Connection AppSettingsObjectName="Settings" AppSettingsPropertyName="DevelopmentDb" ConnectionStringObject="" IsAppSettingsProperty="true" Modifier="Assembly" Name="DevelopmentDb (Settings)" ParameterPrefix="@" PropertyReference="ApplicationSettings.atACC.ANI.Reports.Properties.Settings.GlobalReference.Default.DevelopmentDb" Provider="System.Data.SqlClient" />
+        </Connections>
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="DataSetVATReturnSAR" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:Generator_UserDSName="DataSetVATReturnSAR" msprop:EnableTableAdapterManager="True" msprop:Generator_DataSetName="DataSetVATReturnSAR">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="SPVATReturnSAR" msprop:Generator_RowClassName="SPVATReturnSARRow" msprop:Generator_RowEvHandlerName="SPVATReturnSARRowChangeEventHandler" msprop:Generator_RowDeletedName="SPVATReturnSARRowDeleted" msprop:Generator_RowDeletingName="SPVATReturnSARRowDeleting" msprop:Generator_RowEvArgName="SPVATReturnSARRowChangeEvent" msprop:Generator_TablePropName="SPVATReturnSAR" msprop:Generator_RowChangedName="SPVATReturnSARRowChanged" msprop:Generator_UserTableName="SPVATReturnSAR" msprop:Generator_RowChangingName="SPVATReturnSARRowChanging" msprop:Generator_TableClassName="SPVATReturnSARDataTable" msprop:Generator_TableVarName="tableSPVATReturnSAR">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="StandSalesAmt" msdata:ReadOnly="true" msprop:Generator_UserColumnName="StandSalesAmt" msprop:Generator_ColumnPropNameInTable="StandSalesAmtColumn" msprop:Generator_ColumnPropNameInRow="StandSalesAmt" msprop:Generator_ColumnVarNameInTable="columnStandSalesAmt" type="xs:decimal" minOccurs="0" />
+              <xs:element name="StandSalesVATAmt" msdata:ReadOnly="true" msprop:Generator_UserColumnName="StandSalesVATAmt" msprop:Generator_ColumnPropNameInTable="StandSalesVATAmtColumn" msprop:Generator_ColumnPropNameInRow="StandSalesVATAmt" msprop:Generator_ColumnVarNameInTable="columnStandSalesVATAmt" type="xs:decimal" minOccurs="0" />
+              <xs:element name="ExportSalesAmt" msdata:ReadOnly="true" msprop:Generator_UserColumnName="ExportSalesAmt" msprop:Generator_ColumnPropNameInTable="ExportSalesAmtColumn" msprop:Generator_ColumnPropNameInRow="ExportSalesAmt" msprop:Generator_ColumnVarNameInTable="columnExportSalesAmt" type="xs:decimal" minOccurs="0" />
+              <xs:element name="StandPurchaseAmt" msdata:ReadOnly="true" msprop:Generator_UserColumnName="StandPurchaseAmt" msprop:Generator_ColumnPropNameInTable="StandPurchaseAmtColumn" msprop:Generator_ColumnPropNameInRow="StandPurchaseAmt" msprop:Generator_ColumnVarNameInTable="columnStandPurchaseAmt" type="xs:decimal" minOccurs="0" />
+              <xs:element name="StandPurchaseVATAmt" msdata:ReadOnly="true" msprop:Generator_UserColumnName="StandPurchaseVATAmt" msprop:Generator_ColumnPropNameInTable="StandPurchaseVATAmtColumn" msprop:Generator_ColumnPropNameInRow="StandPurchaseVATAmt" msprop:Generator_ColumnVarNameInTable="columnStandPurchaseVATAmt" type="xs:decimal" minOccurs="0" />
+              <xs:element name="ImportPurchaseAmt" msdata:ReadOnly="true" msprop:Generator_UserColumnName="ImportPurchaseAmt" msprop:Generator_ColumnPropNameInTable="ImportPurchaseAmtColumn" msprop:Generator_ColumnPropNameInRow="ImportPurchaseAmt" msprop:Generator_ColumnVarNameInTable="columnImportPurchaseAmt" type="xs:decimal" minOccurs="0" />
+              <xs:element name="ImportPurchaseVATAmt" msdata:ReadOnly="true" msprop:Generator_UserColumnName="ImportPurchaseVATAmt" msprop:Generator_ColumnPropNameInTable="ImportPurchaseVATAmtColumn" msprop:Generator_ColumnPropNameInRow="ImportPurchaseVATAmt" msprop:Generator_ColumnVarNameInTable="columnImportPurchaseVATAmt" type="xs:decimal" minOccurs="0" />
+              <xs:element name="UnregPurchaseAmt" msdata:ReadOnly="true" msprop:Generator_UserColumnName="UnregPurchaseAmt" msprop:Generator_ColumnPropNameInTable="UnregPurchaseAmtColumn" msprop:Generator_ColumnPropNameInRow="UnregPurchaseAmt" msprop:Generator_ColumnVarNameInTable="columnUnregPurchaseAmt" type="xs:decimal" minOccurs="0" />
+              <xs:element name="StandSalesReturnAmt" msprop:Generator_UserColumnName="StandSalesReturnAmt" msprop:Generator_ColumnPropNameInTable="StandSalesReturnAmtColumn" msprop:Generator_ColumnPropNameInRow="StandSalesReturnAmt" msprop:Generator_ColumnVarNameInTable="columnStandSalesReturnAmt" type="xs:decimal" minOccurs="0" />
+              <xs:element name="StandSalesReturnVATAmt" msprop:Generator_UserColumnName="StandSalesReturnVATAmt" msprop:Generator_ColumnPropNameInTable="StandSalesReturnVATAmtColumn" msprop:Generator_ColumnPropNameInRow="StandSalesReturnVATAmt" msprop:Generator_ColumnVarNameInTable="columnStandSalesReturnVATAmt" type="xs:decimal" minOccurs="0" />
+              <xs:element name="StandPurchaseReturnAmt" msprop:Generator_UserColumnName="StandPurchaseReturnAmt" msprop:Generator_ColumnPropNameInTable="StandPurchaseReturnAmtColumn" msprop:Generator_ColumnPropNameInRow="StandPurchaseReturnAmt" msprop:Generator_ColumnVarNameInTable="columnStandPurchaseReturnAmt" type="xs:decimal" minOccurs="0" />
+              <xs:element name="StandPurchaseReturnVATAmt" msprop:Generator_UserColumnName="StandPurchaseReturnVATAmt" msprop:Generator_ColumnPropNameInTable="StandPurchaseReturnVATAmtColumn" msprop:Generator_ColumnPropNameInRow="StandPurchaseReturnVATAmt" msprop:Generator_ColumnVarNameInTable="columnStandPurchaseReturnVATAmt" type="xs:decimal" minOccurs="0" />
+              <xs:element name="ZeroSalesAmt" msprop:Generator_ColumnPropNameInRow="ZeroSalesAmt" msprop:Generator_ColumnPropNameInTable="ZeroSalesAmtColumn" msprop:Generator_ColumnVarNameInTable="columnZeroSalesAmt" msprop:Generator_UserColumnName="ZeroSalesAmt" type="xs:decimal" minOccurs="0" />
+              <xs:element name="ZeroSalesReturnAmt" msprop:Generator_ColumnPropNameInRow="ZeroSalesReturnAmt" msprop:Generator_ColumnPropNameInTable="ZeroSalesReturnAmtColumn" msprop:Generator_ColumnVarNameInTable="columnZeroSalesReturnAmt" msprop:Generator_UserColumnName="ZeroSalesReturnAmt" type="xs:decimal" minOccurs="0" />
+              <xs:element name="ZeroPurchaseAmt" msprop:Generator_ColumnPropNameInRow="ZeroPurchaseAmt" msprop:Generator_ColumnPropNameInTable="ZeroPurchaseAmtColumn" msprop:Generator_ColumnVarNameInTable="columnZeroPurchaseAmt" msprop:Generator_UserColumnName="ZeroPurchaseAmt" type="xs:decimal" minOccurs="0" />
+              <xs:element name="ZeroPurchaseReturnAmt" msprop:Generator_ColumnPropNameInRow="ZeroPurchaseReturnAmt" msprop:Generator_ColumnPropNameInTable="ZeroPurchaseReturnAmtColumn" msprop:Generator_ColumnVarNameInTable="columnZeroPurchaseReturnAmt" msprop:Generator_UserColumnName="ZeroPurchaseReturnAmt" type="xs:decimal" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

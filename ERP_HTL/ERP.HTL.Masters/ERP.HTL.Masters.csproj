@@ -1,0 +1,364 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{34ADE7E8-ADC0-4D67-AB7B-31EE49258461}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>atACC.HTL.Masters</RootNamespace>
+    <AssemblyName>ERP.HTL.Masters</AssemblyName>
+    <TargetFrameworkVersion>v4.5.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>X:\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="ERP.Common">
+      <HintPath>X:\ERP.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="ERP.CommonMessages">
+      <HintPath>X:\ERP.CommonMessages.dll</HintPath>
+    </Reference>
+    <Reference Include="ERP.HTL.ORM">
+      <HintPath>X:\ERP.HTL.ORM.dll</HintPath>
+    </Reference>
+    <Reference Include="ERPFramework">
+      <HintPath>X:\ERPFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="ERPFramework.UserControls">
+      <HintPath>X:\ERPFramework.UserControls.dll</HintPath>
+    </Reference>
+    <Reference Include="CommonExtensions, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>X:\CommonExtensions.dll</HintPath>
+    </Reference>
+    <Reference Include="LocalORM, Version=1.0.2.1, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>X:\LocalORM.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.Entity" />
+    <Reference Include="System.DirectoryServices" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Classes\atListBoxItem.cs" />
+    <Compile Include="Classes\BillingAccountSearchClass.cs" />
+    <Compile Include="Classes\GetAccounts.cs" />
+    <Compile Include="Classes\GuestSearchClass.cs" />
+    <Compile Include="Forms\AmenityView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AmenityView.Designer.cs">
+      <DependentUpon>AmenityView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Classes\CurrencyClass.cs" />
+    <Compile Include="Forms\ContactBookView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\ContactBookView.Designer.cs">
+      <DependentUpon>ContactBookView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\EnquiryBookingTypeView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\EnquiryBookingTypeView.Designer.cs">
+      <DependentUpon>EnquiryBookingTypeView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\EnquirySearchView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\EnquirySearchView.Designer.cs">
+      <DependentUpon>EnquirySearchView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\ExtraServicesView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\ExtraServicesView.Designer.cs">
+      <DependentUpon>ExtraServicesView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\BlocksView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\BlocksView.Designer.cs">
+      <DependentUpon>BlocksView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\FloorsView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\FloorsView.Designer.cs">
+      <DependentUpon>FloorsView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\GuestTypeView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\GuestTypeView.Designer.cs">
+      <DependentUpon>GuestTypeView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\GuestView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\GuestView.Designer.cs">
+      <DependentUpon>GuestView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\HallTypesView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\HallTypesView.Designer.cs">
+      <DependentUpon>HallTypesView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\HallView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\HallView.Designer.cs">
+      <DependentUpon>HallView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\MasterValueView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\MasterValueView.Designer.cs">
+      <DependentUpon>MasterValueView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\RateTypeView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\RateTypeView.Designer.cs">
+      <DependentUpon>RateTypeView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\RoomStatusView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\RoomStatusView.Designer.cs">
+      <DependentUpon>RoomStatusView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\RoomTariffView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\RoomTariffView.Designer.cs">
+      <DependentUpon>RoomTariffView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\RoomTypesView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\RoomTypesView.Designer.cs">
+      <DependentUpon>RoomTypesView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\RoomView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\RoomView.Designer.cs">
+      <DependentUpon>RoomView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\SourceView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\SourceView.Designer.cs">
+      <DependentUpon>SourceView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Settings\SettingsView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Settings\SettingsView.Designer.cs">
+      <DependentUpon>SettingsView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Settings\UserAccessRights.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Settings\UserAccessRights.Designer.cs">
+      <DependentUpon>UserAccessRights.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Tools\BillingAccountSearch.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Tools\BillingAccountSearch.Designer.cs">
+      <DependentUpon>BillingAccountSearch.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Tools\GuestReminderView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Tools\GuestReminderView.Designer.cs">
+      <DependentUpon>GuestReminderView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Tools\GuestSearch.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Tools\GuestSearch.Designer.cs">
+      <DependentUpon>GuestSearch.cs</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <EmbeddedResource Include="Forms\AmenityView.ar-QA.resx">
+      <DependentUpon>AmenityView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AmenityView.resx">
+      <DependentUpon>AmenityView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\BlocksView.ar-QA.resx">
+      <DependentUpon>BlocksView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ContactBookView.ar-QA.resx">
+      <DependentUpon>ContactBookView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ContactBookView.resx">
+      <DependentUpon>ContactBookView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\EnquiryBookingTypeView.ar-QA.resx">
+      <DependentUpon>EnquiryBookingTypeView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\EnquiryBookingTypeView.resx">
+      <DependentUpon>EnquiryBookingTypeView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\EnquirySearchView.ar-QA.resx">
+      <DependentUpon>EnquirySearchView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\EnquirySearchView.resx">
+      <DependentUpon>EnquirySearchView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ExtraServicesView.ar-QA.resx">
+      <DependentUpon>ExtraServicesView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ExtraServicesView.resx">
+      <DependentUpon>ExtraServicesView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\BlocksView.resx">
+      <DependentUpon>BlocksView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\FloorsView.ar-QA.resx">
+      <DependentUpon>FloorsView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\FloorsView.resx">
+      <DependentUpon>FloorsView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\GuestTypeView.ar-QA.resx">
+      <DependentUpon>GuestTypeView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\GuestTypeView.resx">
+      <DependentUpon>GuestTypeView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\GuestView.ar-QA.resx">
+      <DependentUpon>GuestView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\GuestView.resx">
+      <DependentUpon>GuestView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\HallTypesView.ar-QA.resx">
+      <DependentUpon>HallTypesView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\HallTypesView.resx">
+      <DependentUpon>HallTypesView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\HallView.ar-QA.resx">
+      <DependentUpon>HallView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\HallView.resx">
+      <DependentUpon>HallView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\MasterValueView.ar-QA.resx">
+      <DependentUpon>MasterValueView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\MasterValueView.resx">
+      <DependentUpon>MasterValueView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\RateTypeView.ar-QA.resx">
+      <DependentUpon>RateTypeView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\RateTypeView.resx">
+      <DependentUpon>RateTypeView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\RoomStatusView.ar-QA.resx">
+      <DependentUpon>RoomStatusView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\RoomStatusView.resx">
+      <DependentUpon>RoomStatusView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\RoomTariffView.ar-QA.resx">
+      <DependentUpon>RoomTariffView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\RoomTariffView.resx">
+      <DependentUpon>RoomTariffView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\RoomTypesView.ar-QA.resx">
+      <DependentUpon>RoomTypesView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\RoomTypesView.resx">
+      <DependentUpon>RoomTypesView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\RoomView.ar-QA.resx">
+      <DependentUpon>RoomView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\RoomView.resx">
+      <DependentUpon>RoomView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\SourceView.ar-QA.resx">
+      <DependentUpon>SourceView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\SourceView.resx">
+      <DependentUpon>SourceView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Settings\SettingsView.resx">
+      <DependentUpon>SettingsView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Settings\UserAccessRights.resx">
+      <DependentUpon>UserAccessRights.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Tools\BillingAccountSearch.ar-QA.resx">
+      <DependentUpon>BillingAccountSearch.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Tools\BillingAccountSearch.resx">
+      <DependentUpon>BillingAccountSearch.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Tools\GuestReminderView.ar-QA.resx">
+      <DependentUpon>GuestReminderView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Tools\GuestReminderView.resx">
+      <DependentUpon>GuestReminderView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Tools\GuestSearch.ar-QA.resx">
+      <DependentUpon>GuestSearch.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Tools\GuestSearch.resx">
+      <DependentUpon>GuestSearch.cs</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

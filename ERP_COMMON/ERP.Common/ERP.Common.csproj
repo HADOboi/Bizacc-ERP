@@ -1,0 +1,378 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{B3F749B1-12B7-4563-AD78-3E4BFCC4BAD5}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>atACC.Common</RootNamespace>
+    <AssemblyName>ERP.Common</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <SccProjectName>
+    </SccProjectName>
+    <SccLocalPath>
+    </SccLocalPath>
+    <SccAuxPath>
+    </SccAuxPath>
+    <SccProvider>
+    </SccProvider>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>.\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <GenerateSerializationAssemblies>Auto</GenerateSerializationAssemblies>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>none</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>X:\</OutputPath>
+    <DefineConstants>
+    </DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <SignAssembly>false</SignAssembly>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="BarcodePrint, Version=1.0.0.0, Culture=neutral, processorArchitecture=x86">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\ERP_TOOLS\Barcode\BarcodePrint\obj\x86\Debug\BarcodePrint.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="CommonExtensions, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\CommonExtensions\obj\Debug\CommonExtensions.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.CrystalReports.Engine, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <HintPath>..\packages\CrystalDecisions.CrystalReports.Engine.1.0.0\lib\CrystalDecisions.CrystalReports.Engine.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.ReportSource, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <HintPath>..\packages\CrystalDecisions.ReportSource.1.0.0\lib\CrystalDecisions.ReportSource.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.Shared, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <HintPath>..\packages\CrystalDecisions.Shared.1.0.0\lib\CrystalDecisions.Shared.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.Windows.Forms, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <HintPath>..\packages\CrystalDecisions.Windows.Forms.1.0.0\lib\CrystalDecisions.Windows.Forms.dll</HintPath>
+    </Reference>
+    <Reference Include="DotmatrixPrint, Version=1.0.0.0, Culture=neutral, processorArchitecture=x86">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\Other_extensions\DotmatrixPrint.dll</HintPath>
+    </Reference>
+    <Reference Include="ERP.CommonMessages, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\CommonMessages.cs\ERP.CommonMessages.dll</HintPath>
+    </Reference>
+    <Reference Include="ERPFramework, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\ERP_FrameWork\ERPFramework\bin\Debug\ERPFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\ERP_FrameWork\ERPFramework.UserControls\ERPFramework.UserControls.dll</HintPath>
+    </Reference>
+    <Reference Include="ERPORM">
+      <HintPath>..\..\ERP_ORM\ERPORM\ERPORM.dll</HintPath>
+    </Reference>
+    <Reference Include="LocalORM">
+      <HintPath>..\..\ERP_ORM\LocalORM\LocalORM.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.Common, Version=10.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportViewer.Common.10.0.40219.1\lib\Microsoft.ReportViewer.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.DataVisualization, Version=10.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportViewer.Common.10.0.40219.1\lib\Microsoft.ReportViewer.DataVisualization.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.ProcessingObjectModel, Version=10.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportViewer.Common.10.0.40219.1\lib\Microsoft.ReportViewer.ProcessingObjectModel.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.WinForms, Version=10.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportViewer.WinForms.10.0.40219.1\lib\Microsoft.ReportViewer.WinForms.dll</HintPath>
+    </Reference>
+    <Reference Include="PaytmChecksum, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\PaytmChecksum.1.0.0\lib\PaytmChecksum.dll</HintPath>
+    </Reference>
+    <Reference Include="RtfPipe, Version=2.0.7677.4303, Culture=neutral, PublicKeyToken=5f6ab4ce530296d2, processorArchitecture=MSIL">
+      <HintPath>..\packages\RtfPipe.2.0.7677.4303\lib\net45\RtfPipe.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.Entity" />
+    <Reference Include="System.Data.SqlServerCe, Version=4.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Data.SqlServerCe_unofficial.4.0.8482.1\lib\net20\System.Data.SqlServerCe.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Management" />
+    <Reference Include="System.Net" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+    <Reference Include="zxing, Version=0.16.6.0, Culture=neutral, PublicKeyToken=4e88037ac681fe60, processorArchitecture=MSIL">
+      <HintPath>..\packages\ZXing.Net.0.16.6\lib\net40\zxing.dll</HintPath>
+    </Reference>
+    <Reference Include="zxing.presentation, Version=0.16.6.0, Culture=neutral, PublicKeyToken=4e88037ac681fe60, processorArchitecture=MSIL">
+      <HintPath>..\packages\ZXing.Net.0.16.6\lib\net40\zxing.presentation.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Classes\AnalysisDTL.cs" />
+    <Compile Include="Classes\ANIHelper.cs" />
+    <Compile Include="atLocalSettings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+      <DependentUpon>atLocalSettings.settings</DependentUpon>
+    </Compile>
+    <Compile Include="Classes\BarcodeHelper.cs" />
+    <Compile Include="Classes\CDNoteHelper.cs" />
+    <Compile Include="Classes\LinePrint.cs" />
+    <Compile Include="Classes\IUICommon.cs" />
+    <Compile Include="Classes\Math2.cs" />
+    <Compile Include="Classes\NumberToWords.cs" />
+    <Compile Include="Classes\PartySupplierSearchClass.cs" />
+    <Compile Include="Classes\PrintInvoiceHelper.cs" />
+    <Compile Include="Classes\ProductBarcode.cs" />
+    <Compile Include="Classes\ProductSearchClass.cs" />
+    <Compile Include="Classes\SerialHelper.cs" />
+    <Compile Include="Classes\SerialList.cs" />
+    <Compile Include="Classes\SerialNumberSearchClass.cs" />
+    <Compile Include="Classes\SMSHelper.cs" />
+    <Compile Include="Classes\TerminalHelper.cs" />
+    <Compile Include="Classes\TextPrinter.cs" />
+    <Compile Include="Classes\UserTypes.cs" />
+    <Compile Include="GlobalFunctions.cs" />
+    <Compile Include="HistoryView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HistoryView.Designer.cs">
+      <DependentUpon>HistoryView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="OpeningCashView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="OpeningCashView.Designer.cs">
+      <DependentUpon>OpeningCashView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+      <DependentUpon>Settings.settings</DependentUpon>
+    </Compile>
+    <Compile Include="SelectFormatView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SelectFormatView.Designer.cs">
+      <DependentUpon>SelectFormatView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SubForms\AssignShortCutView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SubForms\AssignShortCutView.Designer.cs">
+      <DependentUpon>AssignShortCutView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SubForms\frmreport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SubForms\frmreport.Designer.cs">
+      <DependentUpon>frmreport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SubForms\PartySearch.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SubForms\PartySearch.Designer.cs">
+      <DependentUpon>PartySearch.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SubForms\PartySupplierSearch.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SubForms\PartySupplierSearch.Designer.cs">
+      <DependentUpon>PartySupplierSearch.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SubForms\PurchaseSalesHistoryView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SubForms\PurchaseSalesHistoryView.Designer.cs">
+      <DependentUpon>PurchaseSalesHistoryView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SubForms\RichTextEditView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SubForms\RichTextEditView.Designer.cs">
+      <DependentUpon>RichTextEditView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SubForms\SearchSerialNumberView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SubForms\SearchSerialNumberView.Designer.cs">
+      <DependentUpon>SearchSerialNumberView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SubForms\SecondDisplayView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SubForms\SecondDisplayView.Designer.cs">
+      <DependentUpon>SecondDisplayView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SubForms\SelectSerialNoView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SubForms\SelectSerialNoView.Designer.cs">
+      <DependentUpon>SelectSerialNoView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SubForms\StockMonitorView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SubForms\StockMonitorView.Designer.cs">
+      <DependentUpon>StockMonitorView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SubForms\InputBoxView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SubForms\InputBoxView.Designer.cs">
+      <DependentUpon>InputBoxView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SubForms\ItemSearchView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SubForms\ItemSearchView.Designer.cs">
+      <DependentUpon>ItemSearchView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Classes\UIHelper.cs" />
+    <Compile Include="SubForms\SupplierSearch.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SubForms\SupplierSearch.Designer.cs">
+      <DependentUpon>SupplierSearch.cs</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config" />
+    <None Include="atLocalSettings.settings">
+      <Generator>PublicSettingsSingleFileGenerator</Generator>
+      <LastGenOutput>atLocalSettings.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>PublicSettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{508349B6-6B84-4DF5-91F0-309BEEBAD82D}" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="HistoryView.ar-QA.resx">
+      <DependentUpon>HistoryView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="HistoryView.fr-FR.resx">
+      <DependentUpon>HistoryView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="HistoryView.resx">
+      <DependentUpon>HistoryView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="OpeningCashView.ar-QA.resx">
+      <DependentUpon>OpeningCashView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="OpeningCashView.fr-FR.resx">
+      <DependentUpon>OpeningCashView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="OpeningCashView.resx">
+      <DependentUpon>OpeningCashView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SelectFormatView.resx">
+      <DependentUpon>SelectFormatView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubForms\AssignShortCutView.resx">
+      <DependentUpon>AssignShortCutView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubForms\frmreport.resx">
+      <DependentUpon>frmreport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubForms\PartySearch.ar-QA.resx">
+      <DependentUpon>PartySearch.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubForms\PartySearch.resx">
+      <DependentUpon>PartySearch.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubForms\PartySupplierSearch.ar-QA.resx">
+      <DependentUpon>PartySupplierSearch.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubForms\PartySupplierSearch.resx">
+      <DependentUpon>PartySupplierSearch.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubForms\PurchaseSalesHistoryView.resx">
+      <DependentUpon>PurchaseSalesHistoryView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubForms\RichTextEditView.resx">
+      <DependentUpon>RichTextEditView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubForms\SearchSerialNumberView.ar-QA.resx">
+      <DependentUpon>SearchSerialNumberView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubForms\SearchSerialNumberView.resx">
+      <DependentUpon>SearchSerialNumberView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubForms\SecondDisplayView.ar-QA.resx">
+      <DependentUpon>SecondDisplayView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubForms\SecondDisplayView.resx">
+      <DependentUpon>SecondDisplayView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubForms\SelectSerialNoView.ar-QA.resx">
+      <DependentUpon>SelectSerialNoView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubForms\SelectSerialNoView.resx">
+      <DependentUpon>SelectSerialNoView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubForms\StockMonitorView.ar-QA.resx">
+      <DependentUpon>StockMonitorView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubForms\StockMonitorView.resx">
+      <DependentUpon>StockMonitorView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubForms\InputBoxView.resx">
+      <DependentUpon>InputBoxView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubForms\ItemSearchView.ar-QA.resx">
+      <DependentUpon>ItemSearchView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubForms\ItemSearchView.fr-FR.resx">
+      <DependentUpon>ItemSearchView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubForms\ItemSearchView.resx">
+      <DependentUpon>ItemSearchView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubForms\SupplierSearch.ar-QA.resx">
+      <DependentUpon>SupplierSearch.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubForms\SupplierSearch.resx">
+      <DependentUpon>SupplierSearch.cs</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup />
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

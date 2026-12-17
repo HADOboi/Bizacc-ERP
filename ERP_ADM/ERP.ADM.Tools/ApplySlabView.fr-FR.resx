@@ -1,0 +1,984 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="lblSalesRateTo.Error" xml:space="preserve">
+    <value />
+  </data>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="lblSalesRateTo.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <assembly alias="mscorlib" name="mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="lblSalesRateTo.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="lblSalesRateTo.Location" type="System.Drawing.Point, System.Drawing">
+    <value>74, 54</value>
+  </data>
+  <data name="lblSalesRateTo.Size" type="System.Drawing.Size, System.Drawing">
+    <value>14, 15</value>
+  </data>
+  <data name="lblSalesRateTo.Text" xml:space="preserve">
+    <value>À</value>
+  </data>
+  <data name="lblSalesRateFrom.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblSalesRateFrom.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblSalesRateFrom.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblSalesRateFrom.Location" type="System.Drawing.Point, System.Drawing">
+    <value>65, 34</value>
+  </data>
+  <data name="lblSalesRateFrom.Size" type="System.Drawing.Size, System.Drawing">
+    <value>23, 15</value>
+  </data>
+  <data name="lblSalesRateFrom.Text" xml:space="preserve">
+    <value>De</value>
+  </data>
+  <data name="txtSalesRateTo.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="txtSalesRateTo.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="txtSalesRateTo.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="txtSalesRateFrom.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="txtSalesRateFrom.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="txtSalesRateFrom.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="grpSalesRate.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="grpSalesRate.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="grpSalesRate.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="grpSalesRate.Text" xml:space="preserve">
+    <value>Prix de vente</value>
+  </data>
+  <data name="lblPurchaseRateTo.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblPurchaseRateTo.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblPurchaseRateTo.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblPurchaseRateTo.Location" type="System.Drawing.Point, System.Drawing">
+    <value>61, 54</value>
+  </data>
+  <data name="lblPurchaseRateTo.Size" type="System.Drawing.Size, System.Drawing">
+    <value>14, 15</value>
+  </data>
+  <data name="lblPurchaseRateTo.Text" xml:space="preserve">
+    <value>À</value>
+  </data>
+  <data name="lblPurchaseRateFrom.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblPurchaseRateFrom.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblPurchaseRateFrom.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblPurchaseRateFrom.Location" type="System.Drawing.Point, System.Drawing">
+    <value>52, 34</value>
+  </data>
+  <data name="lblPurchaseRateFrom.Size" type="System.Drawing.Size, System.Drawing">
+    <value>23, 15</value>
+  </data>
+  <data name="lblPurchaseRateFrom.Text" xml:space="preserve">
+    <value>De</value>
+  </data>
+  <data name="txtPurchaseRateTo.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="txtPurchaseRateTo.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="txtPurchaseRateTo.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="txtPurchaseRateFrom.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="txtPurchaseRateFrom.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="txtPurchaseRateFrom.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="grpPurchaseRate.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="grpPurchaseRate.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="grpPurchaseRate.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="grpPurchaseRate.Text" xml:space="preserve">
+    <value>Prix d'achat</value>
+  </data>
+  <data name="grpByProductRates.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="grpByProductRates.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="grpByProductRates.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="grpByProductRates.Size" type="System.Drawing.Size, System.Drawing">
+    <value>535, 121</value>
+  </data>
+  <data name="grpByProductRates.Text" xml:space="preserve">
+    <value>Par taux de produit</value>
+  </data>
+  <data name="lblSalesExciseDuty.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblSalesExciseDuty.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblSalesExciseDuty.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblSalesExciseDuty.Location" type="System.Drawing.Point, System.Drawing">
+    <value>29, 52</value>
+  </data>
+  <data name="lblSalesExciseDuty.Size" type="System.Drawing.Size, System.Drawing">
+    <value>81, 15</value>
+  </data>
+  <data name="lblSalesExciseDuty.Text" xml:space="preserve">
+    <value>Droit d'accise</value>
+  </data>
+  <data name="lblSalesDiscount.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblSalesDiscount.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblSalesDiscount.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblSalesDiscount.Location" type="System.Drawing.Point, System.Drawing">
+    <value>60, 30</value>
+  </data>
+  <data name="lblSalesDiscount.Size" type="System.Drawing.Size, System.Drawing">
+    <value>50, 15</value>
+  </data>
+  <data name="lblSalesDiscount.Text" xml:space="preserve">
+    <value>Remise</value>
+  </data>
+  <data name="lblSalesAddnlTax.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblSalesAddnlTax.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblSalesAddnlTax.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblSalesAddnlTax.Location" type="System.Drawing.Point, System.Drawing">
+    <value>2, 140</value>
+  </data>
+  <data name="lblSalesAddnlTax.Size" type="System.Drawing.Size, System.Drawing">
+    <value>108, 15</value>
+  </data>
+  <data name="lblSalesAddnlTax.Text" xml:space="preserve">
+    <value>Taxe additionnelle</value>
+  </data>
+  <data name="lblSalesGST.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblSalesGST.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblSalesGST.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblSalesGST.Location" type="System.Drawing.Point, System.Drawing">
+    <value>79, 184</value>
+  </data>
+  <data name="lblSalesTax3.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblSalesTax3.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblSalesTax3.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblSalesTax3.Location" type="System.Drawing.Point, System.Drawing">
+    <value>66, 118</value>
+  </data>
+  <data name="lblSalesTax3.Size" type="System.Drawing.Size, System.Drawing">
+    <value>44, 15</value>
+  </data>
+  <data name="lblSalesTax3.Text" xml:space="preserve">
+    <value>Taxe 3</value>
+  </data>
+  <data name="lblSalesVAT.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblSalesVAT.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblSalesVAT.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblSalesVAT.Location" type="System.Drawing.Point, System.Drawing">
+    <value>73, 162</value>
+  </data>
+  <data name="lblSalesVAT.Size" type="System.Drawing.Size, System.Drawing">
+    <value>37, 15</value>
+  </data>
+  <data name="lblSalesVAT.Text" xml:space="preserve">
+    <value>T.V.A.</value>
+  </data>
+  <data name="lblSalesTax2.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblSalesTax2.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblSalesTax2.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblSalesTax2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>66, 96</value>
+  </data>
+  <data name="lblSalesTax2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>44, 15</value>
+  </data>
+  <data name="lblSalesTax2.Text" xml:space="preserve">
+    <value>Taxe 2</value>
+  </data>
+  <data name="cmbSalesDiscount.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="cmbSalesDiscount.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="cmbSalesDiscount.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="cmbSalesDiscount.Location" type="System.Drawing.Point, System.Drawing">
+    <value>113, 27</value>
+  </data>
+  <data name="cmbSalesDiscount.Size" type="System.Drawing.Size, System.Drawing">
+    <value>143, 23</value>
+  </data>
+  <data name="lblSalesTax1.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblSalesTax1.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblSalesTax1.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblSalesTax1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>66, 74</value>
+  </data>
+  <data name="lblSalesTax1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>44, 15</value>
+  </data>
+  <data name="lblSalesTax1.Text" xml:space="preserve">
+    <value>Taxe 1</value>
+  </data>
+  <data name="cmbSalesGST.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="cmbSalesGST.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="cmbSalesGST.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="cmbSalesGST.Location" type="System.Drawing.Point, System.Drawing">
+    <value>113, 181</value>
+  </data>
+  <data name="cmbSalesGST.Size" type="System.Drawing.Size, System.Drawing">
+    <value>143, 23</value>
+  </data>
+  <data name="cmbSalesTax3.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="cmbSalesTax3.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="cmbSalesTax3.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="cmbSalesTax3.Location" type="System.Drawing.Point, System.Drawing">
+    <value>113, 115</value>
+  </data>
+  <data name="cmbSalesTax3.Size" type="System.Drawing.Size, System.Drawing">
+    <value>143, 23</value>
+  </data>
+  <data name="cmbSalesVAT.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="cmbSalesVAT.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="cmbSalesVAT.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="cmbSalesVAT.Location" type="System.Drawing.Point, System.Drawing">
+    <value>113, 159</value>
+  </data>
+  <data name="cmbSalesVAT.Size" type="System.Drawing.Size, System.Drawing">
+    <value>143, 23</value>
+  </data>
+  <data name="cmbSalesTax2.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="cmbSalesTax2.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="cmbSalesTax2.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="cmbSalesTax2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>113, 93</value>
+  </data>
+  <data name="cmbSalesTax2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>143, 23</value>
+  </data>
+  <data name="cmbSalesTax1.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="cmbSalesTax1.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="cmbSalesTax1.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="cmbSalesTax1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>113, 71</value>
+  </data>
+  <data name="cmbSalesTax1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>143, 23</value>
+  </data>
+  <data name="cmbSalesAddnlTax.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="cmbSalesAddnlTax.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="cmbSalesAddnlTax.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="cmbSalesAddnlTax.Location" type="System.Drawing.Point, System.Drawing">
+    <value>113, 137</value>
+  </data>
+  <data name="cmbSalesAddnlTax.Size" type="System.Drawing.Size, System.Drawing">
+    <value>143, 23</value>
+  </data>
+  <data name="cmbSalesExiceDuty.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="cmbSalesExiceDuty.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="cmbSalesExiceDuty.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="cmbSalesExiceDuty.Location" type="System.Drawing.Point, System.Drawing">
+    <value>113, 49</value>
+  </data>
+  <data name="cmbSalesExiceDuty.Size" type="System.Drawing.Size, System.Drawing">
+    <value>143, 23</value>
+  </data>
+  <data name="grpSalesSlab.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="grpSalesSlab.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="grpSalesSlab.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="grpSalesSlab.Size" type="System.Drawing.Size, System.Drawing">
+    <value>261, 215</value>
+  </data>
+  <data name="grpSalesSlab.Text" xml:space="preserve">
+    <value>Règles à la vente</value>
+  </data>
+  <data name="lblPurExciseDuty.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblPurExciseDuty.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblPurExciseDuty.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblPurExciseDuty.Location" type="System.Drawing.Point, System.Drawing">
+    <value>31, 52</value>
+  </data>
+  <data name="lblPurExciseDuty.Size" type="System.Drawing.Size, System.Drawing">
+    <value>81, 15</value>
+  </data>
+  <data name="lblPurExciseDuty.Text" xml:space="preserve">
+    <value>Droit d'accise</value>
+  </data>
+  <data name="lblPurAddnlTax.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblPurAddnlTax.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblPurAddnlTax.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblPurAddnlTax.Location" type="System.Drawing.Point, System.Drawing">
+    <value>4, 140</value>
+  </data>
+  <data name="lblPurAddnlTax.Size" type="System.Drawing.Size, System.Drawing">
+    <value>108, 15</value>
+  </data>
+  <data name="lblPurAddnlTax.Text" xml:space="preserve">
+    <value>Taxe additionnelle</value>
+  </data>
+  <data name="lblPurTax3.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblPurTax3.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblPurTax3.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblPurTax3.Location" type="System.Drawing.Point, System.Drawing">
+    <value>68, 118</value>
+  </data>
+  <data name="lblPurTax3.Size" type="System.Drawing.Size, System.Drawing">
+    <value>44, 15</value>
+  </data>
+  <data name="lblPurTax3.Text" xml:space="preserve">
+    <value>Taxe 3</value>
+  </data>
+  <data name="lblPurTax2.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblPurTax2.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblPurTax2.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblPurTax2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>68, 96</value>
+  </data>
+  <data name="lblPurTax2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>44, 15</value>
+  </data>
+  <data name="lblPurTax2.Text" xml:space="preserve">
+    <value>Taxe 2</value>
+  </data>
+  <data name="lblPurTax1.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblPurTax1.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblPurTax1.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblPurTax1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>68, 74</value>
+  </data>
+  <data name="lblPurTax1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>44, 15</value>
+  </data>
+  <data name="lblPurTax1.Text" xml:space="preserve">
+    <value>Taxe 1</value>
+  </data>
+  <data name="cmbPurTax3.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="cmbPurTax3.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="cmbPurTax3.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="cmbPurTax3.Location" type="System.Drawing.Point, System.Drawing">
+    <value>115, 115</value>
+  </data>
+  <data name="cmbPurTax3.Size" type="System.Drawing.Size, System.Drawing">
+    <value>147, 23</value>
+  </data>
+  <data name="cmbPurAddnlTax.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="cmbPurAddnlTax.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="cmbPurAddnlTax.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="cmbPurAddnlTax.Location" type="System.Drawing.Point, System.Drawing">
+    <value>115, 137</value>
+  </data>
+  <data name="cmbPurAddnlTax.Size" type="System.Drawing.Size, System.Drawing">
+    <value>147, 23</value>
+  </data>
+  <data name="cmbPurTax2.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="cmbPurTax2.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="cmbPurTax2.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="cmbPurTax2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>115, 93</value>
+  </data>
+  <data name="cmbPurTax2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>147, 23</value>
+  </data>
+  <data name="cmbPurTax1.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="cmbPurTax1.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="cmbPurTax1.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="cmbPurTax1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>115, 71</value>
+  </data>
+  <data name="cmbPurTax1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>147, 23</value>
+  </data>
+  <data name="cmbPurExciseDuty.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="cmbPurExciseDuty.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="cmbPurExciseDuty.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="cmbPurExciseDuty.Location" type="System.Drawing.Point, System.Drawing">
+    <value>115, 49</value>
+  </data>
+  <data name="cmbPurExciseDuty.Size" type="System.Drawing.Size, System.Drawing">
+    <value>147, 23</value>
+  </data>
+  <data name="lblPurDiscount.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblPurDiscount.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblPurDiscount.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblPurDiscount.Location" type="System.Drawing.Point, System.Drawing">
+    <value>62, 30</value>
+  </data>
+  <data name="lblPurDiscount.Size" type="System.Drawing.Size, System.Drawing">
+    <value>50, 15</value>
+  </data>
+  <data name="lblPurDiscount.Text" xml:space="preserve">
+    <value>Remise</value>
+  </data>
+  <data name="lblPurGST.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblPurGST.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblPurGST.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblPurGST.Location" type="System.Drawing.Point, System.Drawing">
+    <value>81, 184</value>
+  </data>
+  <data name="lblPurVAT.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblPurVAT.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblPurVAT.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblPurVAT.Location" type="System.Drawing.Point, System.Drawing">
+    <value>75, 162</value>
+  </data>
+  <data name="lblPurVAT.Size" type="System.Drawing.Size, System.Drawing">
+    <value>37, 15</value>
+  </data>
+  <data name="lblPurVAT.Text" xml:space="preserve">
+    <value>T.V.A.</value>
+  </data>
+  <data name="cmbPurDiscount.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="cmbPurDiscount.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="cmbPurDiscount.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="cmbPurDiscount.Location" type="System.Drawing.Point, System.Drawing">
+    <value>115, 27</value>
+  </data>
+  <data name="cmbPurDiscount.Size" type="System.Drawing.Size, System.Drawing">
+    <value>147, 23</value>
+  </data>
+  <data name="cmbPurGST.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="cmbPurGST.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="cmbPurGST.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="cmbPurGST.Location" type="System.Drawing.Point, System.Drawing">
+    <value>115, 181</value>
+  </data>
+  <data name="cmbPurGST.Size" type="System.Drawing.Size, System.Drawing">
+    <value>147, 23</value>
+  </data>
+  <data name="cmbPurVAT.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="cmbPurVAT.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="cmbPurVAT.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="cmbPurVAT.Location" type="System.Drawing.Point, System.Drawing">
+    <value>115, 159</value>
+  </data>
+  <data name="cmbPurVAT.Size" type="System.Drawing.Size, System.Drawing">
+    <value>147, 23</value>
+  </data>
+  <data name="grpPurchaseSlabs.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="grpPurchaseSlabs.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="grpPurchaseSlabs.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="grpPurchaseSlabs.Text" xml:space="preserve">
+    <value>Règle d'achat</value>
+  </data>
+  <data name="rbtApplySubGroupInside.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="rbtApplySubGroupInside.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="rbtApplySubGroupInside.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="rbtApplySubGroupInside.Size" type="System.Drawing.Size, System.Drawing">
+    <value>398, 19</value>
+  </data>
+  <data name="rbtApplySubGroupInside.Text" xml:space="preserve">
+    <value>Appliquer les modifications aux sous-groupes du groupe sélectionné</value>
+  </data>
+  <data name="rbtApplySelectedGrp.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="rbtApplySelectedGrp.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="rbtApplySelectedGrp.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="rbtApplySelectedGrp.Size" type="System.Drawing.Size, System.Drawing">
+    <value>366, 19</value>
+  </data>
+  <data name="rbtApplySelectedGrp.Text" xml:space="preserve">
+    <value>Appliquer les modifications au groupe sélectionné uniquement</value>
+  </data>
+  <data name="pnlProductGroupOptions.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="pnlProductGroupOptions.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="pnlProductGroupOptions.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="pnlProductGroupOptions.Location" type="System.Drawing.Point, System.Drawing">
+    <value>64, 99</value>
+  </data>
+  <data name="pnlProductGroupOptions.Size" type="System.Drawing.Size, System.Drawing">
+    <value>419, 66</value>
+  </data>
+  <data name="chkAllProducts.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="chkAllProducts.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="chkAllProducts.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="chkAllProducts.Location" type="System.Drawing.Point, System.Drawing">
+    <value>121, 78</value>
+  </data>
+  <data name="chkAllProducts.Size" type="System.Drawing.Size, System.Drawing">
+    <value>119, 19</value>
+  </data>
+  <data name="chkAllProducts.Text" xml:space="preserve">
+    <value>Tous les produits</value>
+  </data>
+  <data name="CmbProductGroup.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="CmbProductGroup.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="CmbProductGroup.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="CmbProductGroup.Location" type="System.Drawing.Point, System.Drawing">
+    <value>120, 49</value>
+  </data>
+  <data name="lblProductGroup.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblProductGroup.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblProductGroup.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblProductGroup.Size" type="System.Drawing.Size, System.Drawing">
+    <value>112, 15</value>
+  </data>
+  <data name="lblProductGroup.Text" xml:space="preserve">
+    <value>Famille de produits</value>
+  </data>
+  <data name="txtProductName.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="txtProductName.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="txtProductName.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="txtProductName.Location" type="System.Drawing.Point, System.Drawing">
+    <value>120, 29</value>
+  </data>
+  <data name="lblProductName.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblProductName.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblProductName.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblProductName.Location" type="System.Drawing.Point, System.Drawing">
+    <value>26, 32</value>
+  </data>
+  <data name="lblProductName.Size" type="System.Drawing.Size, System.Drawing">
+    <value>92, 15</value>
+  </data>
+  <data name="lblProductName.Text" xml:space="preserve">
+    <value>Nom du produit</value>
+  </data>
+  <data name="grpByProducts.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="grpByProducts.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="grpByProducts.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="grpByProducts.Size" type="System.Drawing.Size, System.Drawing">
+    <value>535, 173</value>
+  </data>
+  <data name="grpByProducts.Text" xml:space="preserve">
+    <value>Par produits</value>
+  </data>
+  <data name="pnlMain.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="pnlMain.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="pnlMain.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblHeading.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblHeading.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="lblHeading.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblHeading.Size" type="System.Drawing.Size, System.Drawing">
+    <value>270, 20</value>
+  </data>
+  <data name="lblHeading.Text" xml:space="preserve">
+    <value>Appliquer les règles aux produits</value>
+  </data>
+  <data name="pnlHeading.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="pnlHeading.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="pnlHeading.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="$this.Text" xml:space="preserve">
+    <value>Appliquer les règles</value>
+  </data>
+</root>

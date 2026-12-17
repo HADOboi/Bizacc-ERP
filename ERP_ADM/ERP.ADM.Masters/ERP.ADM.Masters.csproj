@@ -1,0 +1,1094 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{48E0C2FB-8061-4A4E-8287-F05658C82424}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>atACC.ADM.Masters</RootNamespace>
+    <AssemblyName>ERP.ADM.Masters</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <SccProjectName>
+    </SccProjectName>
+    <SccLocalPath>
+    </SccLocalPath>
+    <SccAuxPath>
+    </SccAuxPath>
+    <SccProvider>
+    </SccProvider>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>.\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>none</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>Z:\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="CommonExtensions, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\ERP_COMMON\CommonExtensions\obj\Debug\CommonExtensions.dll</HintPath>
+    </Reference>
+    <Reference Include="ERP.Common, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\ERP_COMMON\ERP.Common\ERP.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="ERP.CommonMessages, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\ERP_COMMON\CommonMessages.cs\ERP.CommonMessages.dll</HintPath>
+    </Reference>
+    <Reference Include="ERPFramework, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\ERP_FrameWork\ERPFramework\bin\Debug\ERPFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\ERP_FrameWork\ERPFramework.UserControls\ERPFramework.UserControls.dll</HintPath>
+    </Reference>
+    <Reference Include="ERPORM, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\ERP_ORM\ERPORM\ERPORM.dll</HintPath>
+    </Reference>
+    <Reference Include="LocalORM, Version=1.0.2.1, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\ERP_ORM\LocalORM\LocalORM.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.Common, Version=10.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportViewer.Common.10.0.40219.1\lib\Microsoft.ReportViewer.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.DataVisualization, Version=10.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportViewer.Common.10.0.40219.1\lib\Microsoft.ReportViewer.DataVisualization.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.ProcessingObjectModel, Version=10.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportViewer.Common.10.0.40219.1\lib\Microsoft.ReportViewer.ProcessingObjectModel.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.WinForms, Version=10.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportViewer.WinForms.10.0.40219.1\lib\Microsoft.ReportViewer.WinForms.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.Entity" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="BankView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="BankView.Designer.cs">
+      <DependentUpon>BankView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BatchView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="BatchView.Designer.cs">
+      <DependentUpon>BatchView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BillwiseOpeningView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="BillwiseOpeningView.Designer.cs">
+      <DependentUpon>BillwiseOpeningView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Branch View.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Branch View.Designer.cs">
+      <DependentUpon>Branch View.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Class\atListBoxItem.cs" />
+    <Compile Include="Class\CurrencyClass.cs" />
+    <Compile Include="Class\LoyaltyPointSettingClass.cs" />
+    <Compile Include="Class\ProjectStatusList.cs" />
+    <Compile Include="Class\SessionClass.cs" />
+    <Compile Include="Class\SlabClass.cs" />
+    <Compile Include="Class\vLoginUser.cs" />
+    <Compile Include="CloseCashView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CloseCashView.Designer.cs">
+      <DependentUpon>CloseCashView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CommissionSlabView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CommissionSlabView.Designer.cs">
+      <DependentUpon>CommissionSlabView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CompanyView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CompanyView.Designer.cs">
+      <DependentUpon>CompanyView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AgentView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AgentView.Designer.cs">
+      <DependentUpon>AgentView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DenominationView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DenominationView.Designer.cs">
+      <DependentUpon>DenominationView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="dsMasters.cs">
+      <DependentUpon>dsMasters.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="dsMasters.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>dsMasters.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="ExpressionView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ExpressionView.designer.cs">
+      <DependentUpon>ExpressionView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FinancialPeriodView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FinancialPeriodView.designer.cs">
+      <DependentUpon>FinancialPeriodView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="EmployeeView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="EmployeeView.Designer.cs">
+      <DependentUpon>EmployeeView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="LoginUserView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LoginUserView.Designer.cs">
+      <DependentUpon>LoginUserView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="LoyaltyPointSettingView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LoyaltyPointSettingView.Designer.cs">
+      <DependentUpon>LoyaltyPointSettingView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="LoyaltyProgramView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LoyaltyProgramView.Designer.cs">
+      <DependentUpon>LoyaltyProgramView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ManufaturerView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ManufaturerView.Designer.cs">
+      <DependentUpon>ManufaturerView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MasterTypeView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MasterTypeView.Designer.cs">
+      <DependentUpon>MasterTypeView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MasterValueView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MasterValueView.Designer.cs">
+      <DependentUpon>MasterValueView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MenuAccessRightsView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MenuAccessRightsView.Designer.cs">
+      <DependentUpon>MenuAccessRightsView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MultiRateView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MultiRateView.Designer.cs">
+      <DependentUpon>MultiRateView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PartyView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PartyView.Designer.cs">
+      <DependentUpon>PartyView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PeriodRangeView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PeriodRangeView.Designer.cs">
+      <DependentUpon>PeriodRangeView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="POSReportView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="POSReportView.Designer.cs">
+      <DependentUpon>POSReportView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ProductBrandView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ProductBrandView.designer.cs">
+      <DependentUpon>ProductBrandView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ProductCategoryView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ProductCategoryView.designer.cs">
+      <DependentUpon>ProductCategoryView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ProductGroupView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ProductGroupView.Designer.cs">
+      <DependentUpon>ProductGroupView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ProductLoyaltyMappingView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ProductLoyaltyMappingView.Designer.cs">
+      <DependentUpon>ProductLoyaltyMappingView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ProductSubGroupView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ProductSubGroupView.designer.cs">
+      <DependentUpon>ProductSubGroupView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ProductView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ProductView.Designer.cs">
+      <DependentUpon>ProductView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PromotionSettingView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PromotionSettingView.Designer.cs">
+      <DependentUpon>PromotionSettingView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SubForms\ProjectAditional.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SubForms\ProjectAditional.Designer.cs">
+      <DependentUpon>ProjectAditional.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ProjectStatusView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ProjectStatusView.Designer.cs">
+      <DependentUpon>ProjectStatusView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ProjectView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ProjectView.Designer.cs">
+      <DependentUpon>ProjectView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+      <DependentUpon>Settings.settings</DependentUpon>
+    </Compile>
+    <Compile Include="SessionListView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SessionListView.Designer.cs">
+      <DependentUpon>SessionListView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SettingsView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SettingsView.Designer.cs">
+      <DependentUpon>SettingsView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SlabView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SlabView.Designer.cs">
+      <DependentUpon>SlabView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SubForms\UserAccountGroupMappView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SubForms\UserAccountGroupMappView.designer.cs">
+      <DependentUpon>UserAccountGroupMappView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SubForms\UserProductGroupMappView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SubForms\UserProductGroupMappView.Designer.cs">
+      <DependentUpon>UserProductGroupMappView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SupplierView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SupplierView.Designer.cs">
+      <DependentUpon>SupplierView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserRoleView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UserRoleView.Designer.cs">
+      <DependentUpon>UserRoleView.cs</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="ADM.Masters.Reports\BankPaymentEmployee.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="ADM.Masters.Reports\BankReceiptEmployee.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="ADM.Masters.Reports\CashPaymentEmployee.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="ADM.Masters.Reports\CashReceiptEmployee.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="ADM.Masters.Reports\CloseCash.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="ADM.Masters.Reports\CashSales.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="ADM.Masters.Reports\ContraVoucherEmployee.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="ADM.Masters.Reports\CreditSales.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="ADM.Masters.Reports\POSReportSummary.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="ADM.Masters.Reports\SalaryEmployee.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="ADM.Masters.Reports\SalesGroupSummary.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="ADM.Masters.Reports\SalesProductSummary.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="ADM.Masters.Reports\SalesReturn.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="ADM.Masters.Reports\PurchaseReturn.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="ADM.Masters.Reports\Purchase.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="ADM.Masters.Reports\ServicePurchase.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="ADM.Masters.Reports\ServiceSales.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="ADM.Masters.Reports\CashReceipt.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="ADM.Masters.Reports\CashPayment.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="ADM.Masters.Reports\BankReceipt.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="ADM.Masters.Reports\BankPayment.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="ADM.Masters.Reports\POSReport.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="ADM.Masters.Reports\CashSalesEmployee.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="ADM.Masters.Reports\CreditSalesEmployee.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="ADM.Masters.Reports\PurchaseEmployee.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="ADM.Masters.Reports\PurchaseReturnEmployee.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="ADM.Masters.Reports\SalesReturnEmployee.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="ADM.Masters.Reports\CardSalesEmployee.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="ADM.Masters.Reports\CardSales.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="ADM.Masters.Reports\ChequeSalesEmployee.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="ADM.Masters.Reports\DDSalesEmployee.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="ADM.Masters.Reports\EWalletSalesEmployee.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="ADM.Masters.Reports\OnlineBankingSalesEmployee.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="ADM.Masters.Reports\ChequeSales.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="ADM.Masters.Reports\DDSales.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="ADM.Masters.Reports\EWalletSales.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="ADM.Masters.Reports\SalesDetails.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="ADM.Masters.Reports\JECreditEmployee.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="ADM.Masters.Reports\JEDebitEmployee.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <EmbeddedResource Include="AgentView.ar-QA.resx">
+      <DependentUpon>AgentView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AgentView.es-ES.resx">
+      <DependentUpon>AgentView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AgentView.fr-FR.resx">
+      <DependentUpon>AgentView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AgentView.hi-IN.resx">
+      <DependentUpon>AgentView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AgentView.ml-IN.resx">
+      <DependentUpon>AgentView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AgentView.si-LK.resx">
+      <DependentUpon>AgentView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BankView.ar-QA.resx">
+      <DependentUpon>BankView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BankView.es-ES.resx">
+      <DependentUpon>BankView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BankView.fr-FR.resx">
+      <DependentUpon>BankView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BankView.hi-IN.resx">
+      <DependentUpon>BankView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BankView.ml-IN.resx">
+      <DependentUpon>BankView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BankView.resx">
+      <DependentUpon>BankView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BankView.si-LK.resx">
+      <DependentUpon>BankView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BatchView.ar-QA.resx">
+      <DependentUpon>BatchView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BatchView.fr-FR.resx">
+      <DependentUpon>BatchView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BatchView.resx">
+      <DependentUpon>BatchView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BillwiseOpeningView.ar-QA.resx">
+      <DependentUpon>BillwiseOpeningView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BillwiseOpeningView.fr-FR.resx">
+      <DependentUpon>BillwiseOpeningView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BillwiseOpeningView.resx">
+      <DependentUpon>BillwiseOpeningView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Branch View.ar-QA.resx">
+      <DependentUpon>Branch View.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Branch View.es-ES.resx">
+      <DependentUpon>Branch View.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Branch View.fr-FR.resx">
+      <DependentUpon>Branch View.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Branch View.hi-IN.resx">
+      <DependentUpon>Branch View.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Branch View.ml-IN.resx">
+      <DependentUpon>Branch View.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Branch View.resx">
+      <DependentUpon>Branch View.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Branch View.si-LK.resx">
+      <DependentUpon>Branch View.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CloseCashView.ar-QA.resx">
+      <DependentUpon>CloseCashView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CloseCashView.fr-FR.resx">
+      <DependentUpon>CloseCashView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CloseCashView.resx">
+      <DependentUpon>CloseCashView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CommissionSlabView.ar-QA.resx">
+      <DependentUpon>CommissionSlabView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CommissionSlabView.resx">
+      <DependentUpon>CommissionSlabView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CompanyView.ar-QA.resx">
+      <DependentUpon>CompanyView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CompanyView.es-ES.resx">
+      <DependentUpon>CompanyView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CompanyView.fr-FR.resx">
+      <DependentUpon>CompanyView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CompanyView.hi-IN.resx">
+      <DependentUpon>CompanyView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CompanyView.ml-IN.resx">
+      <DependentUpon>CompanyView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CompanyView.resx">
+      <DependentUpon>CompanyView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AgentView.resx">
+      <DependentUpon>AgentView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CompanyView.si-LK.resx">
+      <DependentUpon>CompanyView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DenominationView.ar-QA.resx">
+      <DependentUpon>DenominationView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DenominationView.fr-FR.resx">
+      <DependentUpon>DenominationView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DenominationView.resx">
+      <DependentUpon>DenominationView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="EmployeeView.ar-QA.resx">
+      <DependentUpon>EmployeeView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="EmployeeView.es-ES.resx">
+      <DependentUpon>EmployeeView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="EmployeeView.fr-FR.resx">
+      <DependentUpon>EmployeeView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="EmployeeView.hi-IN.resx">
+      <DependentUpon>EmployeeView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="EmployeeView.ml-IN.resx">
+      <DependentUpon>EmployeeView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="EmployeeView.si-LK.resx">
+      <DependentUpon>EmployeeView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ExpressionView.ar-QA.resx">
+      <DependentUpon>ExpressionView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ExpressionView.resx">
+      <DependentUpon>ExpressionView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FinancialPeriodView.ar-QA.resx">
+      <DependentUpon>FinancialPeriodView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FinancialPeriodView.es-ES.resx">
+      <DependentUpon>FinancialPeriodView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FinancialPeriodView.fr-FR.resx">
+      <DependentUpon>FinancialPeriodView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FinancialPeriodView.hi-IN.resx">
+      <DependentUpon>FinancialPeriodView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FinancialPeriodView.ml-IN.resx">
+      <DependentUpon>FinancialPeriodView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FinancialPeriodView.resx">
+      <DependentUpon>FinancialPeriodView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="EmployeeView.resx">
+      <DependentUpon>EmployeeView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FinancialPeriodView.si-LK.resx">
+      <DependentUpon>FinancialPeriodView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LoginUserView.ar-QA.resx">
+      <DependentUpon>LoginUserView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LoginUserView.es-ES.resx">
+      <DependentUpon>LoginUserView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LoginUserView.fr-FR.resx">
+      <DependentUpon>LoginUserView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LoginUserView.hi-IN.resx">
+      <DependentUpon>LoginUserView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LoginUserView.ml-IN.resx">
+      <DependentUpon>LoginUserView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LoginUserView.resx">
+      <DependentUpon>LoginUserView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LoginUserView.si-LK.resx">
+      <DependentUpon>LoginUserView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LoyaltyPointSettingView.ar-QA.resx">
+      <DependentUpon>LoyaltyPointSettingView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LoyaltyPointSettingView.fr-FR.resx">
+      <DependentUpon>LoyaltyPointSettingView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LoyaltyPointSettingView.resx">
+      <DependentUpon>LoyaltyPointSettingView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LoyaltyProgramView.ar-QA.resx">
+      <DependentUpon>LoyaltyProgramView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LoyaltyProgramView.fr-FR.resx">
+      <DependentUpon>LoyaltyProgramView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LoyaltyProgramView.resx">
+      <DependentUpon>LoyaltyProgramView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ManufaturerView.ar-QA.resx">
+      <DependentUpon>ManufaturerView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ManufaturerView.es-ES.resx">
+      <DependentUpon>ManufaturerView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ManufaturerView.fr-FR.resx">
+      <DependentUpon>ManufaturerView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ManufaturerView.hi-IN.resx">
+      <DependentUpon>ManufaturerView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ManufaturerView.ml-IN.resx">
+      <DependentUpon>ManufaturerView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ManufaturerView.resx">
+      <DependentUpon>ManufaturerView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ManufaturerView.si-LK.resx">
+      <DependentUpon>ManufaturerView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MasterTypeView.ar-QA.resx">
+      <DependentUpon>MasterTypeView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MasterTypeView.es-ES.resx">
+      <DependentUpon>MasterTypeView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MasterTypeView.fr-FR.resx">
+      <DependentUpon>MasterTypeView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MasterTypeView.hi-IN.resx">
+      <DependentUpon>MasterTypeView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MasterTypeView.ml-IN.resx">
+      <DependentUpon>MasterTypeView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MasterTypeView.resx">
+      <DependentUpon>MasterTypeView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MasterTypeView.si-LK.resx">
+      <DependentUpon>MasterTypeView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MasterValueView.ar-QA.resx">
+      <DependentUpon>MasterValueView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MasterValueView.es-ES.resx">
+      <DependentUpon>MasterValueView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MasterValueView.fr-FR.resx">
+      <DependentUpon>MasterValueView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MasterValueView.hi-IN.resx">
+      <DependentUpon>MasterValueView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MasterValueView.ml-IN.resx">
+      <DependentUpon>MasterValueView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MasterValueView.resx">
+      <DependentUpon>MasterValueView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MasterValueView.si-LK.resx">
+      <DependentUpon>MasterValueView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MenuAccessRightsView.ar-QA.resx">
+      <DependentUpon>MenuAccessRightsView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MenuAccessRightsView.fr-FR.resx">
+      <DependentUpon>MenuAccessRightsView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MenuAccessRightsView.resx">
+      <DependentUpon>MenuAccessRightsView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MultiRateView.ar-QA.resx">
+      <DependentUpon>MultiRateView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MultiRateView.es-ES.resx">
+      <DependentUpon>MultiRateView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MultiRateView.fr-FR.resx">
+      <DependentUpon>MultiRateView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MultiRateView.hi-IN.resx">
+      <DependentUpon>MultiRateView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MultiRateView.ml-IN.resx">
+      <DependentUpon>MultiRateView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MultiRateView.resx">
+      <DependentUpon>MultiRateView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MultiRateView.si-LK.resx">
+      <DependentUpon>MultiRateView.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="ADM.Masters.Reports\OnlineBankingSales.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <EmbeddedResource Include="PartyView.ar-QA.resx">
+      <DependentUpon>PartyView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PartyView.es-ES.resx">
+      <DependentUpon>PartyView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PartyView.fr-FR.resx">
+      <DependentUpon>PartyView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PartyView.hi-IN.resx">
+      <DependentUpon>PartyView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PartyView.ml-IN.resx">
+      <DependentUpon>PartyView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PartyView.resx">
+      <DependentUpon>PartyView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PartyView.si-LK.resx">
+      <DependentUpon>PartyView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PeriodRangeView.ar-QA.resx">
+      <DependentUpon>PeriodRangeView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PeriodRangeView.fr-FR.resx">
+      <DependentUpon>PeriodRangeView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PeriodRangeView.resx">
+      <DependentUpon>PeriodRangeView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="POSReportView.ar-QA.resx">
+      <DependentUpon>POSReportView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="POSReportView.resx">
+      <DependentUpon>POSReportView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ProductBrandView.ar-QA.resx">
+      <DependentUpon>ProductBrandView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ProductBrandView.es-ES.resx">
+      <DependentUpon>ProductBrandView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ProductBrandView.fr-FR.resx">
+      <DependentUpon>ProductBrandView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ProductBrandView.hi-IN.resx">
+      <DependentUpon>ProductBrandView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ProductBrandView.ml-IN.resx">
+      <DependentUpon>ProductBrandView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ProductBrandView.resx">
+      <DependentUpon>ProductBrandView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ProductBrandView.si-LK.resx">
+      <DependentUpon>ProductBrandView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ProductCategoryView.ar-QA.resx">
+      <DependentUpon>ProductCategoryView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ProductCategoryView.es-ES.resx">
+      <DependentUpon>ProductCategoryView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ProductCategoryView.fr-FR.resx">
+      <DependentUpon>ProductCategoryView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ProductCategoryView.hi-IN.resx">
+      <DependentUpon>ProductCategoryView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ProductCategoryView.ml-IN.resx">
+      <DependentUpon>ProductCategoryView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ProductCategoryView.resx">
+      <DependentUpon>ProductCategoryView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ProductCategoryView.si-LK.resx">
+      <DependentUpon>ProductCategoryView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ProductGroupView.ar-QA.resx">
+      <DependentUpon>ProductGroupView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ProductGroupView.es-ES.resx">
+      <DependentUpon>ProductGroupView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ProductGroupView.fr-FR.resx">
+      <DependentUpon>ProductGroupView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ProductGroupView.hi-IN.resx">
+      <DependentUpon>ProductGroupView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ProductGroupView.ml-IN.resx">
+      <DependentUpon>ProductGroupView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ProductGroupView.resx">
+      <DependentUpon>ProductGroupView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ProductGroupView.si-LK.resx">
+      <DependentUpon>ProductGroupView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ProductLoyaltyMappingView.ar-QA.resx">
+      <DependentUpon>ProductLoyaltyMappingView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ProductLoyaltyMappingView.fr-FR.resx">
+      <DependentUpon>ProductLoyaltyMappingView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ProductLoyaltyMappingView.resx">
+      <DependentUpon>ProductLoyaltyMappingView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ProductSubGroupView.ar-QA.resx">
+      <DependentUpon>ProductSubGroupView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ProductSubGroupView.es-ES.resx">
+      <DependentUpon>ProductSubGroupView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ProductSubGroupView.fr-FR.resx">
+      <DependentUpon>ProductSubGroupView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ProductSubGroupView.hi-IN.resx">
+      <DependentUpon>ProductSubGroupView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ProductSubGroupView.ml-IN.resx">
+      <DependentUpon>ProductSubGroupView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ProductSubGroupView.resx">
+      <DependentUpon>ProductSubGroupView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ProductSubGroupView.si-LK.resx">
+      <DependentUpon>ProductSubGroupView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ProductView.ar-QA.resx">
+      <DependentUpon>ProductView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ProductView.es-ES.resx">
+      <DependentUpon>ProductView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ProductView.fr-FR.resx">
+      <DependentUpon>ProductView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ProductView.hi-IN.resx">
+      <DependentUpon>ProductView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ProductView.ml-IN.resx">
+      <DependentUpon>ProductView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ProductView.resx">
+      <DependentUpon>ProductView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ProductView.si-LK.resx">
+      <DependentUpon>ProductView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ProjectStatusView.ar-QA.resx">
+      <DependentUpon>ProjectStatusView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ProjectView.ar-QA.resx">
+      <DependentUpon>ProjectView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PromotionSettingView.resx">
+      <DependentUpon>PromotionSettingView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubForms\ProjectAditional.ar-QA.resx">
+      <DependentUpon>ProjectAditional.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubForms\ProjectAditional.resx">
+      <DependentUpon>ProjectAditional.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ProjectStatusView.resx">
+      <DependentUpon>ProjectStatusView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ProjectView.resx">
+      <DependentUpon>ProjectView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SessionListView.ar-QA.resx">
+      <DependentUpon>SessionListView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SessionListView.fr-FR.resx">
+      <DependentUpon>SessionListView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SessionListView.resx">
+      <DependentUpon>SessionListView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SettingsView.ar-QA.resx">
+      <DependentUpon>SettingsView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SettingsView.fr-FR.resx">
+      <DependentUpon>SettingsView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SettingsView.resx">
+      <DependentUpon>SettingsView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SlabView.ar-QA.resx">
+      <DependentUpon>SlabView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SlabView.es-ES.resx">
+      <DependentUpon>SlabView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SlabView.fr-FR.resx">
+      <DependentUpon>SlabView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SlabView.hi-IN.resx">
+      <DependentUpon>SlabView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SlabView.ml-IN.resx">
+      <DependentUpon>SlabView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SlabView.resx">
+      <DependentUpon>SlabView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SlabView.si-LK.resx">
+      <DependentUpon>SlabView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubForms\UserAccountGroupMappView.resx">
+      <DependentUpon>UserAccountGroupMappView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubForms\UserProductGroupMappView.resx">
+      <DependentUpon>UserProductGroupMappView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SupplierView.ar-QA.resx">
+      <DependentUpon>SupplierView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SupplierView.es-ES.resx">
+      <DependentUpon>SupplierView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SupplierView.fr-FR.resx">
+      <DependentUpon>SupplierView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SupplierView.hi-IN.resx">
+      <DependentUpon>SupplierView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SupplierView.ml-IN.resx">
+      <DependentUpon>SupplierView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SupplierView.resx">
+      <DependentUpon>SupplierView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SupplierView.si-LK.resx">
+      <DependentUpon>SupplierView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserRoleView.ar-QA.resx">
+      <DependentUpon>UserRoleView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserRoleView.es-ES.resx">
+      <DependentUpon>UserRoleView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserRoleView.fr-FR.resx">
+      <DependentUpon>UserRoleView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserRoleView.hi-IN.resx">
+      <DependentUpon>UserRoleView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserRoleView.ml-IN.resx">
+      <DependentUpon>UserRoleView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserRoleView.resx">
+      <DependentUpon>UserRoleView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserRoleView.si-LK.resx">
+      <DependentUpon>UserRoleView.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="app.config" />
+    <None Include="ClassDiagram1.cd" />
+    <None Include="dsMasters.xsc">
+      <DependentUpon>dsMasters.xsd</DependentUpon>
+    </None>
+    <None Include="dsMasters.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>dsMasters.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="dsMasters.xss">
+      <DependentUpon>dsMasters.xsd</DependentUpon>
+    </None>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Scripts\spDeleteMasterType.sql" />
+    <Content Include="Scripts\spInsertMasterType.sql" />
+    <Content Include="Scripts\spUpdateMasterType.sql" />
+    <Content Include="Scripts\TB_ADM_MasterType.sql" />
+    <Content Include="Scripts\TB_ADM_MasterType_Log.sql" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Properties\DataSources\atACCORM.ProductBatch.datasource" />
+    <None Include="Properties\DataSources\atACCORM.ProductRates.datasource" />
+    <None Include="Properties\DataSources\atACCORM.ProductSlab.datasource" />
+    <None Include="Properties\DataSources\atACCORM.ProductUnit.datasource" />
+  </ItemGroup>
+  <ItemGroup />
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

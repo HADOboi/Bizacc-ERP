@@ -1,0 +1,1405 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <assembly alias="mscorlib" name="mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="lblUserName.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="lblUserName.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="lblUserName.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblUserName.Location" type="System.Drawing.Point, System.Drawing">
+    <value>71, 99</value>
+  </data>
+  <data name="lblUserName.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 0, 4, 0</value>
+  </data>
+  <data name="lblUserName.Size" type="System.Drawing.Size, System.Drawing">
+    <value>80, 18</value>
+  </data>
+  <data name="lblUserName.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblUserName.Text" xml:space="preserve">
+    <value>User Name :</value>
+  </data>
+  <data name="&gt;&gt;lblUserName.Name" xml:space="preserve">
+    <value>lblUserName</value>
+  </data>
+  <data name="&gt;&gt;lblUserName.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;lblUserName.Parent" xml:space="preserve">
+    <value>btnPanel</value>
+  </data>
+  <data name="&gt;&gt;lblUserName.ZOrder" xml:space="preserve">
+    <value>15</value>
+  </data>
+  <data name="txtUserName.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="txtUserName.Location" type="System.Drawing.Point, System.Drawing">
+    <value>158, 99</value>
+  </data>
+  <data name="txtUserName.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 5, 5, 5</value>
+  </data>
+  <data name="txtUserName.Size" type="System.Drawing.Size, System.Drawing">
+    <value>294, 18</value>
+  </data>
+  <data name="txtUserName.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="txtUserName.WaterMark" type="System.Resources.ResXNullRef, System.Windows.Forms">
+    <value />
+  </data>
+  <data name="&gt;&gt;txtUserName.Name" xml:space="preserve">
+    <value>txtUserName</value>
+  </data>
+  <data name="&gt;&gt;txtUserName.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.TextBoxExt, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;txtUserName.Parent" xml:space="preserve">
+    <value>btnPanel</value>
+  </data>
+  <data name="&gt;&gt;txtUserName.ZOrder" xml:space="preserve">
+    <value>14</value>
+  </data>
+  <data name="txtPassword.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="txtPassword.Location" type="System.Drawing.Point, System.Drawing">
+    <value>158, 126</value>
+  </data>
+  <data name="txtPassword.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 5, 5, 5</value>
+  </data>
+  <data name="txtPassword.PasswordChar" type="System.Char, mscorlib" xml:space="preserve">
+    <value>*</value>
+  </data>
+  <data name="txtPassword.Size" type="System.Drawing.Size, System.Drawing">
+    <value>294, 18</value>
+  </data>
+  <data name="txtPassword.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="txtPassword.WaterMark" type="System.Resources.ResXNullRef, System.Windows.Forms">
+    <value />
+  </data>
+  <data name="&gt;&gt;txtPassword.Name" xml:space="preserve">
+    <value>txtPassword</value>
+  </data>
+  <data name="&gt;&gt;txtPassword.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.TextBoxExt, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;txtPassword.Parent" xml:space="preserve">
+    <value>btnPanel</value>
+  </data>
+  <data name="&gt;&gt;txtPassword.ZOrder" xml:space="preserve">
+    <value>10</value>
+  </data>
+  <data name="lblPassword.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblPassword.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="lblPassword.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblPassword.Location" type="System.Drawing.Point, System.Drawing">
+    <value>79, 128</value>
+  </data>
+  <data name="lblPassword.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 0, 4, 0</value>
+  </data>
+  <data name="lblPassword.Size" type="System.Drawing.Size, System.Drawing">
+    <value>72, 18</value>
+  </data>
+  <data name="lblPassword.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="lblPassword.Text" xml:space="preserve">
+    <value>Password :</value>
+  </data>
+  <data name="&gt;&gt;lblPassword.Name" xml:space="preserve">
+    <value>lblPassword</value>
+  </data>
+  <data name="&gt;&gt;lblPassword.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;lblPassword.Parent" xml:space="preserve">
+    <value>btnPanel</value>
+  </data>
+  <data name="&gt;&gt;lblPassword.ZOrder" xml:space="preserve">
+    <value>12</value>
+  </data>
+  <data name="lblFinancialPeriod.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblFinancialPeriod.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="lblFinancialPeriod.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblFinancialPeriod.Location" type="System.Drawing.Point, System.Drawing">
+    <value>43, 157</value>
+  </data>
+  <data name="lblFinancialPeriod.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 0, 4, 0</value>
+  </data>
+  <data name="lblFinancialPeriod.Size" type="System.Drawing.Size, System.Drawing">
+    <value>108, 18</value>
+  </data>
+  <data name="lblFinancialPeriod.TabIndex" type="System.Int32, mscorlib">
+    <value>4</value>
+  </data>
+  <data name="lblFinancialPeriod.Text" xml:space="preserve">
+    <value>Financial Period :</value>
+  </data>
+  <data name="&gt;&gt;lblFinancialPeriod.Name" xml:space="preserve">
+    <value>lblFinancialPeriod</value>
+  </data>
+  <data name="&gt;&gt;lblFinancialPeriod.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;lblFinancialPeriod.Parent" xml:space="preserve">
+    <value>btnPanel</value>
+  </data>
+  <data name="&gt;&gt;lblFinancialPeriod.ZOrder" xml:space="preserve">
+    <value>8</value>
+  </data>
+  <data name="cmbFinancialPeriod.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="cmbFinancialPeriod.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="cmbFinancialPeriod.IntegralHeight" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="cmbFinancialPeriod.Location" type="System.Drawing.Point, System.Drawing">
+    <value>158, 148</value>
+  </data>
+  <data name="cmbFinancialPeriod.Size" type="System.Drawing.Size, System.Drawing">
+    <value>294, 26</value>
+  </data>
+  <data name="cmbFinancialPeriod.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="&gt;&gt;cmbFinancialPeriod.Name" xml:space="preserve">
+    <value>cmbFinancialPeriod</value>
+  </data>
+  <data name="&gt;&gt;cmbFinancialPeriod.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.ComboBoxExt, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;cmbFinancialPeriod.Parent" xml:space="preserve">
+    <value>btnPanel</value>
+  </data>
+  <data name="&gt;&gt;cmbFinancialPeriod.ZOrder" xml:space="preserve">
+    <value>7</value>
+  </data>
+  <data name="lblBranch.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblBranch.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="lblBranch.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblBranch.Location" type="System.Drawing.Point, System.Drawing">
+    <value>95, 186</value>
+  </data>
+  <data name="lblBranch.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 0, 4, 0</value>
+  </data>
+  <data name="lblBranch.Size" type="System.Drawing.Size, System.Drawing">
+    <value>56, 18</value>
+  </data>
+  <data name="lblBranch.TabIndex" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
+  <data name="lblBranch.Text" xml:space="preserve">
+    <value>Branch :</value>
+  </data>
+  <data name="&gt;&gt;lblBranch.Name" xml:space="preserve">
+    <value>lblBranch</value>
+  </data>
+  <data name="&gt;&gt;lblBranch.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;lblBranch.Parent" xml:space="preserve">
+    <value>btnPanel</value>
+  </data>
+  <data name="&gt;&gt;lblBranch.ZOrder" xml:space="preserve">
+    <value>5</value>
+  </data>
+  <metadata name="errProvider.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>17, 17</value>
+  </metadata>
+  <metadata name="$this.Localizable" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <data name="$this.AutoScaleDimensions" type="System.Drawing.SizeF, System.Drawing">
+    <value>7, 15</value>
+  </data>
+  <data name="$this.ClientSize" type="System.Drawing.Size, System.Drawing">
+    <value>730, 500</value>
+  </data>
+  <data name="pcPoweredBy.BackgroundImage" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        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
+        YII=
+</value>
+  </data>
+  <data name="pcPoweredBy.BackgroundImageLayout" type="System.Windows.Forms.ImageLayout, System.Windows.Forms">
+    <value>Zoom</value>
+  </data>
+  <data name="pcPoweredBy.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="pcPoweredBy.Location" type="System.Drawing.Point, System.Drawing">
+    <value>7, 448</value>
+  </data>
+  <data name="pcPoweredBy.Size" type="System.Drawing.Size, System.Drawing">
+    <value>111, 49</value>
+  </data>
+  <data name="pcPoweredBy.TabIndex" type="System.Int32, mscorlib">
+    <value>165</value>
+  </data>
+  <data name="pcPoweredBy.Visible" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="&gt;&gt;pcPoweredBy.Name" xml:space="preserve">
+    <value>pcPoweredBy</value>
+  </data>
+  <data name="&gt;&gt;pcPoweredBy.Type" xml:space="preserve">
+    <value>System.Windows.Forms.PictureBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;pcPoweredBy.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="&gt;&gt;pcPoweredBy.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="btnClose.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="btnClose.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="btnClose.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Verdana, 14pt</value>
+  </data>
+  <data name="btnClose.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="btnClose.Location" type="System.Drawing.Point, System.Drawing">
+    <value>702, 0</value>
+  </data>
+  <data name="btnClose.Size" type="System.Drawing.Size, System.Drawing">
+    <value>28, 34</value>
+  </data>
+  <data name="btnClose.TabIndex" type="System.Int32, mscorlib">
+    <value>12</value>
+  </data>
+  <data name="btnClose.Text" xml:space="preserve">
+    <value>x</value>
+  </data>
+  <data name="btnClose.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>TopCenter</value>
+  </data>
+  <data name="&gt;&gt;btnClose.Name" xml:space="preserve">
+    <value>btnClose</value>
+  </data>
+  <data name="&gt;&gt;btnClose.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;btnClose.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="&gt;&gt;btnClose.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="btnPanel.BackgroundImageLayout" type="System.Windows.Forms.ImageLayout, System.Windows.Forms">
+    <value>Zoom</value>
+  </data>
+  <data name="&gt;&gt;lblPinLogin.Name" xml:space="preserve">
+    <value>lblPinLogin</value>
+  </data>
+  <data name="&gt;&gt;lblPinLogin.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;lblPinLogin.Parent" xml:space="preserve">
+    <value>btnPanel</value>
+  </data>
+  <data name="&gt;&gt;lblPinLogin.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;lblForgotPassword.Name" xml:space="preserve">
+    <value>lblForgotPassword</value>
+  </data>
+  <data name="&gt;&gt;lblForgotPassword.Type" xml:space="preserve">
+    <value>System.Windows.Forms.LinkLabel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lblForgotPassword.Parent" xml:space="preserve">
+    <value>btnPanel</value>
+  </data>
+  <data name="&gt;&gt;lblForgotPassword.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;lblOpenCompany.Name" xml:space="preserve">
+    <value>lblOpenCompany</value>
+  </data>
+  <data name="&gt;&gt;lblOpenCompany.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;lblOpenCompany.Parent" xml:space="preserve">
+    <value>btnPanel</value>
+  </data>
+  <data name="&gt;&gt;lblOpenCompany.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="&gt;&gt;cmbLocation.Name" xml:space="preserve">
+    <value>cmbLocation</value>
+  </data>
+  <data name="&gt;&gt;cmbLocation.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.ComboBoxExt, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;cmbLocation.Parent" xml:space="preserve">
+    <value>btnPanel</value>
+  </data>
+  <data name="&gt;&gt;cmbLocation.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="&gt;&gt;lblAboutUs.Name" xml:space="preserve">
+    <value>lblAboutUs</value>
+  </data>
+  <data name="&gt;&gt;lblAboutUs.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;lblAboutUs.Parent" xml:space="preserve">
+    <value>btnPanel</value>
+  </data>
+  <data name="&gt;&gt;lblAboutUs.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="&gt;&gt;lblLogin.Name" xml:space="preserve">
+    <value>lblLogin</value>
+  </data>
+  <data name="&gt;&gt;lblLogin.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;lblLogin.Parent" xml:space="preserve">
+    <value>btnPanel</value>
+  </data>
+  <data name="&gt;&gt;lblLogin.ZOrder" xml:space="preserve">
+    <value>6</value>
+  </data>
+  <data name="&gt;&gt;btnLogin.Name" xml:space="preserve">
+    <value>btnLogin</value>
+  </data>
+  <data name="&gt;&gt;btnLogin.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atGradientPanel, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;btnLogin.Parent" xml:space="preserve">
+    <value>btnPanel</value>
+  </data>
+  <data name="&gt;&gt;btnLogin.ZOrder" xml:space="preserve">
+    <value>9</value>
+  </data>
+  <data name="&gt;&gt;btnSepearator1.Name" xml:space="preserve">
+    <value>btnSepearator1</value>
+  </data>
+  <data name="&gt;&gt;btnSepearator1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;btnSepearator1.Parent" xml:space="preserve">
+    <value>btnPanel</value>
+  </data>
+  <data name="&gt;&gt;btnSepearator1.ZOrder" xml:space="preserve">
+    <value>11</value>
+  </data>
+  <data name="&gt;&gt;lblLogintoContinue.Name" xml:space="preserve">
+    <value>lblLogintoContinue</value>
+  </data>
+  <data name="&gt;&gt;lblLogintoContinue.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;lblLogintoContinue.Parent" xml:space="preserve">
+    <value>btnPanel</value>
+  </data>
+  <data name="&gt;&gt;lblLogintoContinue.ZOrder" xml:space="preserve">
+    <value>13</value>
+  </data>
+  <data name="btnPanel.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9pt</value>
+  </data>
+  <data name="btnPanel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>129, 101</value>
+  </data>
+  <data name="btnPanel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>493, 332</value>
+  </data>
+  <data name="btnPanel.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;btnPanel.Name" xml:space="preserve">
+    <value>btnPanel</value>
+  </data>
+  <data name="&gt;&gt;btnPanel.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atPOSButton2, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;btnPanel.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="&gt;&gt;btnPanel.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="pcLogo.BackgroundImage" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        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
+        X40AAAAASUVORK5CYII=
+</value>
+  </data>
+  <data name="pcLogo.BackgroundImageLayout" type="System.Windows.Forms.ImageLayout, System.Windows.Forms">
+    <value>Center</value>
+  </data>
+  <data name="pcLogo.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="pcLogo.Location" type="System.Drawing.Point, System.Drawing">
+    <value>20, 14</value>
+  </data>
+  <data name="pcLogo.Size" type="System.Drawing.Size, System.Drawing">
+    <value>213, 84</value>
+  </data>
+  <data name="pcLogo.TabIndex" type="System.Int32, mscorlib">
+    <value>171</value>
+  </data>
+  <data name="&gt;&gt;pcLogo.Name" xml:space="preserve">
+    <value>pcLogo</value>
+  </data>
+  <data name="&gt;&gt;pcLogo.Type" xml:space="preserve">
+    <value>System.Windows.Forms.PictureBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;pcLogo.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="&gt;&gt;pcLogo.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="pnlMain.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Fill</value>
+  </data>
+  <data name="pnlMain.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
+  </data>
+  <data name="pnlMain.Size" type="System.Drawing.Size, System.Drawing">
+    <value>730, 500</value>
+  </data>
+  <data name="pnlMain.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;pnlMain.Name" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="&gt;&gt;pnlMain.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atGradientPanel, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;pnlMain.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;pnlMain.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="$this.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 9pt</value>
+  </data>
+  <data name="$this.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 4, 4, 4</value>
+  </data>
+  <data name="$this.StartPosition" type="System.Windows.Forms.FormStartPosition, System.Windows.Forms">
+    <value>CenterParent</value>
+  </data>
+  <data name="$this.Text" xml:space="preserve">
+    <value>Login </value>
+  </data>
+  <data name="&gt;&gt;errProvider.Name" xml:space="preserve">
+    <value>errProvider</value>
+  </data>
+  <data name="&gt;&gt;errProvider.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ErrorProvider, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;$this.Name" xml:space="preserve">
+    <value>LoginView</value>
+  </data>
+  <data name="&gt;&gt;$this.Type" xml:space="preserve">
+    <value>atACCFramework.BaseClasses.FormBase, ERPFramework, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="cmbLocation.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="cmbLocation.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="cmbLocation.IntegralHeight" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="cmbLocation.Location" type="System.Drawing.Point, System.Drawing">
+    <value>158, 178</value>
+  </data>
+  <data name="cmbLocation.Size" type="System.Drawing.Size, System.Drawing">
+    <value>294, 26</value>
+  </data>
+  <data name="cmbLocation.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="&gt;&gt;cmbLocation.Name" xml:space="preserve">
+    <value>cmbLocation</value>
+  </data>
+  <data name="&gt;&gt;cmbLocation.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.ComboBoxExt, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;cmbLocation.Parent" xml:space="preserve">
+    <value>btnPanel</value>
+  </data>
+  <data name="&gt;&gt;cmbLocation.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="lblPinLogin.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblPinLogin.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="lblPinLogin.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblPinLogin.Location" type="System.Drawing.Point, System.Drawing">
+    <value>210, 305</value>
+  </data>
+  <data name="lblPinLogin.Size" type="System.Drawing.Size, System.Drawing">
+    <value>63, 18</value>
+  </data>
+  <data name="lblPinLogin.TabIndex" type="System.Int32, mscorlib">
+    <value>173</value>
+  </data>
+  <data name="lblPinLogin.Text" xml:space="preserve">
+    <value>Pin Login</value>
+  </data>
+  <data name="&gt;&gt;lblPinLogin.Name" xml:space="preserve">
+    <value>lblPinLogin</value>
+  </data>
+  <data name="&gt;&gt;lblPinLogin.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;lblPinLogin.Parent" xml:space="preserve">
+    <value>btnPanel</value>
+  </data>
+  <data name="&gt;&gt;lblPinLogin.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="lblForgotPassword.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblForgotPassword.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="lblForgotPassword.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblForgotPassword.Location" type="System.Drawing.Point, System.Drawing">
+    <value>155, 271</value>
+  </data>
+  <data name="lblForgotPassword.Size" type="System.Drawing.Size, System.Drawing">
+    <value>118, 18</value>
+  </data>
+  <data name="lblForgotPassword.TabIndex" type="System.Int32, mscorlib">
+    <value>5</value>
+  </data>
+  <data name="lblForgotPassword.Text" xml:space="preserve">
+    <value>Forgot password ?</value>
+  </data>
+  <data name="&gt;&gt;lblForgotPassword.Name" xml:space="preserve">
+    <value>lblForgotPassword</value>
+  </data>
+  <data name="&gt;&gt;lblForgotPassword.Type" xml:space="preserve">
+    <value>System.Windows.Forms.LinkLabel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lblForgotPassword.Parent" xml:space="preserve">
+    <value>btnPanel</value>
+  </data>
+  <data name="&gt;&gt;lblForgotPassword.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="lblOpenCompany.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblOpenCompany.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="lblOpenCompany.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblOpenCompany.Location" type="System.Drawing.Point, System.Drawing">
+    <value>93, 305</value>
+  </data>
+  <data name="lblOpenCompany.Size" type="System.Drawing.Size, System.Drawing">
+    <value>100, 18</value>
+  </data>
+  <data name="lblOpenCompany.TabIndex" type="System.Int32, mscorlib">
+    <value>7</value>
+  </data>
+  <data name="lblOpenCompany.Text" xml:space="preserve">
+    <value>Open company</value>
+  </data>
+  <data name="&gt;&gt;lblOpenCompany.Name" xml:space="preserve">
+    <value>lblOpenCompany</value>
+  </data>
+  <data name="&gt;&gt;lblOpenCompany.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;lblOpenCompany.Parent" xml:space="preserve">
+    <value>btnPanel</value>
+  </data>
+  <data name="&gt;&gt;lblOpenCompany.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="lblAboutUs.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblAboutUs.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="lblAboutUs.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblAboutUs.Location" type="System.Drawing.Point, System.Drawing">
+    <value>14, 305</value>
+  </data>
+  <data name="lblAboutUs.Size" type="System.Drawing.Size, System.Drawing">
+    <value>62, 18</value>
+  </data>
+  <data name="lblAboutUs.TabIndex" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
+  <data name="lblAboutUs.Text" xml:space="preserve">
+    <value>About us</value>
+  </data>
+  <data name="&gt;&gt;lblAboutUs.Name" xml:space="preserve">
+    <value>lblAboutUs</value>
+  </data>
+  <data name="&gt;&gt;lblAboutUs.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;lblAboutUs.Parent" xml:space="preserve">
+    <value>btnPanel</value>
+  </data>
+  <data name="&gt;&gt;lblAboutUs.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="lblLogin.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblLogin.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans SemiBold, 15.75pt, style=Bold</value>
+  </data>
+  <data name="lblLogin.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblLogin.Location" type="System.Drawing.Point, System.Drawing">
+    <value>24, 22</value>
+  </data>
+  <data name="lblLogin.Size" type="System.Drawing.Size, System.Drawing">
+    <value>163, 28</value>
+  </data>
+  <data name="lblLogin.TabIndex" type="System.Int32, mscorlib">
+    <value>12</value>
+  </data>
+  <data name="lblLogin.Text" xml:space="preserve">
+    <value>Welcome back!</value>
+  </data>
+  <data name="&gt;&gt;lblLogin.Name" xml:space="preserve">
+    <value>lblLogin</value>
+  </data>
+  <data name="&gt;&gt;lblLogin.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;lblLogin.Parent" xml:space="preserve">
+    <value>btnPanel</value>
+  </data>
+  <data name="&gt;&gt;lblLogin.ZOrder" xml:space="preserve">
+    <value>6</value>
+  </data>
+  <data name="&gt;&gt;lblBtnLogin.Name" xml:space="preserve">
+    <value>lblBtnLogin</value>
+  </data>
+  <data name="&gt;&gt;lblBtnLogin.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;lblBtnLogin.Parent" xml:space="preserve">
+    <value>btnLogin</value>
+  </data>
+  <data name="&gt;&gt;lblBtnLogin.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="btnLogin.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 12pt</value>
+  </data>
+  <data name="btnLogin.Location" type="System.Drawing.Point, System.Drawing">
+    <value>158, 227</value>
+  </data>
+  <data name="btnLogin.Size" type="System.Drawing.Size, System.Drawing">
+    <value>294, 41</value>
+  </data>
+  <data name="btnLogin.TabIndex" type="System.Int32, mscorlib">
+    <value>4</value>
+  </data>
+  <data name="&gt;&gt;btnLogin.Name" xml:space="preserve">
+    <value>btnLogin</value>
+  </data>
+  <data name="&gt;&gt;btnLogin.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atGradientPanel, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;btnLogin.Parent" xml:space="preserve">
+    <value>btnPanel</value>
+  </data>
+  <data name="&gt;&gt;btnLogin.ZOrder" xml:space="preserve">
+    <value>9</value>
+  </data>
+  <data name="lblBtnLogin.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblBtnLogin.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 12pt</value>
+  </data>
+  <data name="lblBtnLogin.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblBtnLogin.Location" type="System.Drawing.Point, System.Drawing">
+    <value>118, 9</value>
+  </data>
+  <data name="lblBtnLogin.Size" type="System.Drawing.Size, System.Drawing">
+    <value>51, 22</value>
+  </data>
+  <data name="lblBtnLogin.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblBtnLogin.Text" xml:space="preserve">
+    <value>Login</value>
+  </data>
+  <data name="&gt;&gt;lblBtnLogin.Name" xml:space="preserve">
+    <value>lblBtnLogin</value>
+  </data>
+  <data name="&gt;&gt;lblBtnLogin.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;lblBtnLogin.Parent" xml:space="preserve">
+    <value>btnLogin</value>
+  </data>
+  <data name="&gt;&gt;lblBtnLogin.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="btnSepearator1.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="btnSepearator1.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="btnSepearator1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>29, 76</value>
+  </data>
+  <data name="btnSepearator1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>219, 1</value>
+  </data>
+  <data name="btnSepearator1.TabIndex" type="System.Int32, mscorlib">
+    <value>162</value>
+  </data>
+  <data name="&gt;&gt;btnSepearator1.Name" xml:space="preserve">
+    <value>btnSepearator1</value>
+  </data>
+  <data name="&gt;&gt;btnSepearator1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;btnSepearator1.Parent" xml:space="preserve">
+    <value>btnPanel</value>
+  </data>
+  <data name="&gt;&gt;btnSepearator1.ZOrder" xml:space="preserve">
+    <value>11</value>
+  </data>
+  <data name="lblLogintoContinue.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblLogintoContinue.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="lblLogintoContinue.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblLogintoContinue.Location" type="System.Drawing.Point, System.Drawing">
+    <value>27, 52</value>
+  </data>
+  <data name="lblLogintoContinue.Size" type="System.Drawing.Size, System.Drawing">
+    <value>109, 18</value>
+  </data>
+  <data name="lblLogintoContinue.TabIndex" type="System.Int32, mscorlib">
+    <value>172</value>
+  </data>
+  <data name="lblLogintoContinue.Text" xml:space="preserve">
+    <value>login to continue</value>
+  </data>
+  <data name="&gt;&gt;lblLogintoContinue.Name" xml:space="preserve">
+    <value>lblLogintoContinue</value>
+  </data>
+  <data name="&gt;&gt;lblLogintoContinue.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;lblLogintoContinue.Parent" xml:space="preserve">
+    <value>btnPanel</value>
+  </data>
+  <data name="&gt;&gt;lblLogintoContinue.ZOrder" xml:space="preserve">
+    <value>13</value>
+  </data>
+</root>

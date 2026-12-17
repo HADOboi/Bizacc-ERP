@@ -1,0 +1,626 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="lblGuest.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <assembly alias="mscorlib" name="mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="lblCheckOutStatus.AutoSize" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="lblCheckOutStatus.Size" type="System.Drawing.Size, System.Drawing">
+    <value>346, 26</value>
+  </data>
+  <data name="btnOK.Text" xml:space="preserve">
+    <value>&amp;نعم</value>
+  </data>
+  <data name="lblCaption.Location" type="System.Drawing.Point, System.Drawing">
+    <value>9, 6</value>
+  </data>
+  <data name="lblCaption.Size" type="System.Drawing.Size, System.Drawing">
+    <value>161, 26</value>
+  </data>
+  <data name="lblCaption.Text" xml:space="preserve">
+    <value>تسجيل وصول المجموعة</value>
+  </data>
+  <data name="txtGuest.Location" type="System.Drawing.Point, System.Drawing">
+    <value>36, 14</value>
+  </data>
+  <data name="btnUpdateDeparture.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="btnUpdateDeparture.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAABGdBTUEAALGPC/xhBQAAAadJREFUSEvt
+        lM0uA1EUx2+EzHSqLHgD7H0uRUTfQjAf0oVnQEckmDu1sVKeQSJ2Imn6EKhXULrwsbDjnHv/Fc18mDDL
+        /pJ/Ojnnf8/pnfYc0effmG6wbHry3HTlHemV9E5qUfzMdMMybNmgQz4ehWHLKSp0Q/r8RU324lg6+kBY
+        tezaAj13UOCRbrBnecczYvVkRKyFRX6m2Dbl2vB0TFsuokwyMLM++LPgycvS+sEY0lGooeGEFzjTMbzD
+        SWTigVHLkbfC9weRSsb3B340aSAaT08DpbCKVDqVo1Hy69flBSuIRukt3lW2JnTjXZypI5Qv6ofXDVoI
+        5YwblHDjN0SicJJNbEYoX6j4Azco2nIaoXzR46+uuYNQKvwH0P5eIR2FDpRhaqupzUBcE6TiIUOTTTw8
+        PEQIJ1OpD/FQZm6AJaf2kGpCQ4RUhFKlNl5w5BUKq/XCQjoZXlxk7C67Jx4iy5GzYssf5obWZm2OYvsq
+        pz3PlhvMd18XyqTDi4vMDRRI07WxISdwjP8o3ys/E7xbqEiddE/fkOfkRb1zR56SlmDr81eE+ALODQu+
+        JUkR8AAAAABJRU5ErkJggg==
+</value>
+  </data>
+  <data name="btnUpdateDeparture.Location" type="System.Drawing.Point, System.Drawing">
+    <value>5, 68</value>
+  </data>
+  <data name="btnUpdateArrival.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="btnUpdateArrival.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAABGdBTUEAALGPC/xhBQAAAadJREFUSEvt
+        lM0uA1EUx2+EzHSqLHgD7H0uRUTfQjAf0oVnQEckmDu1sVKeQSJ2Imn6EKhXULrwsbDjnHv/Fc18mDDL
+        /pJ/Ojnnf8/pnfYc0effmG6wbHry3HTlHemV9E5qUfzMdMMybNmgQz4ehWHLKSp0Q/r8RU324lg6+kBY
+        tezaAj13UOCRbrBnecczYvVkRKyFRX6m2Dbl2vB0TFsuokwyMLM++LPgycvS+sEY0lGooeGEFzjTMbzD
+        SWTigVHLkbfC9weRSsb3B340aSAaT08DpbCKVDqVo1Hy69flBSuIRukt3lW2JnTjXZypI5Qv6ofXDVoI
+        5YwblHDjN0SicJJNbEYoX6j4Azco2nIaoXzR46+uuYNQKvwH0P5eIR2FDpRhaqupzUBcE6TiIUOTTTw8
+        PEQIJ1OpD/FQZm6AJaf2kGpCQ4RUhFKlNl5w5BUKq/XCQjoZXlxk7C67Jx4iy5GzYssf5obWZm2OYvsq
+        pz3PlhvMd18XyqTDi4vMDRRI07WxISdwjP8o3ys/E7xbqEiddE/fkOfkRb1zR56SlmDr81eE+ALODQu+
+        JUkR8AAAAABJRU5ErkJggg==
+</value>
+  </data>
+  <data name="btnUpdateArrival.Location" type="System.Drawing.Point, System.Drawing">
+    <value>5, 37</value>
+  </data>
+  <data name="lblEqualRoomTotal.Location" type="System.Drawing.Point, System.Drawing">
+    <value>131, 249</value>
+  </data>
+  <data name="txtRoomTotal.Location" type="System.Drawing.Point, System.Drawing">
+    <value>36, 252</value>
+  </data>
+  <data name="txtDeductionAmount.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Bottom, Left</value>
+  </data>
+  <data name="txtDeductionAmount.Location" type="System.Drawing.Point, System.Drawing">
+    <value>37, 340</value>
+  </data>
+  <data name="txtDeductionPerc.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Bottom, Left</value>
+  </data>
+  <data name="txtDeductionPerc.Location" type="System.Drawing.Point, System.Drawing">
+    <value>277, 340</value>
+  </data>
+  <data name="lblDeductionPerc.Location" type="System.Drawing.Point, System.Drawing">
+    <value>252, 340</value>
+  </data>
+  <data name="lblDeductionAmount.Location" type="System.Drawing.Point, System.Drawing">
+    <value>405, 339</value>
+  </data>
+  <data name="lblDeductionAmount.Size" type="System.Drawing.Size, System.Drawing">
+    <value>53, 18</value>
+  </data>
+  <data name="lblDeductionAmount.Text" xml:space="preserve">
+    <value>المستقطع</value>
+  </data>
+  <data name="lblAddlPsnTotal.Location" type="System.Drawing.Point, System.Drawing">
+    <value>131, 306</value>
+  </data>
+  <data name="txtAddlPsnTotal.Location" type="System.Drawing.Point, System.Drawing">
+    <value>36, 308</value>
+  </data>
+  <data name="lblAddlBedTotal.Location" type="System.Drawing.Point, System.Drawing">
+    <value>131, 278</value>
+  </data>
+  <data name="txtAddlBedTotal.Location" type="System.Drawing.Point, System.Drawing">
+    <value>37, 281</value>
+  </data>
+  <data name="txtTotalDiscount.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Bottom, Left</value>
+  </data>
+  <data name="txtTotalDiscount.Location" type="System.Drawing.Point, System.Drawing">
+    <value>216, 406</value>
+  </data>
+  <data name="lblTotalDisc.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Bottom, Left</value>
+  </data>
+  <data name="lblTotalDisc.Location" type="System.Drawing.Point, System.Drawing">
+    <value>335, 411</value>
+  </data>
+  <data name="lblTotalDisc.Size" type="System.Drawing.Size, System.Drawing">
+    <value>76, 18</value>
+  </data>
+  <data name="lblTotalDisc.Text" xml:space="preserve">
+    <value>إجمالي الخصم</value>
+  </data>
+  <data name="txtNetTotal.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Bottom, Left</value>
+  </data>
+  <data name="txtNetTotal.Location" type="System.Drawing.Point, System.Drawing">
+    <value>7, 406</value>
+  </data>
+  <data name="lblTotalTax.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Bottom, Left</value>
+  </data>
+  <data name="lblTotalTax.Location" type="System.Drawing.Point, System.Drawing">
+    <value>114, 378</value>
+  </data>
+  <data name="lblTotalTax.Size" type="System.Drawing.Size, System.Drawing">
+    <value>80, 18</value>
+  </data>
+  <data name="lblTotalTax.Text" xml:space="preserve">
+    <value>مجموع الضريبة</value>
+  </data>
+  <data name="lblNetTotal.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Bottom, Left</value>
+  </data>
+  <data name="lblNetTotal.Location" type="System.Drawing.Point, System.Drawing">
+    <value>110, 409</value>
+  </data>
+  <data name="lblNetTotal.Size" type="System.Drawing.Size, System.Drawing">
+    <value>84, 18</value>
+  </data>
+  <data name="lblNetTotal.Text" xml:space="preserve">
+    <value>صافي الإجمالي</value>
+  </data>
+  <data name="btnNewGuest.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="btnNewGuest.Location" type="System.Drawing.Point, System.Drawing">
+    <value>523, 22</value>
+  </data>
+  <data name="txtGross.Location" type="System.Drawing.Point, System.Drawing">
+    <value>216, 377</value>
+  </data>
+  <data name="lblGross.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Bottom, Left</value>
+  </data>
+  <data name="lblGross.Location" type="System.Drawing.Point, System.Drawing">
+    <value>367, 380</value>
+  </data>
+  <data name="lblGross.Size" type="System.Drawing.Size, System.Drawing">
+    <value>44, 18</value>
+  </data>
+  <data name="lblGross.Text" xml:space="preserve">
+    <value>إجمالي</value>
+  </data>
+  <data name="txtTotalTax.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Bottom, Left</value>
+  </data>
+  <data name="txtTotalTax.Location" type="System.Drawing.Point, System.Drawing">
+    <value>7, 375</value>
+  </data>
+  <data name="dtpArrivalDate.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="dtpArrivalDate.Location" type="System.Drawing.Point, System.Drawing">
+    <value>36, 38</value>
+  </data>
+  <data name="lblArrivalDate.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="lblArrivalDate.Location" type="System.Drawing.Point, System.Drawing">
+    <value>385, 49</value>
+  </data>
+  <data name="lblArrivalDate.Size" type="System.Drawing.Size, System.Drawing">
+    <value>74, 18</value>
+  </data>
+  <data name="lblArrivalDate.Text" xml:space="preserve">
+    <value>تاريخ الوصول</value>
+  </data>
+  <data name="lblDepartureDate.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="lblDepartureDate.Location" type="System.Drawing.Point, System.Drawing">
+    <value>380, 78</value>
+  </data>
+  <data name="lblDepartureDate.Size" type="System.Drawing.Size, System.Drawing">
+    <value>79, 18</value>
+  </data>
+  <data name="lblDepartureDate.Text" xml:space="preserve">
+    <value>تاريخ المغادرة</value>
+  </data>
+  <data name="btnSeperator1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>7, 363</value>
+  </data>
+  <data name="txtChild.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="txtChild.Location" type="System.Drawing.Point, System.Drawing">
+    <value>36, 103</value>
+  </data>
+  <data name="lblAddPersonRate.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="lblAddPersonRate.Location" type="System.Drawing.Point, System.Drawing">
+    <value>235, 310</value>
+  </data>
+  <data name="lblAddPersonRate.Size" type="System.Drawing.Size, System.Drawing">
+    <value>32, 18</value>
+  </data>
+  <data name="lblAddPersonRate.Text" xml:space="preserve">
+    <value>معدل</value>
+  </data>
+  <data name="lblAdult.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="lblAdult.Location" type="System.Drawing.Point, System.Drawing">
+    <value>216, 104</value>
+  </data>
+  <data name="lblAdult.Size" type="System.Drawing.Size, System.Drawing">
+    <value>37, 18</value>
+  </data>
+  <data name="lblAdult.Text" xml:space="preserve">
+    <value>الكبار</value>
+  </data>
+  <data name="txtNoOfDays.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="txtNoOfDays.Location" type="System.Drawing.Point, System.Drawing">
+    <value>277, 104</value>
+  </data>
+  <data name="lblAdditionalBedRate.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="lblAdditionalBedRate.Location" type="System.Drawing.Point, System.Drawing">
+    <value>235, 280</value>
+  </data>
+  <data name="lblAdditionalBedRate.Size" type="System.Drawing.Size, System.Drawing">
+    <value>32, 18</value>
+  </data>
+  <data name="lblAdditionalBedRate.Text" xml:space="preserve">
+    <value>معدل</value>
+  </data>
+  <data name="txtAdult.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="txtAdult.Location" type="System.Drawing.Point, System.Drawing">
+    <value>140, 103</value>
+  </data>
+  <data name="lblNoOfDays.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="lblNoOfDays.Location" type="System.Drawing.Point, System.Drawing">
+    <value>422, 107</value>
+  </data>
+  <data name="lblNoOfDays.Size" type="System.Drawing.Size, System.Drawing">
+    <value>37, 18</value>
+  </data>
+  <data name="lblNoOfDays.Text" xml:space="preserve">
+    <value>لا أيام</value>
+  </data>
+  <data name="lblChild.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="lblChild.Location" type="System.Drawing.Point, System.Drawing">
+    <value>105, 104</value>
+  </data>
+  <data name="lblChild.Size" type="System.Drawing.Size, System.Drawing">
+    <value>27, 18</value>
+  </data>
+  <data name="lblChild.Text" xml:space="preserve">
+    <value>طفل</value>
+  </data>
+  <data name="lblAddPersons.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="lblAddPersons.Location" type="System.Drawing.Point, System.Drawing">
+    <value>364, 310</value>
+  </data>
+  <data name="lblAddPersons.Text" xml:space="preserve">
+    <value>أشخاص إضافيون</value>
+  </data>
+  <data name="txtAddPersonRate.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="txtAddPersonRate.Location" type="System.Drawing.Point, System.Drawing">
+    <value>153, 308</value>
+  </data>
+  <data name="lblAdditionalBeds.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="lblAdditionalBeds.Location" type="System.Drawing.Point, System.Drawing">
+    <value>388, 281</value>
+  </data>
+  <data name="lblAdditionalBeds.Size" type="System.Drawing.Size, System.Drawing">
+    <value>71, 18</value>
+  </data>
+  <data name="lblAdditionalBeds.Text" xml:space="preserve">
+    <value>أسرة إضافية</value>
+  </data>
+  <data name="txtAddPersons.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="txtAddPersons.Location" type="System.Drawing.Point, System.Drawing">
+    <value>277, 310</value>
+  </data>
+  <data name="txtAdditionalBeds.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="txtAdditionalBeds.Location" type="System.Drawing.Point, System.Drawing">
+    <value>277, 283</value>
+  </data>
+  <data name="txtAddBedRate.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="txtAddBedRate.Location" type="System.Drawing.Point, System.Drawing">
+    <value>153, 281</value>
+  </data>
+  <data name="lblRoomOrHall.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="lblRoomOrHall.Location" type="System.Drawing.Point, System.Drawing">
+    <value>394, 138</value>
+  </data>
+  <data name="lblRoomOrHall.Size" type="System.Drawing.Size, System.Drawing">
+    <value>65, 18</value>
+  </data>
+  <data name="lblRoomOrHall.Text" xml:space="preserve">
+    <value>غرفة / صالة</value>
+  </data>
+  <data name="lblRate.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="lblRate.Location" type="System.Drawing.Point, System.Drawing">
+    <value>427, 255</value>
+  </data>
+  <data name="lblRate.Size" type="System.Drawing.Size, System.Drawing">
+    <value>32, 18</value>
+  </data>
+  <data name="lblRate.Text" xml:space="preserve">
+    <value>معدل</value>
+  </data>
+  <data name="lblRateType.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="lblRateType.Location" type="System.Drawing.Point, System.Drawing">
+    <value>406, 226</value>
+  </data>
+  <data name="lblRateType.Size" type="System.Drawing.Size, System.Drawing">
+    <value>53, 18</value>
+  </data>
+  <data name="lblRateType.Text" xml:space="preserve">
+    <value>نوع معدل</value>
+  </data>
+  <data name="lblMandatory1.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="lblMandatory1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>974, 21</value>
+  </data>
+  <data name="cmbRoomOrHall.Location" type="System.Drawing.Point, System.Drawing">
+    <value>36, 126</value>
+  </data>
+  <data name="cmbRoomType.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="cmbRoomType.Location" type="System.Drawing.Point, System.Drawing">
+    <value>37, 156</value>
+  </data>
+  <data name="cmbRoom.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="cmbRoom.Location" type="System.Drawing.Point, System.Drawing">
+    <value>37, 186</value>
+  </data>
+  <data name="cmbRateType.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="cmbRateType.Location" type="System.Drawing.Point, System.Drawing">
+    <value>37, 216</value>
+  </data>
+  <data name="txtRate.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="txtRate.Location" type="System.Drawing.Point, System.Drawing">
+    <value>153, 252</value>
+  </data>
+  <data name="lblMandatory5.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="lblMandatory5.Location" type="System.Drawing.Point, System.Drawing">
+    <value>457, 134</value>
+  </data>
+  <data name="lblMandatory6.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="lblMandatory6.Location" type="System.Drawing.Point, System.Drawing">
+    <value>457, 164</value>
+  </data>
+  <data name="lblMandatory7.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="lblMandatory7.Location" type="System.Drawing.Point, System.Drawing">
+    <value>457, 194</value>
+  </data>
+  <data name="lblMandatory8.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="lblMandatory8.Location" type="System.Drawing.Point, System.Drawing">
+    <value>457, 224</value>
+  </data>
+  <data name="lblMandatory9.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="lblMandatory9.Location" type="System.Drawing.Point, System.Drawing">
+    <value>457, 254</value>
+  </data>
+  <data name="lblMandatory4.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="lblMandatory4.Location" type="System.Drawing.Point, System.Drawing">
+    <value>680, 87</value>
+  </data>
+  <data name="lblMandatory3.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="lblMandatory3.Location" type="System.Drawing.Point, System.Drawing">
+    <value>457, 102</value>
+  </data>
+  <data name="lblRoom.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="lblRoom.Location" type="System.Drawing.Point, System.Drawing">
+    <value>364, 197</value>
+  </data>
+  <data name="lblRoom.Size" type="System.Drawing.Size, System.Drawing">
+    <value>95, 18</value>
+  </data>
+  <data name="lblRoom.Text" xml:space="preserve">
+    <value>غرفة / صالة</value>
+  </data>
+  <data name="lblRoom.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleLeft</value>
+  </data>
+  <data name="lblRoomType.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="lblRoomType.Location" type="System.Drawing.Point, System.Drawing">
+    <value>363, 166</value>
+  </data>
+  <data name="lblRoomType.Size" type="System.Drawing.Size, System.Drawing">
+    <value>96, 18</value>
+  </data>
+  <data name="lblRoomType.Text" xml:space="preserve">
+    <value>نوع الغرفة / القاعة</value>
+  </data>
+  <data name="lblRoomType.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleLeft</value>
+  </data>
+  <data name="dtpDepartureDate.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left</value>
+  </data>
+  <data name="dtpDepartureDate.Location" type="System.Drawing.Point, System.Drawing">
+    <value>36, 69</value>
+  </data>
+  <data name="pnlMain.Location" type="System.Drawing.Point, System.Drawing">
+    <value>4, 40</value>
+  </data>
+  <data name="$this.RightToLeft" type="System.Windows.Forms.RightToLeft, System.Windows.Forms">
+    <value>Yes</value>
+  </data>
+  <data name="$this.RightToLeftLayout" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="$this.Text" xml:space="preserve">
+    <value>الحجز</value>
+  </data>
+  <data name="lblGuest.Location" type="System.Drawing.Point, System.Drawing">
+    <value>432, 14</value>
+  </data>
+  <data name="lblGuest.Size" type="System.Drawing.Size, System.Drawing">
+    <value>27, 18</value>
+  </data>
+  <data name="lblGuest.Text" xml:space="preserve">
+    <value>زائر</value>
+  </data>
+</root>

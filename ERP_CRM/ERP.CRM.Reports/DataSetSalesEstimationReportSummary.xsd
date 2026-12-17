@@ -1,0 +1,82 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="DataSetSalesEstimationReportSummary" targetNamespace="http://tempuri.org/DataSetSalesEstimationReportSummary.xsd" xmlns:mstns="http://tempuri.org/DataSetSalesEstimationReportSummary.xsd" xmlns="http://tempuri.org/DataSetSalesEstimationReportSummary.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections>
+          <Connection AppSettingsObjectName="Settings" AppSettingsPropertyName="developmentdbConnectionString" ConnectionStringObject="" IsAppSettingsProperty="true" Modifier="Assembly" Name="developmentdbConnectionString (Settings)" ParameterPrefix="@" PropertyReference="ApplicationSettings.atACC.CRM.Reports.Properties.Settings.GlobalReference.Default.developmentdbConnectionString" Provider="System.Data.SqlClient" />
+        </Connections>
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="DataSetSalesEstimationReportSummary" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="True" msprop:Generator_DataSetName="DataSetSalesEstimationReportSummary" msprop:Generator_UserDSName="DataSetSalesEstimationReportSummary">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="SPCRM_SalesEstimationReportSummary" msprop:Generator_TableClassName="SPCRM_SalesEstimationReportSummaryDataTable" msprop:Generator_TableVarName="tableSPCRM_SalesEstimationReportSummary" msprop:Generator_TablePropName="SPCRM_SalesEstimationReportSummary" msprop:Generator_RowDeletingName="SPCRM_SalesEstimationReportSummaryRowDeleting" msprop:Generator_RowChangingName="SPCRM_SalesEstimationReportSummaryRowChanging" msprop:Generator_RowEvHandlerName="SPCRM_SalesEstimationReportSummaryRowChangeEventHandler" msprop:Generator_RowDeletedName="SPCRM_SalesEstimationReportSummaryRowDeleted" msprop:Generator_UserTableName="SPCRM_SalesEstimationReportSummary" msprop:Generator_RowChangedName="SPCRM_SalesEstimationReportSummaryRowChanged" msprop:Generator_RowEvArgName="SPCRM_SalesEstimationReportSummaryRowChangeEvent" msprop:Generator_RowClassName="SPCRM_SalesEstimationReportSummaryRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="VoucherNo" msprop:Generator_ColumnVarNameInTable="columnVoucherNo" msprop:Generator_ColumnPropNameInRow="VoucherNo" msprop:Generator_ColumnPropNameInTable="VoucherNoColumn" msprop:Generator_UserColumnName="VoucherNo">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="VoucherDate" msprop:Generator_ColumnVarNameInTable="columnVoucherDate" msprop:Generator_ColumnPropNameInRow="VoucherDate" msprop:Generator_ColumnPropNameInTable="VoucherDateColumn" msprop:Generator_UserColumnName="VoucherDate" type="xs:dateTime" />
+              <xs:element name="Comments" msprop:Generator_ColumnVarNameInTable="columnComments" msprop:Generator_ColumnPropNameInRow="Comments" msprop:Generator_ColumnPropNameInTable="CommentsColumn" msprop:Generator_UserColumnName="Comments" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="500" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="DealName" msprop:Generator_ColumnVarNameInTable="columnDealName" msprop:Generator_ColumnPropNameInRow="DealName" msprop:Generator_ColumnPropNameInTable="DealNameColumn" msprop:Generator_UserColumnName="DealName" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="250" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="DealVoucher" msprop:Generator_ColumnVarNameInTable="columnDealVoucher" msprop:Generator_ColumnPropNameInRow="DealVoucher" msprop:Generator_ColumnPropNameInTable="DealVoucherColumn" msprop:Generator_UserColumnName="DealVoucher">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="DealOwner" msprop:Generator_ColumnVarNameInTable="columnDealOwner" msprop:Generator_ColumnPropNameInRow="DealOwner" msprop:Generator_ColumnPropNameInTable="DealOwnerColumn" msprop:Generator_UserColumnName="DealOwner" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="500" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Agent" msprop:Generator_ColumnVarNameInTable="columnAgent" msprop:Generator_ColumnPropNameInRow="Agent" msprop:Generator_ColumnPropNameInTable="AgentColumn" msprop:Generator_UserColumnName="Agent" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Branch" msprop:Generator_ColumnVarNameInTable="columnBranch" msprop:Generator_ColumnPropNameInRow="Branch" msprop:Generator_ColumnPropNameInTable="BranchColumn" msprop:Generator_UserColumnName="Branch" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="HDRID" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:Generator_ColumnVarNameInTable="columnHDRID" msprop:Generator_ColumnPropNameInRow="HDRID" msprop:Generator_ColumnPropNameInTable="HDRIDColumn" msprop:Generator_UserColumnName="HDRID" type="xs:int" />
+              <xs:element name="GrandTotal" msprop:Generator_ColumnVarNameInTable="columnGrandTotal" msprop:Generator_ColumnPropNameInRow="GrandTotal" msprop:Generator_ColumnPropNameInTable="GrandTotalColumn" msprop:Generator_UserColumnName="GrandTotal" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+    <xs:unique name="Constraint1" msdata:PrimaryKey="true">
+      <xs:selector xpath=".//mstns:SPCRM_SalesEstimationReportSummary" />
+      <xs:field xpath="mstns:HDRID" />
+    </xs:unique>
+  </xs:element>
+</xs:schema>

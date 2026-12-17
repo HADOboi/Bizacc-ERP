@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="DataSetAMCRegisterReport" targetNamespace="http://tempuri.org/DataSetAMCRegisterReport.xsd" xmlns:mstns="http://tempuri.org/DataSetAMCRegisterReport.xsd" xmlns="http://tempuri.org/DataSetAMCRegisterReport.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="DataSetAMCRegisterReport" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:Generator_UserDSName="DataSetAMCRegisterReport" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="DataSetAMCRegisterReport">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="SPServiceContractReport" msprop:Generator_RowEvHandlerName="SPServiceContractReportRowChangeEventHandler" msprop:Generator_RowDeletedName="SPServiceContractReportRowDeleted" msprop:Generator_RowDeletingName="SPServiceContractReportRowDeleting" msprop:Generator_RowEvArgName="SPServiceContractReportRowChangeEvent" msprop:Generator_TablePropName="SPServiceContractReport" msprop:Generator_RowChangedName="SPServiceContractReportRowChanged" msprop:Generator_UserTableName="SPServiceContractReport" msprop:Generator_RowChangingName="SPServiceContractReportRowChanging" msprop:Generator_RowClassName="SPServiceContractReportRow" msprop:Generator_TableClassName="SPServiceContractReportDataTable" msprop:Generator_TableVarName="tableSPServiceContractReport">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="SlNo" msprop:Generator_UserColumnName="SlNo" msprop:Generator_ColumnPropNameInTable="SlNoColumn" msprop:Generator_ColumnPropNameInRow="SlNo" msprop:Generator_ColumnVarNameInTable="columnSlNo" type="xs:string" minOccurs="0" />
+              <xs:element name="ContractNo" msprop:Generator_UserColumnName="ContractNo" msprop:Generator_ColumnPropNameInTable="ContractNoColumn" msprop:Generator_ColumnPropNameInRow="ContractNo" msprop:Generator_ColumnVarNameInTable="columnContractNo" type="xs:string" minOccurs="0" />
+              <xs:element name="AMCDate" msprop:Generator_UserColumnName="AMCDate" msprop:Generator_ColumnPropNameInTable="AMCDateColumn" msprop:Generator_ColumnPropNameInRow="AMCDate" msprop:Generator_ColumnVarNameInTable="columnAMCDate" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="AMCEndDate" msprop:Generator_UserColumnName="AMCEndDate" msprop:Generator_ColumnPropNameInTable="AMCEndDateColumn" msprop:Generator_ColumnPropNameInRow="AMCEndDate" msprop:Generator_ColumnVarNameInTable="columnAMCEndDate" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="Comments" msprop:Generator_UserColumnName="Comments" msprop:Generator_ColumnPropNameInTable="CommentsColumn" msprop:Generator_ColumnPropNameInRow="Comments" msprop:Generator_ColumnVarNameInTable="columnComments" type="xs:string" minOccurs="0" />
+              <xs:element name="Party" msprop:Generator_UserColumnName="Party" msprop:Generator_ColumnPropNameInTable="PartyColumn" msprop:Generator_ColumnPropNameInRow="Party" msprop:Generator_ColumnVarNameInTable="columnParty" type="xs:string" minOccurs="0" />
+              <xs:element name="ProjectName" msprop:Generator_UserColumnName="ProjectName" msprop:Generator_ColumnPropNameInTable="ProjectNameColumn" msprop:Generator_ColumnPropNameInRow="ProjectName" msprop:Generator_ColumnVarNameInTable="columnProjectName" type="xs:string" minOccurs="0" />
+              <xs:element name="ProjectType" msprop:Generator_UserColumnName="ProjectType" msprop:Generator_ColumnPropNameInTable="ProjectTypeColumn" msprop:Generator_ColumnPropNameInRow="ProjectType" msprop:Generator_ColumnVarNameInTable="columnProjectType" type="xs:string" minOccurs="0" />
+              <xs:element name="ProjectValue" msprop:Generator_UserColumnName="ProjectValue" msprop:Generator_ColumnPropNameInTable="ProjectValueColumn" msprop:Generator_ColumnPropNameInRow="ProjectValue" msprop:Generator_ColumnVarNameInTable="columnProjectValue" type="xs:string" minOccurs="0" />
+              <xs:element name="Status" msprop:Generator_UserColumnName="Status" msprop:Generator_ColumnPropNameInTable="StatusColumn" msprop:Generator_ColumnPropNameInRow="Status" msprop:Generator_ColumnVarNameInTable="columnStatus" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

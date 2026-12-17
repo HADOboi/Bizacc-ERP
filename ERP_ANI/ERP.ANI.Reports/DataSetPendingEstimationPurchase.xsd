@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="DataSetPendingEstimationPurchase" targetNamespace="http://tempuri.org/DataSetPendingEstimationPurchase.xsd" xmlns:mstns="http://tempuri.org/DataSetPendingEstimationPurchase.xsd" xmlns="http://tempuri.org/DataSetPendingEstimationPurchase.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" GeneratorFunctionsComponentClassName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" UserFunctionsComponentName="QueriesTableAdapter" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections>
+          <Connection AppSettingsObjectName="Settings" AppSettingsPropertyName="DevelopmentDb" ConnectionStringObject="" IsAppSettingsProperty="true" Modifier="Assembly" Name="DevelopmentDb (Settings)" ParameterPrefix="@" PropertyReference="ApplicationSettings.atACC.ANI.Reports.Properties.Settings.GlobalReference.Default.DevelopmentDb" Provider="System.Data.SqlClient" />
+        </Connections>
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="DataSetPendingEstimationPurchase" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="True" msprop:Generator_DataSetName="DataSetPendingEstimationPurchase" msprop:Generator_UserDSName="DataSetPendingEstimationPurchase">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="TablePendingEstimationPurchase" msprop:Generator_TableClassName="TablePendingEstimationPurchaseDataTable" msprop:Generator_TableVarName="tableTablePendingEstimationPurchase" msprop:Generator_TablePropName="TablePendingEstimationPurchase" msprop:Generator_RowDeletingName="TablePendingEstimationPurchaseRowDeleting" msprop:Generator_RowChangingName="TablePendingEstimationPurchaseRowChanging" msprop:Generator_RowEvHandlerName="TablePendingEstimationPurchaseRowChangeEventHandler" msprop:Generator_RowDeletedName="TablePendingEstimationPurchaseRowDeleted" msprop:Generator_UserTableName="TablePendingEstimationPurchase" msprop:Generator_RowChangedName="TablePendingEstimationPurchaseRowChanged" msprop:Generator_RowEvArgName="TablePendingEstimationPurchaseRowChangeEvent" msprop:Generator_RowClassName="TablePendingEstimationPurchaseRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="id" msprop:Generator_ColumnVarNameInTable="columnid" msprop:Generator_ColumnPropNameInRow="id" msprop:Generator_ColumnPropNameInTable="idColumn" msprop:Generator_UserColumnName="id" type="xs:string" minOccurs="0" />
+              <xs:element name="VoucherNo" msprop:Generator_ColumnVarNameInTable="columnVoucherNo" msprop:Generator_ColumnPropNameInRow="VoucherNo" msprop:Generator_ColumnPropNameInTable="VoucherNoColumn" msprop:Generator_UserColumnName="VoucherNo" type="xs:string" minOccurs="0" />
+              <xs:element name="VoucherDate" msprop:Generator_ColumnVarNameInTable="columnVoucherDate" msprop:Generator_ColumnPropNameInRow="VoucherDate" msprop:Generator_ColumnPropNameInTable="VoucherDateColumn" msprop:Generator_UserColumnName="VoucherDate" type="xs:string" minOccurs="0" />
+              <xs:element name="SupplierCode" msprop:Generator_ColumnVarNameInTable="columnSupplierCode" msprop:Generator_ColumnPropNameInRow="SupplierCode" msprop:Generator_ColumnPropNameInTable="SupplierCodeColumn" msprop:Generator_UserColumnName="SupplierCode" type="xs:string" minOccurs="0" />
+              <xs:element name="SupplierName" msprop:Generator_ColumnVarNameInTable="columnSupplierName" msprop:Generator_ColumnPropNameInRow="SupplierName" msprop:Generator_ColumnPropNameInTable="SupplierNameColumn" msprop:Generator_UserColumnName="SupplierName" type="xs:string" minOccurs="0" />
+              <xs:element name="GroupUnder" msprop:Generator_ColumnVarNameInTable="columnGroupUnder" msprop:Generator_ColumnPropNameInRow="GroupUnder" msprop:Generator_ColumnPropNameInTable="GroupUnderColumn" msprop:Generator_UserColumnName="GroupUnder" type="xs:string" minOccurs="0" />
+              <xs:element name="PartySupplierGroup" msprop:Generator_ColumnVarNameInTable="columnPartySupplierGroup" msprop:Generator_ColumnPropNameInRow="PartySupplierGroup" msprop:Generator_ColumnPropNameInTable="PartySupplierGroupColumn" msprop:Generator_UserColumnName="PartySupplierGroup" type="xs:string" minOccurs="0" />
+              <xs:element name="PartysName" msprop:Generator_ColumnVarNameInTable="columnPartysName" msprop:Generator_ColumnPropNameInRow="PartysName" msprop:Generator_ColumnPropNameInTable="PartysNameColumn" msprop:Generator_UserColumnName="PartysName" type="xs:string" minOccurs="0" />
+              <xs:element name="PartysVno" msprop:Generator_ColumnVarNameInTable="columnPartysVno" msprop:Generator_ColumnPropNameInRow="PartysVno" msprop:Generator_ColumnPropNameInTable="PartysVnoColumn" msprop:Generator_UserColumnName="PartysVno" type="xs:string" minOccurs="0" />
+              <xs:element name="PartyVoucherDate" msprop:Generator_ColumnVarNameInTable="columnPartyVoucherDate" msprop:Generator_ColumnPropNameInRow="PartyVoucherDate" msprop:Generator_ColumnPropNameInTable="PartyVoucherDateColumn" msprop:Generator_UserColumnName="PartyVoucherDate" type="xs:string" minOccurs="0" />
+              <xs:element name="GrandTotal" msprop:Generator_ColumnVarNameInTable="columnGrandTotal" msprop:Generator_ColumnPropNameInRow="GrandTotal" msprop:Generator_ColumnPropNameInTable="GrandTotalColumn" msprop:Generator_UserColumnName="GrandTotal" type="xs:string" minOccurs="0" />
+              <xs:element name="Remarks" msprop:Generator_ColumnVarNameInTable="columnRemarks" msprop:Generator_ColumnPropNameInRow="Remarks" msprop:Generator_ColumnPropNameInTable="RemarksColumn" msprop:Generator_UserColumnName="Remarks" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>
