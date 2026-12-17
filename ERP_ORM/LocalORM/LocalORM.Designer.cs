@@ -9,8 +9,6 @@
 
 using System;
 using System.ComponentModel;
-using System.Data;
-using System.Data.Common;
 using System.Data.EntityClient;
 using System.Data.Objects;
 using System.Data.Objects.DataClasses;
@@ -28,67 +26,17 @@ namespace LocalORM
     /// </summary>
     public partial class SettingsDbEntities : ObjectContext
     {
-        private static void RegisterSqlCeProviderProgrammatically()
-        {
-            try
-            {
-                // Check if the provider factory table already contains SQL Server Compact 4.0
-                DataSet dataSet = DbProviderFactories.GetFactoryClasses();
-                bool isRegistered = false;
-
-                foreach (DataRow row in dataSet.Tables[0].Rows)
-                {
-                    if (row["InvariantName"].ToString() == "System.Data.SqlServerCe.4.0")
-                    {
-                        isRegistered = true;
-                        break;
-                    }
-                }
-
-                // If it's missing, forcefully add it to the running process memory
-                if (!isRegistered)
-                {
-                    DataTable table = DbProviderFactories.GetFactoryClasses();
-                    table.Rows.Add(
-                        "Microsoft SQL Server Compact Data Provider 4.0",
-                        ".NET Framework Data Provider for Microsoft SQL Server Compact",
-                        "System.Data.SqlServerCe.4.0",
-                        "System.Data.SqlServerCe.SqlCeProviderFactory, System.Data.SqlServerCe, Version=4.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91"
-                    );
-                }
-            }
-            catch
-            {
-                // Fail silently if it is already locked or handled by the system
-            }
-        }
-
-        private static string GetEfConnectionString()
-        {
-            // Force the provider factory registration into running application memory
-            RegisterSqlCeProviderProgrammatically();
-
-            string baseDirectory = AppDomain.CurrentDomain.BaseDirectory;
-            string sLocalSdfPath = System.IO.Path.Combine(baseDirectory, "settings.db");
-            string sqlCeConnectionString = $@"Data Source={sLocalSdfPath}";
-
-            // Forces compiler tracking to bundle the assembly dependencies
-            Type dummy = typeof(System.Data.SqlServerCe.SqlCeProviderFactory);
-
-            string metadata = "res://*/SettingsDbModel.csdl|res://*/SettingsDbModel.ssdl|res://*/SettingsDbModel.msl";
-            return $"metadata={metadata};provider=System.Data.SqlServerCe.4.0;provider connection string=\"{sqlCeConnectionString}\"";
-        }
-
         #region Constructors
-
-        public SettingsDbEntities() : base(GetEfConnectionString(), "SettingsDbEntities")
+    
+        /// <summary>
+        /// Initializes a new SettingsDbEntities object using the connection string found in the 'SettingsDbEntities' section of the application configuration file.
+        /// </summary>
+        public SettingsDbEntities() : base("name=SettingsDbEntities", "SettingsDbEntities")
         {
             this.ContextOptions.LazyLoadingEnabled = true;
             OnContextCreated();
         }
-
-        #endregion
-
+    
         /// <summary>
         /// Initialize a new SettingsDbEntities object.
         /// </summary>

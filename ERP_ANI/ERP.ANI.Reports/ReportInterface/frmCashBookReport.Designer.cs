@@ -49,6 +49,11 @@
             this.radAll = new atACCFramework.UserControls.atRadioButton();
             this.radLedgerwise = new atACCFramework.UserControls.atRadioButton();
             this.pnlOptionalBar = new atACCFramework.UserControls.atPanel();
+            this.atPanel1 = new atACCFramework.UserControls.atPanel();
+            this.rbtConsolidated = new atACCFramework.UserControls.atRadioButton();
+            this.lblReportFormat = new atACCFramework.UserControls.atLabel();
+            this.rbtSummarised = new atACCFramework.UserControls.atRadioButton();
+            this.button4 = new System.Windows.Forms.Button();
             this.pnlOptionalBar2 = new System.Windows.Forms.FlowLayoutPanel();
             this.pnlCurrencyCriteria = new atACCFramework.UserControls.atPanel();
             this.button2 = new System.Windows.Forms.Button();
@@ -65,22 +70,17 @@
             this.btnSeperator0 = new System.Windows.Forms.Button();
             this.pnlMain = new System.Windows.Forms.FlowLayoutPanel();
             this.grpMain = new atACCFramework.UserControls.atGroupBox();
-            this.atPanel1 = new atACCFramework.UserControls.atPanel();
-            this.rbtConsolidated = new atACCFramework.UserControls.atRadioButton();
-            this.lblReportFormat = new atACCFramework.UserControls.atLabel();
-            this.rbtSummarised = new atACCFramework.UserControls.atRadioButton();
-            this.button4 = new System.Windows.Forms.Button();
             ((System.ComponentModel.ISupportInitialize)(this.errProvider)).BeginInit();
             this.pnlHeader2.SuspendLayout();
             this.grpAnalysisWise.SuspendLayout();
             this.grpOpeningBalance.SuspendLayout();
             this.pnlOptionalBar.SuspendLayout();
+            this.atPanel1.SuspendLayout();
             this.pnlOptionalBar2.SuspendLayout();
             this.pnlCurrencyCriteria.SuspendLayout();
             this.pnlSearchBy.SuspendLayout();
             this.pnlMain.SuspendLayout();
             this.grpMain.SuspendLayout();
-            this.atPanel1.SuspendLayout();
             this.SuspendLayout();
             // 
             // pnlBottom
@@ -184,10 +184,16 @@
             this.txtManualOB.isAllowSpecialChar = false;
             this.txtManualOB.isNumbersOnly = false;
             this.txtManualOB.isNumeric = true;
+            this.txtManualOB.isReverseSign = false;
             this.txtManualOB.isTouchable = false;
             resources.ApplyResources(this.txtManualOB, "txtManualOB");
             this.txtManualOB.Name = "txtManualOB";
             this.txtManualOB.Value = new decimal(new int[] {
+            0,
+            0,
+            0,
+            0});
+            this.txtManualOB.Value2 = new decimal(new int[] {
             0,
             0,
             0,
@@ -275,6 +281,46 @@
             this.pnlOptionalBar.Controls.Add(this.pnlSearchBy);
             this.pnlOptionalBar.Controls.Add(this.btnSeperator0);
             this.pnlOptionalBar.Name = "pnlOptionalBar";
+            // 
+            // atPanel1
+            // 
+            this.atPanel1.BackColor = System.Drawing.SystemColors.Window;
+            this.atPanel1.Controls.Add(this.rbtConsolidated);
+            this.atPanel1.Controls.Add(this.lblReportFormat);
+            this.atPanel1.Controls.Add(this.rbtSummarised);
+            this.atPanel1.Controls.Add(this.button4);
+            resources.ApplyResources(this.atPanel1, "atPanel1");
+            this.atPanel1.Name = "atPanel1";
+            // 
+            // rbtConsolidated
+            // 
+            resources.ApplyResources(this.rbtConsolidated, "rbtConsolidated");
+            this.rbtConsolidated.Name = "rbtConsolidated";
+            this.rbtConsolidated.UseVisualStyleBackColor = true;
+            // 
+            // lblReportFormat
+            // 
+            resources.ApplyResources(this.lblReportFormat, "lblReportFormat");
+            this.lblReportFormat.Editable = false;
+            this.lblReportFormat.Edited = false;
+            this.lblReportFormat.Name = "lblReportFormat";
+            this.lblReportFormat.RequiredField = false;
+            // 
+            // rbtSummarised
+            // 
+            resources.ApplyResources(this.rbtSummarised, "rbtSummarised");
+            this.rbtSummarised.Checked = true;
+            this.rbtSummarised.Name = "rbtSummarised";
+            this.rbtSummarised.TabStop = true;
+            this.rbtSummarised.UseVisualStyleBackColor = true;
+            // 
+            // button4
+            // 
+            this.button4.BackColor = System.Drawing.Color.LightGray;
+            this.button4.FlatAppearance.BorderSize = 0;
+            resources.ApplyResources(this.button4, "button4");
+            this.button4.Name = "button4";
+            this.button4.UseVisualStyleBackColor = false;
             // 
             // pnlOptionalBar2
             // 
@@ -417,46 +463,6 @@
             this.grpMain.Name = "grpMain";
             this.grpMain.TabStop = false;
             // 
-            // atPanel1
-            // 
-            this.atPanel1.BackColor = System.Drawing.SystemColors.Window;
-            this.atPanel1.Controls.Add(this.rbtConsolidated);
-            this.atPanel1.Controls.Add(this.lblReportFormat);
-            this.atPanel1.Controls.Add(this.rbtSummarised);
-            this.atPanel1.Controls.Add(this.button4);
-            resources.ApplyResources(this.atPanel1, "atPanel1");
-            this.atPanel1.Name = "atPanel1";
-            // 
-            // rbtConsolidated
-            // 
-            resources.ApplyResources(this.rbtConsolidated, "rbtConsolidated");
-            this.rbtConsolidated.Name = "rbtConsolidated";
-            this.rbtConsolidated.UseVisualStyleBackColor = true;
-            // 
-            // lblReportFormat
-            // 
-            resources.ApplyResources(this.lblReportFormat, "lblReportFormat");
-            this.lblReportFormat.Editable = false;
-            this.lblReportFormat.Edited = false;
-            this.lblReportFormat.Name = "lblReportFormat";
-            this.lblReportFormat.RequiredField = false;
-            // 
-            // rbtSummarised
-            // 
-            resources.ApplyResources(this.rbtSummarised, "rbtSummarised");
-            this.rbtSummarised.Checked = true;
-            this.rbtSummarised.Name = "rbtSummarised";
-            this.rbtSummarised.TabStop = true;
-            this.rbtSummarised.UseVisualStyleBackColor = true;
-            // 
-            // button4
-            // 
-            this.button4.BackColor = System.Drawing.Color.LightGray;
-            this.button4.FlatAppearance.BorderSize = 0;
-            resources.ApplyResources(this.button4, "button4");
-            this.button4.Name = "button4";
-            this.button4.UseVisualStyleBackColor = false;
-            // 
             // frmCashBookReport
             // 
             resources.ApplyResources(this, "$this");
@@ -482,6 +488,8 @@
             this.grpOpeningBalance.ResumeLayout(false);
             this.grpOpeningBalance.PerformLayout();
             this.pnlOptionalBar.ResumeLayout(false);
+            this.atPanel1.ResumeLayout(false);
+            this.atPanel1.PerformLayout();
             this.pnlOptionalBar2.ResumeLayout(false);
             this.pnlOptionalBar2.PerformLayout();
             this.pnlCurrencyCriteria.ResumeLayout(false);
@@ -491,8 +499,6 @@
             this.pnlMain.ResumeLayout(false);
             this.grpMain.ResumeLayout(false);
             this.grpMain.PerformLayout();
-            this.atPanel1.ResumeLayout(false);
-            this.atPanel1.PerformLayout();
             this.ResumeLayout(false);
 
         }

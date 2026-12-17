@@ -65,6 +65,9 @@
             this.Col_ManufDate = new atACCFramework.UserControls.DataGridViewDateTimeColumn();
             this.Col_ExpiryDate = new atACCFramework.UserControls.DataGridViewDateTimeColumn();
             this.Col_Qty = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.Col_SalesQty = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.Col_SalesRate = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.Col_SalesAmount = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.pnlMiddle.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dgMain)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.bndSearch)).BeginInit();
@@ -105,9 +108,15 @@
             this.txtVoucherNo.isAllowSpecialChar = false;
             this.txtVoucherNo.isNumbersOnly = false;
             this.txtVoucherNo.isNumeric = false;
+            this.txtVoucherNo.isReverseSign = false;
             this.txtVoucherNo.isTouchable = false;
             this.txtVoucherNo.Name = "txtVoucherNo";
             this.txtVoucherNo.Value = new decimal(new int[] {
+            0,
+            0,
+            0,
+            0});
+            this.txtVoucherNo.Value2 = new decimal(new int[] {
             0,
             0,
             0,
@@ -123,6 +132,7 @@
             resources.ApplyResources(this.cmbTransaction, "cmbTransaction");
             this.cmbTransaction.FormattingEnabled = true;
             this.cmbTransaction.Name = "cmbTransaction";
+            this.cmbTransaction.SelectedValueChanged += new System.EventHandler(this.cmbTransaction_SelectedValueChanged);
             // 
             // lblVoucherNo
             // 
@@ -170,12 +180,16 @@
             this.Col_UserType4,
             this.Col_ManufDate,
             this.Col_ExpiryDate,
-            this.Col_Qty});
+            this.Col_Qty,
+            this.Col_SalesQty,
+            this.Col_SalesRate,
+            this.Col_SalesAmount});
             this.dgMain.EnableHeadersVisualStyles = false;
             this.dgMain.EnterKeyNavigation = false;
             this.dgMain.LastKey = System.Windows.Forms.Keys.None;
             this.dgMain.Name = "dgMain";
             this.dgMain.sGridID = null;
+            this.dgMain.CellEndEdit += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgMain_CellEndEdit);
             this.dgMain.CellEnter += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgMain_CellEnter);
             this.dgMain.DataError += new System.Windows.Forms.DataGridViewDataErrorEventHandler(this.dgMain_DataError);
             this.dgMain.EditingControlShowing += new System.Windows.Forms.DataGridViewEditingControlShowingEventHandler(this.dgMain_EditingControlShowing);
@@ -351,6 +365,24 @@
             resources.ApplyResources(this.Col_Qty, "Col_Qty");
             this.Col_Qty.Name = "Col_Qty";
             // 
+            // Col_SalesQty
+            // 
+            this.Col_SalesQty.DataPropertyName = "SalesQty";
+            resources.ApplyResources(this.Col_SalesQty, "Col_SalesQty");
+            this.Col_SalesQty.Name = "Col_SalesQty";
+            // 
+            // Col_SalesRate
+            // 
+            this.Col_SalesRate.DataPropertyName = "SalesRate";
+            resources.ApplyResources(this.Col_SalesRate, "Col_SalesRate");
+            this.Col_SalesRate.Name = "Col_SalesRate";
+            // 
+            // Col_SalesAmount
+            // 
+            this.Col_SalesAmount.DataPropertyName = "SalesAmount";
+            resources.ApplyResources(this.Col_SalesAmount, "Col_SalesAmount");
+            this.Col_SalesAmount.Name = "Col_SalesAmount";
+            // 
             // BarcodePrinterView
             // 
             resources.ApplyResources(this, "$this");
@@ -413,5 +445,8 @@
         private atACCFramework.UserControls.DataGridViewDateTimeColumn Col_ManufDate;
         private atACCFramework.UserControls.DataGridViewDateTimeColumn Col_ExpiryDate;
         private System.Windows.Forms.DataGridViewTextBoxColumn Col_Qty;
+        private System.Windows.Forms.DataGridViewTextBoxColumn Col_SalesQty;
+        private System.Windows.Forms.DataGridViewTextBoxColumn Col_SalesRate;
+        private System.Windows.Forms.DataGridViewTextBoxColumn Col_SalesAmount;
     }
 }

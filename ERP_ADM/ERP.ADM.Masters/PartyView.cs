@@ -49,6 +49,9 @@ namespace atACC.ADM.Masters
         CommonLibClasses objLib;
         List<BillWiseOpening> entBillwiseOpenings;
         List<BillWiseOpening> entBillWiseOpeningsOld;
+        private List<PartyDocumentDTL> entPartyDocumentDtls;
+        private List<PartyDocumentDTL> entPartyDocumentDtlsOld;
+        private PartyDocumentDTL entPartyDocumentDTL;
         ToolTip tooltip;
         string m_NumberFormat;
         List<AccountGroup> m_ParentGroups;
@@ -436,6 +439,18 @@ namespace atACC.ADM.Masters
             {
                 tabParty.SelectedTab = tabOtherDetails;
                 SelectButton(btnOtherDetails);                
+            }
+            catch (Exception)
+            {
+                throw;
+            }
+        }
+        private void SelectButtonDocument()
+        {
+            try
+            {
+                tabParty.SelectedTab = tabDocuments;
+                SelectButton(btnDocuments);
             }
             catch (Exception)
             {
@@ -949,6 +964,8 @@ namespace atACC.ADM.Masters
                 PrintButton.Visible = false;
                 entBillwiseOpenings = new List<BillWiseOpening>();
                 entBillWiseOpeningsOld = new List<BillWiseOpening>();
+                entPartyDocumentDtls = new List<PartyDocumentDTL>();
+                entPartyDocumentDtlsOld = new List<PartyDocumentDTL>();
                 MinimizeButton.Visible = false;
                 MaximizeButton.Visible = false;
                 ShareButton.Visible = false;
@@ -1020,6 +1037,8 @@ namespace atACC.ADM.Masters
                 m_Party = new Party();
                 entBillwiseOpenings = new List<BillWiseOpening>();
                 entBillWiseOpeningsOld = new List<BillWiseOpening>();
+                entPartyDocumentDtls = new List<PartyDocumentDTL>();
+                entPartyDocumentDtlsOld = new List<PartyDocumentDTL>();
                 txtCode.Focus();
                 rbtActive.Checked = true;
                 GetSeqNo();
@@ -1039,6 +1058,7 @@ namespace atACC.ADM.Masters
                 EnableSalesmanBasedOnSettings();
                 ChangeTaxNumberCaption();
                 EnableAgentBasedOnSettings();
+                FnBindDocGrid();
                 CmbCountry.SelectedValue = GlobalFunctions.CompanyCurrencyID;
                 CmbCurrency.SelectedValue = GlobalFunctions.CompanyCurrencyID;
                 CmbOpeningBalanceType.SelectedValue = (int)ENMVMTDebitOrCredit.Debit;
@@ -1311,6 +1331,36 @@ namespace atACC.ADM.Masters
                 }
                 #endregion
 
+                #region Documents Details
+
+                #region Removing Deleted Education Details
+                var deletedDocItems = entPartyDocumentDtlsOld.Where(a => !entPartyDocumentDtls.Any(b => a.id == b.id));
+                foreach (var deletedItem in deletedDocItems)
+                {
+                    PartyDocumentDTL delItem = entPartyDocumentDtlsOld.FirstOrDefault(x => x.id == deletedItem.id);
+                    db.PartyDocumentDTLs.DeleteObject(delItem);
+                }
+                #endregion
+
+                foreach (PartyDocumentDTL documentDTL in bindDocuments.List)
+                {
+                    if (!string.IsNullOrEmpty(documentDTL.DocumentNo) && !string.IsNullOrEmpty(documentDTL.DocumentName) && documentDTL.IssueDate != null && documentDTL.ExpiryDate != null)
+                    {
+                        documentDTL.ContextID = iContextID;
+                        documentDTL.LocationID = GlobalFunctions.LoginLocationID;
+                        documentDTL.LoginUserID = GlobalFunctions.LoginUserID;
+                        documentDTL.FK_PartyID = m_Party.id;
+                        if (!db.PartyDocumentDTLs.Any(x => x.id == documentDTL.id))
+                        {
+                            db.PartyDocumentDTLs.AddObject(documentDTL);
+                        }
+                        else
+                        {
+                            db.ObjectStateManager.ChangeObjectState(documentDTL, EntityState.Modified);
+                        }
+                    }
+                }
+                #endregion
                 aniHelper.UpdateExchangeRate(db, iContextID, CmbCurrency.SelectedValue.ToString2().ToInt32(), txtExRate.Text.ToDecimal());
                 PostVoucher();
                 db.SaveChanges();
@@ -1507,6 +1557,9 @@ namespace atACC.ADM.Masters
                     entBillwiseOpenings = db.BillWiseOpenings.Where(X => X.FK_AccountID == Ledger.id).ToList();
                     entBillWiseOpeningsOld = new List<BillWiseOpening>(entBillwiseOpenings);
 
+                    entPartyDocumentDtls = db.PartyDocumentDTLs.Where(x => x.FK_PartyID == m_Party.id).ToList();
+                    entPartyDocumentDtlsOld = new List<PartyDocumentDTL>(entPartyDocumentDtls);
+                    FnBindDocGrid();
                 }
             }
             catch (Exception)
@@ -1575,12 +1628,17 @@ namespace atACC.ADM.Masters
                 {
                     db.DeleteObject(_opening);
                 }
+                foreach (PartyDocumentDTL empDocDTL in entPartyDocumentDtls)
+                {
+                    db.DeleteObject(empDocDTL);
+                }
                 db.DeleteObject(Ledger);        //**Delete First Ledger from AccountLedger**
                 db.DeleteObject(m_PartyDTL);    //**Delete PartyDetails from Table ConatctDTL**
                 if (m_Party.FK_VoucherHDRID != null)
                 {
                     aniHelper.DeleteVoucher(m_Party.FK_VoucherHDRID, ref db);
                 }
+
                 db.DeleteObject(m_Party);       //**Delete Party from Table Party**
                 db.SaveChanges();
                 PopulateParties();
@@ -1615,6 +1673,121 @@ namespace atACC.ADM.Masters
         private void pnlTransactionDetails_Paint(object sender, PaintEventArgs e)
         {
 
+        }
+
+        private void btnDocuments_Click(object sender, EventArgs e)
+        {
+            try
+            {
+                SelectButtonDocument();
+                txtDocumentName.Focus();
+            }
+            catch (Exception)
+            {
+                throw;
+            }
+        }
+
+        private void txtDocRemarks_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void dtDocIssueDate_ValueChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void dtDocExpiryDate_ValueChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void txtDocDescription_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btnDocAdd_Click(object sender, EventArgs e)
+        {
+            if (entPartyDocumentDtls == null)
+            {
+                entPartyDocumentDtls = new List<PartyDocumentDTL>();
+            }
+            if (txtDocumentNo.Text.Trim() == string.Empty) { errProvider.SetError(txtDocumentNo, MessageKeys.MsgDocumentNumberMustBeEntered); txtDocumentNo.Focus(); return; }
+            if (txtDocumentName.Text.Trim() == string.Empty) { errProvider.SetError(txtDocumentName, MessageKeys.MsgDocumentNameMustBeEntered); txtDocumentName.Focus(); return; }
+            if (dtDocIssueDate.Text.Trim() == string.Empty) { errProvider.SetError(dtDocIssueDate, MessageKeys.MsgDocumentIssueDateMustBeEntered); dtDocIssueDate.Focus(); return; }
+            if (dtDocExpiryDate.Text.Trim() == string.Empty) { errProvider.SetError(dtDocExpiryDate, MessageKeys.MsgDocumentExpiryDateMustBeEntered); dtDocExpiryDate.Focus(); return; }
+
+            bool blnNewDoc = false;
+            if (entPartyDocumentDTL == null)
+            {
+                entPartyDocumentDTL = new PartyDocumentDTL();
+                blnNewDoc = true;
+            }
+            entPartyDocumentDTL.DocumentNo = txtDocumentNo.Text;
+            entPartyDocumentDTL.DocumentName = txtDocumentName.Text;
+            entPartyDocumentDTL.Description = txtDocDescription.Text;
+            entPartyDocumentDTL.IssueDate = dtDocIssueDate.Value.ToBegin();
+            entPartyDocumentDTL.ExpiryDate = dtDocExpiryDate.Value.ToBegin();
+            entPartyDocumentDTL.Remarks = txtDocRemarks.Text;
+            entPartyDocumentDTL.Attachment = afDocAttach.ImageData;
+            if (blnNewDoc)
+            {
+                entPartyDocumentDtls.Add(entPartyDocumentDTL);
+            }
+            FnBindDocGrid();
+            FnClearDocuments();
+        }
+        private void FnClearDocuments()
+        {
+            try
+            {
+                txtDocumentNo.Text = string.Empty;
+                txtDocumentName.Text = string.Empty;
+                txtDocDescription.Text = string.Empty;
+                dtDocIssueDate.Value = DateTime.Now; dtDocIssueDate.SetShortFormat();
+                dtDocExpiryDate.Value = DateTime.Now; dtDocExpiryDate.SetShortFormat();
+                txtDocRemarks.Text = string.Empty;
+                afDocAttach.ImageData = null;
+                entPartyDocumentDTL = null;
+            }
+            catch (Exception)
+            {
+                throw;
+            }
+        }
+        private void FnBindDocGrid()
+        {
+            try
+            {
+                gvDocuments.AutoGenerateColumns = false;
+                gvDocuments.DataSource = null;
+                bindDocuments.DataSource = null;
+                bindDocuments.DataSource = entPartyDocumentDtls;
+                gvDocuments.DataSource = bindDocuments;
+            }
+            catch (Exception)
+            {
+                throw;
+            }
+        }
+        private void gvDocuments_CellMouseDoubleClick(object sender, DataGridViewCellMouseEventArgs e)
+        {
+            if (gvDocuments.SelectedRows.Count > 0)
+            {
+                entPartyDocumentDTL = (PartyDocumentDTL)gvDocuments.SelectedRows[0].DataBoundItem;
+                if (entPartyDocumentDTL != null)
+                {
+                    txtDocumentName.Text = entPartyDocumentDTL.DocumentName;
+                    txtDocumentNo.Text = entPartyDocumentDTL.DocumentNo;
+                    txtDocDescription.Text = entPartyDocumentDTL.Description;
+                    dtDocIssueDate.Value = entPartyDocumentDTL.IssueDate.Value;
+                    dtDocExpiryDate.Value = entPartyDocumentDTL.ExpiryDate.Value;
+                    txtDocRemarks.Text = entPartyDocumentDTL.Remarks;
+                    afDocAttach.ImageData = entPartyDocumentDTL.Attachment;
+                }
+            }
         }
     }
 }

@@ -466,7 +466,7 @@ namespace atACC.Common
                 }
             }
         }
-        public static void SaveSerialNos(ref atACCContextEntities db, ENMVMTTransactionType _transType,IInventoryHDR _inventoryHDR, IInventoryDTL2 _inventoryDTL2)
+        public static void SaveSerialNos(ref atACCContextEntities db, ENMVMTTransactionType _transType,IInventoryHDR _inventoryHDR, IInventoryDTL2 _inventoryDTL2, ENMVMTTransactionType? _fromTransType = null)
         {
             if (!GlobalFunctions.blnSerialNumberTracking) { return; }
             var blnserialized= db.Products.Where(x => x.id == _inventoryDTL2.FK_ProductID).Select(X => X.Serialized).SingleOrDefault();
@@ -501,65 +501,68 @@ namespace atACC.Common
                             _newSerial.FK_BatchID = _inventoryDTL2.FK_BatchID;
                             _newSerial.SerialNo1 = scolumns[0];
                             _newSerial.SerialNo2 = (scolumns[1]==null?"": scolumns[1]);
-                            switch(_transType)
+                            if (_fromTransType == null) // Not already posted
                             {
-                                case ENMVMTTransactionType.OpeningStock:
-                                    iInput = 1;
-                                    break;
-                                case ENMVMTTransactionType.Purchase:
-                                    iInput = 1;
-                                    break;
-                                case ENMVMTTransactionType.Excess:
-                                    iInput = 1;
-                                    break;
-                                case ENMVMTTransactionType.StockReceive:
-                                    iInput = 1;
-                                    break;
-                                case ENMVMTTransactionType.MaterialReceipt:
-                                    iInput = 1;
-                                    break;
-                                case ENMVMTTransactionType.SalesReturn:
-                                    iInput = 1;
-                                    break;
-                                case ENMVMTTransactionType.POS:
-                                    iInput = -1;
-                                    break;
-                                case ENMVMTTransactionType.Sales:
-                                    iInput = -1;
-                                    break;
-                                case ENMVMTTransactionType.CounterSales:
-                                    iInput = -1;
-                                    break;
-                                case ENMVMTTransactionType.FloorSales:
-                                    iInput = -1;
-                                    break;
-                                case ENMVMTTransactionType.Shortage:
-                                    iInput = -1;
-                                    break;
-                                case ENMVMTTransactionType.Damage:
-                                    iInput = -1;
-                                    break;
-                                case ENMVMTTransactionType.StockTransfer:
-                                    iInput = -1;
-                                    break;
-                                case ENMVMTTransactionType.DeliveryNote:
-                                    iInput = -1;
-                                    break;
-                                case ENMVMTTransactionType.PurchaseReturn:
-                                    iInput = -1;
-                                    break;
-                                case ENMVMTTransactionType.PurchaseEstimation:
-                                    iInput = null;
-                                    break;
-                                case ENMVMTTransactionType.PurchaseOrder:
-                                    iInput = null;
-                                    break;
-                                case ENMVMTTransactionType.SalesEstimation:
-                                    iInput = null;
-                                    break;
-                                case ENMVMTTransactionType.SalesOrder:
-                                    iInput = null;
-                                    break;
+                                switch (_transType)
+                                {
+                                    case ENMVMTTransactionType.OpeningStock:
+                                        iInput = 1;
+                                        break;
+                                    case ENMVMTTransactionType.Purchase:
+                                        iInput = 1;
+                                        break;
+                                    case ENMVMTTransactionType.Excess:
+                                        iInput = 1;
+                                        break;
+                                    case ENMVMTTransactionType.StockReceive:
+                                        iInput = 1;
+                                        break;
+                                    case ENMVMTTransactionType.MaterialReceipt:
+                                        iInput = 1;
+                                        break;
+                                    case ENMVMTTransactionType.SalesReturn:
+                                        iInput = 1;
+                                        break;
+                                    case ENMVMTTransactionType.POS:
+                                        iInput = -1;
+                                        break;
+                                    case ENMVMTTransactionType.Sales:
+                                        iInput = -1;
+                                        break;
+                                    case ENMVMTTransactionType.CounterSales:
+                                        iInput = -1;
+                                        break;
+                                    case ENMVMTTransactionType.FloorSales:
+                                        iInput = -1;
+                                        break;
+                                    case ENMVMTTransactionType.Shortage:
+                                        iInput = -1;
+                                        break;
+                                    case ENMVMTTransactionType.Damage:
+                                        iInput = -1;
+                                        break;
+                                    case ENMVMTTransactionType.StockTransfer:
+                                        iInput = -1;
+                                        break;
+                                    case ENMVMTTransactionType.DeliveryNote:
+                                        iInput = -1;
+                                        break;
+                                    case ENMVMTTransactionType.PurchaseReturn:
+                                        iInput = -1;
+                                        break;
+                                    case ENMVMTTransactionType.PurchaseEstimation:
+                                        iInput = null;
+                                        break;
+                                    case ENMVMTTransactionType.PurchaseOrder:
+                                        iInput = null;
+                                        break;
+                                    case ENMVMTTransactionType.SalesEstimation:
+                                        iInput = null;
+                                        break;
+                                    case ENMVMTTransactionType.SalesOrder:
+                                        iInput = null;
+                                        break;
+                                }
                             }
                             _newSerial.Input = iInput;
                             db.SerialTrackings.AddObject(_newSerial);

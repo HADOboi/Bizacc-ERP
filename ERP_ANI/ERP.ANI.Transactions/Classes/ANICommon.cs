@@ -1,22 +1,23 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using atACCORM;
-using atACC.CommonExtensions;
-using System.Data.Linq.SqlClient;
-using atACCFramework.BaseClasses;
+﻿using atACC.ANI.Transactions.SubForms;
 using atACC.Common;
-using System.Data.SqlClient;
-using System.Windows.Forms;
-using System.Drawing.Printing;
+using atACC.CommonExtensions;
+using atACCFramework.BaseClasses;
 using atACCFramework.Common;
+using atACCORM;
+using System;
+using System.Collections.Generic;
 using System.Data;
+using System.Data.Linq.SqlClient;
+using System.Data.SqlClient;
 using System.Diagnostics;
-using atACC.ANI.Transactions.SubForms;
-using System.Runtime.CompilerServices;
-using System.Threading;
+using System.Drawing.Printing;
+using System.Linq;
+using System.Linq.Expressions;
 using System.Reflection;
+using System.Runtime.CompilerServices;
+using System.Text;
+using System.Threading;
+using System.Windows.Forms;
 
 namespace atACC.ANI.Transactions
 {
@@ -500,7 +501,20 @@ namespace atACC.ANI.Transactions
             }
             return true;
         }
+        public static decimal GetTextilesBarcodeQty(string sBarcodeID)
+        {
+            return sBarcodeID.Substring(7, 3).ToDecimal() + sBarcodeID.Substring(10, 2).ToDecimal() / 100;
+        }
+        public static decimal GetTextilesBarcodeAmount(string sBarcodeID)
+        {
+            return sBarcodeID.Substring(12, 5).ToDecimal() + sBarcodeID.Substring(17, 3).ToDecimal() / 1000;
+        }
         
+        public static Expression<Func<Product, bool>> TextilesBarcodeMatch(string barcode)
+        {
+            return product =>
+                (product.Code + "00000").Substring(0, 7) == barcode.Substring(0, 7);
+        }
     }
     
 

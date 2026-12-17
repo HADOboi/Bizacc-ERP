@@ -140,7 +140,7 @@ namespace atACC.ADM.Tools
                     entProductRates = entProductRates.Where(x => x.FK_UnitID == null).ToList();
                 }
                 entApplyProductRates = new List<ApplyProductRate>();
-                foreach (ProductRates productRate in entProductRates)
+                foreach (ProductRates productRate in entProductRates.OrderBy(x=> x.FK_ProductID).ToList())
                 {
                     ApplyProductRate applyProductRate = new ApplyProductRate();
                     GlobalFunctions.CopyData(productRate, applyProductRate);
@@ -160,6 +160,15 @@ namespace atACC.ADM.Tools
                     x.pr.ProductName = x.pro.Name;
                     x.pr.ProductCode = x.pro.Code;
 
+                });
+
+                var productUnitDtl = (from pr in entApplyProductRates.ToList()
+                                  join unt in db.ProductUnits on pr.FK_UnitID equals unt.id
+                                  where (unt.isBaseUnit ?? 0 ) == 0
+                                  select new { pr }).ToList();
+                productUnitDtl.ForEach(x =>
+                {
+                    x.pr.IsNotBaseUnit = true;
                 });
             }
             catch (Exception)
@@ -207,6 +216,7 @@ namespace atACC.ADM.Tools
                 foreach (DataGridViewRow item in dgMain.Rows)
                 {
                     item.Cells[Col_Slno.Name].Value = item.Index + 1;
+                    ColorCells(item);
                 }
             }
             catch (Exception)
@@ -214,6 +224,15 @@ namespace atACC.ADM.Tools
                 throw;
             }
 		}
+        private void ColorCells(DataGridViewRow item)
+        {
+            ApplyProductRate rate = item.DataBoundItem as ApplyProductRate;
+            if (rate != null && rate.IsNotBaseUnit)
+            {
+                item.Cells[Col_NewMinimumSalesRate.Index].ReadOnly = true;
+                item.Cells[Col_NewMinimumSalesRate.Index].Style.BackColor = Color.LightYellow;
+            }
+        }
 		private void PopulateGrid()
 		{
             try
@@ -396,7 +415,7 @@ namespace atACC.ADM.Tools
                 productRate.PurchaseRate = applyProductRate.NewPurchaseRate.ToDecimal();
                 productRate.SalesRate = applyProductRate.NewSalesRate.ToDecimal();
                 productRate.MRPRate = productRate.MRPRate < productRate.SalesRate ? productRate.SalesRate : productRate.MRPRate;
-                //productRate.MinimumSalesRate = applyProductRate.NewMinimumSalesRate.ToDecimal();
+                productRate.MinimumSalesRate = (applyProductRate.FK_UnitID ?? 0) == 0 ? applyProductRate.NewMinimumSalesRate.ToDecimal() : productRate.MinimumSalesRate;
                 productRate.UserType1 = applyProductRate.UserType1;
                 productRate.UserType2 = applyProductRate.UserType2;
                 productRate.UserType3 = applyProductRate.UserType3;
@@ -1175,10 +1194,11 @@ namespace atACC.ADM.Tools
                             productRate.PurchaseRate = applyProductRate.NewPurchaseRate.ToDecimal();
                             productRate.SalesRate = applyProductRate.NewSalesRate.ToDecimal();
                             productRate.MRPRate = productRate.MRPRate < productRate.SalesRate ? productRate.SalesRate : productRate.MRPRate;
-                            //productRate.MinimumSalesRate = applyProductRate.NewMinimumSalesRate.ToDecimal();
+                            productRate.MinimumSalesRate = applyProductRate.NewMinimumSalesRate.ToDecimal();
                             db.ObjectStateManager.ChangeObjectState(defaultRate, EntityState.Modified);
                         }
                     }
+                    
                 }
                 db.SaveChanges();
 

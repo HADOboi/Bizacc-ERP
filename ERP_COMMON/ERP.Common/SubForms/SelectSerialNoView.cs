@@ -94,7 +94,7 @@ namespace atACC.Common
         }
         private void PopulateSuggetions(ENMVMTTransactionType transType,int iTransactionID,int iTransactionDTLID)
         {
-            if (transType == ENMVMTTransactionType.Sales || transType == ENMVMTTransactionType.POS
+            if (transType == ENMVMTTransactionType.Sales || transType == ENMVMTTransactionType.POS || transType == ENMVMTTransactionType.DeliveryNote
                 || transType == ENMVMTTransactionType.SalesEstimation || transType == ENMVMTTransactionType.SalesOrder
                 || transType == ENMVMTTransactionType.FloorSales || transType == ENMVMTTransactionType.CounterSales
                 || transType == ENMVMTTransactionType.DebitNote || transType == ENMVMTTransactionType.PurchaseReturn

@@ -54,7 +54,7 @@ namespace atACCFramework
                 ).FirstOrDefault();
             if (user != null)
             {
-                if (user.Password.ToUpper() == txtPassword.Text.ToUpper())
+                if (PasswordEncryption.Decrypt(user.Password).ToUpper() == txtPassword.Text.ToUpper())
                 {
                     blnSuccess = true;
                 }

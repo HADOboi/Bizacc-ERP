@@ -158,11 +158,14 @@ namespace atACCFramework.UserControls
        #region Private Methods
        private static void ShowList(ComboBox cb, string text ="")
         {
-                frmListComboItems frmList = new frmListComboItems((IEnumerable<Object>)cb.DataSource, cb.DisplayMember, cb.ValueMember, text);
-                if (frmList.ShowDialog() == DialogResult.OK)
-                {
-                     cb.SelectedValue = frmList.SelectedItem.GetPropValue(cb.ValueMember);
-                }
+            frmListComboItems frmList = new frmListComboItems((IEnumerable<Object>)cb.DataSource, cb.DisplayMember, cb.ValueMember, text);
+            if (frmList.ShowDialog() == DialogResult.OK)
+            {
+                if (frmList.SelectedItem != null)
+                    cb.SelectedValue = frmList.SelectedItem.GetPropValue(cb.ValueMember);
+                else
+                    cb.Text = frmList.SelectedText;
+            }
 
         }
        public static bool ShowSearchWindow(ComboBox cb, string text)

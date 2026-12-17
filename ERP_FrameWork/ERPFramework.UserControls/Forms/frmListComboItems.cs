@@ -1,12 +1,13 @@
-﻿using System;
+﻿using atACCFramework.BaseClasses;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
 using System.Drawing;
+using System.Dynamic;
 using System.Linq;
 using System.Text;
 using System.Windows.Forms;
-using atACCFramework.BaseClasses;
 namespace atACCFramework.UserControls
 {
     public partial class frmListComboItems : FormBase
@@ -19,6 +20,7 @@ namespace atACCFramework.UserControls
 
         #region Public Properties
         public Object SelectedItem {get;set;}
+        public string SelectedText { get; set; }
         #endregion
 
         #region Private Methods
@@ -26,6 +28,15 @@ namespace atACCFramework.UserControls
         {
             try
             {
+                if(m_DisplayMember == m_ValueMember)
+                {
+                    if(dgvList.Rows.Count == 0 && txtSearch.Text.Trim() != "")
+                    {
+                        SelectedText = txtSearch.Text.Trim();
+                        this.DialogResult = DialogResult.OK;
+                        return;
+                    }
+                }
                 if (dgvList.CurrentRow == null) { return; }
                 if (dgvList.CurrentRow.DataBoundItem != null)
                 {
@@ -56,6 +67,7 @@ namespace atACCFramework.UserControls
             m_Source = objSource;
             m_DisplayMember = sDisplayMember;
             m_ValueMember = sValueMember;
+            
             col_Name.DataPropertyName = sDisplayMember;
             dgvList.AutoGenerateColumns = false;
             bindList.DataSource = objSource;

@@ -409,7 +409,8 @@ namespace atACC.ANI.Transactions
                     lblStatus.Visible = false;
                     //SaveButton.Visible = EditButton.Visible = true;
                 }
-				txtExRate.Value2 = entSalesEstimationHDR.ExRate.ToDecimal();
+                ShowSalesRefNos();
+                txtExRate.Value2 = entSalesEstimationHDR.ExRate.ToDecimal();
 				txtDueDays.Value = entSalesEstimationHDR.DueDays.ToDecimal();
 				txtPartyName.Text = entSalesEstimationHDR.PartysName;
 				txtAddDiscAmount.Value = entSalesEstimationHDR.AddnlDiscount.ToDecimal();
@@ -483,9 +484,209 @@ namespace atACC.ANI.Transactions
 				onLoad = false;
 			}
 		}
-		#endregion
-		#region Private Methods
-		private void LoadProducts()
+        #endregion
+        #region Private Methods
+        private void CopyInvoiceData()
+        {
+            SalesHDRDataAssigning();
+            CopyPaste.ClearData();
+            CopyPaste.entSalesEstimationHDR = entSalesEstimationHDR;
+            CopyPaste.entSalesEstimationDTL = new List<SalesEstimationDTL>(entSalesEstimationDTLs);
+            CopyPaste.entSalesEstimationAdjustment = new List<SalesEstimationAdjustment>(entSalesEstimationAdjustments);
+            CopyPaste.entSalesEstimationAnalysisDTL = new List<SalesEstimationAnalysisDTL>(entSalesEstimationAnalysisDTLs);
+            CopyPaste.blnCopied = true;
+        }
+        private void PasteInvoiceData()
+        {
+            if (!CopyPaste.blnCopied)
+            {
+                atMessageBox.Show("Nothing copied!");
+                return;
+            }
+            int iDtlCount = CopyPaste.entSalesEstimationDTL.Count;
+            if (iDtlCount == 0) { return; }
+            if (CopyPaste.entSalesEstimationHDR != null)
+            {
+                if (atMessageBox.Show("Are you sure to paste copied estimation data ?", MessageBoxButtons.YesNo, MessageBoxIcon.Question) == DialogResult.No)
+                {
+                    return;
+                }
+                txtAddDiscAmount.Value = CopyPaste.entSalesEstimationHDR.AddnlDiscount.ToDecimal();
+                txtAddDiscPerc.Value = CopyPaste.entSalesEstimationHDR.AddnlDiscountPerc.ToDecimal();
+                txtAdnlRoundoff.Value = CopyPaste.entSalesEstimationHDR.AddnlRoundoff.ToDecimal();
+                entSalesEstimationHDR.DocThru = CopyPaste.entSalesEstimationHDR.DocThru;
+                entSalesEstimationHDR.DueDays = CopyPaste.entSalesEstimationHDR.DueDays;
+                cmbCurrency.SelectedValue = CopyPaste.entSalesEstimationHDR.FK_CurrencyHdrID;
+                CmbDepo.SelectedValue = CopyPaste.entSalesEstimationHDR.FK_DepoBranchID;
+                cmbSalesAccount.SelectedValue = CopyPaste.entSalesEstimationHDR.FK_SalesAccountID;
+                cmbSalesType.SelectedValue = CopyPaste.entSalesEstimationHDR.FK_SalesType;
+                entSalesEstimationHDR.Mode = CopyPaste.entSalesEstimationHDR.Mode;
+                entSalesEstimationHDR.Note1 = CopyPaste.entSalesEstimationHDR.Note1;
+                entSalesEstimationHDR.Note2 = CopyPaste.entSalesEstimationHDR.Note2;
+                txtMobile.Text = CopyPaste.entSalesEstimationHDR.MobileNumber;
+
+                entSalesEstimationHDR.Note3 = CopyPaste.entSalesEstimationHDR.Note3;
+                entSalesEstimationHDR.Note4 = CopyPaste.entSalesEstimationHDR.Note4;
+                entSalesEstimationHDR.Note5 = CopyPaste.entSalesEstimationHDR.Note5;
+                entSalesEstimationHDR.Transport = CopyPaste.entSalesEstimationHDR.Transport;
+                entSalesEstimationHDR.Cases = CopyPaste.entSalesEstimationHDR.Cases;
+                entSalesEstimationHDR.Notes = CopyPaste.entSalesEstimationHDR.Notes;
+                txtPartyName.Text = CopyPaste.entSalesEstimationHDR.PartysName;
+                entSalesEstimationHDR.RRMRNO = CopyPaste.entSalesEstimationHDR.RRMRNO;
+
+                entSalesEstimationHDR.Remarks = CopyPaste.entSalesEstimationHDR.Remarks;
+                entSalesEstimationHDR.DeliveryDate = CopyPaste.entSalesEstimationHDR.DeliveryDate;
+                entSalesEstimationHDR.FK_StateCode = CopyPaste.entSalesEstimationHDR.FK_StateCode;
+                entSalesEstimationHDR.ShippingContactPerson = CopyPaste.entSalesEstimationHDR.ShippingContactPerson;
+                entSalesEstimationHDR.ShippingAddress1 = CopyPaste.entSalesEstimationHDR.ShippingAddress1;
+                entSalesEstimationHDR.ShippingAddress2 = CopyPaste.entSalesEstimationHDR.ShippingAddress2;
+                entSalesEstimationHDR.ShippingAddress3 = CopyPaste.entSalesEstimationHDR.ShippingAddress3;
+                entSalesEstimationHDR.FK_MVCountryID = CopyPaste.entSalesEstimationHDR.FK_MVCountryID;
+                entSalesEstimationHDR.ShippingPhoneNumber = CopyPaste.entSalesEstimationHDR.ShippingPhoneNumber;
+                entSalesEstimationHDR.ShippingRemarks = CopyPaste.entSalesEstimationHDR.ShippingRemarks;
+
+                #region Copying Adjustment
+                entSalesEstimationAdjustments.Clear();
+                foreach (SalesEstimationAdjustment adj in CopyPaste.entSalesEstimationAdjustment)
+                {
+                    SalesEstimationAdjustment piAdj = new SalesEstimationAdjustment();
+                    CopyData(adj, piAdj);
+                    piAdj.FK_SalesEstimationHDRID = entSalesEstimationHDR.id;
+                    entSalesEstimationAdjustments.Add(piAdj);
+                }
+                CalcTotalAdjustments();
+                #endregion
+                #region Copying Analysis
+                entSalesEstimationAnalysisDTLs.Clear();
+                foreach (SalesEstimationAnalysisDTL analysis in CopyPaste.entSalesEstimationAnalysisDTL)
+                {
+                    SalesEstimationAnalysisDTL siAnalysis = new SalesEstimationAnalysisDTL();
+                    CopyData(analysis, siAnalysis);
+                    siAnalysis.FK_SalesEstimationHDRID = entSalesEstimationHDR.id;
+                    entSalesEstimationAnalysisDTLs.Add(siAnalysis);
+                }
+                #endregion
+            }
+            #region Copying DTL Data
+            entSalesEstimationDTLs.Clear();
+            foreach (SalesEstimationDTL dtl in CopyPaste.entSalesEstimationDTL)
+            {
+                int iProductID = dtl.FK_ProductID.toInt32();
+                Product p = db.Products.Where(x => x.id == iProductID).SingleOrDefault();
+                SalesEstimationDTL SalesEstimationDtl = new SalesEstimationDTL();
+                SalesEstimationDtl.FK_ProductID = dtl.FK_ProductID;
+                SalesEstimationDtl.ProductCode = p.Code;
+                SalesEstimationDtl.ProductName = p.Name;
+                SalesEstimationDtl.ItemNote = dtl.ItemNote;
+                SalesEstimationDtl.FK_BatchID = dtl.FK_BatchID;
+                SalesEstimationDtl.FK_UnitID = dtl.FK_UnitID;
+                SalesEstimationDtl.FK_RateID = dtl.FK_RateID;
+                SalesEstimationDtl.UserType1 = dtl.UserType1;
+                SalesEstimationDtl.UserType2 = dtl.UserType2;
+                SalesEstimationDtl.UserType3 = dtl.UserType3;
+                SalesEstimationDtl.UserType4 = dtl.UserType4;
+                SalesEstimationDtl.Rate = dtl.Rate;
+                SalesEstimationDtl.Qty = dtl.Qty;
+                SalesEstimationDtl.Amount = dtl.Amount;
+                SalesEstimationDtl.SlabDiscountPerc = dtl.SlabDiscountPerc;
+                SalesEstimationDtl.SlabDiscount = dtl.SlabDiscount;
+                SalesEstimationDtl.AddnlDiscount = dtl.AddnlDiscount;
+                SalesEstimationDtl.TaxableAmount = dtl.TaxableAmount;
+                SalesEstimationDtl.CGSTPerc = dtl.CGSTPerc;
+                SalesEstimationDtl.CGSTAmount = dtl.CGSTAmount;
+                SalesEstimationDtl.SGSTPerc = dtl.SGSTPerc;
+                SalesEstimationDtl.SGSTAmount = dtl.SGSTAmount;
+                SalesEstimationDtl.IGSTPerc = dtl.IGSTPerc;
+                SalesEstimationDtl.IGSTAmount = dtl.IGSTAmount;
+                SalesEstimationDtl.VATPerc = dtl.VATPerc;
+                SalesEstimationDtl.VATAmount = dtl.VATAmount;
+                SalesEstimationDtl.ExcisePerc = dtl.ExcisePerc;
+                SalesEstimationDtl.ExciseAmount = dtl.ExciseAmount;
+                SalesEstimationDtl.Tax1Perc = dtl.Tax1Perc;
+                SalesEstimationDtl.Tax1Amount = dtl.Tax1Amount;
+                SalesEstimationDtl.Tax2Perc = dtl.Tax2Perc;
+                SalesEstimationDtl.Tax2Amount = dtl.Tax2Amount;
+                SalesEstimationDtl.Tax3Perc = dtl.Tax3Perc;
+                SalesEstimationDtl.Tax3Amount = dtl.Tax3Amount;
+                SalesEstimationDtl.AddnlTaxPerc = dtl.AddnlTaxPerc;
+                SalesEstimationDtl.AddnlTaxAmount = dtl.AddnlTaxAmount;
+                SalesEstimationDtl.InclusiveRate = dtl.InclusiveRate;
+                SalesEstimationDtl.NetAmount = dtl.NetAmount;
+                // SalesEstimationDtl.FK_ProductRateID = dtl.FK_ProductRateID;
+                SalesEstimationDtl.DiscountPerc = dtl.DiscountPerc;
+                SalesEstimationDtl.SpcialDiscount = dtl.SpcialDiscount;
+                SalesEstimationDtl.AddnlDiscPerc = dtl.AddnlDiscPerc;
+                SalesEstimationDtl.FreeQty = dtl.FreeQty;
+                SalesEstimationDtl.FK_TAX1SlabID = dtl.FK_TAX1SlabID;
+                SalesEstimationDtl.FK_TAX2SlabID = dtl.FK_TAX2SlabID;
+                SalesEstimationDtl.FK_TAX3SlabID = dtl.FK_TAX3SlabID;
+                SalesEstimationDtl.FK_AddnlTaxSlabID = dtl.FK_AddnlTaxSlabID;
+                SalesEstimationDtl.FK_VATSlabID = dtl.FK_VATSlabID;
+                SalesEstimationDtl.FK_DiscountSlabID = dtl.FK_DiscountSlabID;
+                SalesEstimationDtl.FK_ExciseSlabID = dtl.FK_ExciseSlabID;
+                SalesEstimationDtl.FK_GSTSlabID = dtl.FK_GSTSlabID;
+                SalesEstimationDtl.AddnlAmount = dtl.AddnlAmount;
+                SalesEstimationDtl.InclAddnlAmount = dtl.InclAddnlAmount;
+                
+                entSalesEstimationDTLs.Add(SalesEstimationDtl);
+            }
+            BindGrid();
+            #endregion
+            ReloadGridCombos();
+
+            cmbParty.Enabled = false;
+            blnBlockExceptRate = true;
+            LoadFullSerialNo();
+            SplitAdditionalDiscount(false);
+            CopyPaste.blnCopied = false;
+        }
+        private void ReloadGridCombos()
+        {
+            foreach (DataGridViewRow dvRow in dgDetails.Rows)
+            {
+                IInventoryDTL invDTL = (IInventoryDTL)dvRow.DataBoundItem;
+                if (invDTL != null && invDTL.FK_ProductID != null)
+                {
+                    LoadGridCombosRowWise(dvRow, invDTL.FK_ProductID.toInt32());
+                }
+            }
+
+        }
+        private void ShowSalesRefNos()
+        {
+            string sql = @"(	SELECT 
+                        STUFF(
+                        (
+                        select cast(',' as varchar(max)) + VoucherNo from(
+                        select sh.VoucherNo from TB_ANI_EstimationSalesMapping SESIMapping 
+                        inner join TB_ANI_SalesHDR sh on SESIMapping.FK_SalesInvoiceHDRID=sh.id
+                        where SESIMapping.FK_SalesEstimationHDRID=" + entSalesEstimationHDR.id + @"
+                        GROUP BY sh.VoucherNo
+                        union all
+                        select sh.VoucherNo from TB_ANI_OrderSalesMapping ordSiMapp
+                        inner join TB_ANI_EstimationSalesOrderMapping SESOMapp on SESOMapp.FK_SalesOrderHDRID=ordSiMapp.FK_SalesOrderHDRID
+                        inner join TB_ANI_SalesHDR sh on ordSiMapp.FK_SalesInvoiceHDRID=sh.id
+                        where SESOMapp.FK_SalesEstimationHDRID=" + entSalesEstimationHDR.id + @"
+                        group by sh.VoucherNo
+                        ) as tbl
+                          for xml path('')
+	                        ), 1, 1, '') AS vnos )";
+            string sSIVNos = sqlHelper.ExecuteScalar(sql);
+            if (sSIVNos != "")
+            {
+                if (!lblStatus.Visible)
+                {
+                    lblStatus.Visible = true;
+                    lblStatus.Text = MessageKeys.MsgBilled + " - " + sSIVNos;
+                }
+                else
+                {
+                    lblStatus.Text += ", " + MessageKeys.MsgBilled + " - " + sSIVNos;
+                }
+            }
+
+        }
+        private void LoadProducts()
 		{
 			entProducts = db.Products.Where("1=2").ToList();
 		}
@@ -3387,11 +3588,16 @@ namespace atACC.ANI.Transactions
         {
             if (onLoad) { return; }
             if (e.RowIndex == -1) { return; }
-            if (dgDetails.CurrentCell.OwningColumn.Name == col_Qty.Name || dgDetails.CurrentCell.OwningColumn.Name == col_Rate.Name)
+            string sCurrentColName = dgDetails.CurrentCell.OwningColumn.Name;
+            if (sCurrentColName == col_Qty.Name ||
+                sCurrentColName == col_Rate.Name ||
+                sCurrentColName == col_InclusiveRate.Name)
             {
-                if (e.FormattedValue == null || e.FormattedValue.ToString2().Trim() == "")
+                if (e.FormattedValue.ToString().ToDecimal() > GlobalFunctions.dcQtyRateLimit)
                 {
-                    //    e.Cancel = true;
+                    Console.Beep(600, 1000);
+                    atMessageBox.Show("Limit exceed for the column " + dgDetails.CurrentCell.OwningColumn.HeaderText);
+                    e.Cancel = true;
                 }
             }
             if (dgDetails.CurrentCell.OwningColumn.Name == col_SpcialDiscount.Name || dgDetails.CurrentCell.OwningColumn.Name == col_SpcialDiscountPerc.Name || dgDetails.CurrentCell.OwningColumn.Name == col_Rate.Name || dgDetails.CurrentCell.OwningColumn.Name == col_Qty.Name)
@@ -3582,6 +3788,18 @@ namespace atACC.ANI.Transactions
         }
         private void PurchaseInvoiceView_KeyDown(object sender, KeyEventArgs e)
         {
+            if (e.Control && e.Alt)
+            {
+                if (e.KeyCode == Keys.C)
+                {
+                    CopyInvoiceData();
+                }
+                else if (e.KeyCode == Keys.V)
+                {
+                    PasteInvoiceData();
+                }
+                
+            }
             if (e.Control)
             {
                 switch (e.KeyCode)

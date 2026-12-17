@@ -326,7 +326,7 @@ namespace atACC.ANI.Transactions
             lblTotalClearedAmount.Format = NumberFormat;
             lblReconciliationDifference.Format = NumberFormat;
             lblOpening.Format = NumberFormat;
-
+            colAmount.DefaultCellStyle.Format = NumberFormat;
             ANISeting seting = db.ANISetings.Where(x => x.id == (int)ENANISettings.OtherTransactionDetailsInReconciliation).SingleOrDefault();
             if(seting!= null)
             {

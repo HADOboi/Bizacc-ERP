@@ -507,6 +507,46 @@ namespace atACC.ANI.Transactions
             txtSalesRate.SelectAll();
         }
 
+        private void txtQty_Validating(object sender, CancelEventArgs e)
+        {
+            if (txtQty.Value > GlobalFunctions.dcQtyRateLimit)
+            {
+                Console.Beep(600, 1000);
+                atMessageBox.Show("Limit exceed for Qty ");
+                e.Cancel = true;
+            }
+        }
+
+        private void txtFreeQty_Validating(object sender, CancelEventArgs e)
+        {
+            if (txtFreeQty.Value > GlobalFunctions.dcQtyRateLimit)
+            {
+                Console.Beep(600, 1000);
+                atMessageBox.Show("Limit exceed for Free ");
+                e.Cancel = true;
+            }
+        }
+
+        private void txtSalesRate_Validating(object sender, CancelEventArgs e)
+        {
+            if (txtSalesRate.Value > GlobalFunctions.dcQtyRateLimit)
+            {
+                Console.Beep(600, 1000);
+                atMessageBox.Show("Limit exceed for Rate ");
+                e.Cancel = true;
+            }
+        }
+
+        private void txtInclusiveRate_Validating(object sender, CancelEventArgs e)
+        {
+            if (txtInclusiveRate.Value > GlobalFunctions.dcQtyRateLimit)
+            {
+                Console.Beep(600, 1000);
+                atMessageBox.Show("Limit exceed for Rate ");
+                e.Cancel = true;
+            }
+        }
+
         private void txtFreeQty_Validated(object sender, EventArgs e)
         {
             posDTL.Rate = txtSalesRate.Value2;

@@ -281,14 +281,13 @@
   </data>
   <data name="btnPayments.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
-        iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAABGdBTUEAALGPC/xhBQAAAV9JREFUOE/d
-        0z8oRWEYx/ETqYuSfyXjLSwMFoOuDNem7sJgMVhIKQOLkmyUzb/8Ld2FYmI12E0GciOL1UDIQBzf332f
-        e9Ipt3vOYPCrT+f0vO/z3Hvfc4/3/+L7fjfm0Wml+GFIEi/I4hkNthQvDOjCG2agdNhStNCYxgTa0YJL
-        bNhytNC4BOUVHxiwpeihuQafuEIPlAtbjh6aG92MfFJ2zdlyvDDg0M3xc3adtKXiYWMdpnCCI/RavQLj
-        WEHGak1oRiVaVQtCQU9tDTr0cLZRbVu1tx6reIf+h/dQdnCKWW06U6VIbjCCWugchzCHR4RzrIEZd19S
-        HqCzXMe0CpYvbKJKA8twjXD0ii1jAVs/aFg/DqDcIW2n4kJhLL/k/nNP7jbIOXZRGLgHvSnaqw8MzjgI
-        xQT20YZyDEJNv0U/O2XtpYUGHcUwblGInu4iErYtemjWN+7DKJJW/qt43jcuRXJCdHVaFgAAAABJRU5E
-        rkJggg==
+        iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAABGdBTUEAALGPC/xhBQAAAVhJREFUOE/d
+        1D9IV1EYh3ExgjIIzUAcA3PRwaUhFIfcBBcdXBpcCkFosEUQaVNo6x9ZBtGiYFOtDe1ODoZiuLg6KCYN
+        hn3i0GtcXkrub3DpgcuF9zz3e899zzm3qem/A7fxCH15rGFwA9/wDodoz05D4Ba+Y8ZverNTC9zBFHrQ
+        hQ28zF4t8Dhmc4QfGM1ObXAVJ/iCgQhez15tcD1CCv1x38peQ2D1NCjuD7LzV9CGaXzEewxG/SIm8RQj
+        UetAJy7jZg4qq/Y8mp55jSsV9xqe4Tj24W54S/iE2SJ9TiGZbUygNfo4jjnsZxEfSuBIrp7BXvTyBR5W
+        6j+xiJYS2IzNyuAp5Yg9wTxeVa4SNoyV8HbKxs99vB+DZc8dVEILa3hTCXwbJ6W45YV/elwNvIRldOMC
+        xuKhf1E+uz/nnEm04i6+VoLK6i6UCWS/NjHjIdwrv688fu78Ai5FckIU3Gp8AAAAAElFTkSuQmCC
 </value>
   </data>
   <data name="btnPayments.ImageAlign" type="System.Drawing.ContentAlignment, System.Drawing">
@@ -313,7 +312,7 @@
     <value>ImageBeforeText</value>
   </data>
   <metadata name="tooltip.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
-    <value>252, 17</value>
+    <value>253, 17</value>
   </metadata>
   <data name="btnPayments.ToolTip" xml:space="preserve">
     <value>Payments Crtl + P</value>
@@ -2178,17 +2177,26 @@
   <data name="col_Batch.HeaderText" xml:space="preserve">
     <value>Batch</value>
   </data>
+  <data name="col_Batch.Width" type="System.Int32, mscorlib">
+    <value>48</value>
+  </data>
   <metadata name="col_Unit.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
     <value>True</value>
   </metadata>
   <data name="col_Unit.HeaderText" xml:space="preserve">
     <value>Unit</value>
   </data>
+  <data name="col_Unit.Width" type="System.Int32, mscorlib">
+    <value>26</value>
+  </data>
   <metadata name="col_MultiRate.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
     <value>True</value>
   </metadata>
   <data name="col_MultiRate.HeaderText" xml:space="preserve">
     <value>MultiRate</value>
+  </data>
+  <data name="col_MultiRate.Width" type="System.Int32, mscorlib">
+    <value>29</value>
   </data>
   <metadata name="col_UserType1.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
     <value>True</value>
@@ -2268,11 +2276,17 @@
   <data name="col_Qty.HeaderText" xml:space="preserve">
     <value>Qty</value>
   </data>
+  <data name="col_Qty.Width" type="System.Int32, mscorlib">
+    <value>20</value>
+  </data>
   <metadata name="col_FreeQty.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
     <value>True</value>
   </metadata>
   <data name="col_FreeQty.HeaderText" xml:space="preserve">
     <value>F.Qty</value>
+  </data>
+  <data name="col_FreeQty.Width" type="System.Int32, mscorlib">
+    <value>21</value>
   </data>
   <metadata name="col_OtherUnit.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
     <value>True</value>
@@ -2289,14 +2303,23 @@
   <data name="col_Rate.HeaderText" xml:space="preserve">
     <value>Rate</value>
   </data>
+  <data name="col_Rate.Width" type="System.Int32, mscorlib">
+    <value>24</value>
+  </data>
   <data name="col_InclusiveRate.HeaderText" xml:space="preserve">
     <value>Inclusive Rate</value>
+  </data>
+  <data name="col_InclusiveRate.Width" type="System.Int32, mscorlib">
+    <value>21</value>
   </data>
   <metadata name="col_Amount.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
     <value>True</value>
   </metadata>
   <data name="col_Amount.HeaderText" xml:space="preserve">
     <value>Amount</value>
+  </data>
+  <data name="col_Amount.Width" type="System.Int32, mscorlib">
+    <value>24</value>
   </data>
   <metadata name="col_SalesRate.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
     <value>True</value>
@@ -2313,11 +2336,17 @@
   <data name="col_AddnlAmount.HeaderText" xml:space="preserve">
     <value>Addl. Amount</value>
   </data>
+  <data name="col_AddnlAmount.Width" type="System.Int32, mscorlib">
+    <value>21</value>
+  </data>
   <metadata name="col_InclAddnlAmount.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
     <value>True</value>
   </metadata>
   <data name="col_InclAddnlAmount.HeaderText" xml:space="preserve">
     <value>Incl. Addl. Amount</value>
+  </data>
+  <data name="col_InclAddnlAmount.Width" type="System.Int32, mscorlib">
+    <value>22</value>
   </data>
   <data name="col_SlabDiscPerc.HeaderText" xml:space="preserve">
     <value>Slab Discount %</value>
@@ -2334,8 +2363,14 @@
   <data name="col_SpcialDiscountPerc.HeaderText" xml:space="preserve">
     <value>Discount %</value>
   </data>
+  <data name="col_SpcialDiscountPerc.Width" type="System.Int32, mscorlib">
+    <value>21</value>
+  </data>
   <data name="col_SpcialDiscount.HeaderText" xml:space="preserve">
     <value>Discount</value>
+  </data>
+  <data name="col_SpcialDiscount.Width" type="System.Int32, mscorlib">
+    <value>22</value>
   </data>
   <metadata name="colDisc2Percentage.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
     <value>True</value>
@@ -2343,11 +2378,17 @@
   <data name="colDisc2Percentage.HeaderText" xml:space="preserve">
     <value>Discount 2 %</value>
   </data>
+  <data name="colDisc2Percentage.Width" type="System.Int32, mscorlib">
+    <value>22</value>
+  </data>
   <metadata name="colDisc2.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
     <value>True</value>
   </metadata>
   <data name="colDisc2.HeaderText" xml:space="preserve">
     <value>Discount 2</value>
+  </data>
+  <data name="colDisc2.Width" type="System.Int32, mscorlib">
+    <value>21</value>
   </data>
   <data name="col_AddnlDiscPerc.HeaderText" xml:space="preserve">
     <value>Addl.Discount %</value>
@@ -2358,11 +2399,17 @@
   <data name="col_AddnlDiscount.HeaderText" xml:space="preserve">
     <value>Addl.Discount</value>
   </data>
+  <data name="col_AddnlDiscount.Width" type="System.Int32, mscorlib">
+    <value>22</value>
+  </data>
   <metadata name="col_SalesMan.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
     <value>True</value>
   </metadata>
   <data name="col_SalesMan.HeaderText" xml:space="preserve">
     <value>SM</value>
+  </data>
+  <data name="col_SalesMan.Width" type="System.Int32, mscorlib">
+    <value>21</value>
   </data>
   <data name="col_TaxableAmount.HeaderText" xml:space="preserve">
     <value>Taxable Amount</value>
@@ -2379,6 +2426,9 @@
   <data name="col_CGSTAmount.HeaderText" xml:space="preserve">
     <value>CGST Amount</value>
   </data>
+  <data name="col_CGSTAmount.Width" type="System.Int32, mscorlib">
+    <value>22</value>
+  </data>
   <data name="col_SGSTPerc.HeaderText" xml:space="preserve">
     <value>SGST %</value>
   </data>
@@ -2387,6 +2437,9 @@
   </data>
   <data name="col_SGSTAmount.HeaderText" xml:space="preserve">
     <value>SGST Amount</value>
+  </data>
+  <data name="col_SGSTAmount.Width" type="System.Int32, mscorlib">
+    <value>21</value>
   </data>
   <data name="col_IGSTPerc.HeaderText" xml:space="preserve">
     <value>IGST %</value>
@@ -2397,6 +2450,9 @@
   <data name="col_IGSTAmount.HeaderText" xml:space="preserve">
     <value>IGST Amount</value>
   </data>
+  <data name="col_IGSTAmount.Width" type="System.Int32, mscorlib">
+    <value>22</value>
+  </data>
   <data name="col_VATPerc.HeaderText" xml:space="preserve">
     <value>VAT %</value>
   </data>
@@ -2405,6 +2461,9 @@
   </data>
   <data name="col_VATAmount.HeaderText" xml:space="preserve">
     <value>VAT Amount</value>
+  </data>
+  <data name="col_VATAmount.Width" type="System.Int32, mscorlib">
+    <value>21</value>
   </data>
   <data name="col_ExcisePerc.HeaderText" xml:space="preserve">
     <value>Excise %</value>
@@ -2468,6 +2527,9 @@
   </data>
   <data name="col_NetAmount.HeaderText" xml:space="preserve">
     <value>NetAmount</value>
+  </data>
+  <data name="col_NetAmount.Width" type="System.Int32, mscorlib">
+    <value>22</value>
   </data>
   <metadata name="col_Profit.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
     <value>True</value>
@@ -4591,7 +4653,7 @@
     <value>atACCFramework.UserControls.atLabel, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <metadata name="contextMenuStrip1.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
-    <value>642, 17</value>
+    <value>643, 17</value>
   </metadata>
   <data name="contextMenuStrip1.Size" type="System.Drawing.Size, System.Drawing">
     <value>61, 4</value>
@@ -5299,7 +5361,7 @@
     <value>2</value>
   </data>
   <metadata name="atNotify.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
-    <value>457, 17</value>
+    <value>458, 17</value>
   </metadata>
   <data name="atNotify.Text" xml:space="preserve">
     <value>notifyIcon1</value>
@@ -5308,13 +5370,13 @@
     <value>True</value>
   </data>
   <metadata name="spPort.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
-    <value>554, 17</value>
+    <value>555, 17</value>
   </metadata>
   <metadata name="bindSalesDTL.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
     <value>129, 17</value>
   </metadata>
   <metadata name="bindHistory.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
-    <value>341, 17</value>
+    <value>342, 17</value>
   </metadata>
   <data name="pnlPurchaseHistory.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
     <value>Bottom, Left</value>

@@ -15,6 +15,7 @@ namespace atACC.ADM.Tools
 	  public decimal? NewSalesRate { get; set; }
 	  public decimal? NewMinimumSalesRate { get; set; }
 	  public decimal? NewMRPRate { get; set; }
-      
-  }
+      public bool IsNotBaseUnit { get; set; }
+
+    }
 }

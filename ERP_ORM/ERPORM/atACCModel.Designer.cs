@@ -1443,6 +1443,9 @@ using System.Xml.Serialization;
 [assembly: EdmRelationshipAttribute("atACCORModel", "FK_OtherUnit2_TB_ADM_ProductVRL_TB_ADM_ProductUnits", "ProductUnit", System.Data.Metadata.Edm.RelationshipMultiplicity.ZeroOrOne, typeof(atACCORM.ProductUnit), "TB_ADM_ProductVRL", System.Data.Metadata.Edm.RelationshipMultiplicity.Many, typeof(atACCORM.ProductVRL), true)]
 [assembly: EdmRelationshipAttribute("atACCORModel", "FK_TB_ADM_ProductVRL_TB_ADM_ProductUnits", "ProductUnit", System.Data.Metadata.Edm.RelationshipMultiplicity.ZeroOrOne, typeof(atACCORM.ProductUnit), "TB_ADM_ProductVRL", System.Data.Metadata.Edm.RelationshipMultiplicity.Many, typeof(atACCORM.ProductVRL), true)]
 [assembly: EdmRelationshipAttribute("atACCORModel", "FK_TB_ADM_ProductMultiCode_TB_ADM_Product", "Product", System.Data.Metadata.Edm.RelationshipMultiplicity.ZeroOrOne, typeof(atACCORM.Product), "TB_ADM_ProductMultiCode", System.Data.Metadata.Edm.RelationshipMultiplicity.Many, typeof(atACCORM.ProductMultiCode), true)]
+[assembly: EdmRelationshipAttribute("atACCORModel", "FK__TB_ADM_Pa__FK_Pa__41E7A1D7", "Party", System.Data.Metadata.Edm.RelationshipMultiplicity.ZeroOrOne, typeof(atACCORM.Party), "TB_ADM_PartyDocumentDTL", System.Data.Metadata.Edm.RelationshipMultiplicity.Many, typeof(atACCORM.PartyDocumentDTL), true)]
+[assembly: EdmRelationshipAttribute("atACCORModel", "FK_CardCommission_TB_ANI_POSHDR_TB_ANI_VoucherHDR", "VoucherHDR", System.Data.Metadata.Edm.RelationshipMultiplicity.ZeroOrOne, typeof(atACCORM.VoucherHDR), "POSHDR", System.Data.Metadata.Edm.RelationshipMultiplicity.Many, typeof(atACCORM.POSHDR), true)]
+[assembly: EdmRelationshipAttribute("atACCORModel", "FK_CardCommission_TB_ANI_SalesHDR_TB_ANI_VoucherHDR", "VoucherHDR", System.Data.Metadata.Edm.RelationshipMultiplicity.ZeroOrOne, typeof(atACCORM.VoucherHDR), "SalesHDR", System.Data.Metadata.Edm.RelationshipMultiplicity.Many, typeof(atACCORM.SalesHDR), true)]
 
 #endregion
 
@@ -6469,6 +6472,54 @@ namespace atACCORM
             }
         }
         private ObjectSet<ClientSystem> _ClientSystems;
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        public ObjectSet<PartyDocumentDTL> PartyDocumentDTLs
+        {
+            get
+            {
+                if ((_PartyDocumentDTLs == null))
+                {
+                    _PartyDocumentDTLs = base.CreateObjectSet<PartyDocumentDTL>("PartyDocumentDTLs");
+                }
+                return _PartyDocumentDTLs;
+            }
+        }
+        private ObjectSet<PartyDocumentDTL> _PartyDocumentDTLs;
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        public ObjectSet<CompanyDocument> CompanyDocuments
+        {
+            get
+            {
+                if ((_CompanyDocuments == null))
+                {
+                    _CompanyDocuments = base.CreateObjectSet<CompanyDocument>("CompanyDocuments");
+                }
+                return _CompanyDocuments;
+            }
+        }
+        private ObjectSet<CompanyDocument> _CompanyDocuments;
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        public ObjectSet<DataTransferMapping> DataTransferMappings
+        {
+            get
+            {
+                if ((_DataTransferMappings == null))
+                {
+                    _DataTransferMappings = base.CreateObjectSet<DataTransferMapping>("DataTransferMappings");
+                }
+                return _DataTransferMappings;
+            }
+        }
+        private ObjectSet<DataTransferMapping> _DataTransferMappings;
 
         #endregion
 
@@ -8960,6 +9011,30 @@ namespace atACCORM
         public void AddToClientSystems(ClientSystem clientSystem)
         {
             base.AddObject("ClientSystems", clientSystem);
+        }
+    
+        /// <summary>
+        /// Deprecated Method for adding a new object to the PartyDocumentDTLs EntitySet. Consider using the .Add method of the associated ObjectSet&lt;T&gt; property instead.
+        /// </summary>
+        public void AddToPartyDocumentDTLs(PartyDocumentDTL partyDocumentDTL)
+        {
+            base.AddObject("PartyDocumentDTLs", partyDocumentDTL);
+        }
+    
+        /// <summary>
+        /// Deprecated Method for adding a new object to the CompanyDocuments EntitySet. Consider using the .Add method of the associated ObjectSet&lt;T&gt; property instead.
+        /// </summary>
+        public void AddToCompanyDocuments(CompanyDocument companyDocument)
+        {
+            base.AddObject("CompanyDocuments", companyDocument);
+        }
+    
+        /// <summary>
+        /// Deprecated Method for adding a new object to the DataTransferMappings EntitySet. Consider using the .Add method of the associated ObjectSet&lt;T&gt; property instead.
+        /// </summary>
+        public void AddToDataTransferMappings(DataTransferMapping dataTransferMapping)
+        {
+            base.AddObject("DataTransferMappings", dataTransferMapping);
         }
 
         #endregion
@@ -36802,6 +36877,30 @@ namespace atACCORM
         private Nullable<global::System.Int32> _FinancialPeriodID;
         partial void OnFinancialPeriodIDChanging(Nullable<global::System.Int32> value);
         partial void OnFinancialPeriodIDChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Boolean> RecordStatus
+        {
+            get
+            {
+                return _RecordStatus;
+            }
+            set
+            {
+                OnRecordStatusChanging(value);
+                ReportPropertyChanging("RecordStatus");
+                _RecordStatus = StructuralObject.SetValidValue(value, "RecordStatus");
+                ReportPropertyChanged("RecordStatus");
+                OnRecordStatusChanged();
+            }
+        }
+        private Nullable<global::System.Boolean> _RecordStatus;
+        partial void OnRecordStatusChanging(Nullable<global::System.Boolean> value);
+        partial void OnRecordStatusChanged();
 
         #endregion
 
@@ -44020,6 +44119,422 @@ namespace atACCORM
     /// <summary>
     /// No Metadata Documentation available.
     /// </summary>
+    [EdmEntityTypeAttribute(NamespaceName="atACCORModel", Name="CompanyDocument")]
+    [Serializable()]
+    [DataContractAttribute(IsReference=true)]
+    public partial class CompanyDocument : EntityObject
+    {
+        #region Factory Method
+    
+        /// <summary>
+        /// Create a new CompanyDocument object.
+        /// </summary>
+        /// <param name="id">Initial value of the id property.</param>
+        public static CompanyDocument CreateCompanyDocument(global::System.Int32 id)
+        {
+            CompanyDocument companyDocument = new CompanyDocument();
+            companyDocument.id = id;
+            return companyDocument;
+        }
+
+        #endregion
+
+        #region Simple Properties
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=true, IsNullable=false)]
+        [DataMemberAttribute()]
+        public global::System.Int32 id
+        {
+            get
+            {
+                return _id;
+            }
+            set
+            {
+                if (_id != value)
+                {
+                    OnidChanging(value);
+                    ReportPropertyChanging("id");
+                    _id = StructuralObject.SetValidValue(value, "id");
+                    ReportPropertyChanged("id");
+                    OnidChanged();
+                }
+            }
+        }
+        private global::System.Int32 _id;
+        partial void OnidChanging(global::System.Int32 value);
+        partial void OnidChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Int32> iVersion
+        {
+            get
+            {
+                return _iVersion;
+            }
+            set
+            {
+                OniVersionChanging(value);
+                ReportPropertyChanging("iVersion");
+                _iVersion = StructuralObject.SetValidValue(value, "iVersion");
+                ReportPropertyChanged("iVersion");
+                OniVersionChanged();
+            }
+        }
+        private Nullable<global::System.Int32> _iVersion;
+        partial void OniVersionChanging(Nullable<global::System.Int32> value);
+        partial void OniVersionChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public global::System.String cAction
+        {
+            get
+            {
+                return _cAction;
+            }
+            set
+            {
+                OncActionChanging(value);
+                ReportPropertyChanging("cAction");
+                _cAction = StructuralObject.SetValidValue(value, true, "cAction");
+                ReportPropertyChanged("cAction");
+                OncActionChanged();
+            }
+        }
+        private global::System.String _cAction;
+        partial void OncActionChanging(global::System.String value);
+        partial void OncActionChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.DateTime> CreatedDate
+        {
+            get
+            {
+                return _CreatedDate;
+            }
+            set
+            {
+                OnCreatedDateChanging(value);
+                ReportPropertyChanging("CreatedDate");
+                _CreatedDate = StructuralObject.SetValidValue(value, "CreatedDate");
+                ReportPropertyChanged("CreatedDate");
+                OnCreatedDateChanged();
+            }
+        }
+        private Nullable<global::System.DateTime> _CreatedDate;
+        partial void OnCreatedDateChanging(Nullable<global::System.DateTime> value);
+        partial void OnCreatedDateChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.DateTime> ModifiedDate
+        {
+            get
+            {
+                return _ModifiedDate;
+            }
+            set
+            {
+                OnModifiedDateChanging(value);
+                ReportPropertyChanging("ModifiedDate");
+                _ModifiedDate = StructuralObject.SetValidValue(value, "ModifiedDate");
+                ReportPropertyChanged("ModifiedDate");
+                OnModifiedDateChanged();
+            }
+        }
+        private Nullable<global::System.DateTime> _ModifiedDate;
+        partial void OnModifiedDateChanging(Nullable<global::System.DateTime> value);
+        partial void OnModifiedDateChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Int32> ContextID
+        {
+            get
+            {
+                return _ContextID;
+            }
+            set
+            {
+                OnContextIDChanging(value);
+                ReportPropertyChanging("ContextID");
+                _ContextID = StructuralObject.SetValidValue(value, "ContextID");
+                ReportPropertyChanged("ContextID");
+                OnContextIDChanged();
+            }
+        }
+        private Nullable<global::System.Int32> _ContextID;
+        partial void OnContextIDChanging(Nullable<global::System.Int32> value);
+        partial void OnContextIDChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Int32> LoginUserID
+        {
+            get
+            {
+                return _LoginUserID;
+            }
+            set
+            {
+                OnLoginUserIDChanging(value);
+                ReportPropertyChanging("LoginUserID");
+                _LoginUserID = StructuralObject.SetValidValue(value, "LoginUserID");
+                ReportPropertyChanged("LoginUserID");
+                OnLoginUserIDChanged();
+            }
+        }
+        private Nullable<global::System.Int32> _LoginUserID;
+        partial void OnLoginUserIDChanging(Nullable<global::System.Int32> value);
+        partial void OnLoginUserIDChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Int32> LocationID
+        {
+            get
+            {
+                return _LocationID;
+            }
+            set
+            {
+                OnLocationIDChanging(value);
+                ReportPropertyChanging("LocationID");
+                _LocationID = StructuralObject.SetValidValue(value, "LocationID");
+                ReportPropertyChanged("LocationID");
+                OnLocationIDChanged();
+            }
+        }
+        private Nullable<global::System.Int32> _LocationID;
+        partial void OnLocationIDChanging(Nullable<global::System.Int32> value);
+        partial void OnLocationIDChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public global::System.String DocumentType
+        {
+            get
+            {
+                return _DocumentType;
+            }
+            set
+            {
+                OnDocumentTypeChanging(value);
+                ReportPropertyChanging("DocumentType");
+                _DocumentType = StructuralObject.SetValidValue(value, true, "DocumentType");
+                ReportPropertyChanged("DocumentType");
+                OnDocumentTypeChanged();
+            }
+        }
+        private global::System.String _DocumentType;
+        partial void OnDocumentTypeChanging(global::System.String value);
+        partial void OnDocumentTypeChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public global::System.String DocumentName
+        {
+            get
+            {
+                return _DocumentName;
+            }
+            set
+            {
+                OnDocumentNameChanging(value);
+                ReportPropertyChanging("DocumentName");
+                _DocumentName = StructuralObject.SetValidValue(value, true, "DocumentName");
+                ReportPropertyChanged("DocumentName");
+                OnDocumentNameChanged();
+            }
+        }
+        private global::System.String _DocumentName;
+        partial void OnDocumentNameChanging(global::System.String value);
+        partial void OnDocumentNameChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public global::System.String DocumentNo
+        {
+            get
+            {
+                return _DocumentNo;
+            }
+            set
+            {
+                OnDocumentNoChanging(value);
+                ReportPropertyChanging("DocumentNo");
+                _DocumentNo = StructuralObject.SetValidValue(value, true, "DocumentNo");
+                ReportPropertyChanged("DocumentNo");
+                OnDocumentNoChanged();
+            }
+        }
+        private global::System.String _DocumentNo;
+        partial void OnDocumentNoChanging(global::System.String value);
+        partial void OnDocumentNoChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public global::System.String Description
+        {
+            get
+            {
+                return _Description;
+            }
+            set
+            {
+                OnDescriptionChanging(value);
+                ReportPropertyChanging("Description");
+                _Description = StructuralObject.SetValidValue(value, true, "Description");
+                ReportPropertyChanged("Description");
+                OnDescriptionChanged();
+            }
+        }
+        private global::System.String _Description;
+        partial void OnDescriptionChanging(global::System.String value);
+        partial void OnDescriptionChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.DateTime> IssueDate
+        {
+            get
+            {
+                return _IssueDate;
+            }
+            set
+            {
+                OnIssueDateChanging(value);
+                ReportPropertyChanging("IssueDate");
+                _IssueDate = StructuralObject.SetValidValue(value, "IssueDate");
+                ReportPropertyChanged("IssueDate");
+                OnIssueDateChanged();
+            }
+        }
+        private Nullable<global::System.DateTime> _IssueDate;
+        partial void OnIssueDateChanging(Nullable<global::System.DateTime> value);
+        partial void OnIssueDateChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.DateTime> ExpiryDate
+        {
+            get
+            {
+                return _ExpiryDate;
+            }
+            set
+            {
+                OnExpiryDateChanging(value);
+                ReportPropertyChanging("ExpiryDate");
+                _ExpiryDate = StructuralObject.SetValidValue(value, "ExpiryDate");
+                ReportPropertyChanged("ExpiryDate");
+                OnExpiryDateChanged();
+            }
+        }
+        private Nullable<global::System.DateTime> _ExpiryDate;
+        partial void OnExpiryDateChanging(Nullable<global::System.DateTime> value);
+        partial void OnExpiryDateChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public global::System.Byte[] Attachment
+        {
+            get
+            {
+                return StructuralObject.GetValidValue(_Attachment);
+            }
+            set
+            {
+                OnAttachmentChanging(value);
+                ReportPropertyChanging("Attachment");
+                _Attachment = StructuralObject.SetValidValue(value, true, "Attachment");
+                ReportPropertyChanged("Attachment");
+                OnAttachmentChanged();
+            }
+        }
+        private global::System.Byte[] _Attachment;
+        partial void OnAttachmentChanging(global::System.Byte[] value);
+        partial void OnAttachmentChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public global::System.String Remarks
+        {
+            get
+            {
+                return _Remarks;
+            }
+            set
+            {
+                OnRemarksChanging(value);
+                ReportPropertyChanging("Remarks");
+                _Remarks = StructuralObject.SetValidValue(value, true, "Remarks");
+                ReportPropertyChanged("Remarks");
+                OnRemarksChanged();
+            }
+        }
+        private global::System.String _Remarks;
+        partial void OnRemarksChanging(global::System.String value);
+        partial void OnRemarksChanged();
+
+        #endregion
+
+    }
+    
+    /// <summary>
+    /// No Metadata Documentation available.
+    /// </summary>
     [EdmEntityTypeAttribute(NamespaceName="atACCORModel", Name="ContraVoucher")]
     [Serializable()]
     [DataContractAttribute(IsReference=true)]
@@ -44620,6 +45135,30 @@ namespace atACCORM
         private Nullable<global::System.DateTime> _InstrumentDate;
         partial void OnInstrumentDateChanging(Nullable<global::System.DateTime> value);
         partial void OnInstrumentDateChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Boolean> RecordStatus
+        {
+            get
+            {
+                return _RecordStatus;
+            }
+            set
+            {
+                OnRecordStatusChanging(value);
+                ReportPropertyChanging("RecordStatus");
+                _RecordStatus = StructuralObject.SetValidValue(value, "RecordStatus");
+                ReportPropertyChanged("RecordStatus");
+                OnRecordStatusChanged();
+            }
+        }
+        private Nullable<global::System.Boolean> _RecordStatus;
+        partial void OnRecordStatusChanging(Nullable<global::System.Boolean> value);
+        partial void OnRecordStatusChanged();
 
         #endregion
 
@@ -53124,6 +53663,30 @@ namespace atACCORM
         private Nullable<global::System.Int32> _FinancialPeriodID;
         partial void OnFinancialPeriodIDChanging(Nullable<global::System.Int32> value);
         partial void OnFinancialPeriodIDChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Boolean> RecordStatus
+        {
+            get
+            {
+                return _RecordStatus;
+            }
+            set
+            {
+                OnRecordStatusChanging(value);
+                ReportPropertyChanging("RecordStatus");
+                _RecordStatus = StructuralObject.SetValidValue(value, "RecordStatus");
+                ReportPropertyChanged("RecordStatus");
+                OnRecordStatusChanged();
+            }
+        }
+        private Nullable<global::System.Boolean> _RecordStatus;
+        partial void OnRecordStatusChanging(Nullable<global::System.Boolean> value);
+        partial void OnRecordStatusChanged();
 
         #endregion
 
@@ -57128,6 +57691,30 @@ namespace atACCORM
         private Nullable<global::System.Int32> _FinancialPeriodID;
         partial void OnFinancialPeriodIDChanging(Nullable<global::System.Int32> value);
         partial void OnFinancialPeriodIDChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Boolean> RecordStatus
+        {
+            get
+            {
+                return _RecordStatus;
+            }
+            set
+            {
+                OnRecordStatusChanging(value);
+                ReportPropertyChanging("RecordStatus");
+                _RecordStatus = StructuralObject.SetValidValue(value, "RecordStatus");
+                ReportPropertyChanged("RecordStatus");
+                OnRecordStatusChanged();
+            }
+        }
+        private Nullable<global::System.Boolean> _RecordStatus;
+        partial void OnRecordStatusChanging(Nullable<global::System.Boolean> value);
+        partial void OnRecordStatusChanged();
 
         #endregion
 
@@ -57518,6 +58105,230 @@ namespace atACCORM
                 }
             }
         }
+
+        #endregion
+
+    }
+    
+    /// <summary>
+    /// No Metadata Documentation available.
+    /// </summary>
+    [EdmEntityTypeAttribute(NamespaceName="atACCORModel", Name="DataTransferMapping")]
+    [Serializable()]
+    [DataContractAttribute(IsReference=true)]
+    public partial class DataTransferMapping : EntityObject
+    {
+        #region Factory Method
+    
+        /// <summary>
+        /// Create a new DataTransferMapping object.
+        /// </summary>
+        /// <param name="id">Initial value of the id property.</param>
+        public static DataTransferMapping CreateDataTransferMapping(global::System.Int64 id)
+        {
+            DataTransferMapping dataTransferMapping = new DataTransferMapping();
+            dataTransferMapping.id = id;
+            return dataTransferMapping;
+        }
+
+        #endregion
+
+        #region Simple Properties
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=true, IsNullable=false)]
+        [DataMemberAttribute()]
+        public global::System.Int64 id
+        {
+            get
+            {
+                return _id;
+            }
+            set
+            {
+                if (_id != value)
+                {
+                    OnidChanging(value);
+                    ReportPropertyChanging("id");
+                    _id = StructuralObject.SetValidValue(value, "id");
+                    ReportPropertyChanged("id");
+                    OnidChanged();
+                }
+            }
+        }
+        private global::System.Int64 _id;
+        partial void OnidChanging(global::System.Int64 value);
+        partial void OnidChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.DateTime> CreatedDate
+        {
+            get
+            {
+                return _CreatedDate;
+            }
+            set
+            {
+                OnCreatedDateChanging(value);
+                ReportPropertyChanging("CreatedDate");
+                _CreatedDate = StructuralObject.SetValidValue(value, "CreatedDate");
+                ReportPropertyChanged("CreatedDate");
+                OnCreatedDateChanged();
+            }
+        }
+        private Nullable<global::System.DateTime> _CreatedDate;
+        partial void OnCreatedDateChanging(Nullable<global::System.DateTime> value);
+        partial void OnCreatedDateChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Int32> TransactionTypeID
+        {
+            get
+            {
+                return _TransactionTypeID;
+            }
+            set
+            {
+                OnTransactionTypeIDChanging(value);
+                ReportPropertyChanging("TransactionTypeID");
+                _TransactionTypeID = StructuralObject.SetValidValue(value, "TransactionTypeID");
+                ReportPropertyChanged("TransactionTypeID");
+                OnTransactionTypeIDChanged();
+            }
+        }
+        private Nullable<global::System.Int32> _TransactionTypeID;
+        partial void OnTransactionTypeIDChanging(Nullable<global::System.Int32> value);
+        partial void OnTransactionTypeIDChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public global::System.String ClientHostName
+        {
+            get
+            {
+                return _ClientHostName;
+            }
+            set
+            {
+                OnClientHostNameChanging(value);
+                ReportPropertyChanging("ClientHostName");
+                _ClientHostName = StructuralObject.SetValidValue(value, true, "ClientHostName");
+                ReportPropertyChanged("ClientHostName");
+                OnClientHostNameChanged();
+            }
+        }
+        private global::System.String _ClientHostName;
+        partial void OnClientHostNameChanging(global::System.String value);
+        partial void OnClientHostNameChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Int32> FK_ClientTransactionID
+        {
+            get
+            {
+                return _FK_ClientTransactionID;
+            }
+            set
+            {
+                OnFK_ClientTransactionIDChanging(value);
+                ReportPropertyChanging("FK_ClientTransactionID");
+                _FK_ClientTransactionID = StructuralObject.SetValidValue(value, "FK_ClientTransactionID");
+                ReportPropertyChanged("FK_ClientTransactionID");
+                OnFK_ClientTransactionIDChanged();
+            }
+        }
+        private Nullable<global::System.Int32> _FK_ClientTransactionID;
+        partial void OnFK_ClientTransactionIDChanging(Nullable<global::System.Int32> value);
+        partial void OnFK_ClientTransactionIDChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Int32> FK_ClientTransactionDTLID
+        {
+            get
+            {
+                return _FK_ClientTransactionDTLID;
+            }
+            set
+            {
+                OnFK_ClientTransactionDTLIDChanging(value);
+                ReportPropertyChanging("FK_ClientTransactionDTLID");
+                _FK_ClientTransactionDTLID = StructuralObject.SetValidValue(value, "FK_ClientTransactionDTLID");
+                ReportPropertyChanged("FK_ClientTransactionDTLID");
+                OnFK_ClientTransactionDTLIDChanged();
+            }
+        }
+        private Nullable<global::System.Int32> _FK_ClientTransactionDTLID;
+        partial void OnFK_ClientTransactionDTLIDChanging(Nullable<global::System.Int32> value);
+        partial void OnFK_ClientTransactionDTLIDChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Int32> FK_ServerTransactionID
+        {
+            get
+            {
+                return _FK_ServerTransactionID;
+            }
+            set
+            {
+                OnFK_ServerTransactionIDChanging(value);
+                ReportPropertyChanging("FK_ServerTransactionID");
+                _FK_ServerTransactionID = StructuralObject.SetValidValue(value, "FK_ServerTransactionID");
+                ReportPropertyChanged("FK_ServerTransactionID");
+                OnFK_ServerTransactionIDChanged();
+            }
+        }
+        private Nullable<global::System.Int32> _FK_ServerTransactionID;
+        partial void OnFK_ServerTransactionIDChanging(Nullable<global::System.Int32> value);
+        partial void OnFK_ServerTransactionIDChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Int32> FK_ServerTransactionDTLID
+        {
+            get
+            {
+                return _FK_ServerTransactionDTLID;
+            }
+            set
+            {
+                OnFK_ServerTransactionDTLIDChanging(value);
+                ReportPropertyChanging("FK_ServerTransactionDTLID");
+                _FK_ServerTransactionDTLID = StructuralObject.SetValidValue(value, "FK_ServerTransactionDTLID");
+                ReportPropertyChanged("FK_ServerTransactionDTLID");
+                OnFK_ServerTransactionDTLIDChanged();
+            }
+        }
+        private Nullable<global::System.Int32> _FK_ServerTransactionDTLID;
+        partial void OnFK_ServerTransactionDTLIDChanging(Nullable<global::System.Int32> value);
+        partial void OnFK_ServerTransactionDTLIDChanged();
 
         #endregion
 
@@ -59698,6 +60509,30 @@ namespace atACCORM
         private Nullable<global::System.Int32> _FinancialPeriodID;
         partial void OnFinancialPeriodIDChanging(Nullable<global::System.Int32> value);
         partial void OnFinancialPeriodIDChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Boolean> RecordStatus
+        {
+            get
+            {
+                return _RecordStatus;
+            }
+            set
+            {
+                OnRecordStatusChanging(value);
+                ReportPropertyChanging("RecordStatus");
+                _RecordStatus = StructuralObject.SetValidValue(value, "RecordStatus");
+                ReportPropertyChanged("RecordStatus");
+                OnRecordStatusChanged();
+            }
+        }
+        private Nullable<global::System.Boolean> _RecordStatus;
+        partial void OnRecordStatusChanging(Nullable<global::System.Boolean> value);
+        partial void OnRecordStatusChanged();
 
         #endregion
 
@@ -78514,6 +79349,30 @@ namespace atACCORM
         private global::System.String _SpouseName;
         partial void OnSpouseNameChanging(global::System.String value);
         partial void OnSpouseNameChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Decimal> CreditLimit
+        {
+            get
+            {
+                return _CreditLimit;
+            }
+            set
+            {
+                OnCreditLimitChanging(value);
+                ReportPropertyChanging("CreditLimit");
+                _CreditLimit = StructuralObject.SetValidValue(value, "CreditLimit");
+                ReportPropertyChanged("CreditLimit");
+                OnCreditLimitChanged();
+            }
+        }
+        private Nullable<global::System.Decimal> _CreditLimit;
+        partial void OnCreditLimitChanging(Nullable<global::System.Decimal> value);
+        partial void OnCreditLimitChanged();
 
         #endregion
 
@@ -87528,6 +88387,30 @@ namespace atACCORM
         private Nullable<global::System.Int32> _FinancialPeriodID;
         partial void OnFinancialPeriodIDChanging(Nullable<global::System.Int32> value);
         partial void OnFinancialPeriodIDChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Boolean> RecordStatus
+        {
+            get
+            {
+                return _RecordStatus;
+            }
+            set
+            {
+                OnRecordStatusChanging(value);
+                ReportPropertyChanging("RecordStatus");
+                _RecordStatus = StructuralObject.SetValidValue(value, "RecordStatus");
+                ReportPropertyChanged("RecordStatus");
+                OnRecordStatusChanged();
+            }
+        }
+        private Nullable<global::System.Boolean> _RecordStatus;
+        partial void OnRecordStatusChanging(Nullable<global::System.Boolean> value);
+        partial void OnRecordStatusChanged();
 
         #endregion
 
@@ -98346,6 +99229,30 @@ namespace atACCORM
         private Nullable<global::System.Int32> _FinancialPeriodID;
         partial void OnFinancialPeriodIDChanging(Nullable<global::System.Int32> value);
         partial void OnFinancialPeriodIDChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Boolean> RecordStatus
+        {
+            get
+            {
+                return _RecordStatus;
+            }
+            set
+            {
+                OnRecordStatusChanging(value);
+                ReportPropertyChanging("RecordStatus");
+                _RecordStatus = StructuralObject.SetValidValue(value, "RecordStatus");
+                ReportPropertyChanged("RecordStatus");
+                OnRecordStatusChanged();
+            }
+        }
+        private Nullable<global::System.Boolean> _RecordStatus;
+        partial void OnRecordStatusChanging(Nullable<global::System.Boolean> value);
+        partial void OnRecordStatusChanged();
 
         #endregion
 
@@ -105510,6 +106417,30 @@ namespace atACCORM
         private global::System.String _ArabicName;
         partial void OnArabicNameChanging(global::System.String value);
         partial void OnArabicNameChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public global::System.String Value
+        {
+            get
+            {
+                return _Value;
+            }
+            set
+            {
+                OnValueChanging(value);
+                ReportPropertyChanging("Value");
+                _Value = StructuralObject.SetValidValue(value, true, "Value");
+                ReportPropertyChanged("Value");
+                OnValueChanged();
+            }
+        }
+        private global::System.String _Value;
+        partial void OnValueChanging(global::System.String value);
+        partial void OnValueChanged();
 
         #endregion
 
@@ -116462,6 +117393,30 @@ namespace atACCORM
         private Nullable<global::System.Int32> _FK_AgentID;
         partial void OnFK_AgentIDChanging(Nullable<global::System.Int32> value);
         partial void OnFK_AgentIDChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Boolean> RecordStatus
+        {
+            get
+            {
+                return _RecordStatus;
+            }
+            set
+            {
+                OnRecordStatusChanging(value);
+                ReportPropertyChanging("RecordStatus");
+                _RecordStatus = StructuralObject.SetValidValue(value, "RecordStatus");
+                ReportPropertyChanged("RecordStatus");
+                OnRecordStatusChanged();
+            }
+        }
+        private Nullable<global::System.Boolean> _RecordStatus;
+        partial void OnRecordStatusChanging(Nullable<global::System.Boolean> value);
+        partial void OnRecordStatusChanged();
 
         #endregion
 
@@ -121416,6 +122371,30 @@ namespace atACCORM
         private Nullable<global::System.Int32> _FinancialPeriodID;
         partial void OnFinancialPeriodIDChanging(Nullable<global::System.Int32> value);
         partial void OnFinancialPeriodIDChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Boolean> RecordStatus
+        {
+            get
+            {
+                return _RecordStatus;
+            }
+            set
+            {
+                OnRecordStatusChanging(value);
+                ReportPropertyChanging("RecordStatus");
+                _RecordStatus = StructuralObject.SetValidValue(value, "RecordStatus");
+                ReportPropertyChanged("RecordStatus");
+                OnRecordStatusChanged();
+            }
+        }
+        private Nullable<global::System.Boolean> _RecordStatus;
+        partial void OnRecordStatusChanging(Nullable<global::System.Boolean> value);
+        partial void OnRecordStatusChanged();
 
         #endregion
 
@@ -123230,6 +124209,30 @@ namespace atACCORM
         private Nullable<global::System.Int32> _FinancialPeriodID;
         partial void OnFinancialPeriodIDChanging(Nullable<global::System.Int32> value);
         partial void OnFinancialPeriodIDChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Boolean> RecordStatus
+        {
+            get
+            {
+                return _RecordStatus;
+            }
+            set
+            {
+                OnRecordStatusChanging(value);
+                ReportPropertyChanging("RecordStatus");
+                _RecordStatus = StructuralObject.SetValidValue(value, "RecordStatus");
+                ReportPropertyChanged("RecordStatus");
+                OnRecordStatusChanged();
+            }
+        }
+        private Nullable<global::System.Boolean> _RecordStatus;
+        partial void OnRecordStatusChanging(Nullable<global::System.Boolean> value);
+        partial void OnRecordStatusChanged();
 
         #endregion
 
@@ -127261,6 +128264,486 @@ namespace atACCORM
                 if ((value != null))
                 {
                     ((IEntityWithRelationships)this).RelationshipManager.InitializeRelatedReference<VoucherHDR>("atACCORModel.FK_TB_ADM_Party_TB_ANI_VoucherHDR", "TB_ANI_VoucherHDR", value);
+                }
+            }
+        }
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [XmlIgnoreAttribute()]
+        [SoapIgnoreAttribute()]
+        [DataMemberAttribute()]
+        [EdmRelationshipNavigationPropertyAttribute("atACCORModel", "FK__TB_ADM_Pa__FK_Pa__41E7A1D7", "TB_ADM_PartyDocumentDTL")]
+        public EntityCollection<PartyDocumentDTL> TB_ADM_PartyDocumentDTL
+        {
+            get
+            {
+                return ((IEntityWithRelationships)this).RelationshipManager.GetRelatedCollection<PartyDocumentDTL>("atACCORModel.FK__TB_ADM_Pa__FK_Pa__41E7A1D7", "TB_ADM_PartyDocumentDTL");
+            }
+            set
+            {
+                if ((value != null))
+                {
+                    ((IEntityWithRelationships)this).RelationshipManager.InitializeRelatedCollection<PartyDocumentDTL>("atACCORModel.FK__TB_ADM_Pa__FK_Pa__41E7A1D7", "TB_ADM_PartyDocumentDTL", value);
+                }
+            }
+        }
+
+        #endregion
+
+    }
+    
+    /// <summary>
+    /// No Metadata Documentation available.
+    /// </summary>
+    [EdmEntityTypeAttribute(NamespaceName="atACCORModel", Name="PartyDocumentDTL")]
+    [Serializable()]
+    [DataContractAttribute(IsReference=true)]
+    public partial class PartyDocumentDTL : EntityObject
+    {
+        #region Factory Method
+    
+        /// <summary>
+        /// Create a new PartyDocumentDTL object.
+        /// </summary>
+        /// <param name="id">Initial value of the id property.</param>
+        public static PartyDocumentDTL CreatePartyDocumentDTL(global::System.Int32 id)
+        {
+            PartyDocumentDTL partyDocumentDTL = new PartyDocumentDTL();
+            partyDocumentDTL.id = id;
+            return partyDocumentDTL;
+        }
+
+        #endregion
+
+        #region Simple Properties
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=true, IsNullable=false)]
+        [DataMemberAttribute()]
+        public global::System.Int32 id
+        {
+            get
+            {
+                return _id;
+            }
+            set
+            {
+                if (_id != value)
+                {
+                    OnidChanging(value);
+                    ReportPropertyChanging("id");
+                    _id = StructuralObject.SetValidValue(value, "id");
+                    ReportPropertyChanged("id");
+                    OnidChanged();
+                }
+            }
+        }
+        private global::System.Int32 _id;
+        partial void OnidChanging(global::System.Int32 value);
+        partial void OnidChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Int32> iVersion
+        {
+            get
+            {
+                return _iVersion;
+            }
+            set
+            {
+                OniVersionChanging(value);
+                ReportPropertyChanging("iVersion");
+                _iVersion = StructuralObject.SetValidValue(value, "iVersion");
+                ReportPropertyChanged("iVersion");
+                OniVersionChanged();
+            }
+        }
+        private Nullable<global::System.Int32> _iVersion;
+        partial void OniVersionChanging(Nullable<global::System.Int32> value);
+        partial void OniVersionChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public global::System.String cAction
+        {
+            get
+            {
+                return _cAction;
+            }
+            set
+            {
+                OncActionChanging(value);
+                ReportPropertyChanging("cAction");
+                _cAction = StructuralObject.SetValidValue(value, true, "cAction");
+                ReportPropertyChanged("cAction");
+                OncActionChanged();
+            }
+        }
+        private global::System.String _cAction;
+        partial void OncActionChanging(global::System.String value);
+        partial void OncActionChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.DateTime> CreatedDate
+        {
+            get
+            {
+                return _CreatedDate;
+            }
+            set
+            {
+                OnCreatedDateChanging(value);
+                ReportPropertyChanging("CreatedDate");
+                _CreatedDate = StructuralObject.SetValidValue(value, "CreatedDate");
+                ReportPropertyChanged("CreatedDate");
+                OnCreatedDateChanged();
+            }
+        }
+        private Nullable<global::System.DateTime> _CreatedDate;
+        partial void OnCreatedDateChanging(Nullable<global::System.DateTime> value);
+        partial void OnCreatedDateChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.DateTime> ModifiedDate
+        {
+            get
+            {
+                return _ModifiedDate;
+            }
+            set
+            {
+                OnModifiedDateChanging(value);
+                ReportPropertyChanging("ModifiedDate");
+                _ModifiedDate = StructuralObject.SetValidValue(value, "ModifiedDate");
+                ReportPropertyChanged("ModifiedDate");
+                OnModifiedDateChanged();
+            }
+        }
+        private Nullable<global::System.DateTime> _ModifiedDate;
+        partial void OnModifiedDateChanging(Nullable<global::System.DateTime> value);
+        partial void OnModifiedDateChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Int32> ContextID
+        {
+            get
+            {
+                return _ContextID;
+            }
+            set
+            {
+                OnContextIDChanging(value);
+                ReportPropertyChanging("ContextID");
+                _ContextID = StructuralObject.SetValidValue(value, "ContextID");
+                ReportPropertyChanged("ContextID");
+                OnContextIDChanged();
+            }
+        }
+        private Nullable<global::System.Int32> _ContextID;
+        partial void OnContextIDChanging(Nullable<global::System.Int32> value);
+        partial void OnContextIDChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Int32> LoginUserID
+        {
+            get
+            {
+                return _LoginUserID;
+            }
+            set
+            {
+                OnLoginUserIDChanging(value);
+                ReportPropertyChanging("LoginUserID");
+                _LoginUserID = StructuralObject.SetValidValue(value, "LoginUserID");
+                ReportPropertyChanged("LoginUserID");
+                OnLoginUserIDChanged();
+            }
+        }
+        private Nullable<global::System.Int32> _LoginUserID;
+        partial void OnLoginUserIDChanging(Nullable<global::System.Int32> value);
+        partial void OnLoginUserIDChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Int32> LocationID
+        {
+            get
+            {
+                return _LocationID;
+            }
+            set
+            {
+                OnLocationIDChanging(value);
+                ReportPropertyChanging("LocationID");
+                _LocationID = StructuralObject.SetValidValue(value, "LocationID");
+                ReportPropertyChanged("LocationID");
+                OnLocationIDChanged();
+            }
+        }
+        private Nullable<global::System.Int32> _LocationID;
+        partial void OnLocationIDChanging(Nullable<global::System.Int32> value);
+        partial void OnLocationIDChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Int32> FK_PartyID
+        {
+            get
+            {
+                return _FK_PartyID;
+            }
+            set
+            {
+                OnFK_PartyIDChanging(value);
+                ReportPropertyChanging("FK_PartyID");
+                _FK_PartyID = StructuralObject.SetValidValue(value, "FK_PartyID");
+                ReportPropertyChanged("FK_PartyID");
+                OnFK_PartyIDChanged();
+            }
+        }
+        private Nullable<global::System.Int32> _FK_PartyID;
+        partial void OnFK_PartyIDChanging(Nullable<global::System.Int32> value);
+        partial void OnFK_PartyIDChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public global::System.String DocumentName
+        {
+            get
+            {
+                return _DocumentName;
+            }
+            set
+            {
+                OnDocumentNameChanging(value);
+                ReportPropertyChanging("DocumentName");
+                _DocumentName = StructuralObject.SetValidValue(value, true, "DocumentName");
+                ReportPropertyChanged("DocumentName");
+                OnDocumentNameChanged();
+            }
+        }
+        private global::System.String _DocumentName;
+        partial void OnDocumentNameChanging(global::System.String value);
+        partial void OnDocumentNameChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public global::System.String DocumentNo
+        {
+            get
+            {
+                return _DocumentNo;
+            }
+            set
+            {
+                OnDocumentNoChanging(value);
+                ReportPropertyChanging("DocumentNo");
+                _DocumentNo = StructuralObject.SetValidValue(value, true, "DocumentNo");
+                ReportPropertyChanged("DocumentNo");
+                OnDocumentNoChanged();
+            }
+        }
+        private global::System.String _DocumentNo;
+        partial void OnDocumentNoChanging(global::System.String value);
+        partial void OnDocumentNoChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public global::System.String Description
+        {
+            get
+            {
+                return _Description;
+            }
+            set
+            {
+                OnDescriptionChanging(value);
+                ReportPropertyChanging("Description");
+                _Description = StructuralObject.SetValidValue(value, true, "Description");
+                ReportPropertyChanged("Description");
+                OnDescriptionChanged();
+            }
+        }
+        private global::System.String _Description;
+        partial void OnDescriptionChanging(global::System.String value);
+        partial void OnDescriptionChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.DateTime> IssueDate
+        {
+            get
+            {
+                return _IssueDate;
+            }
+            set
+            {
+                OnIssueDateChanging(value);
+                ReportPropertyChanging("IssueDate");
+                _IssueDate = StructuralObject.SetValidValue(value, "IssueDate");
+                ReportPropertyChanged("IssueDate");
+                OnIssueDateChanged();
+            }
+        }
+        private Nullable<global::System.DateTime> _IssueDate;
+        partial void OnIssueDateChanging(Nullable<global::System.DateTime> value);
+        partial void OnIssueDateChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.DateTime> ExpiryDate
+        {
+            get
+            {
+                return _ExpiryDate;
+            }
+            set
+            {
+                OnExpiryDateChanging(value);
+                ReportPropertyChanging("ExpiryDate");
+                _ExpiryDate = StructuralObject.SetValidValue(value, "ExpiryDate");
+                ReportPropertyChanged("ExpiryDate");
+                OnExpiryDateChanged();
+            }
+        }
+        private Nullable<global::System.DateTime> _ExpiryDate;
+        partial void OnExpiryDateChanging(Nullable<global::System.DateTime> value);
+        partial void OnExpiryDateChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public global::System.Byte[] Attachment
+        {
+            get
+            {
+                return StructuralObject.GetValidValue(_Attachment);
+            }
+            set
+            {
+                OnAttachmentChanging(value);
+                ReportPropertyChanging("Attachment");
+                _Attachment = StructuralObject.SetValidValue(value, true, "Attachment");
+                ReportPropertyChanged("Attachment");
+                OnAttachmentChanged();
+            }
+        }
+        private global::System.Byte[] _Attachment;
+        partial void OnAttachmentChanging(global::System.Byte[] value);
+        partial void OnAttachmentChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public global::System.String Remarks
+        {
+            get
+            {
+                return _Remarks;
+            }
+            set
+            {
+                OnRemarksChanging(value);
+                ReportPropertyChanging("Remarks");
+                _Remarks = StructuralObject.SetValidValue(value, true, "Remarks");
+                ReportPropertyChanged("Remarks");
+                OnRemarksChanged();
+            }
+        }
+        private global::System.String _Remarks;
+        partial void OnRemarksChanging(global::System.String value);
+        partial void OnRemarksChanged();
+
+        #endregion
+
+        #region Navigation Properties
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [XmlIgnoreAttribute()]
+        [SoapIgnoreAttribute()]
+        [DataMemberAttribute()]
+        [EdmRelationshipNavigationPropertyAttribute("atACCORModel", "FK__TB_ADM_Pa__FK_Pa__41E7A1D7", "Party")]
+        public Party TB_ADM_Party
+        {
+            get
+            {
+                return ((IEntityWithRelationships)this).RelationshipManager.GetRelatedReference<Party>("atACCORModel.FK__TB_ADM_Pa__FK_Pa__41E7A1D7", "Party").Value;
+            }
+            set
+            {
+                ((IEntityWithRelationships)this).RelationshipManager.GetRelatedReference<Party>("atACCORModel.FK__TB_ADM_Pa__FK_Pa__41E7A1D7", "Party").Value = value;
+            }
+        }
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [BrowsableAttribute(false)]
+        [DataMemberAttribute()]
+        public EntityReference<Party> TB_ADM_PartyReference
+        {
+            get
+            {
+                return ((IEntityWithRelationships)this).RelationshipManager.GetRelatedReference<Party>("atACCORModel.FK__TB_ADM_Pa__FK_Pa__41E7A1D7", "Party");
+            }
+            set
+            {
+                if ((value != null))
+                {
+                    ((IEntityWithRelationships)this).RelationshipManager.InitializeRelatedReference<Party>("atACCORModel.FK__TB_ADM_Pa__FK_Pa__41E7A1D7", "Party", value);
                 }
             }
         }
@@ -135418,6 +136901,30 @@ namespace atACCORM
         private global::System.Byte _RoundNo;
         partial void OnRoundNoChanging(global::System.Byte value);
         partial void OnRoundNoChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Int32> FK_CardCommissionVoucherHDRID
+        {
+            get
+            {
+                return _FK_CardCommissionVoucherHDRID;
+            }
+            set
+            {
+                OnFK_CardCommissionVoucherHDRIDChanging(value);
+                ReportPropertyChanging("FK_CardCommissionVoucherHDRID");
+                _FK_CardCommissionVoucherHDRID = StructuralObject.SetValidValue(value, "FK_CardCommissionVoucherHDRID");
+                ReportPropertyChanged("FK_CardCommissionVoucherHDRID");
+                OnFK_CardCommissionVoucherHDRIDChanged();
+            }
+        }
+        private Nullable<global::System.Int32> _FK_CardCommissionVoucherHDRID;
+        partial void OnFK_CardCommissionVoucherHDRIDChanging(Nullable<global::System.Int32> value);
+        partial void OnFK_CardCommissionVoucherHDRIDChanged();
 
         #endregion
 
@@ -137087,6 +138594,44 @@ namespace atACCORM
                 if ((value != null))
                 {
                     ((IEntityWithRelationships)this).RelationshipManager.InitializeRelatedReference<VoucherHDR>("atACCORModel.FK_TB_ANI_POSHDR_TB_ANI_VoucherHDR1", "TB_ANI_VoucherHDR", value);
+                }
+            }
+        }
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [XmlIgnoreAttribute()]
+        [SoapIgnoreAttribute()]
+        [DataMemberAttribute()]
+        [EdmRelationshipNavigationPropertyAttribute("atACCORModel", "FK_CardCommission_TB_ANI_POSHDR_TB_ANI_VoucherHDR", "VoucherHDR")]
+        public VoucherHDR TB_ANI_VoucherHDR11
+        {
+            get
+            {
+                return ((IEntityWithRelationships)this).RelationshipManager.GetRelatedReference<VoucherHDR>("atACCORModel.FK_CardCommission_TB_ANI_POSHDR_TB_ANI_VoucherHDR", "VoucherHDR").Value;
+            }
+            set
+            {
+                ((IEntityWithRelationships)this).RelationshipManager.GetRelatedReference<VoucherHDR>("atACCORModel.FK_CardCommission_TB_ANI_POSHDR_TB_ANI_VoucherHDR", "VoucherHDR").Value = value;
+            }
+        }
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [BrowsableAttribute(false)]
+        [DataMemberAttribute()]
+        public EntityReference<VoucherHDR> TB_ANI_VoucherHDR11Reference
+        {
+            get
+            {
+                return ((IEntityWithRelationships)this).RelationshipManager.GetRelatedReference<VoucherHDR>("atACCORModel.FK_CardCommission_TB_ANI_POSHDR_TB_ANI_VoucherHDR", "VoucherHDR");
+            }
+            set
+            {
+                if ((value != null))
+                {
+                    ((IEntityWithRelationships)this).RelationshipManager.InitializeRelatedReference<VoucherHDR>("atACCORModel.FK_CardCommission_TB_ANI_POSHDR_TB_ANI_VoucherHDR", "VoucherHDR", value);
                 }
             }
         }
@@ -158974,6 +160519,30 @@ namespace atACCORM
         private Nullable<global::System.Int16> _SanctioningStatus;
         partial void OnSanctioningStatusChanging(Nullable<global::System.Int16> value);
         partial void OnSanctioningStatusChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Boolean> RecordStatus
+        {
+            get
+            {
+                return _RecordStatus;
+            }
+            set
+            {
+                OnRecordStatusChanging(value);
+                ReportPropertyChanging("RecordStatus");
+                _RecordStatus = StructuralObject.SetValidValue(value, "RecordStatus");
+                ReportPropertyChanged("RecordStatus");
+                OnRecordStatusChanged();
+            }
+        }
+        private Nullable<global::System.Boolean> _RecordStatus;
+        partial void OnRecordStatusChanging(Nullable<global::System.Boolean> value);
+        partial void OnRecordStatusChanged();
 
         #endregion
 
@@ -166158,6 +167727,30 @@ namespace atACCORM
         private Nullable<global::System.Int16> _SanctioningStatus;
         partial void OnSanctioningStatusChanging(Nullable<global::System.Int16> value);
         partial void OnSanctioningStatusChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Boolean> RecordStatus
+        {
+            get
+            {
+                return _RecordStatus;
+            }
+            set
+            {
+                OnRecordStatusChanging(value);
+                ReportPropertyChanging("RecordStatus");
+                _RecordStatus = StructuralObject.SetValidValue(value, "RecordStatus");
+                ReportPropertyChanged("RecordStatus");
+                OnRecordStatusChanged();
+            }
+        }
+        private Nullable<global::System.Boolean> _RecordStatus;
+        partial void OnRecordStatusChanging(Nullable<global::System.Boolean> value);
+        partial void OnRecordStatusChanged();
 
         #endregion
 
@@ -192838,6 +194431,30 @@ namespace atACCORM
         private Nullable<global::System.Int16> _SanctioningStatus;
         partial void OnSanctioningStatusChanging(Nullable<global::System.Int16> value);
         partial void OnSanctioningStatusChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Boolean> RecordStatus
+        {
+            get
+            {
+                return _RecordStatus;
+            }
+            set
+            {
+                OnRecordStatusChanging(value);
+                ReportPropertyChanging("RecordStatus");
+                _RecordStatus = StructuralObject.SetValidValue(value, "RecordStatus");
+                ReportPropertyChanged("RecordStatus");
+                OnRecordStatusChanged();
+            }
+        }
+        private Nullable<global::System.Boolean> _RecordStatus;
+        partial void OnRecordStatusChanging(Nullable<global::System.Boolean> value);
+        partial void OnRecordStatusChanged();
 
         #endregion
 
@@ -195380,6 +196997,30 @@ namespace atACCORM
         private global::System.Byte _RoundNo;
         partial void OnRoundNoChanging(global::System.Byte value);
         partial void OnRoundNoChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Int32> FK_CardCommissionVoucherHDRID
+        {
+            get
+            {
+                return _FK_CardCommissionVoucherHDRID;
+            }
+            set
+            {
+                OnFK_CardCommissionVoucherHDRIDChanging(value);
+                ReportPropertyChanging("FK_CardCommissionVoucherHDRID");
+                _FK_CardCommissionVoucherHDRID = StructuralObject.SetValidValue(value, "FK_CardCommissionVoucherHDRID");
+                ReportPropertyChanged("FK_CardCommissionVoucherHDRID");
+                OnFK_CardCommissionVoucherHDRIDChanged();
+            }
+        }
+        private Nullable<global::System.Int32> _FK_CardCommissionVoucherHDRID;
+        partial void OnFK_CardCommissionVoucherHDRIDChanging(Nullable<global::System.Int32> value);
+        partial void OnFK_CardCommissionVoucherHDRIDChanged();
 
         #endregion
 
@@ -197285,6 +198926,44 @@ namespace atACCORM
                 if ((value != null))
                 {
                     ((IEntityWithRelationships)this).RelationshipManager.InitializeRelatedReference<VoucherHDR>("atACCORModel.FK_TB_ANI_SalesHDR_TB_ANI_VoucherHDR", "TB_ANI_VoucherHDR", value);
+                }
+            }
+        }
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [XmlIgnoreAttribute()]
+        [SoapIgnoreAttribute()]
+        [DataMemberAttribute()]
+        [EdmRelationshipNavigationPropertyAttribute("atACCORModel", "FK_CardCommission_TB_ANI_SalesHDR_TB_ANI_VoucherHDR", "VoucherHDR")]
+        public VoucherHDR TB_ANI_VoucherHDR41
+        {
+            get
+            {
+                return ((IEntityWithRelationships)this).RelationshipManager.GetRelatedReference<VoucherHDR>("atACCORModel.FK_CardCommission_TB_ANI_SalesHDR_TB_ANI_VoucherHDR", "VoucherHDR").Value;
+            }
+            set
+            {
+                ((IEntityWithRelationships)this).RelationshipManager.GetRelatedReference<VoucherHDR>("atACCORModel.FK_CardCommission_TB_ANI_SalesHDR_TB_ANI_VoucherHDR", "VoucherHDR").Value = value;
+            }
+        }
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [BrowsableAttribute(false)]
+        [DataMemberAttribute()]
+        public EntityReference<VoucherHDR> TB_ANI_VoucherHDR41Reference
+        {
+            get
+            {
+                return ((IEntityWithRelationships)this).RelationshipManager.GetRelatedReference<VoucherHDR>("atACCORModel.FK_CardCommission_TB_ANI_SalesHDR_TB_ANI_VoucherHDR", "VoucherHDR");
+            }
+            set
+            {
+                if ((value != null))
+                {
+                    ((IEntityWithRelationships)this).RelationshipManager.InitializeRelatedReference<VoucherHDR>("atACCORModel.FK_CardCommission_TB_ANI_SalesHDR_TB_ANI_VoucherHDR", "VoucherHDR", value);
                 }
             }
         }
@@ -201972,6 +203651,30 @@ namespace atACCORM
         private global::System.String _VANSalesVoucherNo;
         partial void OnVANSalesVoucherNoChanging(global::System.String value);
         partial void OnVANSalesVoucherNoChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Boolean> RecordStatus
+        {
+            get
+            {
+                return _RecordStatus;
+            }
+            set
+            {
+                OnRecordStatusChanging(value);
+                ReportPropertyChanging("RecordStatus");
+                _RecordStatus = StructuralObject.SetValidValue(value, "RecordStatus");
+                ReportPropertyChanged("RecordStatus");
+                OnRecordStatusChanged();
+            }
+        }
+        private Nullable<global::System.Boolean> _RecordStatus;
+        partial void OnRecordStatusChanging(Nullable<global::System.Boolean> value);
+        partial void OnRecordStatusChanged();
 
         #endregion
 
@@ -237744,6 +239447,30 @@ namespace atACCORM
         private Nullable<global::System.Int32> _FinancialPeriodID;
         partial void OnFinancialPeriodIDChanging(Nullable<global::System.Int32> value);
         partial void OnFinancialPeriodIDChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Boolean> RecordStatus
+        {
+            get
+            {
+                return _RecordStatus;
+            }
+            set
+            {
+                OnRecordStatusChanging(value);
+                ReportPropertyChanging("RecordStatus");
+                _RecordStatus = StructuralObject.SetValidValue(value, "RecordStatus");
+                ReportPropertyChanged("RecordStatus");
+                OnRecordStatusChanged();
+            }
+        }
+        private Nullable<global::System.Boolean> _RecordStatus;
+        partial void OnRecordStatusChanging(Nullable<global::System.Boolean> value);
+        partial void OnRecordStatusChanged();
 
         #endregion
 
@@ -253331,6 +255058,50 @@ namespace atACCORM
                 if ((value != null))
                 {
                     ((IEntityWithRelationships)this).RelationshipManager.InitializeRelatedCollection<SalaryProcessingHDR>("atACCORModel.FK_TB_PRS_SalaryProcessingHDR_TB_ANI_VoucherHDR", "SalaryProcessingHDR", value);
+                }
+            }
+        }
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [XmlIgnoreAttribute()]
+        [SoapIgnoreAttribute()]
+        [DataMemberAttribute()]
+        [EdmRelationshipNavigationPropertyAttribute("atACCORModel", "FK_CardCommission_TB_ANI_POSHDR_TB_ANI_VoucherHDR", "POSHDR")]
+        public EntityCollection<POSHDR> TB_ANI_POSHDR11
+        {
+            get
+            {
+                return ((IEntityWithRelationships)this).RelationshipManager.GetRelatedCollection<POSHDR>("atACCORModel.FK_CardCommission_TB_ANI_POSHDR_TB_ANI_VoucherHDR", "POSHDR");
+            }
+            set
+            {
+                if ((value != null))
+                {
+                    ((IEntityWithRelationships)this).RelationshipManager.InitializeRelatedCollection<POSHDR>("atACCORModel.FK_CardCommission_TB_ANI_POSHDR_TB_ANI_VoucherHDR", "POSHDR", value);
+                }
+            }
+        }
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [XmlIgnoreAttribute()]
+        [SoapIgnoreAttribute()]
+        [DataMemberAttribute()]
+        [EdmRelationshipNavigationPropertyAttribute("atACCORModel", "FK_CardCommission_TB_ANI_SalesHDR_TB_ANI_VoucherHDR", "SalesHDR")]
+        public EntityCollection<SalesHDR> TB_ANI_SalesHDR41
+        {
+            get
+            {
+                return ((IEntityWithRelationships)this).RelationshipManager.GetRelatedCollection<SalesHDR>("atACCORModel.FK_CardCommission_TB_ANI_SalesHDR_TB_ANI_VoucherHDR", "SalesHDR");
+            }
+            set
+            {
+                if ((value != null))
+                {
+                    ((IEntityWithRelationships)this).RelationshipManager.InitializeRelatedCollection<SalesHDR>("atACCORModel.FK_CardCommission_TB_ANI_SalesHDR_TB_ANI_VoucherHDR", "SalesHDR", value);
                 }
             }
         }

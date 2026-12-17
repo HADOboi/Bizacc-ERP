@@ -1,20 +1,23 @@
-﻿using System;
+﻿using atACC.Common;
+using atACC.CommonExtensions;
+using atACC.CommonMessages;
+using atACCFramework.BaseClasses;
+using atACCFramework.Common;
+using atACCORM;
+using LocalORM;
+using PdfSharp.Pdf;
+using PdfSharp.Pdf.IO;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
+using System.Data.Objects;
+using System.Data.SqlClient;
 using System.Drawing;
+using System.IO;
 using System.Linq;
 using System.Text;
 using System.Windows.Forms;
-using atACCORM;
-using atACCFramework.BaseClasses;
-using atACCFramework.Common;
-using LocalORM;
-using atACC.CommonExtensions;
-using atACC.CommonMessages;
-using atACC.Common;
-using System.Data.Objects;
-using System.Data.SqlClient;
 namespace atACC.ADM.Tools
 {
     public partial class MultipleInvoicePrintView : BFormBase
@@ -24,6 +27,7 @@ namespace atACC.ADM.Tools
         ANIHelper _anihelper;
         SqlHelper _sqlHelper;
         List<AccountLedger> entCashorParties;
+        string _ExportPath = Application.StartupPath + "\\ExportPDF\\";
         #endregion
 
         #region Constructor
@@ -36,6 +40,7 @@ namespace atACC.ADM.Tools
             dtToDate.Value = DateTime.Now;
             chkPrintPreview.Checked = GlobalFunctions.blnPrintPreview;
             PopulateCombo();
+            CreateExportPath();
         }
         #endregion
 
@@ -58,6 +63,11 @@ namespace atACC.ADM.Tools
             cmbSupplierParty.DataSource = entCashorParties;
             
 
+        }
+        private void CreateExportPath()
+        {
+            if(!Directory.Exists(_ExportPath))
+                Directory.CreateDirectory(_ExportPath);
         }
         private void SaveInvoices(ENMVMTTransactionType _transType)
         {
@@ -136,34 +146,60 @@ namespace atACC.ADM.Tools
                 pbar.Value = 0;
                 pbar.Maximum = entVouchers.Count-1;
                 int i = 0;
-                foreach (MultiPrintClass _voucher in entVouchers)
+            string sExportPath = "";
+            string sExportOutputFile = "";
+            if (chkExportPDF.Checked)
+            {
+                using (SaveFileDialog dlg = new SaveFileDialog())
                 {
+                    dlg.Title = "Save Vouchers PDF";
+                    dlg.Filter = "PDF Files (*.pdf)|*.pdf";
+                    dlg.DefaultExt = "pdf";
+                    dlg.AddExtension = true;
+                    
+                    if (dlg.ShowDialog() == DialogResult.OK)
+                        sExportOutputFile = dlg.FileName;
+                    else
+                        return;
+                }
+                foreach (var fileName in Directory.GetFiles(_ExportPath))
+                {
+                    File.Delete(fileName);
+                }
+                chkPrintPreview.Checked = true;
+            }
+            foreach (MultiPrintClass _voucher in entVouchers)
+            {
+                if (chkExportPDF.Checked)
+                {
+                    sExportPath = _ExportPath + _voucher.id.ToString("0000000000") + ".pdf";
+                }
                     PrintInvoiceHelper printInvoice = new PrintInvoiceHelper();
                     switch (_transType)
                     {
                         case ENMVMTTransactionType.Sales:
-                            printInvoice.PrintOut(MessageKeys.MsgSalesInvoice, _voucher.id, _voucher.Type.ToInt32(), chkPrintPreview.Checked, "", 0, _voucher.PartyName);
+                            printInvoice.PrintOut(MessageKeys.MsgSalesInvoice, _voucher.id, _voucher.Type.ToInt32(), chkPrintPreview.Checked, sExportPath, 0, _voucher.PartyName);
                             break;
                         case ENMVMTTransactionType.SalesEstimation:
-                            printInvoice.PrintOut(MessageKeys.MsgSalesEstimation, _voucher.id, _voucher.Type.ToInt32(), chkPrintPreview.Checked, "", 0, _voucher.PartyName);
+                            printInvoice.PrintOut(MessageKeys.MsgSalesEstimation, _voucher.id, _voucher.Type.ToInt32(), chkPrintPreview.Checked, sExportPath, 0, _voucher.PartyName);
                             break;
                         case ENMVMTTransactionType.SalesOrder:
-                            printInvoice.PrintOut(MessageKeys.MsgSalesOrder, _voucher.id, _voucher.Type.ToInt32(), chkPrintPreview.Checked, "", 0, _voucher.PartyName);
+                            printInvoice.PrintOut(MessageKeys.MsgSalesOrder, _voucher.id, _voucher.Type.ToInt32(), chkPrintPreview.Checked, sExportPath, 0, _voucher.PartyName);
                             break;
                         case ENMVMTTransactionType.DeliveryNote:
-                            printInvoice.PrintOut(MessageKeys.MsgDeliveryNote, _voucher.id, _voucher.Type.ToInt32(), chkPrintPreview.Checked, "", 0, _voucher.PartyName);
+                            printInvoice.PrintOut(MessageKeys.MsgDeliveryNote, _voucher.id, _voucher.Type.ToInt32(), chkPrintPreview.Checked, sExportPath, 0, _voucher.PartyName);
                             break;
                         case ENMVMTTransactionType.Purchase:
-                            printInvoice.PrintOut(MessageKeys.MsgPurchaseInvoice, _voucher.id, _voucher.Type.ToInt32(), chkPrintPreview.Checked, "", 0, _voucher.PartyName);
+                            printInvoice.PrintOut(MessageKeys.MsgPurchaseInvoice, _voucher.id, _voucher.Type.ToInt32(), chkPrintPreview.Checked, sExportPath, 0, _voucher.PartyName);
                             break;
                         case ENMVMTTransactionType.PurchaseEstimation:
-                            printInvoice.PrintOut(MessageKeys.MsgPurchaseEstimation, _voucher.id, _voucher.Type.ToInt32(), chkPrintPreview.Checked, "", 0, _voucher.PartyName);
+                            printInvoice.PrintOut(MessageKeys.MsgPurchaseEstimation, _voucher.id, _voucher.Type.ToInt32(), chkPrintPreview.Checked, sExportPath, 0, _voucher.PartyName);
                             break;
                         case ENMVMTTransactionType.PurchaseOrder:
-                            printInvoice.PrintOut(MessageKeys.MsgPurchaseOrder, _voucher.id, _voucher.Type.ToInt32(), chkPrintPreview.Checked, "", 0, _voucher.PartyName);
+                            printInvoice.PrintOut(MessageKeys.MsgPurchaseOrder, _voucher.id, _voucher.Type.ToInt32(), chkPrintPreview.Checked, sExportPath, 0, _voucher.PartyName);
                             break;
                         case ENMVMTTransactionType.MaterialReceipt:
-                            printInvoice.PrintOut(MessageKeys.MsgMaterialReceipt, _voucher.id, _voucher.Type.ToInt32(), chkPrintPreview.Checked, "", 0, _voucher.PartyName);
+                            printInvoice.PrintOut(MessageKeys.MsgMaterialReceipt, _voucher.id, _voucher.Type.ToInt32(), chkPrintPreview.Checked, sExportPath, 0, _voucher.PartyName);
                             break;
                     }
                     Application.DoEvents();
@@ -180,7 +216,48 @@ namespace atACC.ADM.Tools
                     lblUpdateStatus.Text = i.ToString() + " of " + pbar.Maximum;
                     i++;
                 }
+            if (chkExportPDF.Checked)
+            {
+                lblUpdateStatus.Text = "Merging PDF documents";
+                string[] inputFiles = Directory.GetFiles(_ExportPath);
+                MergePDFs(sExportOutputFile, inputFiles);
+            }
                 btnStart.Enabled = true;
+            lblUpdateCap.Text = "";
+            lblUpdateStatus.Text = entVouchers.Count.ToString() + " Vouchers " + (chkExportPDF.Checked ? "Exported" : "Printed");
+            gbBody.Refresh();
+        }
+        private void MergePDFs(string outputFile, string[] inputFiles)
+        {
+            PdfDocument output = new PdfDocument();
+
+            List<PdfDocument> sources =
+                new List<PdfDocument>();
+
+            try
+            {
+                foreach (string file in inputFiles)
+                {
+                    PdfDocument input =
+                        PdfReader.Open(file, PdfDocumentOpenMode.Import);
+
+                    sources.Add(input);
+
+                    for (int i = 0; i < input.PageCount; i++)
+                    {
+                        output.AddPage(input.Pages[i]);
+                    }
+                }
+
+                output.Save(outputFile);
+            }
+            finally
+            {
+                output.Close();
+
+                foreach (PdfDocument doc in sources)
+                    doc.Close();
+            }
         }
         #endregion
 

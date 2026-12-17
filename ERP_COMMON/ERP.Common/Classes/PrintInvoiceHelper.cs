@@ -462,10 +462,21 @@ namespace atACC.Common
                         sqlParameters.Add(new SqlParameter("LogDate", logDate));
                     SqlHelper sqlh = new SqlHelper();
                     ds = sqlh.ExecuteProcedure(sProcedureName, sqlParameters);
-                    decimal dcGrandTotal = ds.Tables[iFooterTable].Rows[0]["FGrandTotal"].ToString().ToDecimal();
-                    string sAmountInArabic = NumberToWords.GetWords(dcGrandTotal.ToString(GlobalFunctions.getFormatString(GlobalFunctions.CompanyNoofDecimals)), true, "OMR", (NumberToWords.Language)1);
+
+                    switch (sTransactionType)
+                    {
+ 
+                        case "Debit Note":
+                        case "Credit Note":
+                            iFooterTable = 2;
+                            break;     
+                        default:
+                            break;
+                    }
                     if (ds.Tables[iFooterTable].Columns.Contains("FAmountInArabic"))
                     {
+                        decimal dcGrandTotal = ds.Tables[iFooterTable].Rows[0]["FGrandTotal"].ToString().ToDecimal();
+                        string sAmountInArabic = NumberToWords.GetWords(dcGrandTotal.ToString(GlobalFunctions.getFormatString(GlobalFunctions.CompanyNoofDecimals)), true, "OMR", (NumberToWords.Language)1);
                         foreach (DataRow dr in ds.Tables[iFooterTable].Rows)
                         {
                             dr["FAmountInArabic"] = sAmountInArabic;
@@ -611,9 +622,14 @@ namespace atACC.Common
                 rptdoc.SetParameterValue("Tax1Number", GlobalFunctions.sCompanyTax1Number);
                 rptdoc.SetParameterValue("Tax2Number", GlobalFunctions.sCompanyTax2Number);
                 rptdoc.SetParameterValue("Tax3Number", GlobalFunctions.sCompanyTax3Number);
-                if(sQRPath != "")
-                    rptdoc.SetParameterValue("QRPath", sQRPath);
-
+                if (sQRPath != "")
+                {
+                    bool isPresent = rptdoc.DataDefinition.ParameterFields
+                        .Cast<ParameterFieldDefinition>()
+                        .Any(p => p.Name == "QRPath");
+                    if(isPresent)
+                        rptdoc.SetParameterValue("QRPath", sQRPath);
+                }
                 if (blnPrintPreview)
                 {
                     frmreport _frmRpt = new frmreport();
@@ -621,7 +637,7 @@ namespace atACC.Common
                     _frmRpt.rptdoc = rptdoc;
                     if (sTransactionType != "POS")
                     {
-                        //atACC.UI.NewDash.CreateNewPage(_frmRpt);
+                        atACC.UI.NewDash.CreateNewPage(_frmRpt);
                     }
                     else
                     {
@@ -674,9 +690,7 @@ namespace atACC.Common
                         if (sTransactionType == "POS" || sTransactionType == "POS Hold")
                             rptV.ShowDialog();
                         else
-                        {
-                            //atACC.UI.NewDash.CreateNewPage(rptV);
-                        }
+                            atACC.UI.NewDash.CreateNewPage(rptV);
                     }
                 }
                 else

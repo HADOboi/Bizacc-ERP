@@ -173,6 +173,7 @@
             this.txtSalesRate.TextChanged += new System.EventHandler(this.txtSalesRate_TextChanged);
             this.txtSalesRate.Enter += new System.EventHandler(this.txtSalesRate_Enter);
             this.txtSalesRate.KeyDown += new System.Windows.Forms.KeyEventHandler(this.txtSalesRate_KeyDown);
+            this.txtSalesRate.Validating += new System.ComponentModel.CancelEventHandler(this.txtSalesRate_Validating);
             this.txtSalesRate.Validated += new System.EventHandler(this.txtSalesRate_Validated);
             // 
             // txtQty
@@ -198,6 +199,7 @@
             0,
             0,
             0});
+            this.txtQty.Validating += new System.ComponentModel.CancelEventHandler(this.txtQty_Validating);
             this.txtQty.Validated += new System.EventHandler(this.txtQty_Validated);
             // 
             // atLabel2
@@ -232,6 +234,7 @@
             0,
             0});
             this.txtFreeQty.KeyDown += new System.Windows.Forms.KeyEventHandler(this.txtFreeQty_KeyDown);
+            this.txtFreeQty.Validating += new System.ComponentModel.CancelEventHandler(this.txtFreeQty_Validating);
             this.txtFreeQty.Validated += new System.EventHandler(this.txtFreeQty_Validated);
             // 
             // lblFreeCap
@@ -319,6 +322,7 @@
             0});
             this.txtInclusiveRate.TextChanged += new System.EventHandler(this.txtInclusiveRate_TextChanged);
             this.txtInclusiveRate.Enter += new System.EventHandler(this.txtInclusiveRate_Enter);
+            this.txtInclusiveRate.Validating += new System.ComponentModel.CancelEventHandler(this.txtInclusiveRate_Validating);
             this.txtInclusiveRate.Validated += new System.EventHandler(this.txtInclusiveRate_Validated);
             // 
             // lblInclusiveCap

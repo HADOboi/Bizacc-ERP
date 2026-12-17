@@ -195,6 +195,12 @@
     <Compile Include="ReportInterface\CheckListProjectView.Designer.cs">
       <DependentUpon>CheckListProjectView.cs</DependentUpon>
     </Compile>
+    <Compile Include="ReportInterface\frmCheckListCompanyDocuments.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReportInterface\frmCheckListCompanyDocuments.designer.cs">
+      <DependentUpon>frmCheckListCompanyDocuments.cs</DependentUpon>
+    </Compile>
     <Compile Include="ReportInterface\LoadingListView.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -414,6 +420,9 @@
     <Compile Include="ReportInterface\TrialBalanceView.Designer.cs">
       <DependentUpon>TrialBalanceView.cs</DependentUpon>
     </Compile>
+    <None Include="ADM.Reports\rptCheckListCompanyDocument.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
     <None Include="ADM.Reports\rptProjectBalanceReport.rdlc">
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
     </None>
@@ -498,6 +507,15 @@
     </EmbeddedResource>
     <EmbeddedResource Include="ReportInterface\DebtorsAgeingReport.ar-QA.resx">
       <DependentUpon>DebtorsAgeingReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListCompanyDocuments.ar-QA.resx">
+      <DependentUpon>frmCheckListCompanyDocuments.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListCompanyDocuments.fr-FR.resx">
+      <DependentUpon>frmCheckListCompanyDocuments.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportInterface\frmCheckListCompanyDocuments.resx">
+      <DependentUpon>frmCheckListCompanyDocuments.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="ReportInterface\LoadingListView.ar-QA.resx">
       <DependentUpon>LoadingListView.cs</DependentUpon>

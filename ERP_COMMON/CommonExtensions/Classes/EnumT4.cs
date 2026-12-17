@@ -45,7 +45,9 @@ namespace atACC.CommonExtensions
 		ProductCodeForReadRateFromBarcodeInPOS = 1025,
 		RefreshDatabaseConnectionInterval = 1026,
 		MultiSanctioningLevelLimit = 1027,
-		ProductUserFieldCount = 1028
+		ProductUserFieldCount = 1028,
+		SalesmanWiseCreditLimit = 1029,
+		QtyAndRateLimit = 1030
 	}
   //Master Types
     public enum ENMasterTypeT4
@@ -256,7 +258,8 @@ namespace atACC.CommonExtensions
 		OpeningStock = 434,
 		MaterialReceipt = 435,
 		PurchaseInvoice = 436,
-		ShelfBarcode = 725
+		ShelfBarcode = 725,
+		TextilesBarcode = 876
 	}
 	public enum ENMVBloodGroup
 	{
@@ -1630,7 +1633,10 @@ namespace atACC.CommonExtensions
 		EnableMulticode = 317,	
 		SubGroupandCategoryinProduct = 318,	
 		BrandinProduct = 319,	
-		StockLevelsinProduct = 320
+		StockLevelsinProduct = 320,	
+		InclusiveRateinItemSearch = 321,	
+		CompanyDocumentsManagement = 322,	
+		CardCommissionInSales = 323
 	}
  //Local Settings
     public enum ENLocalSettings
@@ -1667,7 +1673,8 @@ namespace atACC.CommonExtensions
 		RefreshDatabaseConnection = 30,	
 		ShowProfitInSales = 31,	
 		SubmitPendingEInvoices = 32,	
-		ShowDNAfterSalesInvoice = 33
+		ShowDNAfterSalesInvoice = 33,	
+		MergeItemWhileUsingBarcode = 34
 	}
 	//Local Variables
     public enum ENLocalVariable
@@ -2230,7 +2237,11 @@ namespace atACC.CommonExtensions
 		ANI_PlacementReportView = 1586,	
 		ANI_AcquisitionReturnReportView = 1587,	
 		ANI_PlacementReturnReportView = 1588,	
-		ANI_ProfileDocumentsReportView = 1589
+		ANI_ProfileDocumentsReportView = 1589,	
+		ADM_frmCheckListBundleComponentsView = 1590,	
+		ANI_frmCashFlowReport = 1591,	
+		ADM_CompanyDocumentsView = 1592,	
+		ADM_frmCheckListCompanyDocuments = 1593
 	}
 
 	// Log In Settings
@@ -2428,6 +2439,7 @@ namespace atACC.CommonExtensions
 		RoundoffSales_188 = 188,	
 		EWalletReceived_191 = 191,	
 		OnlinePaymentReceived_192 = 192,	
+		ProvisionforCardCommission_193 = 193,	
 		ServicePurchaseAccount_302385 = 302385,	
 		ServiceSalesAccount_302386 = 302386,	
 		CentralGSTonReceipt_302389 = 302389,	

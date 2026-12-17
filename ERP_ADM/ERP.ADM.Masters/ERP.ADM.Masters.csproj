@@ -10,7 +10,7 @@
     <AppDesignerFolder>Properties</AppDesignerFolder>
     <RootNamespace>atACC.ADM.Masters</RootNamespace>
     <AssemblyName>ERP.ADM.Masters</AssemblyName>
-    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <TargetFrameworkVersion>v4.5.2</TargetFrameworkVersion>
     <FileAlignment>512</FileAlignment>
     <SccProjectName>
     </SccProjectName>
@@ -26,7 +26,7 @@
     <DebugSymbols>true</DebugSymbols>
     <DebugType>full</DebugType>
     <Optimize>false</Optimize>
-    <OutputPath>.\</OutputPath>
+    <OutputPath>X:\</OutputPath>
     <DefineConstants>DEBUG;TRACE</DefineConstants>
     <ErrorReport>prompt</ErrorReport>
     <WarningLevel>4</WarningLevel>
@@ -44,44 +44,38 @@
   <ItemGroup>
     <Reference Include="CommonExtensions, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\..\ERP_COMMON\CommonExtensions\obj\Debug\CommonExtensions.dll</HintPath>
+      <HintPath>Z:\CommonExtensions.dll</HintPath>
     </Reference>
     <Reference Include="ERP.Common, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\..\ERP_COMMON\ERP.Common\ERP.Common.dll</HintPath>
+      <HintPath>X:\ERP.Common.dll</HintPath>
     </Reference>
     <Reference Include="ERP.CommonMessages, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\..\ERP_COMMON\CommonMessages.cs\ERP.CommonMessages.dll</HintPath>
+      <HintPath>X:\ERP.CommonMessages.dll</HintPath>
+    </Reference>
+    <Reference Include="ERP.Framework.NepaliDateConversion, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>X:\ERP.Framework.NepaliDateConversion.dll</HintPath>
     </Reference>
     <Reference Include="ERPFramework, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\..\ERP_FrameWork\ERPFramework\bin\Debug\ERPFramework.dll</HintPath>
+      <HintPath>X:\ERPFramework.dll</HintPath>
     </Reference>
     <Reference Include="ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\..\ERP_FrameWork\ERPFramework.UserControls\ERPFramework.UserControls.dll</HintPath>
+      <HintPath>X:\ERPFramework.UserControls.dll</HintPath>
     </Reference>
     <Reference Include="ERPORM, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\..\ERP_ORM\ERPORM\ERPORM.dll</HintPath>
+      <HintPath>X:\ERPORM.dll</HintPath>
     </Reference>
     <Reference Include="LocalORM, Version=1.0.2.1, Culture=neutral, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\..\ERP_ORM\LocalORM\LocalORM.dll</HintPath>
+      <HintPath>Z:\LocalORM.dll</HintPath>
     </Reference>
-    <Reference Include="Microsoft.ReportViewer.Common, Version=10.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
-      <HintPath>..\packages\Microsoft.ReportViewer.Common.10.0.40219.1\lib\Microsoft.ReportViewer.Common.dll</HintPath>
-    </Reference>
-    <Reference Include="Microsoft.ReportViewer.DataVisualization, Version=10.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
-      <HintPath>..\packages\Microsoft.ReportViewer.Common.10.0.40219.1\lib\Microsoft.ReportViewer.DataVisualization.dll</HintPath>
-    </Reference>
-    <Reference Include="Microsoft.ReportViewer.ProcessingObjectModel, Version=10.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
-      <HintPath>..\packages\Microsoft.ReportViewer.Common.10.0.40219.1\lib\Microsoft.ReportViewer.ProcessingObjectModel.dll</HintPath>
-    </Reference>
-    <Reference Include="Microsoft.ReportViewer.WinForms, Version=10.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
-      <HintPath>..\packages\Microsoft.ReportViewer.WinForms.10.0.40219.1\lib\Microsoft.ReportViewer.WinForms.dll</HintPath>
-    </Reference>
+    <Reference Include="Microsoft.ReportViewer.Common, Version=10.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL" />
+    <Reference Include="Microsoft.ReportViewer.WinForms, Version=10.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL" />
     <Reference Include="System" />
     <Reference Include="System.Core" />
     <Reference Include="System.Data.Entity" />
@@ -136,6 +130,12 @@
     </Compile>
     <Compile Include="CommissionSlabView.Designer.cs">
       <DependentUpon>CommissionSlabView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CompanyDocumentsView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CompanyDocumentsView.designer.cs">
+      <DependentUpon>CompanyDocumentsView.cs</DependentUpon>
     </Compile>
     <Compile Include="CompanyView.cs">
       <SubType>Form</SubType>
@@ -571,6 +571,27 @@
     </EmbeddedResource>
     <EmbeddedResource Include="CommissionSlabView.resx">
       <DependentUpon>CommissionSlabView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CompanyDocumentsView.ar-QA.resx">
+      <DependentUpon>CompanyDocumentsView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CompanyDocumentsView.es-ES.resx">
+      <DependentUpon>CompanyDocumentsView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CompanyDocumentsView.fr-FR.resx">
+      <DependentUpon>CompanyDocumentsView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CompanyDocumentsView.hi-IN.resx">
+      <DependentUpon>CompanyDocumentsView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CompanyDocumentsView.ml-IN.resx">
+      <DependentUpon>CompanyDocumentsView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CompanyDocumentsView.resx">
+      <DependentUpon>CompanyDocumentsView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CompanyDocumentsView.si-LK.resx">
+      <DependentUpon>CompanyDocumentsView.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="CompanyView.ar-QA.resx">
       <DependentUpon>CompanyView.cs</DependentUpon>
@@ -1063,7 +1084,6 @@
     <None Include="dsMasters.xss">
       <DependentUpon>dsMasters.xsd</DependentUpon>
     </None>
-    <None Include="packages.config" />
     <None Include="Properties\Settings.settings">
       <Generator>SettingsSingleFileGenerator</Generator>
       <LastGenOutput>Settings.Designer.cs</LastGenOutput>

@@ -1,24 +1,25 @@
-﻿using System;
-using System.Collections.Generic;
-using System.ComponentModel;
-using System.Data;
-using System.Drawing;
-using System.Linq;
-using System.Text;
-using System.Windows.Forms;
+﻿using atACC.ANI.Transactions;
+using atACC.Common;
+using atACC.Common.SubForms;
+using atACC.CommonExtensions;
+using atACC.CommonMessages;
+using atACCFramework;
 using atACCFramework.BaseClasses;
 using atACCFramework.Common;
 using atACCFramework.UserControls;
 using atACCORM;
+using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
 using System.Data.Entity;
-using atACC.Common;
-using atACC.CommonMessages;
-using atACC.CommonExtensions;
-using atACCFramework;
-using atACC.Common.SubForms;
 using System.Data.Objects;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Windows.Forms;
 using static System.Windows.Forms.VisualStyles.VisualStyleElement;
-using atACC.ANI.Transactions;
+using static System.Windows.Forms.VisualStyles.VisualStyleElement.TextBox;
 using TextBox = System.Windows.Forms.TextBox;
 
 namespace atACC.ADM.Tools
@@ -53,11 +54,13 @@ namespace atACC.ADM.Tools
         CommonLibClasses objLib;
         ANIHelper aniHelper;
         BarcodeHelper barcodeHelper;
-        string _NumberFormat;
-		string sKeyChar = "";
+        string _QtyFormat; 
+		string _AmountFormat;
+        string sKeyChar = "";
+		bool _IsTextilesBarcode;
         #endregion
 
-		#region Private Methods
+        #region Private Methods
         private void PopulateUserTypeCaption()
         {
             Col_UserType1.HeaderText = Common.GlobalFunctions.UserType1Caption;
@@ -99,14 +102,17 @@ namespace atACC.ADM.Tools
         }
 		private void LoadSettings()
 		{
-			_NumberFormat = "N" + GlobalFunctions.CompanyNoofDecimalsQty;
-
-		}
+			_QtyFormat = "N" + GlobalFunctions.CompanyNoofDecimalsQty;
+            _AmountFormat = "N" + GlobalFunctions.CompanyNoofDecimals;
+        }
 		private void ApplyGridStyle()
 		{
-			GlobalFunctions.ApplyNumericCellStyle(_NumberFormat, Col_Qty);
+			GlobalFunctions.ApplyNumericCellStyle(_QtyFormat, Col_Qty);
+            GlobalFunctions.ApplyNumericCellStyle(_QtyFormat, Col_SalesQty);
+            GlobalFunctions.ApplyNumericCellStyle(_AmountFormat, Col_SalesRate);
+            GlobalFunctions.ApplyNumericCellStyle(_AmountFormat, Col_SalesAmount);
 
-			Col_Unit.Visible = GlobalFunctions.blnUnit;
+            Col_Unit.Visible = GlobalFunctions.blnUnit;
 			Col_MultiRate.Visible = GlobalFunctions.blnMultiRate;
 			Col_Batch.Visible = GlobalFunctions.blnBatch;
 			Col_UserType1.Visible = GlobalFunctions.GetANISettings("UserType1");
@@ -454,7 +460,7 @@ namespace atACC.ADM.Tools
                                 inventoryDtl.FK_RateID = null;
                             }
                             ANICommon.ShowSerialNumbers(getCurrent(), 0, ENMVMTTransactionType.Sales);
-                            dgMain.CurrentCell = dgMain.Rows[dgMain.CurrentCell.RowIndex].Cells[Col_Qty.Index];
+                            dgMain.CurrentCell = dgMain.Rows[dgMain.CurrentCell.RowIndex].Cells[Col_Qty.ReadOnly ? Col_SalesQty.Index : Col_Qty.Index];
                         }
                     }
 					
@@ -497,7 +503,31 @@ namespace atACC.ADM.Tools
 								dgMain.CurrentCell = MoveForward(dgMain.CurrentCell);
 								LoadGridCombosRowWise(dgMain.CurrentRow, p.id);
 								FillProductDetails(p);
-							}
+
+                                //Unit
+                                List<ProductUnit> _entProductUnits = db.ProductUnits.Where(x => x.FK_ProductID == p.id).OrderBy(x => x.Name).ToList();
+                                if (_entProductUnits.Count > 0)
+                                {
+                                    int? iDefaultUnit;
+                                    ProductVRL _productvrl = db.ProductVRLs.Where(x => x.FK_ProductID == p.id).SingleOrDefault();
+                                    if (_productvrl != null)
+                                    {
+                                        iDefaultUnit = _productvrl.FK_DefaultSalesUnit;  
+                                    }
+                                    else
+                                    {
+                                        iDefaultUnit = null;
+                                    }
+                                    UnitSelectionView unit = new UnitSelectionView(_entProductUnits, iDefaultUnit, p.id, p.Name, ENMVMTTransactionType.Sales);
+
+                                    if (unit.ShowDialog() == DialogResult.OK)
+                                    {
+                                        inventoryDtl.FK_UnitID = unit.SelectedUnitID;
+                                    }
+                                    
+                                }
+
+                            }
 						}
 						//Unit Based Barcode
 						else if (db.ProductRates.Where(x => x.UnitBarcode == txt.Text && x.isDefault == true).Any())
@@ -531,7 +561,14 @@ namespace atACC.ADM.Tools
 								}
 							}
 						}
-					}
+						if (_IsTextilesBarcode)
+						{
+							inventoryDtl.SalesRate = aniHelper.SelectRateFromProduct(inventoryDtl, db, ENMVMTTransactionType.Sales, null);
+                            dgMain.CurrentCell = dgMain[Col_SalesQty.Index, dgMain.CurrentRow.Index];
+							dgMain.Refresh();
+                        }
+
+                    }
 				}
 				else
 				{
@@ -566,6 +603,7 @@ namespace atACC.ADM.Tools
 		{
 			try
 			{
+				
                 entInventoryDTLs.ForEach(x =>
                 {
                     if (GlobalFunctions.blnInclusiveRateInSales)
@@ -577,6 +615,13 @@ namespace atACC.ADM.Tools
                     {
                         x.Rate = aniHelper.SelectRateFromProduct(x, db, ENMVMTTransactionType.Sales,null);
                         TaxCalculations(x);
+                    }
+					if(_IsTextilesBarcode && x.ProductCode.Length == 4)
+					{
+						decimal dcCF = aniHelper.GetUnitCF(db, x.FK_ProductID, x.FK_UnitID);
+
+						x.TextilesBarcode = (x.ProductCode + "00000").Substring(0, 7) + (x.SalesQty * dcCF).ToString("000.00").Replace(".","") + (x.SalesAmount).ToString("00000.000").Replace(".", "");
+
                     }
                 });
                 barcodeHelper.PrintBarcode(ref db, entInventoryDTLs, _TransactionID, (ENMVBarcodeTransactions)cmbTransaction.SelectedValue.ToInt32());
@@ -620,6 +665,27 @@ namespace atACC.ADM.Tools
 			if(e.ColumnIndex == col_Code.Index)
             {
 				dgMain.BeginEdit(false);
+            }
+        }
+
+        private void cmbTransaction_SelectedValueChanged(object sender, EventArgs e)
+        {
+			_IsTextilesBarcode = cmbTransaction.SelectedValue.ToInt32() == (int)ENMVBarcodeTransactions.TextilesBarcode;
+
+            Col_SalesRate.Visible = Col_SalesQty.Visible = Col_SalesAmount.Visible = Col_Qty.ReadOnly = _IsTextilesBarcode;
+			Col_Qty.Visible = !_IsTextilesBarcode;
+        }
+
+        private void dgMain_CellEndEdit(object sender, DataGridViewCellEventArgs e)
+        {
+			IInventoryDTL2 dTL2 = dgMain.CurrentRow.DataBoundItem as IInventoryDTL2;
+			if(dTL2 != null )
+			{
+				if (dgMain.CurrentCell.ColumnIndex == Col_SalesQty.Index || dgMain.CurrentCell.ColumnIndex == Col_SalesRate.Index)
+					dTL2.SalesAmount = dTL2.SalesQty * dTL2.SalesRate;
+				else if (dgMain.CurrentCell.ColumnIndex == Col_SalesAmount.Index)
+					dTL2.SalesRate = dTL2.SalesAmount / (dTL2.SalesQty == 0 ? 1 : dTL2.SalesQty);
+
             }
         }
     }

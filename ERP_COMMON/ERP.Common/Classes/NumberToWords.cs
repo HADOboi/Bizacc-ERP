@@ -458,7 +458,7 @@ namespace atACC.Common
         /// <summary>
         /// Decimal Part
         /// </summary>
-        private int _decimalValue;
+        private long _decimalValue;
 
         /// <summary>
         /// Number to be converted
@@ -578,10 +578,10 @@ namespace atACC.Common
         {
             String[] splits = Number.ToString().Split('.');
 
-            _intergerValue = Convert.ToInt32(splits[0]);
+            _intergerValue = Convert.ToInt64(splits[0]);
 
             if (splits.Length > 1)
-                _decimalValue = Convert.ToInt32(GetDecimalValue(splits[1]));
+                _decimalValue = Convert.ToInt64(GetDecimalValue(splits[1]));
         }
         #endregion
 
@@ -615,11 +615,11 @@ namespace atACC.Common
         /// </summary>
         /// <param name="groupNumber">The group number to process</param>
         /// <returns></returns>
-        private string ProcessGroup(int groupNumber)
+        private string ProcessGroup(long groupNumber)
         {
-            int tens = groupNumber % 100;
+            long tens = groupNumber % 100;
 
-            int hundreds = groupNumber / 100;
+            long hundreds = groupNumber / 100;
 
             string retVal = String.Empty;
 
@@ -635,7 +635,7 @@ namespace atACC.Common
                 }
                 else
                 {
-                    int ones = tens % 10;
+                    long ones = tens % 10;
 
                     tens = (tens / 10) - 2; // 20's offset
 
@@ -785,7 +785,7 @@ namespace atACC.Common
         /// <param name="digit">The Digit to check its Feminine status</param>
         /// <param name="groupLevel">Group Level</param>
         /// <returns></returns>
-        private string GetDigitFeminineStatus(int digit, int groupLevel)
+        private string GetDigitFeminineStatus(long digit, int groupLevel)
         {
             if (groupLevel == -1)
             { // if it is in the decimal part
@@ -811,11 +811,11 @@ namespace atACC.Common
         /// </summary>
         /// <param name="groupNumber">The group number to process</param>
         /// <returns></returns>
-        private string ProcessArabicGroup(int groupNumber, int groupLevel, Decimal remainingNumber)
+        private string ProcessArabicGroup(long groupNumber, int groupLevel, Decimal remainingNumber)
         {
-            int tens = groupNumber % 100;
+            long tens = groupNumber % 100;
 
-            int hundreds = groupNumber / 100;
+            long hundreds = groupNumber / 100;
 
             string retVal = String.Empty;
 
@@ -854,7 +854,7 @@ namespace atACC.Common
                 }
                 else
                 {
-                    int ones = tens % 10;
+                    long ones = tens % 10;
                     tens = (tens / 10) - 2; // 20's offset
 
                     if (ones > 0)

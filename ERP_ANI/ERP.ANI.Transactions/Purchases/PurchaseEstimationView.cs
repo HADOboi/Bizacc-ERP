@@ -2535,11 +2535,16 @@ namespace atACC.ANI.Transactions
         private void dgDetails_CellValidating(object sender, DataGridViewCellValidatingEventArgs e)
         {
             if (e.RowIndex == -1) { return; }
-            if (dgDetails.CurrentCell.OwningColumn.Name == col_Qty.Name || dgDetails.CurrentCell.OwningColumn.Name == col_Rate.Name)
+            string sCurrentColName = dgDetails.CurrentCell.OwningColumn.Name;
+            if (sCurrentColName == col_Qty.Name ||
+                sCurrentColName == col_Rate.Name ||
+                sCurrentColName == col_InclusiveRate.Name)
             {
-                if (e.FormattedValue == null || e.FormattedValue.ToString2().Trim() == "")
+                if (e.FormattedValue.ToString().ToDecimal() > GlobalFunctions.dcQtyRateLimit)
                 {
-                    //    e.Cancel = true;
+                    Console.Beep(600, 1000);
+                    atMessageBox.Show("Limit exceed for the column " + dgDetails.CurrentCell.OwningColumn.HeaderText);
+                    e.Cancel = true;
                 }
             }
             if (dgDetails.CurrentCell.OwningColumn.Name == col_SpcialDiscount.Name || dgDetails.CurrentCell.OwningColumn.Name == col_SpcialDiscountPerc.Name || dgDetails.CurrentCell.OwningColumn.Name == col_Rate.Name || dgDetails.CurrentCell.OwningColumn.Name == col_Qty.Name)

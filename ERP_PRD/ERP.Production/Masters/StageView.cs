@@ -202,7 +202,7 @@ namespace atACC.Production.Masters
                 }
                 else
                 {
-                    db.ObjectStateManager.ChangeObjectState(m_Stage, System.Data.EntityState.Modified);
+                    db.ObjectStateManager.ChangeObjectState(m_Stage, EntityState.Modified);
                 }
                 db.SaveChanges();
                 CurrentID = m_Stage.id;

@@ -398,7 +398,7 @@ namespace atACC.Common
 		}
 		public decimal GetSpecialRoundOffValue(decimal dcAmount)
         {
-			decimal dcFraction = Math.Round(dcAmount, GlobalFunctions.CompanyNoofDecimals) % 1;
+			decimal dcFraction = dcAmount % 1;
 			decimal dcRouningValue = (dcFraction * 1000) % 100;
 			decimal dcRoundedValue = dcRouningValue;
 			if (dcRouningValue >= 0 && dcRouningValue < 25) dcRoundedValue = 0;
@@ -4644,7 +4644,63 @@ private void initSlabPercentage(IInventoryDTL invtDTL)
 		}
 
 	}
-    public VoucherHDR PostVoucher(bool newRecord, VoucherHDR entVoucherHdr, List<VoucherDTL> entVoucherDTLs, ref atACCContextEntities db,List<AnalysisDTL> entAnalysisDTLs)
+        public bool CheckSalesmanCreditLimit(int iSalesmanID, decimal dcmAmount, int VoucherHdrID, DateTime dtVoucherDate)
+        {
+            try
+            {
+                if (GlobalFunctions.strSalesmanCreditLimitExceeded == "0")
+                    return true;
+
+                atACCContextEntities db1 = atContext.CreateContext();
+				string sSalesmanName = db1.Employees.Where(x=> x.id == iSalesmanID)
+					.Select(x => x.Name)
+					.FirstOrDefault();
+				if (sSalesmanName == null) return true;
+				decimal dcmCurrentBalance = 0;
+				var accounsts = (from phdr in db1.Parties
+								 join pdtl in db1.PartyDTLs on phdr.id equals pdtl.FK_PartyID
+								 where pdtl.FK_EmployeeSalesRep == iSalesmanID
+								 select phdr.FK_Account ?? 0
+								 )
+								.ToList();
+				foreach (var iAccountID in accounsts)
+				{
+                    dcmCurrentBalance += getAccountBalance(iAccountID, VoucherHdrID);
+                }
+				
+                decimal dcmNetBalance = dcmCurrentBalance + dcmAmount;
+                decimal dcmCreditLimit = 0;
+                string sFormat = "N" + GlobalFunctions.CompanyNoofDecimals;
+                EmployeeDTL employeeDTL = db1.EmployeeDTLs.FirstOrDefault(x=> x.FK_EmployeeID == iSalesmanID);
+                if (employeeDTL != null)
+                {
+                    dcmCreditLimit = employeeDTL.CreditLimit.ToDecimal();
+                }
+                // Check Credit Limit
+                if ((dcmCreditLimit > 0 ? dcmNetBalance > dcmCreditLimit : dcmNetBalance < dcmCreditLimit) && dcmCreditLimit != 0)
+                {
+                    if (GlobalFunctions.strCreditLimitExceeded == "1")
+                    {
+                        if (MessageBox.Show("Credit Limit Exceeded for Salesman '" + sSalesmanName + "',\nDo You Want to Continue ? \n\nCredit Limit Amount:   " + GlobalFunctions.getFormattedValue(sFormat, dcmCreditLimit) + " \nPosting Amount:   " + GlobalFunctions.getFormattedValue(sFormat, dcmNetBalance) , MessageKeys.MsgApplicationName, MessageBoxButtons.YesNo, MessageBoxIcon.Question) == DialogResult.No)
+                        {
+							return false;
+                        }
+                    }
+                    else if (GlobalFunctions.strCreditLimitExceeded == "2")
+                    {
+                        atMessageBox.Show("Credit Limit Exceeded for Salesman '" + sSalesmanName + "'. \n\nCredit Limit Amount:   " + GlobalFunctions.getFormattedValue(sFormat, dcmCreditLimit) + " \nPosting Amount:   " + GlobalFunctions.getFormattedValue(sFormat, dcmNetBalance));
+                        return false;
+                    }
+                }
+                return true;
+            }
+            catch (Exception ex)
+            {
+                throw ex;
+            }
+
+        }
+        public VoucherHDR PostVoucher(bool newRecord, VoucherHDR entVoucherHdr, List<VoucherDTL> entVoucherDTLs, ref atACCContextEntities db,List<AnalysisDTL> entAnalysisDTLs)
     {
         try
         {
@@ -4867,13 +4923,13 @@ private void initSlabPercentage(IInventoryDTL invtDTL)
 			if (contextID == EnContextID.ANI_POSView)
 			{
 				Form frm = uiHelper.GetForm((int)EnContextID.ANI_POSView);
-				//atACC.UI.NewDash.CreateNewPage(frm);
+				atACC.UI.NewDash.CreateNewPage(frm);
 				((IPOSView)frm).ReLoadData(iTransactionID);
 			}
 			else
 			{
 				SearchFormBase2 frm = (SearchFormBase2)uiHelper.GetForm((int)contextID);
-				//atACC.UI.NewDash.CreateNewPage(frm);
+				atACC.UI.NewDash.CreateNewPage(frm);
 				frm.ReLoadData(iTransactionID);
 				frm.onPopulate();
                 frm.AfterOnPopulate();
@@ -4894,7 +4950,7 @@ private void initSlabPercentage(IInventoryDTL invtDTL)
             {
                 SearchFormBase2 frm = (SearchFormBase2)uiHelper.GetForm((int)contextID);
                 frm.FromOtherForm = true;
-				//frm.Icon = UI.UIClasses.UICommon.frmNewDashboard.Icon;
+				frm.Icon = UI.UIClasses.UICommon.frmNewDashboard.Icon;
                 frm.Show();
                 frm.ReLoadData(iTransactionID);
                 frm.onPopulate();

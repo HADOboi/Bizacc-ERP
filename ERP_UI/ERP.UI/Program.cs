@@ -104,7 +104,7 @@ namespace atACC.UI
                         {
                             GlobalFunctions.iCurrentRegistrationMode = (int)ENRegistrationModes.Subscription;
                             GlobalFunctions.boolSubScriptionExpired = GlobalFunctions2.boolSubScriptionExpired = true;
-                            GlobalFunctions.boolIsClientSystem = false;// subscriptionReg.isClient ?? false;
+                            GlobalFunctions.boolIsClientSystem = subscriptionReg.isClient ?? false;
                         }
                         else
                         {
@@ -158,6 +158,7 @@ namespace atACC.UI
                             if (atMessageBox.Show("Database Version is less than Application Version, Do you want to upgrade now?\n\nDatabase Version : \t    " + UICommon.GetVersionFormat(GlobalFunctions.DatabaseVersion) + "\nApplication Version: \t    " + UICommon.GetVersionFormat(GlobalFunctions.BuildVersion), MessageBoxButtons.YesNo) == DialogResult.No)
                                 return ;
                             UICommon.UpgradeView(false);
+                            
                         }
                     }
                     catch (Exception ex)
@@ -168,7 +169,9 @@ namespace atACC.UI
                         if (frm.ShowDialog() == DialogResult.Cancel) { return; }
                     }
                     GlobalFunctions.GenerateEntityConnection();
-                    
+
+                    if (UICommon.IsUpgradeForCompany)
+                        UICommon.EncryptAllUserPasswords();
                 }
                 else
                 {

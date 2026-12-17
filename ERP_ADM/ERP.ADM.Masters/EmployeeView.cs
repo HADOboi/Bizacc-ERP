@@ -776,6 +776,7 @@ namespace atACC.ADM.Masters
                 m_EmployeeDTL.Email = txtEmail.Text;
                 m_EmployeeDTL.FK_EmployeeID = m_Employee.id;
                 m_EmployeeDTL.EmployeeImage = atImageframe.ImageData;
+                m_EmployeeDTL.CreditLimit = txtCreditLimit.Value;
                 if (NewRecord)
                 {
                     db.Employees.AddObject(m_Employee);
@@ -966,6 +967,7 @@ namespace atACC.ADM.Masters
                 txtMobile.Text = m_EmployeeDTL.Mobile;
                 txtEmail.Text = m_EmployeeDTL.Email;
                 atImageframe.ImageData = m_EmployeeDTL.EmployeeImage;
+                txtCreditLimit.Value = m_EmployeeDTL.CreditLimit ?? 0;
             }
         }
         private bool EmployeeView_atAfterSearch(object source, AfterSearchEventArgs e)

@@ -2375,7 +2375,7 @@ namespace atACC.ANI.Transactions
                 if (salesDtl == null) { return false; }
                 int _SelectedProduct;
                 DataGridViewRow drPrateBarcodeExist = GetProductRateBarcodeAlreadyExistRow(iBarcodeID, dgDetails.CurrentRow);
-                if (drPrateBarcodeExist != null)
+                if (drPrateBarcodeExist != null && GlobalFunctions.blnMergeItemWhileUsingBarcode)
                 {
                     IInventoryDTL _invDtl = (IInventoryDTL)drPrateBarcodeExist.DataBoundItem;
                     _invDtl.Qty = _invDtl.Qty + 1;
@@ -2414,7 +2414,7 @@ namespace atACC.ANI.Transactions
             {
                 Product product = db.Products.Where(x => x.Code == sBarcodeID).FirstOrDefault();
                 DataGridViewRow drProductExist = GetProductAlreadyExistRow(product.id, dgDetails.CurrentRow);
-                if (drProductExist != null && GlobalFunctions.blnUsingBarcodeSales)
+                if (drProductExist != null && GlobalFunctions.blnUsingBarcodeSales && GlobalFunctions.blnMergeItemWhileUsingBarcode)
                 {
                     IInventoryDTL _invDtl = (IInventoryDTL)drProductExist.DataBoundItem;
                     _invDtl.Qty = _invDtl.Qty + 1;
@@ -2436,7 +2436,7 @@ namespace atACC.ANI.Transactions
             else if (db.ProductRates.Where(x => x.UnitBarcode == sBarcodeID && x.isDefault == true).Any() && GlobalFunctions.blnUsingBarcodeSales) // Unit Based Barcode
             {
                 DataGridViewRow dUnitBarcodeExist = GetUnitBarcodeAlreadyExistRow(sBarcodeID, dgDetails.CurrentRow);
-                if (dUnitBarcodeExist != null)
+                if (dUnitBarcodeExist != null && GlobalFunctions.blnMergeItemWhileUsingBarcode)
                 {
                     IInventoryDTL _invDtl = (IInventoryDTL)dUnitBarcodeExist.DataBoundItem;
                     _invDtl.Qty = _invDtl.Qty + 1;
@@ -2461,7 +2461,7 @@ namespace atACC.ANI.Transactions
             else if (db.ProductRates.Where(x => x.BatchBarcode == sBarcodeID).Any() && GlobalFunctions.blnUsingBarcodeSales) // Batch Barcode
             {
                 DataGridViewRow dBatchBarcodeExist = GetBatchBarcodeAlreadyExistRow(sBarcodeID, dgDetails.CurrentRow);
-                if (dBatchBarcodeExist != null)
+                if (dBatchBarcodeExist != null && GlobalFunctions.blnMergeItemWhileUsingBarcode)
                 {
                     IInventoryDTL _invDtl = (IInventoryDTL)dBatchBarcodeExist.DataBoundItem;
                     _invDtl.Qty = _invDtl.Qty + 1;
@@ -3933,13 +3933,19 @@ namespace atACC.ANI.Transactions
         {
             if (onLoad) { return; }
             if (e.RowIndex == -1) { return; }
-            if (dgDetails.CurrentCell.OwningColumn.Name == col_Qty.Name || dgDetails.CurrentCell.OwningColumn.Name == col_Rate.Name)
+            string sCurrentColName = dgDetails.CurrentCell.OwningColumn.Name;
+            if (sCurrentColName == col_Qty.Name ||
+                sCurrentColName == col_Rate.Name ||
+                sCurrentColName == col_InclusiveRate.Name)
             {
-                if (e.FormattedValue == null || e.FormattedValue.ToString2().Trim() == "")
+                if (e.FormattedValue.ToString().ToDecimal() > GlobalFunctions.dcQtyRateLimit)
                 {
-                    //    e.Cancel = true;
+                    Console.Beep(600, 1000);
+                    atMessageBox.Show("Limit exceed for the column " + dgDetails.CurrentCell.OwningColumn.HeaderText);
+                    e.Cancel = true;
                 }
             }
+
             if (dgDetails.CurrentCell.OwningColumn.Name == colDisc2.Name || dgDetails.CurrentCell.OwningColumn.Name == colDisc2Percentage.Name || dgDetails.CurrentCell.OwningColumn.Name == col_SpcialDiscount.Name || dgDetails.CurrentCell.OwningColumn.Name == col_SpcialDiscountPerc.Name || dgDetails.CurrentCell.OwningColumn.Name == col_Rate.Name || dgDetails.CurrentCell.OwningColumn.Name == col_Qty.Name)
             {
                 if (e.FormattedValue.ToString().ToDecimal() < 0)

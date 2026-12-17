@@ -227,8 +227,13 @@ namespace atACC.ANI.Transactions
                     bankAllocationDtl.Payment = 0;
                     if (dcmAllocateAmount > 0)
                     {
+                        if (bankAllocationDtl.Balance.ToDecimal() != bankAllocationDtl.Balance.ToRoundNo())
+                        {
+                            bankAllocationDtl.Discount += bankAllocationDtl.Balance.ToDecimal() - bankAllocationDtl.Balance.ToRoundNo();
+                        }
                         decimal dcmBalance = bankAllocationDtl.Balance.ToDecimal() - bankAllocationDtl.Discount.ToDecimal();
                         if (dcmBalance <= 0) { continue; }
+                        
                         if (dcmAllocateAmount > dcmBalance)
                         {
                             bankAllocationDtl.Payment = dcmBalance;
@@ -260,7 +265,12 @@ namespace atACC.ANI.Transactions
                 BankVoucherAllocationDTL dtl = (BankVoucherAllocationDTL)dgDetails.CurrentRow.DataBoundItem;
                 if (dtl != null && dtl.Selected == true)
                 {
+                    if (dtl.Balance.ToDecimal() != dtl.Balance.ToRoundNo())
+                    {
+                        dtl.Discount += dtl.Balance.ToDecimal() - dtl.Balance.ToRoundNo();
+                    }
                     dtl.Payment = dtl.Balance - dtl.Discount;
+                    
                 }
             }
             CalcTotals();
@@ -279,7 +289,7 @@ namespace atACC.ANI.Transactions
             foreach (DataGridViewRow grow in dgDetails.Rows)
             {
                 BankVoucherAllocationDTL cashAllocationDtl = (BankVoucherAllocationDTL)grow.DataBoundItem;
-                if (cashAllocationDtl != null && (cashAllocationDtl.VoucherNo.ToUpper() == txtsearch.Text.ToUpper()))
+                if (cashAllocationDtl != null && cashAllocationDtl.VoucherNo.ToUpper().Contains(txtsearch.Text.ToUpper()))
                 {
                     dgDetails.CurrentCell = grow.Cells[col_Payment.Name];
                     return;

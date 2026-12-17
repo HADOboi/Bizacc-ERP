@@ -13,6 +13,7 @@ using atACCFramework.Common;
 using LocalORM;
 using System.Runtime.Remoting.Contexts;
 using System.Data.SqlServerCe;
+using atACC.UI.SubForms;
 
 namespace atACC.UI
 {
@@ -68,7 +69,8 @@ namespace atACC.UI
                 }
             }
 
-            MessageBox.Show("Done");
+            atMessageBox.Show("Done, Please reopen the application.");
+            Application.Exit();
         }
 
         private void btnLocalDegrade_Click(object sender, EventArgs e)
@@ -84,6 +86,12 @@ namespace atACC.UI
                 }
             }
             MessageBox.Show("Done");
+        }
+
+        private void btnUpdateFY_Click(object sender, EventArgs e)
+        {
+            new FinancialPeriodUpdateView().ShowDialog();
+            Close();
         }
     }
 }

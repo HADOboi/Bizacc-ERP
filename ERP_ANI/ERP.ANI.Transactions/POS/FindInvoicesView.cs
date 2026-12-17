@@ -76,6 +76,7 @@ namespace atACC.ANI.Transactions
                        && ((GlobalFunctions.blnLockBranch == false || GlobalFunctions.entCurrentLocations.Contains((int)pos.LocationID)))
                        && (GlobalFunctions.blnUsrBlockEditingofOtherSalesMansTransactions == false || pos.LoginUserID == GlobalFunctions.LoginUserID)
                        && pos.HoldStatus == true
+                       && pos.FinancialPeriodID == GlobalFunctions.CurrentFiscalPeriodID
                                select new POSFind
                                {
                                    id = pos.id,
@@ -107,6 +108,7 @@ namespace atACC.ANI.Transactions
                        EntityFunctions.TruncateTime(pos.VoucherDate) <= EntityFunctions.TruncateTime(dtTo.Value))
                        && ((GlobalFunctions.blnLockBranch == false || GlobalFunctions.entCurrentLocations.Contains((int)pos.LocationID)))
                        && pos.HoldStatus == false
+                       && pos.FinancialPeriodID == GlobalFunctions.CurrentFiscalPeriodID
                                select new POSFind
                                {
                                    id = pos.id,

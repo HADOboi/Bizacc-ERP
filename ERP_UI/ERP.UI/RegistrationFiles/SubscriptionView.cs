@@ -335,7 +335,7 @@ namespace atACC.UI
                         reg.SubscriptionDays = iNoofDays;
                         reg.SubscriptionEndDate = dtPreviousSubscriptionEndDate.AddDays(reg.SubscriptionDays.toInt32()-1);
                         reg.RandomPassword = sRandomPassword;
-                        //reg.isClient = IsClient();
+                        reg.isClient = IsClient();
                         sdb.Registrations.AddObject(reg);
 
                         MySqlTransaction _trans = conn.BeginTransaction();
@@ -713,7 +713,15 @@ namespace atACC.UI
                             txtState.Text = dtProduct.Rows[0]["state"].ToString();
                         }
                     }
-                    lblStatus.Visible = false;
+                    //Check CD KEy Balance
+                    sqlSelect = @"SELECT License,ClientLicense,ifnull(PartyName,'') as PartyName,prd.ProductName,prd.Tag,cdk.ProductMID  FROM regcdkeytoproduct cdk
+                                INNER JOIN regproductmaster prd ON cdk.ProductMID=prd.ProductMID ";
+                    sqlSelect += " WHERE CDKey='" + txtCDKey.Text + "' AND `Status`='Y'";
+                    dtProduct = regHelper.GetData(sqlSelect, conn);
+                    if (dtProduct.Rows.Count > 0)
+                        lblStatus.Text = "Balance:   Server  " + dtProduct.Rows[0]["License"].ToString() + "   Client  " + dtProduct.Rows[0]["ClientLicense"].ToString();
+                    else
+                        lblStatus.Text = "Invalid Key";
                 }
                 catch (Exception ex)
                 {
@@ -723,7 +731,7 @@ namespace atACC.UI
                 finally
                 {
                     conn.Close();
-                    lblStatus.Visible = false;
+    
                 }
             }
         }

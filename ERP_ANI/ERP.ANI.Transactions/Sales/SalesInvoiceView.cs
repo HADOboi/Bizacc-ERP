@@ -87,6 +87,7 @@ namespace atACC.ANI.Transactions
         string NumberFormat, sQtyFormat;
         decimal previousExRate;
         bool blnSanctioningRequired = false;
+        int iDefaultMultirate;
         List<OrderSalesMapping> entOrderSalesMappingsOld;
         List<EstimationSalesMapping> entEstimationSalesMappingsOld;
         List<DeliveryNoteSalesMapping> entDeliveryNoteSalesMappingOld;
@@ -104,6 +105,7 @@ namespace atACC.ANI.Transactions
         VoucherHDR entVoucherHdrAgentCommission;
         VoucherHDR entVoucherHDRAgentCommissionPayment;
         VoucherHDR entVoucherHdrSalesmanCommission;
+        VoucherHDR entVoucherHdrCardCommission;
         int iDefaultBankAccount;
         int iDefaultBankAccountID;
         int iDefaultOnlineBankAccountID;
@@ -117,6 +119,7 @@ namespace atACC.ANI.Transactions
         decimal PrevAgentCommissionPerc = 0;
         int AgentLedgerID;
         decimal SalesmanCommissionValue = 0;
+        decimal CardCommissionValue = 0;
         int SalesmanLedgerID;
         WeighScale _weighScale;
         bool isDialogMode = false;
@@ -983,6 +986,7 @@ namespace atACC.ANI.Transactions
         private void CopyInvoiceData()
         {
             SalesHDRDataAssigning();
+            CopyPaste.ClearData();
             CopyPaste.entSalesHDR = entSalesHDR;
             CopyPaste.entSalesDTL = new List<SalesDTL>(entSalesDTLs);
             CopyPaste.entSalesAdjustment = new List<SalesAdjustment>(entSalesAdjustments);
@@ -997,10 +1001,10 @@ namespace atACC.ANI.Transactions
                 atMessageBox.Show("Nothing copied!");
                 return;
             }
-            int iDtlCount = CopyPaste.entSalesDTL.Count;
-            if (iDtlCount == 0) { return; }
             if (CopyPaste.entSalesHDR!=null)
             {
+                int iDtlCount = CopyPaste.entSalesDTL.Count;
+                if (iDtlCount == 0) { return; }
                 if (atMessageBox.Show("Are you sure to paste copied invoice data ?", MessageBoxButtons.YesNo, MessageBoxIcon.Question) == DialogResult.No)
                 {
                     return;
@@ -1060,74 +1064,204 @@ namespace atACC.ANI.Transactions
                     entSalesAnalysisDTLs.Add(siAnalysis);
                 }
                 #endregion
+                #region Copying DTL Data
+                entSalesDTLs.Clear();
+                foreach (SalesDTL dtl in CopyPaste.entSalesDTL)
+                {
+                    int iProductID = dtl.FK_ProductID.toInt32();
+                    Product p = db.Products.Where(x => x.id == iProductID).SingleOrDefault();
+                    SalesDTL salesDtl = new SalesDTL();
+                    salesDtl.FK_ProductID = dtl.FK_ProductID;
+                    salesDtl.SalesEstimationHDRID = dtl.SalesEstimationHDRID;
+                    salesDtl.SalesEstimationDTLID = dtl.SalesEstimationDTLID;
+                    salesDtl.ProductCode = p.Code;
+                    salesDtl.ProductName = p.Name;
+                    salesDtl.ItemNote = dtl.ItemNote;
+                    salesDtl.FK_BatchID = dtl.FK_BatchID;
+                    salesDtl.FK_UnitID = dtl.FK_UnitID;
+                    salesDtl.FK_RateID = dtl.FK_RateID;
+                    salesDtl.UserType1 = dtl.UserType1;
+                    salesDtl.UserType2 = dtl.UserType2;
+                    salesDtl.UserType3 = dtl.UserType3;
+                    salesDtl.UserType4 = dtl.UserType4;
+                    salesDtl.Rate = dtl.Rate;
+                    salesDtl.Qty = dtl.Qty;
+                    salesDtl.Amount = dtl.Amount;
+                    salesDtl.SlabDiscountPerc = dtl.SlabDiscountPerc;
+                    salesDtl.SlabDiscount = dtl.SlabDiscount;
+                    salesDtl.AddnlDiscount = dtl.AddnlDiscount;
+                    salesDtl.TaxableAmount = dtl.TaxableAmount;
+                    salesDtl.CGSTPerc = dtl.CGSTPerc;
+                    salesDtl.CGSTAmount = dtl.CGSTAmount;
+                    salesDtl.SGSTPerc = dtl.SGSTPerc;
+                    salesDtl.SGSTAmount = dtl.SGSTAmount;
+                    salesDtl.IGSTPerc = dtl.IGSTPerc;
+                    salesDtl.IGSTAmount = dtl.IGSTAmount;
+                    salesDtl.VATPerc = dtl.VATPerc;
+                    salesDtl.VATAmount = dtl.VATAmount;
+                    salesDtl.ExcisePerc = dtl.ExcisePerc;
+                    salesDtl.ExciseAmount = dtl.ExciseAmount;
+                    salesDtl.Tax1Perc = dtl.Tax1Perc;
+                    salesDtl.Tax1Amount = dtl.Tax1Amount;
+                    salesDtl.Tax2Perc = dtl.Tax2Perc;
+                    salesDtl.Tax2Amount = dtl.Tax2Amount;
+                    salesDtl.Tax3Perc = dtl.Tax3Perc;
+                    salesDtl.Tax3Amount = dtl.Tax3Amount;
+                    salesDtl.AddnlTaxPerc = dtl.AddnlTaxPerc;
+                    salesDtl.AddnlTaxAmount = dtl.AddnlTaxAmount;
+                    salesDtl.InclusiveRate = dtl.InclusiveRate;
+                    salesDtl.NetAmount = dtl.NetAmount;
+                    // salesDtl.FK_ProductRateID = dtl.FK_ProductRateID;
+                    salesDtl.DiscountPerc = dtl.DiscountPerc;
+                    salesDtl.SpcialDiscount = dtl.SpcialDiscount;
+                    salesDtl.AddnlDiscPerc = dtl.AddnlDiscPerc;
+                    salesDtl.FreeQty = dtl.FreeQty;
+                    salesDtl.FK_TAX1SlabID = dtl.FK_TAX1SlabID;
+                    salesDtl.FK_TAX2SlabID = dtl.FK_TAX2SlabID;
+                    salesDtl.FK_TAX3SlabID = dtl.FK_TAX3SlabID;
+                    salesDtl.FK_AddnlTaxSlabID = dtl.FK_AddnlTaxSlabID;
+                    salesDtl.FK_VATSlabID = dtl.FK_VATSlabID;
+                    salesDtl.FK_DiscountSlabID = dtl.FK_DiscountSlabID;
+                    salesDtl.FK_ExciseSlabID = dtl.FK_ExciseSlabID;
+                    salesDtl.FK_GSTSlabID = dtl.FK_GSTSlabID;
+                    salesDtl.AddnlAmount = dtl.AddnlAmount;
+                    salesDtl.InclAddnlAmount = dtl.InclAddnlAmount;
+                    salesDtl.SerialNumbers = SerialHelper.GetSerialNos(ENMVMTTransactionType.SalesEstimation, salesDtl.FK_ProductID, salesDtl.SalesEstimationHDRID, salesDtl.SalesEstimationDTLID);
+                    entSalesDTLs.Add(salesDtl);
+                }
+                BindGrid();
+                #endregion
             }
-            #region Copying DTL Data
-            entSalesDTLs.Clear();
-            foreach (SalesDTL dtl in CopyPaste.entSalesDTL)
+            else if (CopyPaste.entSalesEstimationHDR != null)
             {
-               int iProductID = dtl.FK_ProductID.toInt32();
-                Product p = db.Products.Where(x => x.id == iProductID).SingleOrDefault();
-                SalesDTL salesDtl = new SalesDTL();
-                salesDtl.FK_ProductID = dtl.FK_ProductID;
-                salesDtl.SalesEstimationHDRID = dtl.SalesEstimationHDRID;
-                salesDtl.SalesEstimationDTLID = dtl.SalesEstimationDTLID;
-                salesDtl.ProductCode = p.Code;
-                salesDtl.ProductName = p.Name;
-                salesDtl.ItemNote = dtl.ItemNote;
-                salesDtl.FK_BatchID = dtl.FK_BatchID;
-                salesDtl.FK_UnitID = dtl.FK_UnitID;
-                salesDtl.FK_RateID = dtl.FK_RateID;
-                salesDtl.UserType1 = dtl.UserType1;
-                salesDtl.UserType2 = dtl.UserType2;
-                salesDtl.UserType3 = dtl.UserType3;
-                salesDtl.UserType4 = dtl.UserType4;
-                salesDtl.Rate = dtl.Rate;
-                salesDtl.Qty = dtl.Qty;
-                salesDtl.Amount = dtl.Amount;
-                salesDtl.SlabDiscountPerc = dtl.SlabDiscountPerc;
-                salesDtl.SlabDiscount = dtl.SlabDiscount;
-                salesDtl.AddnlDiscount = dtl.AddnlDiscount;
-                salesDtl.TaxableAmount = dtl.TaxableAmount;
-                salesDtl.CGSTPerc = dtl.CGSTPerc;
-                salesDtl.CGSTAmount = dtl.CGSTAmount;
-                salesDtl.SGSTPerc = dtl.SGSTPerc;
-                salesDtl.SGSTAmount = dtl.SGSTAmount;
-                salesDtl.IGSTPerc = dtl.IGSTPerc;
-                salesDtl.IGSTAmount = dtl.IGSTAmount;
-                salesDtl.VATPerc = dtl.VATPerc;
-                salesDtl.VATAmount = dtl.VATAmount;
-                salesDtl.ExcisePerc = dtl.ExcisePerc;
-                salesDtl.ExciseAmount = dtl.ExciseAmount;
-                salesDtl.Tax1Perc = dtl.Tax1Perc;
-                salesDtl.Tax1Amount = dtl.Tax1Amount;
-                salesDtl.Tax2Perc = dtl.Tax2Perc;
-                salesDtl.Tax2Amount = dtl.Tax2Amount;
-                salesDtl.Tax3Perc = dtl.Tax3Perc;
-                salesDtl.Tax3Amount = dtl.Tax3Amount;
-                salesDtl.AddnlTaxPerc = dtl.AddnlTaxPerc;
-                salesDtl.AddnlTaxAmount = dtl.AddnlTaxAmount;
-                salesDtl.InclusiveRate = dtl.InclusiveRate;
-                salesDtl.NetAmount = dtl.NetAmount;
-                // salesDtl.FK_ProductRateID = dtl.FK_ProductRateID;
-                salesDtl.DiscountPerc = dtl.DiscountPerc;
-                salesDtl.SpcialDiscount = dtl.SpcialDiscount;
-                salesDtl.AddnlDiscPerc = dtl.AddnlDiscPerc;
-                salesDtl.FreeQty = dtl.FreeQty;
-                salesDtl.FK_TAX1SlabID = dtl.FK_TAX1SlabID;
-                salesDtl.FK_TAX2SlabID = dtl.FK_TAX2SlabID;
-                salesDtl.FK_TAX3SlabID = dtl.FK_TAX3SlabID;
-                salesDtl.FK_AddnlTaxSlabID = dtl.FK_AddnlTaxSlabID;
-                salesDtl.FK_VATSlabID = dtl.FK_VATSlabID;
-                salesDtl.FK_DiscountSlabID = dtl.FK_DiscountSlabID;
-                salesDtl.FK_ExciseSlabID = dtl.FK_ExciseSlabID;
-                salesDtl.FK_GSTSlabID = dtl.FK_GSTSlabID;
-                salesDtl.AddnlAmount = dtl.AddnlAmount;
-                salesDtl.InclAddnlAmount = dtl.InclAddnlAmount;
-                salesDtl.SerialNumbers = SerialHelper.GetSerialNos(ENMVMTTransactionType.SalesEstimation, salesDtl.FK_ProductID, salesDtl.SalesEstimationHDRID, salesDtl.SalesEstimationDTLID);
-                entSalesDTLs.Add(salesDtl);
+                int iDtlCount = CopyPaste.entSalesEstimationDTL.Count;
+                if (iDtlCount == 0) { return; }
+                if (atMessageBox.Show("Are you sure to paste copied estimation data ?", MessageBoxButtons.YesNo, MessageBoxIcon.Question) == DialogResult.No)
+                {
+                    return;
+                }
+                txtAddDiscAmount.Value = CopyPaste.entSalesEstimationHDR.AddnlDiscount.ToDecimal();
+                txtAddDiscPerc.Value = CopyPaste.entSalesEstimationHDR.AddnlDiscountPerc.ToDecimal();
+                txtAdnlRoundoff.Value = CopyPaste.entSalesEstimationHDR.AddnlRoundoff.ToDecimal();
+                entSalesHDR.DocThru = CopyPaste.entSalesEstimationHDR.DocThru;
+                entSalesHDR.DueDays = CopyPaste.entSalesEstimationHDR.DueDays;
+                cmbCurrency.SelectedValue = CopyPaste.entSalesEstimationHDR.FK_CurrencyHdrID;
+                cmbDepo.SelectedValue = CopyPaste.entSalesEstimationHDR.FK_DepoBranchID;
+                cmbSalesAccount.SelectedValue = CopyPaste.entSalesEstimationHDR.FK_SalesAccountID;
+                cmbSalesType.SelectedValue = CopyPaste.entSalesEstimationHDR.FK_SalesType;
+                entSalesHDR.Mode = CopyPaste.entSalesEstimationHDR.Mode;
+                entSalesHDR.Note1 = CopyPaste.entSalesEstimationHDR.Note1;
+                entSalesHDR.Note2 = CopyPaste.entSalesEstimationHDR.Note2;
+                txtMobile.Text = CopyPaste.entSalesEstimationHDR.MobileNumber;
+
+                entSalesHDR.Note3 = CopyPaste.entSalesEstimationHDR.Note3;
+                entSalesHDR.Note4 = CopyPaste.entSalesEstimationHDR.Note4;
+                entSalesHDR.Note5 = CopyPaste.entSalesEstimationHDR.Note5;
+                entSalesHDR.Transport = CopyPaste.entSalesEstimationHDR.Transport;
+                entSalesHDR.Cases = CopyPaste.entSalesEstimationHDR.Cases;
+                entSalesHDR.Notes = CopyPaste.entSalesEstimationHDR.Notes;
+                txtPartyName.Text = CopyPaste.entSalesEstimationHDR.PartysName;
+                entSalesHDR.RRMRNO = CopyPaste.entSalesEstimationHDR.RRMRNO;
+
+                entSalesHDR.Remarks = CopyPaste.entSalesEstimationHDR.Remarks;
+                entSalesHDR.DeliveryDate = CopyPaste.entSalesEstimationHDR.DeliveryDate;
+                entSalesHDR.FK_StateCode = CopyPaste.entSalesEstimationHDR.FK_StateCode;
+                entSalesHDR.ShippingContactPerson = CopyPaste.entSalesEstimationHDR.ShippingContactPerson;
+                entSalesHDR.ShippingAddress1 = CopyPaste.entSalesEstimationHDR.ShippingAddress1;
+                entSalesHDR.ShippingAddress2 = CopyPaste.entSalesEstimationHDR.ShippingAddress2;
+                entSalesHDR.ShippingAddress3 = CopyPaste.entSalesEstimationHDR.ShippingAddress3;
+                entSalesHDR.FK_MVCountryID = CopyPaste.entSalesEstimationHDR.FK_MVCountryID;
+                entSalesHDR.ShippingPhoneNumber = CopyPaste.entSalesEstimationHDR.ShippingPhoneNumber;
+                entSalesHDR.ShippingRemarks = CopyPaste.entSalesEstimationHDR.ShippingRemarks;
+
+                #region Copying Adjustment
+                entSalesAdjustments.Clear();
+                foreach (SalesEstimationAdjustment adj in CopyPaste.entSalesEstimationAdjustment)
+                {
+                    SalesAdjustment piAdj = new SalesAdjustment();
+                    CopyData(adj, piAdj);
+                    piAdj.FK_SalesHDRID = entSalesHDR.id;
+                    entSalesAdjustments.Add(piAdj);
+                }
+                CalcTotalAdjustments();
+                #endregion
+                #region Copying Analysis
+                entSalesAnalysisDTLs.Clear();
+                foreach (SalesEstimationAnalysisDTL analysis in CopyPaste.entSalesEstimationAnalysisDTL)
+                {
+                    SalesAnalysisDTL siAnalysis = new SalesAnalysisDTL();
+                    CopyData(analysis, siAnalysis);
+                    siAnalysis.FK_SalesHDRID = entSalesHDR.id;
+                    entSalesAnalysisDTLs.Add(siAnalysis);
+                }
+                #endregion
+                #region Copying DTL Data
+                entSalesDTLs.Clear();
+                foreach (SalesEstimationDTL dtl in CopyPaste.entSalesEstimationDTL)
+                {
+                    int iProductID = dtl.FK_ProductID.toInt32();
+                    Product p = db.Products.Where(x => x.id == iProductID).SingleOrDefault();
+                    SalesDTL salesDtl = new SalesDTL();
+                    salesDtl.FK_ProductID = dtl.FK_ProductID;
+                    
+                    salesDtl.ProductCode = p.Code;
+                    salesDtl.ProductName = p.Name;
+                    salesDtl.ItemNote = dtl.ItemNote;
+                    salesDtl.FK_BatchID = dtl.FK_BatchID;
+                    salesDtl.FK_UnitID = dtl.FK_UnitID;
+                    salesDtl.FK_RateID = dtl.FK_RateID;
+                    salesDtl.UserType1 = dtl.UserType1;
+                    salesDtl.UserType2 = dtl.UserType2;
+                    salesDtl.UserType3 = dtl.UserType3;
+                    salesDtl.UserType4 = dtl.UserType4;
+                    salesDtl.Rate = dtl.Rate;
+                    salesDtl.Qty = dtl.Qty;
+                    salesDtl.Amount = dtl.Amount;
+                    salesDtl.SlabDiscountPerc = dtl.SlabDiscountPerc;
+                    salesDtl.SlabDiscount = dtl.SlabDiscount;
+                    salesDtl.AddnlDiscount = dtl.AddnlDiscount;
+                    salesDtl.TaxableAmount = dtl.TaxableAmount;
+                    salesDtl.CGSTPerc = dtl.CGSTPerc;
+                    salesDtl.CGSTAmount = dtl.CGSTAmount;
+                    salesDtl.SGSTPerc = dtl.SGSTPerc;
+                    salesDtl.SGSTAmount = dtl.SGSTAmount;
+                    salesDtl.IGSTPerc = dtl.IGSTPerc;
+                    salesDtl.IGSTAmount = dtl.IGSTAmount;
+                    salesDtl.VATPerc = dtl.VATPerc;
+                    salesDtl.VATAmount = dtl.VATAmount;
+                    salesDtl.ExcisePerc = dtl.ExcisePerc;
+                    salesDtl.ExciseAmount = dtl.ExciseAmount;
+                    salesDtl.Tax1Perc = dtl.Tax1Perc;
+                    salesDtl.Tax1Amount = dtl.Tax1Amount;
+                    salesDtl.Tax2Perc = dtl.Tax2Perc;
+                    salesDtl.Tax2Amount = dtl.Tax2Amount;
+                    salesDtl.Tax3Perc = dtl.Tax3Perc;
+                    salesDtl.Tax3Amount = dtl.Tax3Amount;
+                    salesDtl.AddnlTaxPerc = dtl.AddnlTaxPerc;
+                    salesDtl.AddnlTaxAmount = dtl.AddnlTaxAmount;
+                    salesDtl.InclusiveRate = dtl.InclusiveRate;
+                    salesDtl.NetAmount = dtl.NetAmount;
+                    // salesDtl.FK_ProductRateID = dtl.FK_ProductRateID;
+                    salesDtl.DiscountPerc = dtl.DiscountPerc;
+                    salesDtl.SpcialDiscount = dtl.SpcialDiscount;
+                    salesDtl.AddnlDiscPerc = dtl.AddnlDiscPerc;
+                    salesDtl.FreeQty = dtl.FreeQty;
+                    salesDtl.FK_TAX1SlabID = dtl.FK_TAX1SlabID;
+                    salesDtl.FK_TAX2SlabID = dtl.FK_TAX2SlabID;
+                    salesDtl.FK_TAX3SlabID = dtl.FK_TAX3SlabID;
+                    salesDtl.FK_AddnlTaxSlabID = dtl.FK_AddnlTaxSlabID;
+                    salesDtl.FK_VATSlabID = dtl.FK_VATSlabID;
+                    salesDtl.FK_DiscountSlabID = dtl.FK_DiscountSlabID;
+                    salesDtl.FK_ExciseSlabID = dtl.FK_ExciseSlabID;
+                    salesDtl.FK_GSTSlabID = dtl.FK_GSTSlabID;
+                    salesDtl.AddnlAmount = dtl.AddnlAmount;
+                    salesDtl.InclAddnlAmount = dtl.InclAddnlAmount;
+                    
+                    entSalesDTLs.Add(salesDtl);
+                }
+                BindGrid();
+                #endregion
             }
-            BindGrid();
-            #endregion
             ReloadGridCombos();
             //this.fnDisableCRUD();
             //EditButton.Enabled = false;
@@ -1409,7 +1543,7 @@ namespace atACC.ANI.Transactions
                 ctrlDiscountVoucher.Enabled = true;
                 bindSalesDTL.AllowNew = true;
                 cmbDepo.SelectedIndex = -1;
-                iBillMultirate = 0;
+                iBillMultirate = iDefaultMultirate == -1 ? 0 : iDefaultMultirate; ;
                 lblNetTot.Value = 0;
                 lblTotQty.Value = 0;
                 lblStatus.Visible=false;
@@ -1431,6 +1565,7 @@ namespace atACC.ANI.Transactions
                 dtVoucherDate.Value = DateTime.Now;
                 entVoucherHdr = new VoucherHDR();
                 sResubmitVoucherNo = "";
+
                 ApplyDefaultSettingstoCombos();
                 CalcTotalAdjustments();
                 cmbAgent.SelectedIndex = -1;
@@ -1451,6 +1586,7 @@ namespace atACC.ANI.Transactions
                 AgentCommissionValue = AgentCommissionValuefromView = PrevAgentCommissionPerc = 0;
                 AgentPay = 0;
                 SalesmanCommissionValue = 0;
+                CardCommissionValue = 0;
                 btnDN.Text = "DN";
                 btnAgainstSE.Text = "Estimation";
                 btnAgainstSO.Text = "Order";
@@ -1871,6 +2007,7 @@ namespace atACC.ANI.Transactions
         {
             iCurrencyID= GlobalFunctions.CompanyCurrencyID;
             iDefaultCash = GlobalFunctions.ANIDefaultSettings.Where(x => x.DefaultSettingsType == (int)ENMVMTDefault.DefaultCash).Single().Value.toInt32();
+            iDefaultMultirate = GlobalFunctions.ANIDefaultSettings.Where(x => x.DefaultSettingsType == (int)ENMVMTDefault.DefaultMultirate).Single().Value.toInt32();
 
             //iDefaultBank = GlobalFunctions.ANIDefaultSettings.Where(x => x.DefaultSettingsType == (int)ENMVMTDefault.DefaultBank).Single().value;
             //iDefaultSalesAccount = GlobalFunctions.ANIDefaultSettings.Where(x => x.DefaultSettingsType == (int)ENMVMTDefault.DefaultSalesAccount).Single().value;
@@ -2143,6 +2280,7 @@ namespace atACC.ANI.Transactions
             aniHelper.DeleteVoucher(entSalesHDR.FK_AgentCommissionVoucherHDRID, ref db);
             aniHelper.DeleteVoucher(entSalesHDR.FK_AgentCommissionPaymentHDRID, ref db);
             aniHelper.DeleteVoucher(entSalesHDR.FK_SalesmanCommissionVoucherHDRID, ref db);
+            aniHelper.DeleteVoucher(entSalesHDR.FK_CardCommissionVoucherHDRID, ref db);
             if (entLoyaltyTransaction != null)
             {
                 db.LoyaltyTransactions.DeleteObject(entLoyaltyTransaction);
@@ -2189,6 +2327,7 @@ namespace atACC.ANI.Transactions
             aniHelper.DeleteVoucher(entSalesHDR.FK_AgentCommissionVoucherHDRID, ref db);
             aniHelper.DeleteVoucher(entSalesHDR.FK_AgentCommissionPaymentHDRID, ref db);
             aniHelper.DeleteVoucher(entSalesHDR.FK_SalesmanCommissionVoucherHDRID, ref db);
+            aniHelper.DeleteVoucher(entSalesHDR.FK_CardCommissionVoucherHDRID, ref db);
             int hdrid = entSalesHDR.id;
             #region Deleting Order Sales Mapping
             entOrderSalesMappingsOld = db.OrderSalesMappings
@@ -2455,15 +2594,18 @@ namespace atACC.ANI.Transactions
                             txtAddDiscPerc.Value = supplierDtl.DiscountPercentage.ToDecimal();
                             SplitAdditionalDiscount(true);
                         }
-                        if (supplierDtl.FK_Multirate != null)
+                        if (iDefaultMultirate == -1)
                         {
-                            iBillMultirate = supplierDtl.FK_Multirate.toInt32();
-                            fillMultiRate();
-                        }
-                        else
-                        {
-                            iBillMultirate = 0;
-                            fillMultiRate();
+                            if (supplierDtl.FK_Multirate != null)
+                            {
+                                iBillMultirate = supplierDtl.FK_Multirate.toInt32();
+                                fillMultiRate();
+                            }
+                            else
+                            {
+                                iBillMultirate = 0;
+                                fillMultiRate();
+                            }
                         }
                         if (NewRecord)
                         {
@@ -2505,15 +2647,18 @@ namespace atACC.ANI.Transactions
                         txtAddDiscPerc.Value = partyDtl.DiscountPercentage.ToDecimal();
                         SplitAdditionalDiscount(true);
                     }
-                    if (partyDtl.FK_Multirate != null)
+                    if (iDefaultMultirate == -1)
                     {
-                        iBillMultirate = partyDtl.FK_Multirate.toInt32();
-                        fillMultiRate();
-                    }
-                    else 
-                    {
-                        iBillMultirate = 0;
-                        fillMultiRate();
+                        if (partyDtl.FK_Multirate != null)
+                        {
+                            iBillMultirate = partyDtl.FK_Multirate.toInt32();
+                            fillMultiRate();
+                        }
+                        else
+                        {
+                            iBillMultirate = 0;
+                            fillMultiRate();
+                        }
                     }
                     if (NewRecord)
                     {
@@ -2556,8 +2701,11 @@ namespace atACC.ANI.Transactions
             }
             foreach (SalesDTL salesDtl in entSalesDTLs)
             {
-                salesDtl.FK_RateID = iBillMultirate;
-                salesDtl.Rate = aniHelper.SelectRateFromProduct(salesDtl, db, ENMVMTTransactionType.Sales, (cmbParty.SelectedValue == null ? 0 : cmbParty.SelectedValue.ToInt32()));
+                if (salesDtl.FK_ProductID != null)
+                {
+                    salesDtl.FK_RateID = iBillMultirate;
+                    salesDtl.Rate = aniHelper.SelectRateFromProduct(salesDtl, db, ENMVMTTransactionType.Sales, (cmbParty.SelectedValue == null ? 0 : cmbParty.SelectedValue.ToInt32()));
+                }
             }
             SplitAdditionalDiscount(false);
         }
@@ -3431,7 +3579,7 @@ namespace atACC.ANI.Transactions
             {
                 if (drow != null && drow.DataBoundItem != null && drow!=currentRow)
                 {
-                    IInventoryDTL _invDtl =(IInventoryDTL)drow.DataBoundItem;
+                    SalesDTL _invDtl = (SalesDTL)drow.DataBoundItem;
                     ProductUnit punit=null;
                     if(_invDtl!=null)
                     {
@@ -3524,10 +3672,13 @@ namespace atACC.ANI.Transactions
                 if (salesDtl == null) { return false; }
                 int _SelectedProduct;
                 DataGridViewRow drPrateBarcodeExist = GetProductRateBarcodeAlreadyExistRow(iBarcodeID, dgDetails.CurrentRow);
-                if (drPrateBarcodeExist != null)
+                if (drPrateBarcodeExist != null && GlobalFunctions.blnMergeItemWhileUsingBarcode)
                 {
-                    IInventoryDTL _invDtl = (IInventoryDTL)drPrateBarcodeExist.DataBoundItem;
+                    SalesDTL _invDtl = (SalesDTL)drPrateBarcodeExist.DataBoundItem;
                     _invDtl.Qty = _invDtl.Qty + 1;
+                    entSalesDTLs.Remove(_invDtl);
+                    entSalesDTLs.Insert(entSalesDTLs.Count - 1, _invDtl);
+                    LoadFullSerialNo();
                     dgDetails.Refresh();
                     SplitAdditionalDiscount(false);
                     blnOnMerging = true;
@@ -3564,10 +3715,13 @@ namespace atACC.ANI.Transactions
             {
                 Product product = db.Products.Where(x => x.Code == sBarcodeID).FirstOrDefault();
                 DataGridViewRow drProductExist=GetProductAlreadyExistRow(product.id, dgDetails.CurrentRow);
-                if (drProductExist != null && GlobalFunctions.blnUsingBarcodeSales)
+                if (drProductExist != null && GlobalFunctions.blnUsingBarcodeSales && GlobalFunctions.blnMergeItemWhileUsingBarcode)
                 {
-                    IInventoryDTL _invDtl = (IInventoryDTL)drProductExist.DataBoundItem;
+                    SalesDTL _invDtl = (SalesDTL)drProductExist.DataBoundItem;
                     _invDtl.Qty = _invDtl.Qty + 1;
+                    entSalesDTLs.Remove(_invDtl);
+                    entSalesDTLs.Insert(entSalesDTLs.Count - 1, _invDtl);
+                    LoadFullSerialNo();
                     dgDetails.Refresh();
                     SplitAdditionalDiscount(false);
                     CalcNetTotal();
@@ -3588,10 +3742,13 @@ namespace atACC.ANI.Transactions
             else if (db.ProductRates.Where(x => x.UnitBarcode == sBarcodeID && x.isDefault == true).Any() && GlobalFunctions.blnUsingBarcodeSales) // Unit Based Barcode
             {
                 DataGridViewRow dUnitBarcodeExist = GetUnitBarcodeAlreadyExistRow(sBarcodeID, dgDetails.CurrentRow);
-                if (dUnitBarcodeExist != null)
+                if (dUnitBarcodeExist != null && GlobalFunctions.blnMergeItemWhileUsingBarcode)
                 {
-                    IInventoryDTL _invDtl = (IInventoryDTL)dUnitBarcodeExist.DataBoundItem;
+                    SalesDTL _invDtl = (SalesDTL)dUnitBarcodeExist.DataBoundItem;
                     _invDtl.Qty = _invDtl.Qty + 1;
+                    entSalesDTLs.Remove(_invDtl);
+                    entSalesDTLs.Insert(entSalesDTLs.Count - 1, _invDtl);
+                    LoadFullSerialNo();
                     dgDetails.Refresh();
                     ANICommon.ShowSerialNumbers(getCurrent(), entSalesHDR.id, ENMVMTTransactionType.Sales);
                     SplitAdditionalDiscount(false);
@@ -3616,10 +3773,13 @@ namespace atACC.ANI.Transactions
             else if (db.ProductRates.Where(x => x.BatchBarcode == sBarcodeID).Any() && GlobalFunctions.blnUsingBarcodeSales) // Batch Barcode
             {
                 DataGridViewRow dBatchBarcodeExist = GetBatchBarcodeAlreadyExistRow(sBarcodeID, dgDetails.CurrentRow);
-                if (dBatchBarcodeExist != null)
+                if (dBatchBarcodeExist != null && GlobalFunctions.blnMergeItemWhileUsingBarcode)
                 {
-                    IInventoryDTL _invDtl = (IInventoryDTL)dBatchBarcodeExist.DataBoundItem;
+                    SalesDTL _invDtl = (SalesDTL)dBatchBarcodeExist.DataBoundItem;
                     _invDtl.Qty = _invDtl.Qty + 1;
+                    entSalesDTLs.Remove(_invDtl);
+                    entSalesDTLs.Insert(entSalesDTLs.Count - 1, _invDtl);
+                    LoadFullSerialNo();
                     dgDetails.Refresh();
                     ANICommon.ShowSerialNumbers(getCurrent(), entSalesHDR.id, ENMVMTTransactionType.Sales);
                     SplitAdditionalDiscount(false);
@@ -3647,8 +3807,11 @@ namespace atACC.ANI.Transactions
                 DataGridViewRow drProductExist = GetProductAlreadyExistRow(iWeProductID, dgDetails.CurrentRow);
                 if (drProductExist != null)
                 {
-                    IInventoryDTL _invDtl = (IInventoryDTL)drProductExist.DataBoundItem;
+                    SalesDTL _invDtl = (SalesDTL)drProductExist.DataBoundItem;
                     _invDtl.Qty = _invDtl.Qty + 1;
+                    entSalesDTLs.Remove(_invDtl);
+                    entSalesDTLs.Insert(entSalesDTLs.Count - 1, _invDtl);
+                    LoadFullSerialNo();
                     dgDetails.Refresh();
                     ANICommon.ShowSerialNumbers(getCurrent(), entSalesHDR.id, ENMVMTTransactionType.Sales);
                     SplitAdditionalDiscount(false);
@@ -3702,6 +3865,32 @@ namespace atACC.ANI.Transactions
                 {
                     _invDtl.SerialNumbers = serialString;
                 }
+                CalcRowAmount();
+                CalcNetTotal();
+                return true;
+            }
+            else if (sBarcodeID.Length == 20 && db.Products.Where(ANICommon.TextilesBarcodeMatch(sBarcodeID)).Any())
+            {
+                Product product = db.Products.Where(ANICommon.TextilesBarcodeMatch(sBarcodeID)).FirstOrDefault();
+                
+                dgDetails.CurrentRow.Cells[col_ProductID.Name].Value = product.id;
+                int _productID = dgDetails.CurrentRow.Cells[col_ProductID.Name].Value.ToString().ToInt32();
+
+                SalesDTL salesDtl = getCurrent();
+                salesDtl.ProductCode = product.Code;
+                salesDtl.ProductName = product.Name;
+                salesDtl.FK_ProductID = product.id;
+                salesDtl.Qty = ANICommon.GetTextilesBarcodeQty(sBarcodeID);
+                salesDtl.GrossAmount = ANICommon.GetTextilesBarcodeAmount(sBarcodeID);
+                salesDtl.Rate = salesDtl.GrossAmount / (salesDtl.Qty == 0 ? 1 : salesDtl.Qty);
+                salesDtl.InclusiveRate = salesDtl.Rate;
+                salesDtl.SalesRate = aniHelper.GetDefaultRate(db, _productID).SalesRate;
+
+                ProductUnit productUnit = db.ProductUnits.FirstOrDefault(x => x.FK_ProductID == _productID && x.isBaseUnit == 1);
+                salesDtl.FK_UnitID = productUnit != null ? (int?)productUnit.id : null;
+                dgDetails.CurrentCell = MoveForward(dgDetails.CurrentCell);
+                LoadGridCombosRowWise(dgDetails.CurrentRow, _productID);
+                ANICommon.ShowSerialNumbers(getCurrent(), entSalesHDR.id, ENMVMTTransactionType.Sales);
                 CalcRowAmount();
                 CalcNetTotal();
                 return true;
@@ -3970,6 +4159,11 @@ namespace atACC.ANI.Transactions
                 {
                     atMessageBox.Show("Reference exists, Party cannot be changed"); return false;
                 }
+
+
+                if (!blnPartyUnderCashInHand && !aniHelper.CheckSalesmanCreditLimit(cmbSalesMan.SelectedValue.ToInt32(), txtBalance.Value, entSalesHDR.FK_VoucherHdrID ?? 0, dtVoucherDate.Value))
+                    return false;
+
                 foreach (DataGridViewRow drow in dgDetails.Rows)
                 {
                     SalesDTL SalesDTL = (SalesDTL)drow.DataBoundItem;
@@ -4115,6 +4309,10 @@ namespace atACC.ANI.Transactions
                     if (SalesmanCommissionValue != 0)
                     {
                         entSalesHDR.FK_SalesmanCommissionVoucherHDRID = entVoucherHdrSalesmanCommission.id;
+                    }
+                    if (CardCommissionValue != 0)
+                    {
+                        entSalesHDR.FK_CardCommissionVoucherHDRID = entVoucherHdrCardCommission.id;
                     }
                 }
                 else
@@ -4273,9 +4471,12 @@ namespace atACC.ANI.Transactions
                     ).ToList();
                     foreach (SalesDTL salesDTL in bindSalesDTL.List)
                     {
-                        if (salesDTL.FK_ProductID != null && salesDTL.DeliveryNoteDTLID == null)
+                        if (salesDTL.FK_ProductID != null)
                         {
-                            SerialHelper.isDuplicateSerialNumberInCurrentVoucher(_griddata, ENMVMTTransactionType.Sales);
+                            if(salesDTL.DeliveryNoteDTLID == null)
+                                SerialHelper.isDuplicateSerialNumberInCurrentVoucher(_griddata, ENMVMTTransactionType.Sales);
+                            else
+                                SerialHelper.SaveSerialNos(ref db, transType, entSalesHDR, salesDTL, ENMVMTTransactionType.DeliveryNote);
                         }
                     }
                 }
@@ -5136,8 +5337,15 @@ namespace atACC.ANI.Transactions
                 //    e.Handled = true;
                 //}
             }
-           
-           
+            else if (e.KeyCode == Keys.Add)
+            {
+                AddQty(1);
+            }
+            else if (e.KeyCode == Keys.Subtract)
+            {
+                AddQty(-1);
+            }
+
         }
         void textbox_KeyUp(object sender, KeyEventArgs e)
         {
@@ -5169,6 +5377,8 @@ namespace atACC.ANI.Transactions
                             GlobalFunctions.AllowMultiQty(sender, e);
                     }
                 }
+                if (e.KeyChar == '+' || e.KeyChar == '-')
+                    e.Handled = true;
             }
             if (dgDetails.CurrentCell.OwningColumn.Name == col_Code.Name)
             {
@@ -5579,6 +5789,16 @@ namespace atACC.ANI.Transactions
                     // e.Cancel = true; Allow Negative Qty For Return
                 }
             }
+            if (sCurrentColName == col_Qty.Name || sCurrentColName == col_Rate.Name || sCurrentColName == col_InclusiveRate.Name)
+            {
+
+                if (e.FormattedValue.ToString().ToDecimal() > GlobalFunctions.dcQtyRateLimit)
+                {
+                    Console.Beep(600, 1000);
+                    atMessageBox.Show("Limit exceed for the column " + dgDetails.CurrentCell.OwningColumn.HeaderText);
+                     e.Cancel = true; 
+                }
+            }
             if (GlobalFunctions.strNegetiveStockRowWise !="0" && 
                 (sCurrentColName == col_Qty.Name || sCurrentColName == col_FreeQty.Name))
             {
@@ -5679,7 +5899,24 @@ namespace atACC.ANI.Transactions
                     dgDetails.Refresh();
                 }
             }
+            else if(e.KeyCode == Keys.Add)
+            {
+                AddQty(1);
+            }
+            else if (e.KeyCode == Keys.Subtract)
+            {
+                AddQty(-1);
+            }
         }
+
+        private void AddQty(int v)
+        {
+            SalesDTL salesDTL = getCurrent();
+            salesDTL.Qty += v;
+            CalcRowAmount();
+            CalcNetTotal();
+        }
+
         private void dgDetails_RowsAdded(object sender, DataGridViewRowsAddedEventArgs e)
         {
             // Commented By Lenin no all combo column populating after binding
@@ -7639,6 +7876,8 @@ namespace atACC.ANI.Transactions
             view.ShowDialog();
         }
 
+        
+
         private void FillFromStockReceipt(int _mrid)
         {
             int iPdtlID, iProductID;
@@ -8083,6 +8322,65 @@ namespace atACC.ANI.Transactions
                 }
             }
             #endregion
+
+            #region Card Commission Posting
+            if (GlobalFunctions.blnCardCommision)
+            {
+                bool blnNewCardCommission;
+                entSalesHDR.FK_CardCommissionVoucherHDRID = db.SalesHDRs.Where(x => x.id == entSalesHDR.id).Select(x => x.FK_CardCommissionVoucherHDRID).SingleOrDefault();
+                entVoucherHdrCardCommission = aniHelper.GetVoucherHDR(db, NewRecord, entSalesHDR.FK_CardCommissionVoucherHDRID, out blnNewCardCommission);
+
+                List<VoucherDTL> entVoucherDtlsCardCommission = new List<VoucherDTL>();
+                if (entSalesPayments.Count() > 0) // Payment Found
+                {
+                    if (entVoucherHdrCardCommission.id == 0)
+                    {
+                        entVoucherHdrCardCommission.id = -5;
+                    }
+                    //Voucher Hdr Entry
+                    aniHelper.DecorateVoucherHdr(entVoucherHdrCardCommission, iContextID, "", dtVoucherDate.Value
+                        , iCurrencyID, lblGrandTotal.Value, txtVoucherNo.Text, "SI-CC-COM");
+
+                }
+
+                int iCardCommAccountID = (int)ENAccountLedgers.ProvisionforCardCommission_193;
+                string SCardCommAccountName = aniHelper.getLedNameFromAccountID(iCardCommAccountID);
+                foreach (SalesPayment payment in entSalesPayments)
+                {
+                    if (payment.FK_MVInstrumentTypeID == (int)ENMVInstrumentType.CreditCard)
+                    {
+                        MasterValue mvCard = db.MasterValues.FirstOrDefault(x => x.id == payment.FK_MVCardType);
+                        if (mvCard != null && mvCard.Value.ToDecimal()>0)
+                        {
+                            decimal dcCardCommAmount = payment.Payment.ToDecimal() * mvCard.Value.ToDecimal() / 100;
+                            decimal dcVATRate = db.Slabs.Select(x => x.Value).Max().ToDecimal();
+                            decimal dcCardCommVatAmount = dcCardCommAmount * dcVATRate / 100;
+                            decimal dCardCommNetAmount = dcCardCommAmount + dcCardCommVatAmount;
+
+                            int iSelectedBankAccount = payment.FK_AccountID == null ? iDefaultBankAccountID : (int)payment.FK_AccountID;
+                            string sBankName = aniHelper.getLedNameFromAccountID(iSelectedBankAccount);
+                            CardCommissionValue += dcCardCommAmount;
+
+                            // Debit to Card Commision
+                            aniHelper.AddVoucherDtl(entVoucherDtlsCardCommission, -1, iCardCommAccountID, sBankName, dcExRate, dcCardCommAmount * dcExRate, dcCardCommAmount, "", txtRemarks.Text);
+                            // Debit to vat on exp
+                            aniHelper.AddVoucherDtl(entVoucherDtlsCardCommission, -1, (int)ENAccountLedgers.VATonExpenses_302430, sBankName, dcExRate, dcCardCommVatAmount * dcExRate, dcCardCommVatAmount, "", txtRemarks.Text);
+                            //Credit Bank Account
+                            aniHelper.AddVoucherDtl(entVoucherDtlsCardCommission, -1, iSelectedBankAccount, SCardCommAccountName, dcExRate, (dCardCommNetAmount * dcExRate) * (-1), dCardCommNetAmount * (-1), "", txtRemarks.Text);
+                        }
+                        
+                    }
+                }
+                if (entVoucherDtlsCardCommission.Count > 0)
+                {
+                    aniHelper.PostVoucher(blnNewCardCommission, entVoucherHdrCardCommission, entVoucherDtlsCardCommission, ref db, false, entAnalysisDTLs);
+                }
+                else if (entSalesHDR.FK_CardCommissionVoucherHDRID != null && entSalesHDR.FK_CardCommissionVoucherHDRID != 0)
+                {
+                    aniHelper.DeleteVoucher(entSalesHDR.FK_CardCommissionVoucherHDRID, ref db);
+                }
+            }
+            #endregion
         }
 
         private void txtRemarks_KeyPress(object sender, KeyPressEventArgs e)
@@ -8341,7 +8639,8 @@ namespace atACC.ANI.Transactions
                     pDtl.ExpressionValues = ANICommon.FillExpression(db, ENMVMTTransactionType.DeliveryNote, mrdtl.id);
                 }
                 // Commented by lenin bcz dn serial number already added to stock
-                // pDtl.SerialNumbers = SerialHelper.GetSerialNos(ENMVMTTransactionType.DeliveryNote, pDtl.FK_ProductID, pDtl.DeliveryNoteHDRID, pDtl.DeliveryNoteDTLID);
+                // Uncommented by naseeb by saving Input field in SerialTracking table as zero
+                pDtl.SerialNumbers = SerialHelper.GetSerialNos(ENMVMTTransactionType.DeliveryNote, pDtl.FK_ProductID, pDtl.DeliveryNoteHDRID, pDtl.DeliveryNoteDTLID);
                 entSalesDTLs.Add(pDtl);
             }
             BindGrid();

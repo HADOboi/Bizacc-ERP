@@ -86,6 +86,7 @@
             this.btnSeperator0 = new System.Windows.Forms.Button();
             this.btnSeperator2 = new System.Windows.Forms.Button();
             this.btnSeperator1 = new System.Windows.Forms.Button();
+            this.rbtDetailed_2 = new atACCFramework.UserControls.atRadioButton();
             ((System.ComponentModel.ISupportInitialize)(this.errProvider)).BeginInit();
             this.pnlHeader2.SuspendLayout();
             this.pnlSanctionStatus.SuspendLayout();
@@ -111,6 +112,8 @@
             // lblHeading
             // 
             resources.ApplyResources(this.lblHeading, "lblHeading");
+            this.lblHeading.Editable = false;
+            this.lblHeading.Edited = false;
             this.lblHeading.Name = "lblHeading";
             this.lblHeading.RequiredField = false;
             // 
@@ -174,6 +177,8 @@
             // lblSearchBy
             // 
             resources.ApplyResources(this.lblSearchBy, "lblSearchBy");
+            this.lblSearchBy.Editable = false;
+            this.lblSearchBy.Edited = false;
             this.lblSearchBy.Name = "lblSearchBy";
             this.lblSearchBy.RequiredField = false;
             // 
@@ -219,6 +224,8 @@
             // lblReportFormatof
             // 
             resources.ApplyResources(this.lblReportFormatof, "lblReportFormatof");
+            this.lblReportFormatof.Editable = false;
+            this.lblReportFormatof.Edited = false;
             this.lblReportFormatof.Name = "lblReportFormatof";
             this.lblReportFormatof.RequiredField = false;
             // 
@@ -260,12 +267,16 @@
             // 
             // lblTo
             // 
+            this.lblTo.Editable = false;
+            this.lblTo.Edited = false;
             resources.ApplyResources(this.lblTo, "lblTo");
             this.lblTo.Name = "lblTo";
             this.lblTo.RequiredField = false;
             // 
             // lblFrom
             // 
+            this.lblFrom.Editable = false;
+            this.lblFrom.Edited = false;
             resources.ApplyResources(this.lblFrom, "lblFrom");
             this.lblFrom.Name = "lblFrom";
             this.lblFrom.RequiredField = false;
@@ -280,9 +291,15 @@
             this.txtAmountTo.isAllowSpecialChar = false;
             this.txtAmountTo.isNumbersOnly = false;
             this.txtAmountTo.isNumeric = true;
+            this.txtAmountTo.isReverseSign = false;
             this.txtAmountTo.isTouchable = false;
             this.txtAmountTo.Name = "txtAmountTo";
             this.txtAmountTo.Value = new decimal(new int[] {
+            0,
+            0,
+            0,
+            0});
+            this.txtAmountTo.Value2 = new decimal(new int[] {
             0,
             0,
             0,
@@ -297,10 +314,16 @@
             this.txtAmountFrom.isAllowSpecialChar = false;
             this.txtAmountFrom.isNumbersOnly = false;
             this.txtAmountFrom.isNumeric = true;
+            this.txtAmountFrom.isReverseSign = false;
             this.txtAmountFrom.isTouchable = false;
             resources.ApplyResources(this.txtAmountFrom, "txtAmountFrom");
             this.txtAmountFrom.Name = "txtAmountFrom";
             this.txtAmountFrom.Value = new decimal(new int[] {
+            0,
+            0,
+            0,
+            0});
+            this.txtAmountFrom.Value2 = new decimal(new int[] {
             0,
             0,
             0,
@@ -320,6 +343,8 @@
             // lblAccountGroup
             // 
             resources.ApplyResources(this.lblAccountGroup, "lblAccountGroup");
+            this.lblAccountGroup.Editable = false;
+            this.lblAccountGroup.Edited = false;
             this.lblAccountGroup.Name = "lblAccountGroup";
             this.lblAccountGroup.RequiredField = false;
             // 
@@ -336,6 +361,8 @@
             // lblAccountLedger
             // 
             resources.ApplyResources(this.lblAccountLedger, "lblAccountLedger");
+            this.lblAccountLedger.Editable = false;
+            this.lblAccountLedger.Edited = false;
             this.lblAccountLedger.Name = "lblAccountLedger";
             this.lblAccountLedger.RequiredField = false;
             // 
@@ -353,9 +380,9 @@
             // 
             resources.ApplyResources(this.ucrDatePicker, "ucrDatePicker");
             this.ucrDatePicker.BackColor = System.Drawing.Color.Transparent;
-            this.ucrDatePicker.FromDate = new System.DateTime(2018, 12, 13, 9, 13, 3, 899);
+            this.ucrDatePicker.FromDate = new System.DateTime(2018, 12, 13, 9, 13, 3, 0);
             this.ucrDatePicker.Name = "ucrDatePicker";
-            this.ucrDatePicker.ToDate = new System.DateTime(2018, 12, 13, 9, 13, 3, 899);
+            this.ucrDatePicker.ToDate = new System.DateTime(2018, 12, 13, 9, 13, 3, 997);
             // 
             // grpCommon
             // 
@@ -390,6 +417,8 @@
             // lblCashier
             // 
             resources.ApplyResources(this.lblCashier, "lblCashier");
+            this.lblCashier.Editable = false;
+            this.lblCashier.Edited = false;
             this.lblCashier.Name = "lblCashier";
             this.lblCashier.RequiredField = false;
             // 
@@ -406,18 +435,24 @@
             // lblInstrumentType
             // 
             resources.ApplyResources(this.lblInstrumentType, "lblInstrumentType");
+            this.lblInstrumentType.Editable = false;
+            this.lblInstrumentType.Edited = false;
             this.lblInstrumentType.Name = "lblInstrumentType";
             this.lblInstrumentType.RequiredField = false;
             // 
             // lblTransactionType
             // 
             resources.ApplyResources(this.lblTransactionType, "lblTransactionType");
+            this.lblTransactionType.Editable = false;
+            this.lblTransactionType.Edited = false;
             this.lblTransactionType.Name = "lblTransactionType";
             this.lblTransactionType.RequiredField = false;
             // 
             // lblVoucherNumber
             // 
             resources.ApplyResources(this.lblVoucherNumber, "lblVoucherNumber");
+            this.lblVoucherNumber.Editable = false;
+            this.lblVoucherNumber.Edited = false;
             this.lblVoucherNumber.Name = "lblVoucherNumber";
             this.lblVoucherNumber.RequiredField = false;
             // 
@@ -441,9 +476,15 @@
             this.txtVoucherNumber.isAllowSpecialChar = false;
             this.txtVoucherNumber.isNumbersOnly = false;
             this.txtVoucherNumber.isNumeric = false;
+            this.txtVoucherNumber.isReverseSign = false;
             this.txtVoucherNumber.isTouchable = false;
             this.txtVoucherNumber.Name = "txtVoucherNumber";
             this.txtVoucherNumber.Value = new decimal(new int[] {
+            0,
+            0,
+            0,
+            0});
+            this.txtVoucherNumber.Value2 = new decimal(new int[] {
             0,
             0,
             0,
@@ -452,6 +493,8 @@
             // lblAnalysisType
             // 
             resources.ApplyResources(this.lblAnalysisType, "lblAnalysisType");
+            this.lblAnalysisType.Editable = false;
+            this.lblAnalysisType.Edited = false;
             this.lblAnalysisType.Name = "lblAnalysisType";
             this.lblAnalysisType.RequiredField = false;
             // 
@@ -468,6 +511,8 @@
             // lblBranchName
             // 
             resources.ApplyResources(this.lblBranchName, "lblBranchName");
+            this.lblBranchName.Editable = false;
+            this.lblBranchName.Edited = false;
             this.lblBranchName.Name = "lblBranchName";
             this.lblBranchName.RequiredField = false;
             // 
@@ -484,6 +529,8 @@
             // lblBankAccount
             // 
             resources.ApplyResources(this.lblBankAccount, "lblBankAccount");
+            this.lblBankAccount.Editable = false;
+            this.lblBankAccount.Edited = false;
             this.lblBankAccount.Name = "lblBankAccount";
             this.lblBankAccount.RequiredField = false;
             // 
@@ -500,6 +547,7 @@
             // 
             resources.ApplyResources(this.pnlOptionalBar, "pnlOptionalBar");
             this.pnlOptionalBar.BackColor = System.Drawing.SystemColors.Window;
+            this.pnlOptionalBar.Controls.Add(this.rbtDetailed_2);
             this.pnlOptionalBar.Controls.Add(this.pnlCurrencyCriteria);
             this.pnlOptionalBar.Controls.Add(this.atPanel1);
             this.pnlOptionalBar.Controls.Add(this.rbtDetailed);
@@ -533,6 +581,8 @@
             // lblCurrency
             // 
             resources.ApplyResources(this.lblCurrency, "lblCurrency");
+            this.lblCurrency.Editable = false;
+            this.lblCurrency.Edited = false;
             this.lblCurrency.Name = "lblCurrency";
             this.lblCurrency.RequiredField = false;
             // 
@@ -609,6 +659,12 @@
             resources.ApplyResources(this.btnSeperator1, "btnSeperator1");
             this.btnSeperator1.Name = "btnSeperator1";
             this.btnSeperator1.UseVisualStyleBackColor = false;
+            // 
+            // rbtDetailed_2
+            // 
+            resources.ApplyResources(this.rbtDetailed_2, "rbtDetailed_2");
+            this.rbtDetailed_2.Name = "rbtDetailed_2";
+            this.rbtDetailed_2.UseVisualStyleBackColor = true;
             // 
             // BankVoucherReport
             // 
@@ -709,5 +765,6 @@
         private System.Windows.Forms.Button button3;
         private atACCFramework.UserControls.ComboBoxExt cmbCashier;
         private atACCFramework.UserControls.atLabel lblCashier;
+        private atACCFramework.UserControls.atRadioButton rbtDetailed_2;
     }
 }
