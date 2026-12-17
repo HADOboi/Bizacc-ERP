@@ -1,0 +1,807 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <metadata name="errProvider.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>17, 17</value>
+  </metadata>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="panel1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 564</value>
+  </data>
+  <data name="panel1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>620, 43</value>
+  </data>
+  <data name="&gt;&gt;panel1.Name" xml:space="preserve">
+    <value>panel1</value>
+  </data>
+  <data name="&gt;&gt;panel1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;panel1.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;panel1.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="pnlHeader2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>-3965, 3</value>
+  </data>
+  <data name="pnlHeader2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>389, 32</value>
+  </data>
+  <data name="&gt;&gt;pnlHeader2.Name" xml:space="preserve">
+    <value>pnlHeader2</value>
+  </data>
+  <data name="&gt;&gt;pnlHeader2.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atPanel, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;pnlHeader2.Parent" xml:space="preserve">
+    <value>pnlHeader</value>
+  </data>
+  <data name="&gt;&gt;pnlHeader2.ZOrder" xml:space="preserve">
+    <value>7</value>
+  </data>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="pnlOptionalBar.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Bottom, Left</value>
+  </data>
+  <data name="afDocAttach.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 8.25pt</value>
+  </data>
+  <data name="afDocAttach.Location" type="System.Drawing.Point, System.Drawing">
+    <value>16, 12</value>
+  </data>
+  <data name="afDocAttach.Size" type="System.Drawing.Size, System.Drawing">
+    <value>120, 133</value>
+  </data>
+  <assembly alias="mscorlib" name="mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="afDocAttach.TabIndex" type="System.Int32, mscorlib">
+    <value>7</value>
+  </data>
+  <data name="&gt;&gt;afDocAttach.Name" xml:space="preserve">
+    <value>afDocAttach</value>
+  </data>
+  <data name="&gt;&gt;afDocAttach.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atAttachFrame, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;afDocAttach.Parent" xml:space="preserve">
+    <value>pnlOptionalBar</value>
+  </data>
+  <data name="&gt;&gt;afDocAttach.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="pnlOptionalBar.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 8.25pt</value>
+  </data>
+  <data name="pnlOptionalBar.Location" type="System.Drawing.Point, System.Drawing">
+    <value>6, 41</value>
+  </data>
+  <data name="pnlOptionalBar.Size" type="System.Drawing.Size, System.Drawing">
+    <value>150, 521</value>
+  </data>
+  <data name="pnlOptionalBar.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;pnlOptionalBar.Name" xml:space="preserve">
+    <value>pnlOptionalBar</value>
+  </data>
+  <data name="&gt;&gt;pnlOptionalBar.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atGradientPanel, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;pnlOptionalBar.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;pnlOptionalBar.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="pnlBackground.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Bottom, Left, Right</value>
+  </data>
+  <data name="pnlMain.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left, Right</value>
+  </data>
+  <data name="txtDocNo.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left, Right</value>
+  </data>
+  <data name="txtDocNo.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="txtDocNo.Location" type="System.Drawing.Point, System.Drawing">
+    <value>138, 76</value>
+  </data>
+  <data name="txtDocNo.Size" type="System.Drawing.Size, System.Drawing">
+    <value>285, 18</value>
+  </data>
+  <data name="txtDocNo.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="txtDocNo.WaterMark" type="System.Resources.ResXNullRef, System.Windows.Forms">
+    <value />
+  </data>
+  <data name="&gt;&gt;txtDocNo.Name" xml:space="preserve">
+    <value>txtDocNo</value>
+  </data>
+  <data name="&gt;&gt;txtDocNo.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.TextBoxExt, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;txtDocNo.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="&gt;&gt;txtDocNo.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="lblDocumentName.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblDocumentName.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="lblDocumentName.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblDocumentName.Location" type="System.Drawing.Point, System.Drawing">
+    <value>16, 49</value>
+  </data>
+  <data name="lblDocumentName.Size" type="System.Drawing.Size, System.Drawing">
+    <value>116, 18</value>
+  </data>
+  <data name="lblDocumentName.TabIndex" type="System.Int32, mscorlib">
+    <value>324</value>
+  </data>
+  <data name="lblDocumentName.Text" xml:space="preserve">
+    <value>Document Name :</value>
+  </data>
+  <data name="&gt;&gt;lblDocumentName.Name" xml:space="preserve">
+    <value>lblDocumentName</value>
+  </data>
+  <data name="&gt;&gt;lblDocumentName.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;lblDocumentName.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="&gt;&gt;lblDocumentName.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="lblCompanyDocumentGroup.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="lblCompanyDocumentGroup.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblCompanyDocumentGroup.Location" type="System.Drawing.Point, System.Drawing">
+    <value>9, 18</value>
+  </data>
+  <data name="lblCompanyDocumentGroup.Size" type="System.Drawing.Size, System.Drawing">
+    <value>118, 20</value>
+  </data>
+  <data name="lblCompanyDocumentGroup.TabIndex" type="System.Int32, mscorlib">
+    <value>28</value>
+  </data>
+  <data name="lblCompanyDocumentGroup.Text" xml:space="preserve">
+    <value>Document Type :</value>
+  </data>
+  <data name="lblCompanyDocumentGroup.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>TopRight</value>
+  </data>
+  <data name="&gt;&gt;lblCompanyDocumentGroup.Name" xml:space="preserve">
+    <value>lblCompanyDocumentGroup</value>
+  </data>
+  <data name="&gt;&gt;lblCompanyDocumentGroup.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;lblCompanyDocumentGroup.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="&gt;&gt;lblCompanyDocumentGroup.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="lblDocumentNo.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblDocumentNo.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="lblDocumentNo.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblDocumentNo.Location" type="System.Drawing.Point, System.Drawing">
+    <value>34, 77</value>
+  </data>
+  <data name="lblDocumentNo.Size" type="System.Drawing.Size, System.Drawing">
+    <value>98, 18</value>
+  </data>
+  <data name="lblDocumentNo.TabIndex" type="System.Int32, mscorlib">
+    <value>325</value>
+  </data>
+  <data name="lblDocumentNo.Text" xml:space="preserve">
+    <value>Document No :</value>
+  </data>
+  <data name="&gt;&gt;lblDocumentNo.Name" xml:space="preserve">
+    <value>lblDocumentNo</value>
+  </data>
+  <data name="&gt;&gt;lblDocumentNo.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;lblDocumentNo.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="&gt;&gt;lblDocumentNo.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="cmbDocType.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left, Right</value>
+  </data>
+  <data name="cmbDocType.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="cmbDocType.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="cmbDocType.IntegralHeight" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="cmbDocType.ItemHeight" type="System.Int32, mscorlib">
+    <value>18</value>
+  </data>
+  <data name="cmbDocType.Location" type="System.Drawing.Point, System.Drawing">
+    <value>138, 12</value>
+  </data>
+  <data name="cmbDocType.Size" type="System.Drawing.Size, System.Drawing">
+    <value>285, 26</value>
+  </data>
+  <data name="cmbDocType.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;cmbDocType.Name" xml:space="preserve">
+    <value>cmbDocType</value>
+  </data>
+  <data name="&gt;&gt;cmbDocType.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.ComboBoxExt, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;cmbDocType.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="&gt;&gt;cmbDocType.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="dtDocExpiryDate.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left, Right</value>
+  </data>
+  <data name="dtDocExpiryDate.CustomFormat" type="System.Resources.ResXNullRef, System.Windows.Forms">
+    <value />
+  </data>
+  <data name="dtDocExpiryDate.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="dtDocExpiryDate.Location" type="System.Drawing.Point, System.Drawing">
+    <value>140, 160</value>
+  </data>
+  <data name="dtDocExpiryDate.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>3, 4, 3, 4</value>
+  </data>
+  <data name="dtDocExpiryDate.Size" type="System.Drawing.Size, System.Drawing">
+    <value>285, 25</value>
+  </data>
+  <data name="dtDocExpiryDate.TabIndex" type="System.Int32, mscorlib">
+    <value>5</value>
+  </data>
+  <data name="&gt;&gt;dtDocExpiryDate.Name" xml:space="preserve">
+    <value>dtDocExpiryDate</value>
+  </data>
+  <data name="&gt;&gt;dtDocExpiryDate.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atDateTimePicker, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;dtDocExpiryDate.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="&gt;&gt;dtDocExpiryDate.ZOrder" xml:space="preserve">
+    <value>5</value>
+  </data>
+  <data name="lblDocDescription.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblDocDescription.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="lblDocDescription.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblDocDescription.Location" type="System.Drawing.Point, System.Drawing">
+    <value>50, 104</value>
+  </data>
+  <data name="lblDocDescription.Size" type="System.Drawing.Size, System.Drawing">
+    <value>82, 18</value>
+  </data>
+  <data name="lblDocDescription.TabIndex" type="System.Int32, mscorlib">
+    <value>326</value>
+  </data>
+  <data name="lblDocDescription.Text" xml:space="preserve">
+    <value>Description :</value>
+  </data>
+  <data name="&gt;&gt;lblDocDescription.Name" xml:space="preserve">
+    <value>lblDocDescription</value>
+  </data>
+  <data name="&gt;&gt;lblDocDescription.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;lblDocDescription.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="&gt;&gt;lblDocDescription.ZOrder" xml:space="preserve">
+    <value>6</value>
+  </data>
+  <data name="dtDocIssueDate.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left, Right</value>
+  </data>
+  <data name="dtDocIssueDate.CustomFormat" type="System.Resources.ResXNullRef, System.Windows.Forms">
+    <value />
+  </data>
+  <data name="dtDocIssueDate.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="dtDocIssueDate.Location" type="System.Drawing.Point, System.Drawing">
+    <value>138, 127</value>
+  </data>
+  <data name="dtDocIssueDate.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>3, 4, 3, 4</value>
+  </data>
+  <data name="dtDocIssueDate.Size" type="System.Drawing.Size, System.Drawing">
+    <value>285, 25</value>
+  </data>
+  <data name="dtDocIssueDate.TabIndex" type="System.Int32, mscorlib">
+    <value>4</value>
+  </data>
+  <data name="&gt;&gt;dtDocIssueDate.Name" xml:space="preserve">
+    <value>dtDocIssueDate</value>
+  </data>
+  <data name="&gt;&gt;dtDocIssueDate.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atDateTimePicker, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;dtDocIssueDate.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="&gt;&gt;dtDocIssueDate.ZOrder" xml:space="preserve">
+    <value>7</value>
+  </data>
+  <data name="txtDocName.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left, Right</value>
+  </data>
+  <data name="txtDocName.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="txtDocName.Location" type="System.Drawing.Point, System.Drawing">
+    <value>138, 48</value>
+  </data>
+  <data name="txtDocName.Size" type="System.Drawing.Size, System.Drawing">
+    <value>285, 18</value>
+  </data>
+  <data name="txtDocName.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="txtDocName.WaterMark" type="System.Resources.ResXNullRef, System.Windows.Forms">
+    <value />
+  </data>
+  <data name="&gt;&gt;txtDocName.Name" xml:space="preserve">
+    <value>txtDocName</value>
+  </data>
+  <data name="&gt;&gt;txtDocName.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.TextBoxExt, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;txtDocName.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="&gt;&gt;txtDocName.ZOrder" xml:space="preserve">
+    <value>8</value>
+  </data>
+  <data name="lblDocExpiryDate.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblDocExpiryDate.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="lblDocExpiryDate.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblDocExpiryDate.Location" type="System.Drawing.Point, System.Drawing">
+    <value>52, 165</value>
+  </data>
+  <data name="lblDocExpiryDate.Size" type="System.Drawing.Size, System.Drawing">
+    <value>82, 18</value>
+  </data>
+  <data name="lblDocExpiryDate.TabIndex" type="System.Int32, mscorlib">
+    <value>328</value>
+  </data>
+  <data name="lblDocExpiryDate.Text" xml:space="preserve">
+    <value>Expiry Date :</value>
+  </data>
+  <data name="&gt;&gt;lblDocExpiryDate.Name" xml:space="preserve">
+    <value>lblDocExpiryDate</value>
+  </data>
+  <data name="&gt;&gt;lblDocExpiryDate.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;lblDocExpiryDate.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="&gt;&gt;lblDocExpiryDate.ZOrder" xml:space="preserve">
+    <value>9</value>
+  </data>
+  <data name="txtDocDescription.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left, Right</value>
+  </data>
+  <data name="txtDocDescription.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="txtDocDescription.Location" type="System.Drawing.Point, System.Drawing">
+    <value>138, 104</value>
+  </data>
+  <data name="txtDocDescription.Size" type="System.Drawing.Size, System.Drawing">
+    <value>286, 18</value>
+  </data>
+  <data name="txtDocDescription.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="txtDocDescription.WaterMark" type="System.Resources.ResXNullRef, System.Windows.Forms">
+    <value />
+  </data>
+  <data name="&gt;&gt;txtDocDescription.Name" xml:space="preserve">
+    <value>txtDocDescription</value>
+  </data>
+  <data name="&gt;&gt;txtDocDescription.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.TextBoxExt, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;txtDocDescription.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="&gt;&gt;txtDocDescription.ZOrder" xml:space="preserve">
+    <value>10</value>
+  </data>
+  <data name="lblDocIssueDate.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblDocIssueDate.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="lblDocIssueDate.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblDocIssueDate.Location" type="System.Drawing.Point, System.Drawing">
+    <value>56, 132</value>
+  </data>
+  <data name="lblDocIssueDate.Size" type="System.Drawing.Size, System.Drawing">
+    <value>76, 18</value>
+  </data>
+  <data name="lblDocIssueDate.TabIndex" type="System.Int32, mscorlib">
+    <value>327</value>
+  </data>
+  <data name="lblDocIssueDate.Text" xml:space="preserve">
+    <value>Issue Date :</value>
+  </data>
+  <data name="&gt;&gt;lblDocIssueDate.Name" xml:space="preserve">
+    <value>lblDocIssueDate</value>
+  </data>
+  <data name="&gt;&gt;lblDocIssueDate.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;lblDocIssueDate.Parent" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="&gt;&gt;lblDocIssueDate.ZOrder" xml:space="preserve">
+    <value>11</value>
+  </data>
+  <data name="pnlMain.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 8.25pt</value>
+  </data>
+  <data name="pnlMain.Location" type="System.Drawing.Point, System.Drawing">
+    <value>5, 0</value>
+  </data>
+  <data name="pnlMain.Size" type="System.Drawing.Size, System.Drawing">
+    <value>463, 197</value>
+  </data>
+  <data name="pnlMain.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;pnlMain.Name" xml:space="preserve">
+    <value>pnlMain</value>
+  </data>
+  <data name="&gt;&gt;pnlMain.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atPanel, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;pnlMain.Parent" xml:space="preserve">
+    <value>pnlBackground</value>
+  </data>
+  <data name="&gt;&gt;pnlMain.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="tabCompanyDocumentView.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Bottom, Left, Right</value>
+  </data>
+  <data name="lblDocRemarks.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblDocRemarks.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="lblDocRemarks.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblDocRemarks.Location" type="System.Drawing.Point, System.Drawing">
+    <value>65, 11</value>
+  </data>
+  <data name="lblDocRemarks.Size" type="System.Drawing.Size, System.Drawing">
+    <value>66, 18</value>
+  </data>
+  <data name="lblDocRemarks.TabIndex" type="System.Int32, mscorlib">
+    <value>323</value>
+  </data>
+  <data name="lblDocRemarks.Text" xml:space="preserve">
+    <value>Remarks :</value>
+  </data>
+  <data name="&gt;&gt;lblDocRemarks.Name" xml:space="preserve">
+    <value>lblDocRemarks</value>
+  </data>
+  <data name="&gt;&gt;lblDocRemarks.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atLabel, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;lblDocRemarks.Parent" xml:space="preserve">
+    <value>tabDetails</value>
+  </data>
+  <data name="&gt;&gt;lblDocRemarks.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="txtDocRemarks.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left, Right</value>
+  </data>
+  <data name="txtDocRemarks.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9.75pt</value>
+  </data>
+  <data name="txtDocRemarks.Location" type="System.Drawing.Point, System.Drawing">
+    <value>137, 6</value>
+  </data>
+  <data name="txtDocRemarks.Multiline" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="txtDocRemarks.Size" type="System.Drawing.Size, System.Drawing">
+    <value>285, 56</value>
+  </data>
+  <data name="txtDocRemarks.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="txtDocRemarks.WaterMark" type="System.Resources.ResXNullRef, System.Windows.Forms">
+    <value />
+  </data>
+  <data name="&gt;&gt;txtDocRemarks.Name" xml:space="preserve">
+    <value>txtDocRemarks</value>
+  </data>
+  <data name="&gt;&gt;txtDocRemarks.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.TextBoxExt, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;txtDocRemarks.Parent" xml:space="preserve">
+    <value>tabDetails</value>
+  </data>
+  <data name="&gt;&gt;txtDocRemarks.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="tabDetails.Location" type="System.Drawing.Point, System.Drawing">
+    <value>4, 26</value>
+  </data>
+  <data name="tabDetails.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>3, 3, 3, 3</value>
+  </data>
+  <data name="tabDetails.Size" type="System.Drawing.Size, System.Drawing">
+    <value>464, 351</value>
+  </data>
+  <data name="tabDetails.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="tabDetails.Text" xml:space="preserve">
+    <value>Contact Details</value>
+  </data>
+  <data name="&gt;&gt;tabDetails.Name" xml:space="preserve">
+    <value>tabDetails</value>
+  </data>
+  <data name="&gt;&gt;tabDetails.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TabPage, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;tabDetails.Parent" xml:space="preserve">
+    <value>tabCompanyDocumentView</value>
+  </data>
+  <data name="&gt;&gt;tabDetails.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="tabCompanyDocumentView.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 9pt</value>
+  </data>
+  <data name="tabCompanyDocumentView.Location" type="System.Drawing.Point, System.Drawing">
+    <value>1, 170</value>
+  </data>
+  <data name="tabCompanyDocumentView.Size" type="System.Drawing.Size, System.Drawing">
+    <value>472, 381</value>
+  </data>
+  <data name="tabCompanyDocumentView.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;tabCompanyDocumentView.Name" xml:space="preserve">
+    <value>tabCompanyDocumentView</value>
+  </data>
+  <data name="&gt;&gt;tabCompanyDocumentView.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atTabControl, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;tabCompanyDocumentView.Parent" xml:space="preserve">
+    <value>pnlBackground</value>
+  </data>
+  <data name="&gt;&gt;tabCompanyDocumentView.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="pnlBackground.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 8.25pt</value>
+  </data>
+  <data name="pnlBackground.Location" type="System.Drawing.Point, System.Drawing">
+    <value>150, 41</value>
+  </data>
+  <data name="pnlBackground.Size" type="System.Drawing.Size, System.Drawing">
+    <value>468, 521</value>
+  </data>
+  <data name="pnlBackground.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;pnlBackground.Name" xml:space="preserve">
+    <value>pnlBackground</value>
+  </data>
+  <data name="&gt;&gt;pnlBackground.Type" xml:space="preserve">
+    <value>atACCFramework.UserControls.atPanel, ERPFramework.UserControls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;pnlBackground.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;pnlBackground.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <metadata name="$this.Localizable" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="$this.TrayHeight" type="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>25</value>
+  </metadata>
+  <data name="$this.AutoScaleDimensions" type="System.Drawing.SizeF, System.Drawing">
+    <value>6, 15</value>
+  </data>
+  <data name="$this.ClientSize" type="System.Drawing.Size, System.Drawing">
+    <value>620, 607</value>
+  </data>
+  <data name="$this.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Open Sans, 8.25pt</value>
+  </data>
+  <data name="$this.Text" xml:space="preserve">
+    <value>Documents</value>
+  </data>
+  <data name="&gt;&gt;errProvider.Name" xml:space="preserve">
+    <value>errProvider</value>
+  </data>
+  <data name="&gt;&gt;errProvider.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ErrorProvider, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;$this.Name" xml:space="preserve">
+    <value>CompanyDocumentsView</value>
+  </data>
+  <data name="&gt;&gt;$this.Type" xml:space="preserve">
+    <value>atACCFramework.BaseClasses.SearchFormBase2, ERPFramework, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+</root>

@@ -160,7 +160,7 @@ namespace atACC.UI
             if (txtUserName.Text.Trim() == "")
             {
                 txtUserName.Text = "admin";
-                txtPassword.Text = db.LoginUsers.Where(x=> x.UserName == "admin").Select(x=> x.Password).Single();
+                txtPassword.Text = PasswordEncryption.Decrypt(db.LoginUsers.Where(x=> x.UserName == "admin").Select(x=> x.Password).Single());
                 PopulateLocations();
             }
            // cmbLocation.SelectedIndex = 0;
@@ -177,9 +177,10 @@ namespace atACC.UI
                 GlobalFunctions.blnFilterBranchInMasters = GlobalFunctions.GetANISettings((int)ENANISettings.FilterBranchInMasters);
                 GlobalFunctions.blnMultiBranchManagement = GlobalFunctions.GetANISettings((int)ENANISettings.MultiBranch);
                 LoginUser _currentUser;
+                string sEncryptPassword = PasswordEncryption.Encrypt(txtPassword.Text);
                 _currentUser = db.LoginUsers.Where(x => x.UserName.ToUpper() == txtUserName.Text.ToUpper()
                         &&
-                        (x.Password == txtPassword.Text)
+                        (x.Password == sEncryptPassword)
                         ).FirstOrDefault();
 
                 if (_currentUser == null)
@@ -323,6 +324,7 @@ namespace atACC.UI
         {
             if(e.KeyCode == Keys.F12)
             {
+                UICommon.EncryptAllUserPasswords();
                 AdminVerificationView verificationView = new AdminVerificationView();
                 if (verificationView.ShowDialog() == DialogResult.OK)
                 {

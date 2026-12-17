@@ -175,8 +175,8 @@ namespace atACC.UI
 
                 }
                 if (GlobalFunctions.blnSubmitPendingEInvoice && pendingVNos.Count > 0 && !_IsSubmittingEInvoice)
-                {                    
-                    //SubmitPendingEInvoice(pendingVNos);
+                {
+                    SubmitPendingEInvoice(pendingVNos);
                 }
                 if (GlobalFunctions.blnSubmitPendingEInvoice && rejectedVNos.Count > 0 && !_IsSubmittingEInvoice)
                 {
@@ -218,7 +218,10 @@ namespace atACC.UI
                         {
                             return true;
                         }
-                       
+                        if(info.MessageText.Contains("Invoice was already Reported successfully earlier."))
+                        {
+                            hdr.ACstate = hdr.InvoiceSubType.StartsWith("01") ? "CLEARED" : "REPORTED";
+                        }
                     }
                 }
                 catch
@@ -226,6 +229,7 @@ namespace atACC.UI
 
 
                 }
+                db.SaveChanges();
 
             }
             return false;
@@ -893,6 +897,14 @@ namespace atACC.UI
                     documentreminder.Size = new System.Drawing.Size(545, 300);
                     documentreminder.Margin = padding;
                     this.InvokeEx(x => atdashflowpanel.Controls.Add(documentreminder));
+                    if (!documentreminder.IsEmpty)
+                    {
+                        this.InvokeEx(x =>
+                        {
+                            DocumentExpiryReminderView view = new DocumentExpiryReminderView(documentreminder.DataSource.Copy());
+                            view.ShowDialog();
+                        });
+                    }
                 }
                 if (GlobalFunctions.iBatchExpiryDays != -1)
                 {

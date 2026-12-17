@@ -58,9 +58,14 @@ namespace atACC.ADM.Tools
             var entFields = db.MasterValues.Where(x => x.FK_MasterTypeID == (int)ENMasterTypeT4.BarcodeFields)
                 .Select(x => new { Name="@" + x.Name + "@" , Description  = x.Name }).ToList();
                 ;
-            entFields.Add(new { Name = "10000007" , Description = "EAN-8 Barcode" });
+            entFields.Add(new { Name = "@TexBarcode@", Description = "Textiles Barcode" });
+            entFields.Add(new { Name = "@SalesQty@", Description = "Sales Qty" });
+            entFields.Add(new { Name = "@SalesRate@", Description = "Sales Rate" });
+            entFields.Add(new { Name = "@SalesAmount@", Description = "Sales Amount" });
+            entFields.Add(new { Name = "10000007", Description = "EAN-8 Barcode" });
             entFields.Add(new { Name = "100000000007", Description = "UPC-A Barcode" });
             entFields.Add(new { Name = "1000000000009", Description = "EAN-13 Barcode" });
+            
             dgFields.AutoGenerateColumns = false;
             dgFields.DataSource = entFields;
           

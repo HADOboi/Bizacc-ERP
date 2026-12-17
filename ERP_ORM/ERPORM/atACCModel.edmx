@@ -315,6 +315,27 @@
           <Property Name="District" Type="nvarchar" MaxLength="100" />
           <Property Name="EmailHost" Type="varchar" MaxLength="50" />
         </EntityType>
+        <EntityType Name="TB_ADM_CompanyDocument">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="iVersion" Type="int" />
+          <Property Name="cAction" Type="char" MaxLength="10" />
+          <Property Name="CreatedDate" Type="datetime" />
+          <Property Name="ModifiedDate" Type="datetime" />
+          <Property Name="ContextID" Type="int" />
+          <Property Name="LoginUserID" Type="int" />
+          <Property Name="LocationID" Type="int" />
+          <Property Name="DocumentType" Type="varchar" MaxLength="50" />
+          <Property Name="DocumentName" Type="nvarchar" MaxLength="100" />
+          <Property Name="DocumentNo" Type="varchar" MaxLength="50" />
+          <Property Name="Description" Type="nvarchar" MaxLength="100" />
+          <Property Name="IssueDate" Type="datetime" />
+          <Property Name="ExpiryDate" Type="datetime" />
+          <Property Name="Attachment" Type="image" />
+          <Property Name="Remarks" Type="nvarchar" MaxLength="100" />
+        </EntityType>
         <EntityType Name="TB_ADM_CurrencyDTL">
           <Key>
             <PropertyRef Name="id" />
@@ -351,6 +372,19 @@
           <Property Name="Symbol" Type="varchar" MaxLength="20" />
           <Property Name="FractionalUnits" Type="decimal" Precision="24" Scale="8" />
           <Property Name="CurrencySymbolUnicode" Type="nvarchar" MaxLength="50" />
+        </EntityType>
+        <EntityType Name="TB_ADM_DataTransferMapping">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="bigint" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="CreatedDate" Type="datetime" />
+          <Property Name="TransactionTypeID" Type="int" />
+          <Property Name="ClientHostName" Type="varchar" MaxLength="500" />
+          <Property Name="FK_ClientTransactionID" Type="int" />
+          <Property Name="FK_ClientTransactionDTLID" Type="int" />
+          <Property Name="FK_ServerTransactionID" Type="int" />
+          <Property Name="FK_ServerTransactionDTLID" Type="int" />
         </EntityType>
         <EntityType Name="TB_ADM_Denomination">
           <Key>
@@ -518,6 +552,7 @@
           <Property Name="FK_MaritalStatus" Type="int" />
           <Property Name="FatherName" Type="nvarchar" MaxLength="100" />
           <Property Name="SpouseName" Type="nvarchar" MaxLength="100" />
+          <Property Name="CreditLimit" Type="decimal" Precision="24" Scale="8" />
         </EntityType>
         <EntityType Name="TB_ADM_ExpressionDTL">
           <Key>
@@ -850,6 +885,7 @@
           <Property Name="isUserDefined" Type="bit" />
           <Property Name="FK_MasterTypeID" Type="int" />
           <Property Name="ArabicName" Type="nvarchar" MaxLength="100" />
+          <Property Name="Value" Type="varchar" MaxLength="50" />
         </EntityType>
         <EntityType Name="TB_ADM_MenuAccessRights">
           <Key>
@@ -918,6 +954,27 @@
           <Property Name="FK_AccountGroupID" Type="int" />
           <Property Name="PartyName2" Type="nvarchar" MaxLength="200" />
           <Property Name="ServiceProvider" Type="bit" />
+        </EntityType>
+        <EntityType Name="TB_ADM_PartyDocumentDTL">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="iVersion" Type="int" />
+          <Property Name="cAction" Type="char" MaxLength="10" />
+          <Property Name="CreatedDate" Type="datetime" />
+          <Property Name="ModifiedDate" Type="datetime" />
+          <Property Name="ContextID" Type="int" />
+          <Property Name="LoginUserID" Type="int" />
+          <Property Name="LocationID" Type="int" />
+          <Property Name="FK_PartyID" Type="int" />
+          <Property Name="DocumentName" Type="nvarchar" MaxLength="100" />
+          <Property Name="DocumentNo" Type="varchar" MaxLength="50" />
+          <Property Name="Description" Type="nvarchar" MaxLength="100" />
+          <Property Name="IssueDate" Type="datetime" />
+          <Property Name="ExpiryDate" Type="datetime" />
+          <Property Name="Attachment" Type="image" />
+          <Property Name="Remarks" Type="nvarchar" MaxLength="100" />
         </EntityType>
         <EntityType Name="TB_ADM_PartyDTL">
           <Key>
@@ -2089,6 +2146,7 @@
           <Property Name="GrandTotal" Type="decimal" Precision="24" Scale="8" />
           <Property Name="Cancelled" Type="bit" />
           <Property Name="FinancialPeriodID" Type="int" />
+          <Property Name="RecordStatus" Type="bit" />
         </EntityType>
         <EntityType Name="TB_ANI_CashAllocationDTL">
           <Key>
@@ -2238,6 +2296,7 @@
           <Property Name="InstrumentNo" Type="varchar" MaxLength="30" />
           <Property Name="InstrumentDate" Type="datetime" />
           <Property Name="Remarks" Type="nvarchar" MaxLength="500" />
+          <Property Name="RecordStatus" Type="bit" />
         </EntityType>
         <EntityType Name="TB_ANI_ContraVoucherAnalysisDTL">
           <Key>
@@ -2525,6 +2584,7 @@
           <Property Name="FK_VoucherHdrID" Type="int" />
           <Property Name="FK_ForexVoucherHdrID" Type="int" />
           <Property Name="FinancialPeriodID" Type="int" />
+          <Property Name="RecordStatus" Type="bit" />
         </EntityType>
         <EntityType Name="TB_ANI_DamageAnalysisDTL">
           <Key>
@@ -2594,6 +2654,7 @@
           <Property Name="GrandTotal" Type="decimal" Precision="24" Scale="8" />
           <Property Name="Cancelled" Type="bit" />
           <Property Name="FinancialPeriodID" Type="int" />
+          <Property Name="RecordStatus" Type="bit" />
         </EntityType>
         <EntityType Name="TB_ANI_DebitNoteAnalysisDTL">
           <Key>
@@ -2686,6 +2747,7 @@
           <Property Name="FK_VoucherHdrID" Type="int" />
           <Property Name="FK_ForexVoucherHdrID" Type="int" />
           <Property Name="FinancialPeriodID" Type="int" />
+          <Property Name="RecordStatus" Type="bit" />
         </EntityType>
         <EntityType Name="TB_ANI_DeliveryNoteAdjustment">
           <Key>
@@ -2737,7 +2799,7 @@
           <Property Name="SlNo" Type="int" />
           <Property Name="FK_DeliveryNoteHDRID" Type="int" />
           <Property Name="FK_ProductID" Type="int" />
-          <Property Name="ItemNote" Type="nvarchar" MaxLength="500" />
+          <Property Name="ItemNote" Type="nvarchar" MaxLength="4000" />
           <Property Name="FK_BatchID" Type="int" />
           <Property Name="FK_UnitID" Type="int" />
           <Property Name="FK_RateID" Type="int" />
@@ -3130,6 +3192,7 @@
           <Property Name="GrandTotal" Type="decimal" Precision="24" Scale="8" />
           <Property Name="Cancelled" Type="bit" />
           <Property Name="FinancialPeriodID" Type="int" />
+          <Property Name="RecordStatus" Type="bit" />
         </EntityType>
         <EntityType Name="TB_ANI_FloorSalesAdjustment">
           <Key>
@@ -3373,6 +3436,7 @@
           <Property Name="Remarks" Type="nvarchar" MaxLength="500" />
           <Property Name="Cancelled" Type="bit" />
           <Property Name="FinancialPeriodID" Type="int" />
+          <Property Name="RecordStatus" Type="bit" />
         </EntityType>
         <EntityType Name="TB_ANI_MaterialIssueAnalysisDTL">
           <Key>
@@ -3493,7 +3557,7 @@
           <Property Name="SlNo" Type="int" />
           <Property Name="FK_MaterialReceiptHdrID" Type="int" />
           <Property Name="FK_ProductID" Type="int" />
-          <Property Name="ItemNote" Type="nvarchar" MaxLength="500" />
+          <Property Name="ItemNote" Type="nvarchar" MaxLength="4000" />
           <Property Name="FK_BatchID" Type="int" />
           <Property Name="FK_UnitID" Type="int" />
           <Property Name="FK_RateID" Type="int" />
@@ -3590,6 +3654,7 @@
           <Property Name="Attachment3" Type="image" />
           <Property Name="FinancialPeriodID" Type="int" />
           <Property Name="FK_AgentID" Type="int" />
+          <Property Name="RecordStatus" Type="bit" />
         </EntityType>
         <EntityType Name="TB_ANI_MaterialReceiptPurchaseMapping">
           <Key>
@@ -3665,6 +3730,7 @@
           <Property Name="FK_VoucherHDRID" Type="int" />
           <Property Name="Cancelled" Type="bit" />
           <Property Name="FinancialPeriodID" Type="int" />
+          <Property Name="RecordStatus" Type="bit" />
         </EntityType>
         <EntityType Name="TB_ANI_OpeningStockAnalysisDTL">
           <Key>
@@ -3735,6 +3801,7 @@
           <Property Name="GrandTotal" Type="decimal" Precision="24" Scale="8" />
           <Property Name="Cancelled" Type="bit" />
           <Property Name="FinancialPeriodID" Type="int" />
+          <Property Name="RecordStatus" Type="bit" />
         </EntityType>
         <EntityType Name="TB_ANI_OrderDeliveryNoteMapping">
           <Key>
@@ -4038,6 +4105,7 @@
           <Property Name="FK_Table" Type="int" />
           <Property Name="Roundoff" Type="decimal" Precision="24" Scale="8" />
           <Property Name="RoundNo" Type="tinyint" Nullable="false" />
+          <Property Name="FK_CardCommissionVoucherHDRID" Type="int" />
         </EntityType>
         <EntityType Name="TB_ANI_POSPayment">
           <Key>
@@ -4133,7 +4201,7 @@
           <Property Name="SlNo" Type="int" />
           <Property Name="FK_PurchaseHDRID" Type="int" />
           <Property Name="FK_ProductID" Type="int" />
-          <Property Name="ItemNote" Type="nvarchar" MaxLength="500" />
+          <Property Name="ItemNote" Type="nvarchar" MaxLength="4000" />
           <Property Name="FK_BatchID" Type="int" />
           <Property Name="FK_UnitID" Type="int" />
           <Property Name="FK_RateID" Type="int" />
@@ -4235,7 +4303,7 @@
           <Property Name="SlNo" Type="int" />
           <Property Name="FK_PurchaseEstimationHdrID" Type="int" />
           <Property Name="FK_ProductID" Type="int" />
-          <Property Name="ItemNote" Type="nvarchar" MaxLength="500" />
+          <Property Name="ItemNote" Type="nvarchar" MaxLength="4000" />
           <Property Name="FK_BatchID" Type="int" />
           <Property Name="FK_UnitID" Type="int" />
           <Property Name="FK_RateID" Type="int" />
@@ -4333,6 +4401,7 @@
           <Property Name="FK_AgentID" Type="int" />
           <Property Name="SanctioningLevel" Type="smallint" />
           <Property Name="SanctioningStatus" Type="smallint" />
+          <Property Name="RecordStatus" Type="bit" />
         </EntityType>
         <EntityType Name="TB_ANI_PurchaseHDR">
           <Key>
@@ -4455,7 +4524,7 @@
           <Property Name="SlNo" Type="int" />
           <Property Name="FK_PurchaseOrderHDRID" Type="int" />
           <Property Name="FK_ProductID" Type="int" />
-          <Property Name="ItemNote" Type="nvarchar" MaxLength="500" />
+          <Property Name="ItemNote" Type="nvarchar" MaxLength="4000" />
           <Property Name="FK_BatchID" Type="int" />
           <Property Name="FK_UnitID" Type="int" />
           <Property Name="FK_RateID" Type="int" />
@@ -4554,6 +4623,7 @@
           <Property Name="FK_AgentID" Type="int" />
           <Property Name="SanctioningLevel" Type="smallint" />
           <Property Name="SanctioningStatus" Type="smallint" />
+          <Property Name="RecordStatus" Type="bit" />
         </EntityType>
         <EntityType Name="TB_ANI_PurchasePayment">
           <Key>
@@ -4627,7 +4697,7 @@
           <Property Name="SlNo" Type="int" />
           <Property Name="FK_PurchaseReturnHDRID" Type="int" />
           <Property Name="FK_ProductID" Type="int" />
-          <Property Name="ItemNote" Type="nvarchar" MaxLength="500" />
+          <Property Name="ItemNote" Type="nvarchar" MaxLength="4000" />
           <Property Name="FK_BatchID" Type="int" />
           <Property Name="FK_UnitID" Type="int" />
           <Property Name="FK_RateID" Type="int" />
@@ -5021,7 +5091,7 @@
           <Property Name="SlNo" Type="int" />
           <Property Name="FK_SalesHDRID" Type="int" />
           <Property Name="FK_ProductID" Type="int" />
-          <Property Name="ItemNote" Type="nvarchar" MaxLength="500" />
+          <Property Name="ItemNote" Type="nvarchar" MaxLength="4000" />
           <Property Name="FK_BatchID" Type="int" />
           <Property Name="FK_UnitID" Type="int" />
           <Property Name="FK_RateID" Type="int" />
@@ -5137,7 +5207,7 @@
           <Property Name="SlNo" Type="int" />
           <Property Name="FK_SalesEstimationHDRID" Type="int" />
           <Property Name="FK_ProductID" Type="int" />
-          <Property Name="ItemNote" Type="nvarchar" MaxLength="500" />
+          <Property Name="ItemNote" Type="nvarchar" MaxLength="4000" />
           <Property Name="FK_BatchID" Type="int" />
           <Property Name="FK_UnitID" Type="int" />
           <Property Name="FK_RateID" Type="int" />
@@ -5253,6 +5323,7 @@
           <Property Name="FinancialPeriodID" Type="int" />
           <Property Name="SanctioningLevel" Type="smallint" />
           <Property Name="SanctioningStatus" Type="smallint" />
+          <Property Name="RecordStatus" Type="bit" />
         </EntityType>
         <EntityType Name="TB_ANI_SalesHDR">
           <Key>
@@ -5329,6 +5400,7 @@
           <Property Name="Adjustment" Type="decimal" Precision="24" Scale="8" />
           <Property Name="Roundoff" Type="decimal" Precision="24" Scale="8" />
           <Property Name="RoundNo" Type="tinyint" Nullable="false" />
+          <Property Name="FK_CardCommissionVoucherHDRID" Type="int" />
         </EntityType>
         <EntityType Name="TB_ANI_SalesOrderAdjustment">
           <Key>
@@ -5380,7 +5452,7 @@
           <Property Name="SlNo" Type="int" />
           <Property Name="FK_SalesOrderHDRID" Type="int" />
           <Property Name="FK_ProductID" Type="int" />
-          <Property Name="ItemNote" Type="nvarchar" MaxLength="500" />
+          <Property Name="ItemNote" Type="nvarchar" MaxLength="4000" />
           <Property Name="FK_BatchID" Type="int" />
           <Property Name="FK_UnitID" Type="int" />
           <Property Name="FK_RateID" Type="int" />
@@ -5503,6 +5575,7 @@
           <Property Name="Attachment3" Type="image" />
           <Property Name="FinancialPeriodID" Type="int" />
           <Property Name="VANSalesVoucherNo" Type="varchar" MaxLength="50" />
+          <Property Name="RecordStatus" Type="bit" />
         </EntityType>
         <EntityType Name="TB_ANI_SalesPackingBoxDTL">
           <Key>
@@ -5672,7 +5745,7 @@
           <Property Name="SlNo" Type="int" />
           <Property Name="FK_SalesReturnHDRID" Type="int" />
           <Property Name="FK_ProductID" Type="int" />
-          <Property Name="ItemNote" Type="nvarchar" MaxLength="500" />
+          <Property Name="ItemNote" Type="nvarchar" MaxLength="4000" />
           <Property Name="FK_BatchID" Type="int" />
           <Property Name="FK_UnitID" Type="int" />
           <Property Name="FK_RateID" Type="int" />
@@ -6489,6 +6562,7 @@
           <Property Name="GrandTotal" Type="decimal" Precision="24" Scale="8" />
           <Property Name="Cancelled" Type="bit" />
           <Property Name="FinancialPeriodID" Type="int" />
+          <Property Name="RecordStatus" Type="bit" />
         </EntityType>
         <EntityType Name="TB_ANI_SlabAccountSetting">
           <Key>
@@ -8376,6 +8450,18 @@
               <PropertyRef Name="id" />
             </Principal>
             <Dependent Role="TB_ADM_PartyDTL">
+              <PropertyRef Name="FK_PartyID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__TB_ADM_Pa__FK_Pa__680D4ABF">
+          <End Role="TB_ADM_Party" Type="Self.TB_ADM_Party" Multiplicity="0..1" />
+          <End Role="TB_ADM_PartyDocumentDTL" Type="Self.TB_ADM_PartyDocumentDTL" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TB_ADM_Party">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="TB_ADM_PartyDocumentDTL">
               <PropertyRef Name="FK_PartyID" />
             </Dependent>
           </ReferentialConstraint>
@@ -11545,6 +11631,30 @@
             </Principal>
             <Dependent Role="TB_ANI_BundlingHDR1">
               <PropertyRef Name="FK_BundlingHdrID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_CardCommission_TB_ANI_POSHDR_TB_ANI_VoucherHDR">
+          <End Role="TB_ANI_VoucherHDR" Type="Self.TB_ANI_VoucherHDR" Multiplicity="0..1" />
+          <End Role="TB_ANI_POSHDR" Type="Self.TB_ANI_POSHDR" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TB_ANI_VoucherHDR">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="TB_ANI_POSHDR">
+              <PropertyRef Name="FK_CardCommissionVoucherHDRID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_CardCommission_TB_ANI_SalesHDR_TB_ANI_VoucherHDR">
+          <End Role="TB_ANI_VoucherHDR" Type="Self.TB_ANI_VoucherHDR" Multiplicity="0..1" />
+          <End Role="TB_ANI_SalesHDR" Type="Self.TB_ANI_SalesHDR" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TB_ANI_VoucherHDR">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="TB_ANI_SalesHDR">
+              <PropertyRef Name="FK_CardCommissionVoucherHDRID" />
             </Dependent>
           </ReferentialConstraint>
         </Association>
@@ -23257,10 +23367,12 @@
           <Parameter Name="ContextID" Type="int" Mode="In" />
           <Parameter Name="LoginUserID" Type="int" Mode="In" />
           <Parameter Name="LocationID" Type="int" Mode="In" />
-          <Parameter Name="Name" Type="varchar" Mode="In" />
-          <Parameter Name="Description" Type="varchar" Mode="In" />
+          <Parameter Name="Name" Type="nvarchar" Mode="In" />
+          <Parameter Name="Description" Type="nvarchar" Mode="In" />
           <Parameter Name="isUserDefined" Type="bit" Mode="In" />
           <Parameter Name="FK_MasterTypeID" Type="int" Mode="In" />
+          <Parameter Name="ArabicName" Type="nvarchar" Mode="In" />
+          <Parameter Name="Value" Type="varchar" Mode="In" />
         </Function>
         <Function Name="spInsertMaterialIssueAnalysisDTL" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
           <Parameter Name="ContextID" Type="int" Mode="In" />
@@ -23699,6 +23811,7 @@
           <Parameter Name="FK_Table" Type="int" Mode="In" />
           <Parameter Name="Roundoff" Type="decimal" Mode="In" />
           <Parameter Name="RoundNo" Type="tinyint" Mode="In" />
+          <Parameter Name="FK_CardCommissionVoucherHDRID" Type="int" Mode="In" />
         </Function>
         <Function Name="spInsertPOSPayment" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
           <Parameter Name="ContextID" Type="int" Mode="In" />
@@ -24832,6 +24945,7 @@
           <Parameter Name="Adjustment" Type="decimal" Mode="In" />
           <Parameter Name="Roundoff" Type="decimal" Mode="In" />
           <Parameter Name="RoundNo" Type="tinyint" Mode="In" />
+          <Parameter Name="FK_CardCommissionVoucherHDRID" Type="int" Mode="In" />
         </Function>
         <Function Name="spInsertSalesHDRVRL" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
           <Parameter Name="ContextID" Type="int" Mode="In" />
@@ -27840,10 +27954,12 @@
           <Parameter Name="ContextID" Type="int" Mode="In" />
           <Parameter Name="LoginUserID" Type="int" Mode="In" />
           <Parameter Name="LocationID" Type="int" Mode="In" />
-          <Parameter Name="Name" Type="varchar" Mode="In" />
-          <Parameter Name="Description" Type="varchar" Mode="In" />
+          <Parameter Name="Name" Type="nvarchar" Mode="In" />
+          <Parameter Name="Description" Type="nvarchar" Mode="In" />
           <Parameter Name="isUserDefined" Type="bit" Mode="In" />
           <Parameter Name="FK_MasterTypeID" Type="int" Mode="In" />
+          <Parameter Name="ArabicName" Type="nvarchar" Mode="In" />
+          <Parameter Name="Value" Type="varchar" Mode="In" />
         </Function>
         <Function Name="spUpdateMaterialIssueAnalysisDTL" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
           <Parameter Name="id" Type="int" Mode="In" />
@@ -28305,6 +28421,7 @@
           <Parameter Name="FK_Table" Type="int" Mode="In" />
           <Parameter Name="Roundoff" Type="decimal" Mode="In" />
           <Parameter Name="RoundNo" Type="tinyint" Mode="In" />
+          <Parameter Name="FK_CardCommissionVoucherHDRID" Type="int" Mode="In" />
         </Function>
         <Function Name="spUpdatePOSPayment" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
           <Parameter Name="id" Type="int" Mode="In" />
@@ -29486,6 +29603,7 @@
           <Parameter Name="Adjustment" Type="decimal" Mode="In" />
           <Parameter Name="Roundoff" Type="decimal" Mode="In" />
           <Parameter Name="RoundNo" Type="tinyint" Mode="In" />
+          <Parameter Name="FK_CardCommissionVoucherHDRID" Type="int" Mode="In" />
         </Function>
         <Function Name="spUpdateSalesHDRVRL" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
           <Parameter Name="id" Type="int" Mode="In" />
@@ -30695,8 +30813,10 @@
           <EntitySet Name="TB_ADM_CommissionSlabDTL" EntityType="Self.TB_ADM_CommissionSlabDTL" Schema="dbo" store:Type="Tables" />
           <EntitySet Name="TB_ADM_CommissionSlabHDR" EntityType="Self.TB_ADM_CommissionSlabHDR" Schema="dbo" store:Type="Tables" />
           <EntitySet Name="TB_ADM_Company" EntityType="Self.TB_ADM_Company" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="TB_ADM_CompanyDocument" EntityType="Self.TB_ADM_CompanyDocument" Schema="dbo" store:Type="Tables" />
           <EntitySet Name="TB_ADM_CurrencyDTL" EntityType="Self.TB_ADM_CurrencyDTL" Schema="dbo" store:Type="Tables" />
           <EntitySet Name="TB_ADM_CurrencyHDR" EntityType="Self.TB_ADM_CurrencyHDR" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="TB_ADM_DataTransferMapping" EntityType="Self.TB_ADM_DataTransferMapping" Schema="dbo" store:Type="Tables" />
           <EntitySet Name="TB_ADM_Denomination" EntityType="Self.TB_ADM_Denomination" Schema="dbo" store:Type="Tables" />
           <EntitySet Name="TB_ADM_DiscountVoucher" EntityType="Self.TB_ADM_DiscountVoucher" Schema="dbo" store:Type="Tables" />
           <EntitySet Name="TB_ADM_DiscountVoucherTransaction" EntityType="Self.TB_ADM_DiscountVoucherTransaction" Schema="dbo" store:Type="Tables" />
@@ -30732,6 +30852,7 @@
           <EntitySet Name="TB_ADM_MultiRate" EntityType="Self.TB_ADM_MultiRate" Schema="dbo" store:Type="Tables" />
           <EntitySet Name="TB_ADM_OtherSetting" EntityType="Self.TB_ADM_OtherSetting" Schema="dbo" store:Type="Tables" />
           <EntitySet Name="TB_ADM_Party" EntityType="Self.TB_ADM_Party" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="TB_ADM_PartyDocumentDTL" EntityType="Self.TB_ADM_PartyDocumentDTL" Schema="dbo" store:Type="Tables" />
           <EntitySet Name="TB_ADM_PartyDTL" EntityType="Self.TB_ADM_PartyDTL" Schema="dbo" store:Type="Tables" />
           <EntitySet Name="TB_ADM_PeriodRange" EntityType="Self.TB_ADM_PeriodRange" Schema="dbo" store:Type="Tables" />
           <EntitySet Name="TB_ADM_PriceCode" EntityType="Self.TB_ADM_PriceCode" Schema="dbo" store:Type="Tables" />
@@ -31202,6 +31323,10 @@
           <AssociationSet Name="FK__TB_ADM_Pa__FK_Pa__541767F8" Association="Self.FK__TB_ADM_Pa__FK_Pa__541767F8">
             <End Role="TB_ADM_Party" EntitySet="TB_ADM_Party" />
             <End Role="TB_ADM_PartyDTL" EntitySet="TB_ADM_PartyDTL" />
+          </AssociationSet>
+          <AssociationSet Name="FK__TB_ADM_Pa__FK_Pa__680D4ABF" Association="Self.FK__TB_ADM_Pa__FK_Pa__680D4ABF">
+            <End Role="TB_ADM_Party" EntitySet="TB_ADM_Party" />
+            <End Role="TB_ADM_PartyDocumentDTL" EntitySet="TB_ADM_PartyDocumentDTL" />
           </AssociationSet>
           <AssociationSet Name="FK__TB_ADM_Pr__FK_Ba__7854C86E" Association="Self.FK__TB_ADM_Pr__FK_Ba__7854C86E">
             <End Role="TB_ADM_ProductBatch" EntitySet="TB_ADM_ProductBatch" />
@@ -32258,6 +32383,14 @@
           <AssociationSet Name="FK_BundlingHdrid_BundlingHdr_id" Association="Self.FK_BundlingHdrid_BundlingHdr_id">
             <End Role="TB_ANI_BundlingHDR" EntitySet="TB_ANI_BundlingHDR" />
             <End Role="TB_ANI_BundlingHDR1" EntitySet="TB_ANI_BundlingHDR" />
+          </AssociationSet>
+          <AssociationSet Name="FK_CardCommission_TB_ANI_POSHDR_TB_ANI_VoucherHDR" Association="Self.FK_CardCommission_TB_ANI_POSHDR_TB_ANI_VoucherHDR">
+            <End Role="TB_ANI_VoucherHDR" EntitySet="TB_ANI_VoucherHDR" />
+            <End Role="TB_ANI_POSHDR" EntitySet="TB_ANI_POSHDR" />
+          </AssociationSet>
+          <AssociationSet Name="FK_CardCommission_TB_ANI_SalesHDR_TB_ANI_VoucherHDR" Association="Self.FK_CardCommission_TB_ANI_SalesHDR_TB_ANI_VoucherHDR">
+            <End Role="TB_ANI_VoucherHDR" EntitySet="TB_ANI_VoucherHDR" />
+            <End Role="TB_ANI_SalesHDR" EntitySet="TB_ANI_SalesHDR" />
           </AssociationSet>
           <AssociationSet Name="FK_CounterSalesHdRid_CounterSalesHdR_id" Association="Self.FK_CounterSalesHdRid_CounterSalesHdR_id">
             <End Role="TB_ANI_CounterSalesHDR" EntitySet="TB_ANI_CounterSalesHDR" />
@@ -41800,6 +41933,21 @@
             <End Role="TB_ADM_ProductMultiCode" EntitySet="ProductMultiCodes" />
           </AssociationSet>
           <EntitySet Name="ClientSystems" EntityType="atACCORModel.ClientSystem" />
+          <EntitySet Name="PartyDocumentDTLs" EntityType="atACCORModel.PartyDocumentDTL" />
+          <AssociationSet Name="FK__TB_ADM_Pa__FK_Pa__41E7A1D7" Association="atACCORModel.FK__TB_ADM_Pa__FK_Pa__41E7A1D7">
+            <End Role="Party" EntitySet="Parties" />
+            <End Role="TB_ADM_PartyDocumentDTL" EntitySet="PartyDocumentDTLs" />
+          </AssociationSet>
+          <EntitySet Name="CompanyDocuments" EntityType="atACCORModel.CompanyDocument" />
+          <EntitySet Name="DataTransferMappings" EntityType="atACCORModel.DataTransferMapping" />
+          <AssociationSet Name="FK_CardCommission_TB_ANI_POSHDR_TB_ANI_VoucherHDR" Association="atACCORModel.FK_CardCommission_TB_ANI_POSHDR_TB_ANI_VoucherHDR">
+            <End Role="VoucherHDR" EntitySet="VoucherHDRs" />
+            <End Role="POSHDR" EntitySet="POSHDRs" />
+          </AssociationSet>
+          <AssociationSet Name="FK_CardCommission_TB_ANI_SalesHDR_TB_ANI_VoucherHDR" Association="atACCORModel.FK_CardCommission_TB_ANI_SalesHDR_TB_ANI_VoucherHDR">
+            <End Role="VoucherHDR" EntitySet="VoucherHDRs" />
+            <End Role="SalesHDR" EntitySet="SalesHDRs" />
+          </AssociationSet>
           </EntityContainer>
         <EntityType Name="MenuDetail">
           <Key>
@@ -42162,6 +42310,7 @@
           <Property Name="ArabicName" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
           <NavigationProperty Name="TB_ADM_ProfileSkillDTL" Relationship="atACCORModel.FK_ADM_ProfileSkillDTL_TB_ADM_MasterValue" FromRole="MasterValue" ToRole="ProfileSkillDTL" />
           <NavigationProperty Name="TB_ADM_ProductVRL" Relationship="atACCORModel.FK__TB_ADM_Pr__Weigh__67E9567B" FromRole="MasterValue" ToRole="TB_ADM_ProductVRL" />
+          <Property Name="Value" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
           </EntityType>
         <Association Name="FK__TB_ADM_Ma__FK_Ma__5EBF139D">
           <End Type="atACCORModel.MasterType" Role="MasterType" Multiplicity="0..1" />
@@ -42441,6 +42590,7 @@
           <Property Name="PartyName2" Type="String" MaxLength="200" FixedLength="false" Unicode="true" />
           <Property Name="ServiceProvider" Type="Boolean" />
           <NavigationProperty Name="TB_ANI_VoucherHDR" Relationship="atACCORModel.FK_TB_ADM_Party_TB_ANI_VoucherHDR" FromRole="Party" ToRole="TB_ANI_VoucherHDR" />
+          <NavigationProperty Name="TB_ADM_PartyDocumentDTL" Relationship="atACCORModel.FK__TB_ADM_Pa__FK_Pa__41E7A1D7" FromRole="Party" ToRole="TB_ADM_PartyDocumentDTL" />
         </EntityType>
         <Association Name="FK__TB_ADM_Pa__FK_Ac__395884C4">
           <End Type="atACCORModel.AccountLedger" Role="AccountLedger" Multiplicity="0..1" />
@@ -43269,6 +43419,7 @@
           <NavigationProperty Name="TB_ANI_OpeningBalanceAnalysisDTL" Relationship="atACCORModel.FK_TB_ANI_OpeningBalanceAnalysisDTL_TB_ANI_OpeningBalanceHDR" FromRole="OpeningBalanceHDR" ToRole="TB_ANI_OpeningBalanceAnalysisDTL" />
           <Property Type="Int32" Name="FinancialPeriodID" />
           <NavigationProperty Name="TB_ANI_VoucherHDR" Relationship="atACCORModel.FK_TB_ANI_OpeningBalanceHDR_TB_ANI_VoucherHDR" FromRole="OpeningBalanceHDR" ToRole="TB_ANI_VoucherHDR" />
+          <Property Name="RecordStatus" Type="Boolean" />
         </EntityType>
         <Association Name="FK__TB_ANI_Op__FK_Cu__4218B34E">
           <End Type="atACCORModel.CurrencyHDR" Role="CurrencyHDR" Multiplicity="0..1" />
@@ -43537,6 +43688,7 @@
           <NavigationProperty Name="TB_ANI_JournalEntryAnalysisDTL" Relationship="atACCORModel.FK_TB_ANI_JournalEntryAnalysisDTL_TB_ANI_JournalEntryHDR" FromRole="JournalEntryHDR" ToRole="TB_ANI_JournalEntryAnalysisDTL" />
           <Property Type="Int32" Name="FinancialPeriodID" />
           <NavigationProperty Name="TB_ANI_VoucherHDR" Relationship="atACCORModel.FK_TB_ANI_JournalEntryHDR_TB_ANI_VoucherHDR" FromRole="JournalEntryHDR" ToRole="TB_ANI_VoucherHDR" />
+          <Property Name="RecordStatus" Type="Boolean" />
         </EntityType>
         <Association Name="FK__TB_ANI_Jo__FK_Cu__7C8F6DA6">
           <End Type="atACCORModel.CurrencyHDR" Role="CurrencyHDR" Multiplicity="0..1" />
@@ -44031,6 +44183,7 @@
           <NavigationProperty Name="TB_ADM_Employee5" Relationship="atACCORModel.FK__TB_ADM_Em__FK_Em__6231487C" FromRole="EmployeeDTL" ToRole="TB_ADM_Employee" />
           <NavigationProperty Name="TB_ADM_Employee6" Relationship="atACCORModel.FK__TB_ADM_Em__FK_Em__63256CB5" FromRole="EmployeeDTL" ToRole="TB_ADM_Employee" />
           <NavigationProperty Name="TB_ADM_Employee7" Relationship="atACCORModel.FK__TB_ADM_Em__FK_Em__73A521EA" FromRole="EmployeeDTL" ToRole="TB_ADM_Employee" />
+          <Property Name="CreditLimit" Type="Decimal" Precision="24" Scale="8" />
           </EntityType>
         <Association Name="FK__TB_ADM_Em__FK_Co__617C500E">
           <End Type="atACCORModel.CurrencyHDR" Role="CurrencyHDR" Multiplicity="0..1" />
@@ -44595,7 +44748,7 @@
           <Property Type="Int32" Name="SlNo" />
           <Property Type="Int32" Name="FK_PurchaseOrderHDRID" />
           <Property Type="Int32" Name="FK_ProductID" />
-          <Property Type="String" Name="ItemNote" MaxLength="500" FixedLength="false" Unicode="true" />
+          <Property Type="String" Name="ItemNote" MaxLength="4000" FixedLength="false" Unicode="true" />
           <Property Type="Int32" Name="FK_BatchID" />
           <Property Type="Int32" Name="FK_UnitID" />
           <Property Type="Int32" Name="FK_RateID" />
@@ -44729,6 +44882,7 @@
           <NavigationProperty Name="TB_ADM_Agent" Relationship="atACCORModel.FK__TB_ANI_Pu__FK_Ag__0B6ACA3E" FromRole="PurchaseOrderHDR" ToRole="Agent" />
           <Property Name="SanctioningLevel" Type="Int16" />
           <Property Name="SanctioningStatus" Type="Int16" />
+          <Property Name="RecordStatus" Type="Boolean" />
         </EntityType>
         <Association Name="FK__TB_ANI_Pu__FK_Cu__63849411">
           <End Type="atACCORModel.CurrencyHDR" Role="CurrencyHDR" Multiplicity="0..1" />
@@ -44954,7 +45108,7 @@
           <Property Type="Int32" Name="SlNo" />
           <Property Type="Int32" Name="FK_PurchaseEstimationHdrID" />
           <Property Type="Int32" Name="FK_ProductID" />
-          <Property Type="String" Name="ItemNote" MaxLength="500" FixedLength="false" Unicode="true" />
+          <Property Type="String" Name="ItemNote" MaxLength="4000" FixedLength="false" Unicode="true" />
           <Property Type="Int32" Name="FK_BatchID" />
           <Property Type="Int32" Name="FK_UnitID" />
           <Property Type="Int32" Name="FK_RateID" />
@@ -45087,6 +45241,7 @@
           <NavigationProperty Name="TB_ADM_Agent" Relationship="atACCORModel.FK__TB_ANI_Pu__FK_Ag__0C5EEE77" FromRole="PurchaseEstimationHDR" ToRole="Agent" />
           <Property Name="SanctioningLevel" Type="Int16" />
           <Property Name="SanctioningStatus" Type="Int16" />
+          <Property Name="RecordStatus" Type="Boolean" />
         </EntityType>
         <Association Name="FK__TB_ANI_Pu__FK_Cu__2BCA4AD3">
           <End Type="atACCORModel.CurrencyHDR" Role="CurrencyHDR" Multiplicity="0..1" />
@@ -45313,7 +45468,7 @@
           <Property Type="Int32" Name="SlNo" />
           <Property Type="Int32" Name="FK_MaterialReceiptHdrID" />
           <Property Type="Int32" Name="FK_ProductID" />
-          <Property Type="String" Name="ItemNote" MaxLength="500" FixedLength="false" Unicode="true" />
+          <Property Type="String" Name="ItemNote" MaxLength="4000" FixedLength="false" Unicode="true" />
           <Property Type="Int32" Name="FK_BatchID" />
           <Property Type="Int32" Name="FK_UnitID" />
           <Property Type="Int32" Name="FK_RateID" />
@@ -45452,6 +45607,7 @@
           <Property Name="FK_AgentID" Type="Int32" />
           <NavigationProperty Name="TB_ADM_Agent" Relationship="atACCORModel.FK__TB_ANI_Ma__FK_Ag__0D5312B0" FromRole="MaterialReceiptHDR" ToRole="Agent" />
           <NavigationProperty Name="TB_ANI_WacDTL" Relationship="atACCORModel.FK_TB_ANI_WacDTL_TB_ANI_MaterialReceiptHDR" FromRole="MaterialReceiptHDR" ToRole="WacDTL" />
+          <Property Name="RecordStatus" Type="Boolean" />
         </EntityType>
         <Association Name="FK__TB_ANI_Ma__FK_Cu__57A8CD11">
           <End Type="atACCORModel.CurrencyHDR" Role="CurrencyHDR" Multiplicity="0..1" />
@@ -45677,7 +45833,7 @@
           <Property Type="Int32" Name="SlNo" />
           <Property Type="Int32" Name="FK_PurchaseReturnHDRID" />
           <Property Type="Int32" Name="FK_ProductID" />
-          <Property Type="String" Name="ItemNote" MaxLength="500" FixedLength="false" Unicode="true" />
+          <Property Type="String" Name="ItemNote" MaxLength="4000" FixedLength="false" Unicode="true" />
           <Property Type="Int32" Name="FK_BatchID" />
           <Property Type="Int32" Name="FK_UnitID" />
           <Property Type="Int32" Name="FK_RateID" />
@@ -46062,6 +46218,7 @@
           <NavigationProperty Name="TB_ADM_Branch6" Relationship="atACCORModel.FK__TB_ANI_Op__FK_De__5F9EF494" FromRole="OpeningStockHDR" ToRole="TB_ADM_Branch" />
           <NavigationProperty Name="TB_ADM_Branch7" Relationship="atACCORModel.FK__TB_ANI_Op__FK_De__609318CD" FromRole="OpeningStockHDR" ToRole="TB_ADM_Branch" />
           <NavigationProperty Name="TB_ANI_VoucherHDR" Relationship="atACCORModel.FK_TB_ANI_OpeningStockHDR_TB_ANI_VoucherHDR" FromRole="OpeningStockHDR" ToRole="TB_ANI_VoucherHDR" />
+          <Property Name="RecordStatus" Type="Boolean" />
         </EntityType>
         <Association Name="FK_TB_ANI_OpeningStockDTL_TB_ADM_Product">
           <End Type="atACCORModel.Product" Role="Product" Multiplicity="0..1" />
@@ -46256,6 +46413,7 @@
           <NavigationProperty Name="TB_ADM_Branch6" Relationship="atACCORModel.FK__TB_ANI_Ex__FK_De__4AE3CED0" FromRole="ExcessHDR" ToRole="TB_ADM_Branch" />
           <NavigationProperty Name="TB_ADM_Branch7" Relationship="atACCORModel.FK__TB_ANI_Ex__FK_De__4BD7F309" FromRole="ExcessHDR" ToRole="TB_ADM_Branch" />
           <NavigationProperty Name="TB_ANI_VoucherHDR" Relationship="atACCORModel.FK_TB_ANI_ExcessHDR_TB_ANI_VoucherHDR" FromRole="ExcessHDR" ToRole="TB_ANI_VoucherHDR" />
+          <Property Name="RecordStatus" Type="Boolean" />
         </EntityType>
         <Association Name="FK_TB_ANI_ExcessAnalysisDTL_TB_ADM_MasterType">
           <End Type="atACCORModel.MasterType" Role="MasterType" Multiplicity="0..1" />
@@ -46488,6 +46646,7 @@
           <NavigationProperty Name="TB_ADM_Branch6" Relationship="atACCORModel.FK__TB_ANI_Da__FK_De__7B113988" FromRole="DamageHDR" ToRole="TB_ADM_Branch" />
           <NavigationProperty Name="TB_ADM_Branch7" Relationship="atACCORModel.FK__TB_ANI_Da__FK_De__7F2CAE86" FromRole="DamageHDR" ToRole="TB_ADM_Branch" />
           <NavigationProperty Name="TB_ANI_VoucherHDR" Relationship="atACCORModel.FK_TB_ANI_DamageHDR_TB_ANI_VoucherHDR" FromRole="DamageHDR" ToRole="TB_ANI_VoucherHDR" />
+          <Property Name="RecordStatus" Type="Boolean" />
         </EntityType>
         <EntityType Name="ShortageAnalysisDTL">
           <Key>
@@ -46573,6 +46732,7 @@
           <NavigationProperty Name="TB_ADM_Branch2" Relationship="atACCORModel.FK__TB_ANI_Sh__FK_De__39444182" FromRole="ShortageHDR" ToRole="TB_ADM_Branch" />
           <NavigationProperty Name="TB_ADM_Branch3" Relationship="atACCORModel.FK__TB_ANI_Sh__FK_De__541767F8" FromRole="ShortageHDR" ToRole="TB_ADM_Branch" />
           <NavigationProperty Name="TB_ANI_VoucherHDR" Relationship="atACCORModel.FK_TB_ANI_ShortageHDR_TB_ANI_VoucherHDR" FromRole="ShortageHDR" ToRole="TB_ANI_VoucherHDR" />
+          <Property Name="RecordStatus" Type="Boolean" />
         </EntityType>
         <Association Name="FK_TB_ANI_DamageAnalysisDTL_TB_ADM_MasterType">
           <End Type="atACCORModel.MasterType" Role="MasterType" Multiplicity="0..1" />
@@ -47016,7 +47176,7 @@
           <Property Type="Int32" Name="SlNo" />
           <Property Type="Int32" Name="FK_SalesOrderHDRID" />
           <Property Type="Int32" Name="FK_ProductID" />
-          <Property Type="String" Name="ItemNote" MaxLength="500" FixedLength="false" Unicode="true" />
+          <Property Type="String" Name="ItemNote" MaxLength="4000" FixedLength="false" Unicode="true" />
           <Property Type="Int32" Name="FK_BatchID" />
           <Property Type="Int32" Name="FK_UnitID" />
           <Property Type="Int32" Name="FK_RateID" />
@@ -47181,6 +47341,7 @@
           <NavigationProperty Name="TB_ADM_Employee" Relationship="atACCORModel.FK_TB_ANI_SalesOrderHDR_TB_ADM_Employee" FromRole="SalesOrderHDR" ToRole="TB_ADM_Employee" />
           <NavigationProperty Name="TB_ADM_Employee1" Relationship="atACCORModel.FK_TB_ANI_SalesOrderHDR_TB_ADM_Employee1" FromRole="SalesOrderHDR" ToRole="TB_ADM_Employee" />
           <NavigationProperty Name="TB_ANI_VoucherHDR" Relationship="atACCORModel.FK_TB_ANI_SalesOrderHDR_TB_ANI_VoucherHDR" FromRole="SalesOrderHDR" ToRole="TB_ANI_VoucherHDR" />
+          <Property Name="RecordStatus" Type="Boolean" />
           </EntityType>
         <Association Name="FK_TB_ANI_SalesOrderHDR_TB_ADM_Agent">
           <End Type="atACCORModel.Agent" Role="Agent" Multiplicity="0..1" />
@@ -47442,7 +47603,7 @@
           <Property Type="Int32" Name="SlNo" />
           <Property Type="Int32" Name="FK_SalesEstimationHDRID" />
           <Property Type="Int32" Name="FK_ProductID" />
-          <Property Type="String" Name="ItemNote" MaxLength="500" FixedLength="false" Unicode="true" />
+          <Property Type="String" Name="ItemNote" MaxLength="4000" FixedLength="false" Unicode="true" />
           <Property Type="Int32" Name="FK_BatchID" />
           <Property Type="Int32" Name="FK_UnitID" />
           <Property Type="Int32" Name="FK_RateID" />
@@ -47601,6 +47762,7 @@
           <Property Name="SanctioningStatus" Type="Int16" />
           <NavigationProperty Name="TB_ANI_CostingSalesEstimationMapping" Relationship="atACCORModel.FK_TB_ANI_CostingSalesEstimationMapping_TB_ANI_SalesEstimationHDR" FromRole="SalesEstimationHDR" ToRole="TB_ANI_CostingSalesEstimationMapping" />
           <NavigationProperty Name="TB_ANI_VoucherHDR" Relationship="atACCORModel.FK_TB_ANI_SalesEstimationHDR_TB_ANI_VoucherHDR" FromRole="SalesEstimationHDR" ToRole="TB_ANI_VoucherHDR" />
+          <Property Name="RecordStatus" Type="Boolean" />
           </EntityType>
         <Association Name="FK_TB_ANI_SalesEstimationHDR_TB_ADM_Agent">
           <End Type="atACCORModel.Agent" Role="Agent" Multiplicity="0..1" />
@@ -47862,7 +48024,7 @@
           <Property Type="Int32" Name="SlNo" />
           <Property Type="Int32" Name="FK_DeliveryNoteHDRID" />
           <Property Type="Int32" Name="FK_ProductID" />
-          <Property Type="String" Name="ItemNote" MaxLength="500" FixedLength="false" Unicode="true" />
+          <Property Type="String" Name="ItemNote" MaxLength="4000" FixedLength="false" Unicode="true" />
           <Property Type="Int32" Name="FK_BatchID" />
           <Property Type="Int32" Name="FK_UnitID" />
           <Property Type="Int32" Name="FK_RateID" />
@@ -48287,7 +48449,7 @@
           <Property Type="Int32" Name="SlNo" />
           <Property Type="Int32" Name="FK_SalesReturnHDRID" />
           <Property Type="Int32" Name="FK_ProductID" />
-          <Property Type="String" Name="ItemNote" MaxLength="500" FixedLength="false" Unicode="true" />
+          <Property Type="String" Name="ItemNote" MaxLength="4000" FixedLength="false" Unicode="true" />
           <Property Type="Int32" Name="FK_BatchID" />
           <Property Type="Int32" Name="FK_UnitID" />
           <Property Type="Int32" Name="FK_RateID" />
@@ -53876,6 +54038,7 @@
           <NavigationProperty Name="TB_ANI_CreditNoteAnalysisDTL" Relationship="atACCORModel.FK_TB_ANI_CreditNoteAnalysisDTL_TB_ANI_CreditNoteHDR" FromRole="CreditNoteHDR" ToRole="TB_ANI_CreditNoteAnalysisDTL" />
           <Property Type="Int32" Name="FinancialPeriodID" />
           <NavigationProperty Name="TB_ANI_VoucherHDR" Relationship="atACCORModel.FK_TB_ANI_CreditNoteHDR_TB_ANI_VoucherHDR" FromRole="CreditNoteHDR" ToRole="TB_ANI_VoucherHDR" />
+          <Property Name="RecordStatus" Type="Boolean" />
         </EntityType>
         <Association Name="FK_TB_ANI_CreditNoteHDR_TB_ADM_CurrencyHDR">
           <End Type="atACCORModel.CurrencyHDR" Role="CurrencyHDR" Multiplicity="0..1" />
@@ -54047,6 +54210,7 @@
           <NavigationProperty Name="TB_ANI_DebitNoteAnalysisDTL" Relationship="atACCORModel.FK_TB_ANI_DebitNoteAnalysisDTL_TB_ANI_DebitNoteHDR" FromRole="DebitNoteHDR" ToRole="TB_ANI_DebitNoteAnalysisDTL" />
           <Property Type="Int32" Name="FinancialPeriodID" />
           <NavigationProperty Name="TB_ANI_VoucherHDR" Relationship="atACCORModel.FK_TB_ANI_DebitNoteHDR_TB_ANI_VoucherHDR" FromRole="DebitNoteHDR" ToRole="TB_ANI_VoucherHDR" />
+          <Property Name="RecordStatus" Type="Boolean" />
         </EntityType>
         <Association Name="FK_TB_ANI_DebitNoteHDR_TB_ADM_CurrencyHDR">
           <End Type="atACCORModel.CurrencyHDR" Role="CurrencyHDR" Multiplicity="0..1" />
@@ -55759,6 +55923,7 @@
           <NavigationProperty Name="TB_ANI_POSBundlingMapping" Relationship="atACCORModel.FK_TB_ANI_POSBundlingMapping_TB_ANI_BundlingHDR" FromRole="BundlingHDR" ToRole="TB_ANI_POSBundlingMapping" />
           <NavigationProperty Name="TB_ANI_SalesReturnBundlingMapping" Relationship="atACCORModel.FK_TB_ANI_SalesReturnBundlingMapping_TB_ANI_BundlingHDR" FromRole="BundlingHDR" ToRole="TB_ANI_SalesReturnBundlingMapping" />
           <NavigationProperty Name="TB_ANI_VoucherHDR" Relationship="atACCORModel.FK_TB_ANI_BundlingHDR_TB_ANI_VoucherHDR" FromRole="BundlingHDR" ToRole="TB_ANI_VoucherHDR" />
+          <Property Name="RecordStatus" Type="Boolean" />
         </EntityType>
         <Association Name="FK_TB_ANI_BundlingDTL_TB_ADM_MultiRate">
           <End Type="atACCORModel.MultiRate" Role="MultiRate" Multiplicity="0..1" />
@@ -61816,6 +61981,8 @@
           <NavigationProperty Name="TB_ANI_VoucherHDR" Relationship="atACCORModel.FK__TB_ANI_PO__FK_Sa__06D8BD46" FromRole="POSHDR" ToRole="TB_ANI_VoucherHDR" />
           <NavigationProperty Name="TB_ANI_VoucherHDR1" Relationship="atACCORModel.FK_TB_ANI_POSHDR_TB_ANI_VoucherHDR" FromRole="POSHDR" ToRole="TB_ANI_VoucherHDR" />
           <NavigationProperty Name="TB_ANI_VoucherHDR2" Relationship="atACCORModel.FK_TB_ANI_POSHDR_TB_ANI_VoucherHDR1" FromRole="POSHDR" ToRole="TB_ANI_VoucherHDR" />
+          <Property Name="FK_CardCommissionVoucherHDRID" Type="Int32" />
+          <NavigationProperty Name="TB_ANI_VoucherHDR11" Relationship="atACCORModel.FK_CardCommission_TB_ANI_POSHDR_TB_ANI_VoucherHDR" FromRole="POSHDR" ToRole="VoucherHDR" />
         </EntityType>
         <EntityType Name="SalesHDR">
           <Key>
@@ -61948,6 +62115,8 @@
           <NavigationProperty Name="TB_ANI_VoucherHDR2" Relationship="atACCORModel.FK__TB_ANI_Sa__FK_Pa__237F1D95" FromRole="SalesHDR" ToRole="TB_ANI_VoucherHDR" />
           <NavigationProperty Name="TB_ANI_VoucherHDR3" Relationship="atACCORModel.FK__TB_ANI_Sa__FK_Sa__05E4990D" FromRole="SalesHDR" ToRole="TB_ANI_VoucherHDR" />
           <NavigationProperty Name="TB_ANI_VoucherHDR4" Relationship="atACCORModel.FK_TB_ANI_SalesHDR_TB_ANI_VoucherHDR" FromRole="SalesHDR" ToRole="TB_ANI_VoucherHDR" />
+          <Property Name="FK_CardCommissionVoucherHDRID" Type="Int32" />
+          <NavigationProperty Name="TB_ANI_VoucherHDR41" Relationship="atACCORModel.FK_CardCommission_TB_ANI_SalesHDR_TB_ANI_VoucherHDR" FromRole="SalesHDR" ToRole="VoucherHDR" />
         </EntityType>
         <Association Name="FK_TB_ANI_POSHDR_TB_ADM_Agent">
           <End Type="atACCORModel.Agent" Role="Agent" Multiplicity="0..1" />
@@ -63025,6 +63194,7 @@
           <Property Type="DateTime" Name="InstrumentDate" Precision="3" />
           <NavigationProperty Name="TB_ANI_VoucherHDR" Relationship="atACCORModel.FK__TB_ANI_Co__FK_Fr__73B0DA39" FromRole="ContraVoucher" ToRole="TB_ANI_VoucherHDR" />
           <NavigationProperty Name="TB_ANI_VoucherHDR1" Relationship="atACCORModel.FK__TB_ANI_Co__FK_To__74A4FE72" FromRole="ContraVoucher" ToRole="TB_ANI_VoucherHDR" />
+          <Property Name="RecordStatus" Type="Boolean" />
         </EntityType>
         <Association Name="FK__TB_ANI_Co__FK_Cu__2F806F87">
           <End Type="atACCORModel.CurrencyHDR" Role="CurrencyHDR" Multiplicity="0..1" />
@@ -63467,7 +63637,7 @@
           <Property Name="SlNo" Type="Int32" />
           <Property Name="FK_PurchaseHDRID" Type="Int32" />
           <Property Name="FK_ProductID" Type="Int32" />
-          <Property Name="ItemNote" Type="String" MaxLength="500" FixedLength="false" Unicode="true" />
+          <Property Name="ItemNote" Type="String" MaxLength="4000" FixedLength="false" Unicode="true" />
           <Property Name="FK_BatchID" Type="Int32" />
           <Property Name="FK_UnitID" Type="Int32" />
           <Property Name="FK_RateID" Type="Int32" />
@@ -63555,7 +63725,7 @@
           <Property Name="SlNo" Type="Int32" />
           <Property Name="FK_SalesHDRID" Type="Int32" />
           <Property Name="FK_ProductID" Type="Int32" />
-          <Property Name="ItemNote" Type="String" MaxLength="500" FixedLength="false" Unicode="true" />
+          <Property Name="ItemNote" Type="String" MaxLength="4000" FixedLength="false" Unicode="true" />
           <Property Name="FK_BatchID" Type="Int32" />
           <Property Name="FK_UnitID" Type="Int32" />
           <Property Name="FK_RateID" Type="Int32" />
@@ -68449,6 +68619,8 @@
           <NavigationProperty Name="TB_PRS_AdvanceorLoanHDR" Relationship="atACCORModel.FK_TB_PRS_AdvanceorLoanHDR_TB_ANI_VoucherHDR" FromRole="TB_ANI_VoucherHDR" ToRole="AdvanceorLoanHDR" />
           <NavigationProperty Name="TB_PRS_SalaryPaymentHDR" Relationship="atACCORModel.FK_TB_PRS_SalaryPaymentHDR_TB_ANI_VoucherHDR" FromRole="TB_ANI_VoucherHDR" ToRole="SalaryPaymentHDR" />
           <NavigationProperty Name="TB_PRS_SalaryProcessingHDR" Relationship="atACCORModel.FK_TB_PRS_SalaryProcessingHDR_TB_ANI_VoucherHDR" FromRole="TB_ANI_VoucherHDR" ToRole="SalaryProcessingHDR" />
+          <NavigationProperty Name="TB_ANI_POSHDR11" Relationship="atACCORModel.FK_CardCommission_TB_ANI_POSHDR_TB_ANI_VoucherHDR" FromRole="VoucherHDR" ToRole="POSHDR" />
+          <NavigationProperty Name="TB_ANI_SalesHDR41" Relationship="atACCORModel.FK_CardCommission_TB_ANI_SalesHDR_TB_ANI_VoucherHDR" FromRole="VoucherHDR" ToRole="SalesHDR" />
         </EntityType>
         <Association Name="FK_TB_ANI_VoucherHDR_TB_ADM_CurrencyHDR">
           <End Type="atACCORModel.CurrencyHDR" Role="CurrencyHDR" Multiplicity="0..1" />
@@ -69429,6 +69601,98 @@
           <Property Name="ClientId" Type="String" MaxLength="1000" FixedLength="false" Unicode="false" />
           <Property Name="ClientSign" Type="String" MaxLength="1000" FixedLength="false" Unicode="false" />
         </EntityType>
+        <EntityType Name="PartyDocumentDTL">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="iVersion" Type="Int32" />
+          <Property Name="cAction" Type="String" MaxLength="10" FixedLength="true" Unicode="false" />
+          <Property Name="CreatedDate" Type="DateTime" Precision="3" />
+          <Property Name="ModifiedDate" Type="DateTime" Precision="3" />
+          <Property Name="ContextID" Type="Int32" />
+          <Property Name="LoginUserID" Type="Int32" />
+          <Property Name="LocationID" Type="Int32" />
+          <Property Name="FK_PartyID" Type="Int32" />
+          <Property Name="DocumentName" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="DocumentNo" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="Description" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="IssueDate" Type="DateTime" Precision="3" />
+          <Property Name="ExpiryDate" Type="DateTime" Precision="3" />
+          <Property Name="Attachment" Type="Binary" MaxLength="Max" FixedLength="false" />
+          <Property Name="Remarks" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+          <NavigationProperty Name="TB_ADM_Party" Relationship="atACCORModel.FK__TB_ADM_Pa__FK_Pa__41E7A1D7" FromRole="TB_ADM_PartyDocumentDTL" ToRole="Party" />
+        </EntityType>
+        <Association Name="FK__TB_ADM_Pa__FK_Pa__41E7A1D7">
+          <End Type="atACCORModel.Party" Role="Party" Multiplicity="0..1" />
+          <End Type="atACCORModel.PartyDocumentDTL" Role="TB_ADM_PartyDocumentDTL" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Party">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="TB_ADM_PartyDocumentDTL">
+              <PropertyRef Name="FK_PartyID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <EntityType Name="CompanyDocument">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="iVersion" Type="Int32" />
+          <Property Name="cAction" Type="String" MaxLength="10" FixedLength="true" Unicode="false" />
+          <Property Name="CreatedDate" Type="DateTime" Precision="3" />
+          <Property Name="ModifiedDate" Type="DateTime" Precision="3" />
+          <Property Name="ContextID" Type="Int32" />
+          <Property Name="LoginUserID" Type="Int32" />
+          <Property Name="LocationID" Type="Int32" />
+          <Property Name="DocumentType" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="DocumentName" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="DocumentNo" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="Description" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="IssueDate" Type="DateTime" Precision="3" />
+          <Property Name="ExpiryDate" Type="DateTime" Precision="3" />
+          <Property Name="Attachment" Type="Binary" MaxLength="Max" FixedLength="false" />
+          <Property Name="Remarks" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+        </EntityType>
+        <EntityType Name="DataTransferMapping">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="Int64" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="CreatedDate" Type="DateTime" Precision="3" />
+          <Property Name="TransactionTypeID" Type="Int32" />
+          <Property Name="ClientHostName" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+          <Property Name="FK_ClientTransactionID" Type="Int32" />
+          <Property Name="FK_ClientTransactionDTLID" Type="Int32" />
+          <Property Name="FK_ServerTransactionID" Type="Int32" />
+          <Property Name="FK_ServerTransactionDTLID" Type="Int32" />
+        </EntityType>
+        <Association Name="FK_CardCommission_TB_ANI_POSHDR_TB_ANI_VoucherHDR">
+          <End Type="atACCORModel.VoucherHDR" Role="VoucherHDR" Multiplicity="0..1" />
+          <End Type="atACCORModel.POSHDR" Role="POSHDR" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="VoucherHDR">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="POSHDR">
+              <PropertyRef Name="FK_CardCommissionVoucherHDRID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_CardCommission_TB_ANI_SalesHDR_TB_ANI_VoucherHDR">
+          <End Type="atACCORModel.VoucherHDR" Role="VoucherHDR" Multiplicity="0..1" />
+          <End Type="atACCORModel.SalesHDR" Role="SalesHDR" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="VoucherHDR">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="SalesHDR">
+              <PropertyRef Name="FK_CardCommissionVoucherHDRID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
         </Schema>
     </edmx:ConceptualModels>
     <!-- C-S mapping content -->
@@ -69536,6 +69800,7 @@
           <EntitySetMapping Name="MasterValues">
             <EntityTypeMapping TypeName="atACCORModel.MasterValue">
               <MappingFragment StoreEntitySet="TB_ADM_MasterValue">
+                <ScalarProperty Name="Value" ColumnName="Value" />
                 <ScalarProperty Name="ArabicName" ColumnName="ArabicName" />
                 <ScalarProperty Name="FK_MasterTypeID" ColumnName="FK_MasterTypeID" />
                 <ScalarProperty Name="isUserDefined" ColumnName="isUserDefined" />
@@ -69550,6 +69815,8 @@
             <EntityTypeMapping TypeName="atACCORModel.MasterValue">
               <ModificationFunctionMapping>
                 <InsertFunction FunctionName="atACCORModel.Store.spInsertMasterValue">
+                  <ScalarProperty Name="Value" ParameterName="Value" />
+                  <ScalarProperty Name="ArabicName" ParameterName="ArabicName" />
                   <ScalarProperty Name="FK_MasterTypeID" ParameterName="FK_MasterTypeID" />
                   <ScalarProperty Name="isUserDefined" ParameterName="isUserDefined" />
                   <ScalarProperty Name="Description" ParameterName="Description" />
@@ -69560,6 +69827,8 @@
                   <ResultBinding Name="id" ColumnName="ID" />
                 </InsertFunction>
                 <UpdateFunction FunctionName="atACCORModel.Store.spUpdateMasterValue">
+                  <ScalarProperty Name="Value" ParameterName="Value" Version="Current" />
+                  <ScalarProperty Name="ArabicName" ParameterName="ArabicName" Version="Current" />
                   <ScalarProperty Name="FK_MasterTypeID" ParameterName="FK_MasterTypeID" Version="Current" />
                   <ScalarProperty Name="isUserDefined" ParameterName="isUserDefined" Version="Current" />
                   <ScalarProperty Name="Description" ParameterName="Description" Version="Current" />
@@ -70461,6 +70730,7 @@
           <EntitySetMapping Name="OpeningBalanceHDRs">
             <EntityTypeMapping TypeName="atACCORModel.OpeningBalanceHDR">
               <MappingFragment StoreEntitySet="TB_ANI_OpeningBalanceHDR">
+                <ScalarProperty Name="RecordStatus" ColumnName="RecordStatus" />
                 <ScalarProperty Name="FinancialPeriodID" ColumnName="FinancialPeriodID" />
                 <ScalarProperty Name="Cancelled" ColumnName="Cancelled" />
                 <ScalarProperty Name="FK_VoucherHDRID" ColumnName="FK_VoucherHDRID" />
@@ -70714,6 +70984,7 @@
           <EntitySetMapping Name="JournalEntryHDRs">
             <EntityTypeMapping TypeName="atACCORModel.JournalEntryHDR">
               <MappingFragment StoreEntitySet="TB_ANI_JournalEntryHDR">
+                <ScalarProperty Name="RecordStatus" ColumnName="RecordStatus" />
                 <ScalarProperty Name="FinancialPeriodID" ColumnName="FinancialPeriodID" />
                 <ScalarProperty Name="Cancelled" ColumnName="Cancelled" />
                 <ScalarProperty Name="Remarks" ColumnName="Remarks" />
@@ -70980,6 +71251,7 @@
           <EntitySetMapping Name="EmployeeDTLs">
             <EntityTypeMapping TypeName="atACCORModel.EmployeeDTL">
               <MappingFragment StoreEntitySet="TB_ADM_EmployeeDTL">
+                <ScalarProperty Name="CreditLimit" ColumnName="CreditLimit" />
                 <ScalarProperty Name="SpouseName" ColumnName="SpouseName" />
                 <ScalarProperty Name="FatherName" ColumnName="FatherName" />
                 <ScalarProperty Name="FK_MaritalStatus" ColumnName="FK_MaritalStatus" />
@@ -71773,6 +72045,7 @@
           <EntitySetMapping Name="PurchaseOrderHDRs">
             <EntityTypeMapping TypeName="atACCORModel.PurchaseOrderHDR">
               <MappingFragment StoreEntitySet="TB_ANI_PurchaseOrderHDR">
+                <ScalarProperty Name="RecordStatus" ColumnName="RecordStatus" />
                 <ScalarProperty Name="SanctioningStatus" ColumnName="SanctioningStatus" />
                 <ScalarProperty Name="SanctioningLevel" ColumnName="SanctioningLevel" />
                 <ScalarProperty Name="FK_AgentID" ColumnName="FK_AgentID" />
@@ -72199,6 +72472,7 @@
           <EntitySetMapping Name="PurchaseEstimationHDRs">
             <EntityTypeMapping TypeName="atACCORModel.PurchaseEstimationHDR">
               <MappingFragment StoreEntitySet="TB_ANI_PurchaseEstimationHDR">
+                <ScalarProperty Name="RecordStatus" ColumnName="RecordStatus" />
                 <ScalarProperty Name="SanctioningStatus" ColumnName="SanctioningStatus" />
                 <ScalarProperty Name="SanctioningLevel" ColumnName="SanctioningLevel" />
                 <ScalarProperty Name="FK_AgentID" ColumnName="FK_AgentID" />
@@ -72625,6 +72899,7 @@
           <EntitySetMapping Name="MaterialReceiptHDRs">
             <EntityTypeMapping TypeName="atACCORModel.MaterialReceiptHDR">
               <MappingFragment StoreEntitySet="TB_ANI_MaterialReceiptHDR">
+                <ScalarProperty Name="RecordStatus" ColumnName="RecordStatus" />
                 <ScalarProperty Name="FK_AgentID" ColumnName="FK_AgentID" />
                 <ScalarProperty Name="FinancialPeriodID" ColumnName="FinancialPeriodID" />
                 <ScalarProperty Name="Attachment3" ColumnName="Attachment3" />
@@ -73285,6 +73560,7 @@
           <EntitySetMapping Name="OpeningStockHDRs">
             <EntityTypeMapping TypeName="atACCORModel.OpeningStockHDR">
               <MappingFragment StoreEntitySet="TB_ANI_OpeningStockHDR">
+                <ScalarProperty Name="RecordStatus" ColumnName="RecordStatus" />
                 <ScalarProperty Name="FinancialPeriodID" ColumnName="FinancialPeriodID" />
                 <ScalarProperty Name="Cancelled" ColumnName="Cancelled" />
                 <ScalarProperty Name="GrandTotal" ColumnName="GrandTotal" />
@@ -73522,6 +73798,7 @@
           <EntitySetMapping Name="ExcessHDRs">
             <EntityTypeMapping TypeName="atACCORModel.ExcessHDR">
               <MappingFragment StoreEntitySet="TB_ANI_ExcessHDR">
+                <ScalarProperty Name="RecordStatus" ColumnName="RecordStatus" />
                 <ScalarProperty Name="FinancialPeriodID" ColumnName="FinancialPeriodID" />
                 <ScalarProperty Name="Cancelled" ColumnName="Cancelled" />
                 <ScalarProperty Name="GrandTotal" ColumnName="GrandTotal" />
@@ -73711,6 +73988,7 @@
           <EntitySetMapping Name="DamageHDRs">
             <EntityTypeMapping TypeName="atACCORModel.DamageHDR">
               <MappingFragment StoreEntitySet="TB_ANI_DamageHDR">
+                <ScalarProperty Name="RecordStatus" ColumnName="RecordStatus" />
                 <ScalarProperty Name="FinancialPeriodID" ColumnName="FinancialPeriodID" />
                 <ScalarProperty Name="Cancelled" ColumnName="Cancelled" />
                 <ScalarProperty Name="GrandTotal" ColumnName="GrandTotal" />
@@ -73900,6 +74178,7 @@
           <EntitySetMapping Name="ShortageHDRs">
             <EntityTypeMapping TypeName="atACCORModel.ShortageHDR">
               <MappingFragment StoreEntitySet="TB_ANI_ShortageHDR">
+                <ScalarProperty Name="RecordStatus" ColumnName="RecordStatus" />
                 <ScalarProperty Name="FinancialPeriodID" ColumnName="FinancialPeriodID" />
                 <ScalarProperty Name="Cancelled" ColumnName="Cancelled" />
                 <ScalarProperty Name="GrandTotal" ColumnName="GrandTotal" />
@@ -74394,6 +74673,7 @@
           <EntitySetMapping Name="SalesOrderHDRs">
             <EntityTypeMapping TypeName="atACCORModel.SalesOrderHDR">
               <MappingFragment StoreEntitySet="TB_ANI_SalesOrderHDR">
+                <ScalarProperty Name="RecordStatus" ColumnName="RecordStatus" />
                 <ScalarProperty Name="VANSalesVoucherNo" ColumnName="VANSalesVoucherNo" />
                 <ScalarProperty Name="FinancialPeriodID" ColumnName="FinancialPeriodID" />
                 <ScalarProperty Name="Attachment3" ColumnName="Attachment3" />
@@ -74868,6 +75148,7 @@
           <EntitySetMapping Name="SalesEstimationHDRs">
             <EntityTypeMapping TypeName="atACCORModel.SalesEstimationHDR">
               <MappingFragment StoreEntitySet="TB_ANI_SalesEstimationHDR">
+                <ScalarProperty Name="RecordStatus" ColumnName="RecordStatus" />
                 <ScalarProperty Name="SanctioningStatus" ColumnName="SanctioningStatus" />
                 <ScalarProperty Name="SanctioningLevel" ColumnName="SanctioningLevel" />
                 <ScalarProperty Name="FinancialPeriodID" ColumnName="FinancialPeriodID" />
@@ -79897,6 +80178,7 @@
           <EntitySetMapping Name="CreditNoteHDRs">
             <EntityTypeMapping TypeName="atACCORModel.CreditNoteHDR">
               <MappingFragment StoreEntitySet="TB_ANI_CreditNoteHDR">
+                <ScalarProperty Name="RecordStatus" ColumnName="RecordStatus" />
                 <ScalarProperty Name="FinancialPeriodID" ColumnName="FinancialPeriodID" />
                 <ScalarProperty Name="FK_ForexVoucherHdrID" ColumnName="FK_ForexVoucherHdrID" />
                 <ScalarProperty Name="FK_VoucherHdrID" ColumnName="FK_VoucherHdrID" />
@@ -80077,6 +80359,7 @@
           <EntitySetMapping Name="DebitNoteHDRs">
             <EntityTypeMapping TypeName="atACCORModel.DebitNoteHDR">
               <MappingFragment StoreEntitySet="TB_ANI_DebitNoteHDR">
+                <ScalarProperty Name="RecordStatus" ColumnName="RecordStatus" />
                 <ScalarProperty Name="FinancialPeriodID" ColumnName="FinancialPeriodID" />
                 <ScalarProperty Name="FK_ForexVoucherHdrID" ColumnName="FK_ForexVoucherHdrID" />
                 <ScalarProperty Name="FK_VoucherHdrID" ColumnName="FK_VoucherHdrID" />
@@ -81320,6 +81603,7 @@
           <EntitySetMapping Name="BundlingHDRs">
             <EntityTypeMapping TypeName="atACCORModel.BundlingHDR">
               <MappingFragment StoreEntitySet="TB_ANI_BundlingHDR">
+                <ScalarProperty Name="RecordStatus" ColumnName="RecordStatus" />
                 <ScalarProperty Name="FinancialPeriodID" ColumnName="FinancialPeriodID" />
                 <ScalarProperty Name="Cancelled" ColumnName="Cancelled" />
                 <ScalarProperty Name="GrandTotal" ColumnName="GrandTotal" />
@@ -84462,6 +84746,7 @@
           <EntitySetMapping Name="POSHDRs">
             <EntityTypeMapping TypeName="atACCORModel.POSHDR">
               <MappingFragment StoreEntitySet="TB_ANI_POSHDR">
+                <ScalarProperty Name="FK_CardCommissionVoucherHDRID" ColumnName="FK_CardCommissionVoucherHDRID" />
                 <ScalarProperty Name="RoundNo" ColumnName="RoundNo" />
                 <ScalarProperty Name="Roundoff" ColumnName="Roundoff" />
                 <ScalarProperty Name="FK_Table" ColumnName="FK_Table" />
@@ -84532,6 +84817,7 @@
             <EntityTypeMapping TypeName="atACCORModel.POSHDR">
               <ModificationFunctionMapping>
                 <InsertFunction FunctionName="atACCORModel.Store.spInsertPOSHDR">
+                  <ScalarProperty Name="FK_CardCommissionVoucherHDRID" ParameterName="FK_CardCommissionVoucherHDRID" />
                   <ScalarProperty Name="RoundNo" ParameterName="RoundNo" />
                   <ScalarProperty Name="Roundoff" ParameterName="Roundoff" />
                   <ScalarProperty Name="FK_Table" ParameterName="FK_Table" />
@@ -84595,6 +84881,7 @@
                   <ResultBinding Name="id" ColumnName="id" />
                 </InsertFunction>
                 <UpdateFunction FunctionName="atACCORModel.Store.spUpdatePOSHDR">
+                  <ScalarProperty Name="FK_CardCommissionVoucherHDRID" ParameterName="FK_CardCommissionVoucherHDRID" Version="Current" />
                   <ScalarProperty Name="RoundNo" ParameterName="RoundNo" Version="Current" />
                   <ScalarProperty Name="Roundoff" ParameterName="Roundoff" Version="Current" />
                   <ScalarProperty Name="FK_Table" ParameterName="FK_Table" Version="Current" />
@@ -84666,6 +84953,7 @@
           <EntitySetMapping Name="SalesHDRs">
             <EntityTypeMapping TypeName="atACCORModel.SalesHDR">
               <MappingFragment StoreEntitySet="TB_ANI_SalesHDR">
+                <ScalarProperty Name="FK_CardCommissionVoucherHDRID" ColumnName="FK_CardCommissionVoucherHDRID" />
                 <ScalarProperty Name="RoundNo" ColumnName="RoundNo" />
                 <ScalarProperty Name="Roundoff" ColumnName="Roundoff" />
                 <ScalarProperty Name="Adjustment" ColumnName="Adjustment" />
@@ -84742,6 +85030,7 @@
             <EntityTypeMapping TypeName="atACCORModel.SalesHDR">
               <ModificationFunctionMapping>
                 <InsertFunction FunctionName="atACCORModel.Store.spInsertSalesHDR">
+                  <ScalarProperty Name="FK_CardCommissionVoucherHDRID" ParameterName="FK_CardCommissionVoucherHDRID" />
                   <ScalarProperty Name="RoundNo" ParameterName="RoundNo" />
                   <ScalarProperty Name="Roundoff" ParameterName="Roundoff" />
                   <ScalarProperty Name="Adjustment" ParameterName="Adjustment" />
@@ -84811,6 +85100,7 @@
                   <ResultBinding Name="id" ColumnName="id" />
                 </InsertFunction>
                 <UpdateFunction FunctionName="atACCORModel.Store.spUpdateSalesHDR">
+                  <ScalarProperty Name="FK_CardCommissionVoucherHDRID" ParameterName="FK_CardCommissionVoucherHDRID" Version="Current" />
                   <ScalarProperty Name="RoundNo" ParameterName="RoundNo" Version="Current" />
                   <ScalarProperty Name="Roundoff" ParameterName="Roundoff" Version="Current" />
                   <ScalarProperty Name="Adjustment" ParameterName="Adjustment" Version="Current" />
@@ -84945,6 +85235,7 @@
           <EntitySetMapping Name="ContraVouchers">
             <EntityTypeMapping TypeName="atACCORModel.ContraVoucher">
               <MappingFragment StoreEntitySet="TB_ANI_ContraVoucher">
+                <ScalarProperty Name="RecordStatus" ColumnName="RecordStatus" />
                 <ScalarProperty Name="InstrumentDate" ColumnName="InstrumentDate" />
                 <ScalarProperty Name="InstrumentNo" ColumnName="InstrumentNo" />
                 <ScalarProperty Name="ExRate" ColumnName="ExRate" />
@@ -86885,6 +87176,64 @@
               </MappingFragment>
             </EntityTypeMapping>
           </EntitySetMapping>
+          <EntitySetMapping Name="PartyDocumentDTLs">
+            <EntityTypeMapping TypeName="atACCORModel.PartyDocumentDTL">
+              <MappingFragment StoreEntitySet="TB_ADM_PartyDocumentDTL">
+                <ScalarProperty Name="Remarks" ColumnName="Remarks" />
+                <ScalarProperty Name="Attachment" ColumnName="Attachment" />
+                <ScalarProperty Name="ExpiryDate" ColumnName="ExpiryDate" />
+                <ScalarProperty Name="IssueDate" ColumnName="IssueDate" />
+                <ScalarProperty Name="Description" ColumnName="Description" />
+                <ScalarProperty Name="DocumentNo" ColumnName="DocumentNo" />
+                <ScalarProperty Name="DocumentName" ColumnName="DocumentName" />
+                <ScalarProperty Name="FK_PartyID" ColumnName="FK_PartyID" />
+                <ScalarProperty Name="LocationID" ColumnName="LocationID" />
+                <ScalarProperty Name="LoginUserID" ColumnName="LoginUserID" />
+                <ScalarProperty Name="ContextID" ColumnName="ContextID" />
+                <ScalarProperty Name="ModifiedDate" ColumnName="ModifiedDate" />
+                <ScalarProperty Name="CreatedDate" ColumnName="CreatedDate" />
+                <ScalarProperty Name="cAction" ColumnName="cAction" />
+                <ScalarProperty Name="iVersion" ColumnName="iVersion" />
+                <ScalarProperty Name="id" ColumnName="id" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="CompanyDocuments">
+            <EntityTypeMapping TypeName="atACCORModel.CompanyDocument">
+              <MappingFragment StoreEntitySet="TB_ADM_CompanyDocument">
+                <ScalarProperty Name="Remarks" ColumnName="Remarks" />
+                <ScalarProperty Name="Attachment" ColumnName="Attachment" />
+                <ScalarProperty Name="ExpiryDate" ColumnName="ExpiryDate" />
+                <ScalarProperty Name="IssueDate" ColumnName="IssueDate" />
+                <ScalarProperty Name="Description" ColumnName="Description" />
+                <ScalarProperty Name="DocumentNo" ColumnName="DocumentNo" />
+                <ScalarProperty Name="DocumentName" ColumnName="DocumentName" />
+                <ScalarProperty Name="DocumentType" ColumnName="DocumentType" />
+                <ScalarProperty Name="LocationID" ColumnName="LocationID" />
+                <ScalarProperty Name="LoginUserID" ColumnName="LoginUserID" />
+                <ScalarProperty Name="ContextID" ColumnName="ContextID" />
+                <ScalarProperty Name="ModifiedDate" ColumnName="ModifiedDate" />
+                <ScalarProperty Name="CreatedDate" ColumnName="CreatedDate" />
+                <ScalarProperty Name="cAction" ColumnName="cAction" />
+                <ScalarProperty Name="iVersion" ColumnName="iVersion" />
+                <ScalarProperty Name="id" ColumnName="id" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="DataTransferMappings">
+            <EntityTypeMapping TypeName="atACCORModel.DataTransferMapping">
+              <MappingFragment StoreEntitySet="TB_ADM_DataTransferMapping">
+                <ScalarProperty Name="FK_ServerTransactionDTLID" ColumnName="FK_ServerTransactionDTLID" />
+                <ScalarProperty Name="FK_ServerTransactionID" ColumnName="FK_ServerTransactionID" />
+                <ScalarProperty Name="FK_ClientTransactionDTLID" ColumnName="FK_ClientTransactionDTLID" />
+                <ScalarProperty Name="FK_ClientTransactionID" ColumnName="FK_ClientTransactionID" />
+                <ScalarProperty Name="ClientHostName" ColumnName="ClientHostName" />
+                <ScalarProperty Name="TransactionTypeID" ColumnName="TransactionTypeID" />
+                <ScalarProperty Name="CreatedDate" ColumnName="CreatedDate" />
+                <ScalarProperty Name="id" ColumnName="id" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
         </EntityContainerMapping>
       </Mapping>
     </edmx:Mappings>
@@ -86901,7 +87250,7 @@
         <edmx:DesignerProperty Name="ValidateOnBuild" Value="true" />
         <edmx:DesignerProperty Name="EnablePluralization" Value="True" />
         <edmx:DesignerProperty Name="IncludeForeignKeysInModel" Value="True" />
-        <edmx:DesignerProperty Name="UseLegacyProvider" Value="True" />
+        <edmx:DesignerProperty Name="UseLegacyProvider" Value="False" />
       </edmx:DesignerInfoPropertySet>
     </edmx:Options>
     <!-- Diagram content (shape and connector positions) -->

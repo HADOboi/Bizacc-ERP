@@ -546,7 +546,7 @@ namespace atACC.ANI.Transactions
             if (VATSlab != null)
             {
                 bankVoucherDTL.VATPercentage = VATSlab.Value;
-                bankVoucherDTL.VATAmount = dcTaxableAmount * bankVoucherDTL.VATPercentage / 100;
+                bankVoucherDTL.VATAmount = (dcTaxableAmount * bankVoucherDTL.VATPercentage / 100).ToRoundNo();
                 bankVoucherDTL.NetAmount = bankVoucherDTL.NetAmount + bankVoucherDTL.VATAmount;
             }
             if (GSTSlab != null)

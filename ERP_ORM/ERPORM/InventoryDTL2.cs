@@ -31,7 +31,8 @@ namespace atACCORM
 
         string SerialNumbers { get; set; }
         string ItemNote { get; set; }
-
-        
+        string TextilesBarcode { get; set; }
+        decimal? SalesQty { get; set; }
+        decimal? SalesAmount { get; set; }
     }
 }

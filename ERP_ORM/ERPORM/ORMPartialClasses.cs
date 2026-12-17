@@ -32,6 +32,9 @@ namespace atACCORM
         public string SerialNumbers { get ; set ; }
         public string ItemNote { get ; set ; }
         public int? FK_DepoBranchID { get; set; }
+        public string TextilesBarcode { get; set; }
+        public decimal? SalesQty { get; set; }
+        public decimal? SalesAmount { get; set; }
     }
     public partial class BundleComponentHDR : IInventoryDTL2
     {
@@ -54,6 +57,9 @@ namespace atACCORM
         public string SerialNumbers { get ; set ; }
         public string ItemNote { get ; set ; }
         public int? FK_DepoBranchID { get; set; }
+        public string TextilesBarcode { get; set; }
+        public decimal? SalesQty { get; set; }
+        public decimal? SalesAmount { get; set; }
     }
 
     public partial class WacDTL
@@ -82,6 +88,9 @@ namespace atACCORM
         public string SerialNumbers { get; set; }
         public string OtherUnit { get; set; }
         public int? FK_DepoBranchID { get; set; }
+        public string TextilesBarcode { get; set; }
+        public decimal? SalesQty { get; set; }
+        public decimal? SalesAmount { get; set; }
     }
     public partial class ItemwiseInsurance
     {
@@ -103,6 +112,9 @@ namespace atACCORM
         public string SerialNumbers { get; set; }
         public string OtherUnit { get; set; }
         public int? FK_DepoBranchID { get; set; }
+        public string TextilesBarcode { get; set; }
+        public decimal? SalesQty { get; set; }
+        public decimal? SalesAmount { get; set; }
     }
     public partial class ServiceDepartmentSalesInvoiceDTL
     {
@@ -125,6 +137,9 @@ namespace atACCORM
         public string SerialNumbers { get; set; }
         public string OtherUnit { get; set; }
         public int? FK_DepoBranchID { get; set; }
+        public string TextilesBarcode { get; set; }
+        public decimal? SalesQty { get; set; }
+        public decimal? SalesAmount { get; set; }
     }
 	public partial class DamageDTL : IInventoryDTL2
     {
@@ -139,6 +154,9 @@ namespace atACCORM
         public string SerialNumbers { get; set; }
         public string OtherUnit { get; set; }
         public int? FK_DepoBranchID { get; set; }
+        public string TextilesBarcode { get; set; }
+        public decimal? SalesQty { get; set; }
+        public decimal? SalesAmount { get; set; }
     }
     public partial class MaterialIssueDTL : IInventoryDTL2
     {
@@ -153,6 +171,9 @@ namespace atACCORM
         public string SerialNumbers { get; set; }
         public string OtherUnit { get; set; }
         public int? FK_DepoBranchID { get; set; }
+        public string TextilesBarcode { get; set; }
+        public decimal? SalesQty { get; set; }
+        public decimal? SalesAmount { get; set; }
     }
     public partial class PurchaseDTL : IInventoryDTL, IInventoryDTL2, IInventoryDTL3
     {
@@ -180,6 +201,9 @@ namespace atACCORM
         public decimal? InclAddnlAmount { get; set; }
         public string OtherUnit { get; set; }
         public int? FK_DepoBranchID { get; set; }
+        public string TextilesBarcode { get; set; }
+        public decimal? SalesQty { get; set; }
+        public decimal? SalesAmount { get; set; }
     }
 	public partial class ServicePurchaseDTL : IServiceDTL
     {
@@ -244,6 +268,9 @@ namespace atACCORM
         public int? ProjectID { get; set; }
         public decimal? Profit { get; set; }
         public List<ExpressionValueDTL> ExpressionValues { get; set; }
+        public string TextilesBarcode { get; set; }
+        public decimal? SalesQty { get; set; }
+        public decimal? SalesAmount { get; set; }
     }
     public partial class POSDTL : IInventoryDTL, IInventoryDTL2
     {
@@ -260,6 +287,9 @@ namespace atACCORM
         public decimal? Discount2Perc { get; set; }
         public decimal? SalesmanCommision { get; set; }
         public int? FK_DepoBranchID { get; set; }
+        public string TextilesBarcode { get; set; }
+        public decimal? SalesQty { get; set; }
+        public decimal? SalesAmount { get; set; }
     }
     public partial class CounterSalesDTL : IInventoryDTL, IInventoryDTL2
     {
@@ -275,6 +305,9 @@ namespace atACCORM
         public decimal? Discount2Perc { get; set; }
         public string OtherUnit { get; set; }
         public int? FK_DepoBranchID { get; set; }
+        public string TextilesBarcode { get; set; }
+        public decimal? SalesQty { get; set; }
+        public decimal? SalesAmount { get; set; }
     }
     public partial class FloorSalesDTL : IInventoryDTL, IInventoryDTL2
     {
@@ -290,6 +323,9 @@ namespace atACCORM
         public decimal? Discount2Perc { get; set; }
         public string OtherUnit { get; set; }
         public int? FK_DepoBranchID { get; set; }
+        public string TextilesBarcode { get; set; }
+        public decimal? SalesQty { get; set; }
+        public decimal? SalesAmount { get; set; }
     }
     public partial class SalesOrderDTL : IInventoryDTL, IInventoryDTL2, IUserTypeDTL
     {
@@ -306,6 +342,9 @@ namespace atACCORM
         public string OtherUnit { get; set; }
         public int? FK_DepoBranchID { get; set; }
         public List<ExpressionValueDTL> ExpressionValues { get; set; }
+        public string TextilesBarcode { get; set; }
+        public decimal? SalesQty { get; set; }
+        public decimal? SalesAmount { get; set; }
     }
     public partial class SalesEstimationDTL : IInventoryDTL, IInventoryDTL2
     {
@@ -322,6 +361,9 @@ namespace atACCORM
         public int? SalesCostingDTLID { get; set; }
         public int? FK_DepoBranchID { get; set; }
         public List<ExpressionValueDTL> ExpressionValues { get; set; }
+        public string TextilesBarcode { get; set; }
+        public decimal? SalesQty { get; set; }
+        public decimal? SalesAmount { get; set; }
     }
     public partial class SalesCostingDTL : IInventoryDTL, IInventoryDTL2
     {
@@ -335,6 +377,9 @@ namespace atACCORM
         public decimal? Discount2Perc { get; set; }
         public string OtherUnit { get; set; }
         public int? FK_DepoBranchID { get; set; }
+        public string TextilesBarcode { get; set; }
+        public decimal? SalesQty { get; set; }
+        public decimal? SalesAmount { get; set; }
     }
     public partial class SalesPackingProductDTL : IInventoryDTL2
     {
@@ -355,6 +400,9 @@ namespace atACCORM
         public decimal? InclusiveRate { get; set; }
         public decimal? TaxableAmount { get; set; }
         public int? FK_DepoBranchID { get; set; }
+        public string TextilesBarcode { get; set; }
+        public decimal? SalesQty { get; set; }
+        public decimal? SalesAmount { get; set; }
 
     }
     public partial class DeliveryNoteDTL : IInventoryDTL, IInventoryDTL2
@@ -375,6 +423,9 @@ namespace atACCORM
         public decimal? Discount2Perc { get; set; }
         public string OtherUnit { get; set; }
         public List<ExpressionValueDTL> ExpressionValues { get; set; }
+        public string TextilesBarcode { get; set; }
+        public decimal? SalesQty { get; set; }
+        public decimal? SalesAmount { get; set; }
     }
     public partial class PurchaseReturnDTL : IInventoryDTL, IInventoryDTL2
     {
@@ -390,6 +441,9 @@ namespace atACCORM
         public decimal? InclAddnlAmount { get; set; }
         public string OtherUnit { get; set; }
         public int? FK_DepoBranchID { get; set; }
+        public string TextilesBarcode { get; set; }
+        public decimal? SalesQty { get; set; }
+        public decimal? SalesAmount { get; set; }
     }
     public partial class SalesReturnDTL : IInventoryDTL, IInventoryDTL2
     {
@@ -405,6 +459,9 @@ namespace atACCORM
         public string SerialNumbers { get; set; }
         public string OtherUnit { get; set; }
         public List<ExpressionValueDTL> ExpressionValues { get; set; }
+        public string TextilesBarcode { get; set; }
+        public decimal? SalesQty { get; set; }
+        public decimal? SalesAmount { get; set; }
     }
     public partial class PurchaseOrderDTL : IInventoryDTL, IInventoryDTL2
     {
@@ -422,6 +479,9 @@ namespace atACCORM
         public decimal? Discount2Perc { get; set; }
         public string OtherUnit { get; set; }
         public int? FK_DepoBranchID { get; set; }
+        public string TextilesBarcode { get; set; }
+        public decimal? SalesQty { get; set; }
+        public decimal? SalesAmount { get; set; }
     }
     public partial class PurchaseEstimationDTL : IInventoryDTL, IInventoryDTL2
     {
@@ -437,6 +497,9 @@ namespace atACCORM
         public decimal? Discount2Perc { get; set; }
         public string OtherUnit { get; set; }
         public int? FK_DepoBranchID { get; set; }
+        public string TextilesBarcode { get; set; }
+        public decimal? SalesQty { get; set; }
+        public decimal? SalesAmount { get; set; }
     }
     public partial class MaterialReceiptDTL : IInventoryDTL, IInventoryDTL2, IInventoryDTL3
     {
@@ -458,6 +521,9 @@ namespace atACCORM
         public decimal? Discount2Perc { get; set; }
         public string OtherUnit { get; set; }
         public int? FK_DepoBranchID { get; set; }
+        public string TextilesBarcode { get; set; }
+        public decimal? SalesQty { get; set; }
+        public decimal? SalesAmount { get; set; }
     }
 	public partial class StockTransferDTL : IInventoryDTL2
 	{
@@ -473,6 +539,9 @@ namespace atACCORM
         public string SerialNumbers { get; set; }
         public string OtherUnit { get; set; }
         public int? FK_DepoBranchID { get; set; }
+        public string TextilesBarcode { get; set; }
+        public decimal? SalesQty { get; set; }
+        public decimal? SalesAmount { get; set; }
     }
 	public partial class StockReceiveDTL : IInventoryDTL2
 	{
@@ -488,6 +557,9 @@ namespace atACCORM
         public string SerialNumbers { get; set; }
         public string OtherUnit { get; set; }
         public int? FK_DepoBranchID { get; set; }
+        public string TextilesBarcode { get; set; }
+        public decimal? SalesQty { get; set; }
+        public decimal? SalesAmount { get; set; }
     }
 	public partial class BundlingHDR : IInventoryDTL2
 	{
@@ -503,6 +575,9 @@ namespace atACCORM
         public string SerialNumbers { get; set; }
         public string ItemNote { get; set; }
         public string OtherUnit { get; set; }
+        public string TextilesBarcode { get; set; }
+        public decimal? SalesQty { get; set; }
+        public decimal? SalesAmount { get; set; }
     }
 	public partial class BundlingDTL : IInventoryDTL2
 	{
@@ -519,6 +594,9 @@ namespace atACCORM
         public string ItemNote { get; set; }
         public string OtherUnit { get; set; }
         public int? FK_DepoBranchID { get; set; }
+        public string TextilesBarcode { get; set; }
+        public decimal? SalesQty { get; set; }
+        public decimal? SalesAmount { get; set; }
     }
 	public partial class ProductOpeningStock : IInventoryDTL2, IInventoryHDR
 	{
@@ -535,6 +613,9 @@ namespace atACCORM
         public string SerialNumbers { get; set; }
         public string VoucherNo { get; set; }
         public string ItemNote { get; set; }
+        public string TextilesBarcode { get; set; }
+        public decimal? SalesQty { get; set; }
+        public decimal? SalesAmount { get; set; }
     }
  
 
@@ -567,6 +648,9 @@ namespace atACCORM
         public DateTime? ExpiryDate { get; set; }
         public decimal? StickerQty { get; set; }
         public int? FK_DepoBranchID { get; set; }
+        public string TextilesBarcode { get; set; }
+        public decimal? SalesQty { get; set; }
+        public decimal? SalesAmount { get; set; }
     }
     public partial class PurchaseOrderHDR :IInventoryHDR
     {

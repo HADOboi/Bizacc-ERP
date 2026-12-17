@@ -157,7 +157,7 @@ namespace atACCFramework.ReportBases
                     if (!PreviewClickArgs.blnFromPOS)
                     {
                         rptV.ShowReport(PreviewClickArgs.ReportPath, PreviewClickArgs.DataSource, PreviewClickArgs.reportParameters);
-                        //atACC.UI.NewDash.CreateNewPage(rptV);
+                        atACC.UI.NewDash.CreateNewPage(rptV);
                     }
                     else
                     {

@@ -28,7 +28,10 @@
         /// </summary>
         private void InitializeComponent()
         {
+            this.components = new System.ComponentModel.Container();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(PartyView));
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle3 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle4 = new System.Windows.Forms.DataGridViewCellStyle();
             this.lblEmail = new atACCFramework.UserControls.atLabel();
             this.lblMobileNumber = new atACCFramework.UserControls.atLabel();
             this.lblTelephone = new atACCFramework.UserControls.atLabel();
@@ -199,6 +202,31 @@
             this.btnMeasurements = new System.Windows.Forms.Button();
             this.btnSelected = new atACCFramework.UserControls.atGradientPanel();
             this.pnlTabContain = new atACCFramework.UserControls.atPanel();
+            this.btnDocuments = new System.Windows.Forms.Button();
+            this.tabDocuments = new System.Windows.Forms.TabPage();
+            this.gvDocuments = new atACCFramework.UserControls.atGridView();
+            this.ColEmpDocId = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.ColEmpDocName = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.ColEmpDocNo = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.ColEmpDocDesc = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.ColEmpDocIssueDate = new atACCFramework.UserControls.CalendarColumn();
+            this.ColEmpDocExpDate = new atACCFramework.UserControls.CalendarColumn();
+            this.ColEmpDocRemarks = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.txtDocumentNo = new atACCFramework.UserControls.TextBoxExt();
+            this.afDocAttach = new atACCFramework.UserControls.atAttachFrame();
+            this.btnDocAdd = new atACCFramework.UserControls.atButton();
+            this.lblDocRemarks = new atACCFramework.UserControls.atLabel();
+            this.lblDocumentName = new atACCFramework.UserControls.atLabel();
+            this.lblDocumentNo = new atACCFramework.UserControls.atLabel();
+            this.dtDocExpiryDate = new atACCFramework.UserControls.atDateTimePicker();
+            this.lblDocDescription = new atACCFramework.UserControls.atLabel();
+            this.dtDocIssueDate = new atACCFramework.UserControls.atDateTimePicker();
+            this.txtDocumentName = new atACCFramework.UserControls.TextBoxExt();
+            this.lblDocExpiryDate = new atACCFramework.UserControls.atLabel();
+            this.txtDocDescription = new atACCFramework.UserControls.TextBoxExt();
+            this.lblDocIssueDate = new atACCFramework.UserControls.atLabel();
+            this.txtDocRemarks = new atACCFramework.UserControls.TextBoxExt();
+            this.bindDocuments = new System.Windows.Forms.BindingSource(this.components);
             ((System.ComponentModel.ISupportInitialize)(this.errProvider)).BeginInit();
             this.tabParty.SuspendLayout();
             this.tabContactDetails.SuspendLayout();
@@ -213,111 +241,80 @@
             this.pnlMain.SuspendLayout();
             this.pnlOptionalBar.SuspendLayout();
             this.pnlTabContain.SuspendLayout();
+            this.tabDocuments.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.gvDocuments)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.bindDocuments)).BeginInit();
             this.SuspendLayout();
-            // 
-            // errProvider
-            // 
-            resources.ApplyResources(this.errProvider, "errProvider");
             // 
             // panel1
             // 
             resources.ApplyResources(this.panel1, "panel1");
-            this.errProvider.SetError(this.panel1, resources.GetString("panel1.Error"));
-            this.errProvider.SetIconAlignment(this.panel1, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("panel1.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.panel1, ((int)(resources.GetObject("panel1.IconPadding"))));
             // 
             // pnlHeader2
             // 
             resources.ApplyResources(this.pnlHeader2, "pnlHeader2");
-            this.errProvider.SetError(this.pnlHeader2, resources.GetString("pnlHeader2.Error"));
-            this.errProvider.SetIconAlignment(this.pnlHeader2, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("pnlHeader2.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.pnlHeader2, ((int)(resources.GetObject("pnlHeader2.IconPadding"))));
             // 
             // lblEmail
             // 
-            resources.ApplyResources(this.lblEmail, "lblEmail");
             this.lblEmail.Editable = false;
             this.lblEmail.Edited = false;
-            this.errProvider.SetError(this.lblEmail, resources.GetString("lblEmail.Error"));
-            this.errProvider.SetIconAlignment(this.lblEmail, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("lblEmail.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.lblEmail, ((int)(resources.GetObject("lblEmail.IconPadding"))));
+            resources.ApplyResources(this.lblEmail, "lblEmail");
             this.lblEmail.Name = "lblEmail";
             this.lblEmail.RequiredField = false;
             // 
             // lblMobileNumber
             // 
-            resources.ApplyResources(this.lblMobileNumber, "lblMobileNumber");
             this.lblMobileNumber.Editable = false;
             this.lblMobileNumber.Edited = false;
-            this.errProvider.SetError(this.lblMobileNumber, resources.GetString("lblMobileNumber.Error"));
-            this.errProvider.SetIconAlignment(this.lblMobileNumber, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("lblMobileNumber.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.lblMobileNumber, ((int)(resources.GetObject("lblMobileNumber.IconPadding"))));
+            resources.ApplyResources(this.lblMobileNumber, "lblMobileNumber");
             this.lblMobileNumber.Name = "lblMobileNumber";
             this.lblMobileNumber.RequiredField = false;
             // 
             // lblTelephone
             // 
-            resources.ApplyResources(this.lblTelephone, "lblTelephone");
             this.lblTelephone.Editable = false;
             this.lblTelephone.Edited = false;
-            this.errProvider.SetError(this.lblTelephone, resources.GetString("lblTelephone.Error"));
-            this.errProvider.SetIconAlignment(this.lblTelephone, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("lblTelephone.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.lblTelephone, ((int)(resources.GetObject("lblTelephone.IconPadding"))));
+            resources.ApplyResources(this.lblTelephone, "lblTelephone");
             this.lblTelephone.Name = "lblTelephone";
             this.lblTelephone.RequiredField = false;
             // 
             // lblPostalCode
             // 
-            resources.ApplyResources(this.lblPostalCode, "lblPostalCode");
             this.lblPostalCode.Editable = false;
             this.lblPostalCode.Edited = false;
-            this.errProvider.SetError(this.lblPostalCode, resources.GetString("lblPostalCode.Error"));
-            this.errProvider.SetIconAlignment(this.lblPostalCode, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("lblPostalCode.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.lblPostalCode, ((int)(resources.GetObject("lblPostalCode.IconPadding"))));
+            resources.ApplyResources(this.lblPostalCode, "lblPostalCode");
             this.lblPostalCode.Name = "lblPostalCode";
             this.lblPostalCode.RequiredField = false;
             // 
             // lblCity
             // 
-            resources.ApplyResources(this.lblCity, "lblCity");
             this.lblCity.Editable = false;
             this.lblCity.Edited = false;
-            this.errProvider.SetError(this.lblCity, resources.GetString("lblCity.Error"));
-            this.errProvider.SetIconAlignment(this.lblCity, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("lblCity.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.lblCity, ((int)(resources.GetObject("lblCity.IconPadding"))));
+            resources.ApplyResources(this.lblCity, "lblCity");
             this.lblCity.Name = "lblCity";
             this.lblCity.RequiredField = false;
             // 
             // lblAddress3
             // 
-            resources.ApplyResources(this.lblAddress3, "lblAddress3");
             this.lblAddress3.Editable = false;
             this.lblAddress3.Edited = false;
-            this.errProvider.SetError(this.lblAddress3, resources.GetString("lblAddress3.Error"));
-            this.errProvider.SetIconAlignment(this.lblAddress3, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("lblAddress3.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.lblAddress3, ((int)(resources.GetObject("lblAddress3.IconPadding"))));
+            resources.ApplyResources(this.lblAddress3, "lblAddress3");
             this.lblAddress3.Name = "lblAddress3";
             this.lblAddress3.RequiredField = false;
             // 
             // lblAddress2
             // 
-            resources.ApplyResources(this.lblAddress2, "lblAddress2");
             this.lblAddress2.Editable = false;
             this.lblAddress2.Edited = false;
-            this.errProvider.SetError(this.lblAddress2, resources.GetString("lblAddress2.Error"));
-            this.errProvider.SetIconAlignment(this.lblAddress2, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("lblAddress2.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.lblAddress2, ((int)(resources.GetObject("lblAddress2.IconPadding"))));
+            resources.ApplyResources(this.lblAddress2, "lblAddress2");
             this.lblAddress2.Name = "lblAddress2";
             this.lblAddress2.RequiredField = false;
             // 
             // lblAddress1
             // 
-            resources.ApplyResources(this.lblAddress1, "lblAddress1");
             this.lblAddress1.Editable = false;
             this.lblAddress1.Edited = false;
-            this.errProvider.SetError(this.lblAddress1, resources.GetString("lblAddress1.Error"));
-            this.errProvider.SetIconAlignment(this.lblAddress1, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("lblAddress1.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.lblAddress1, ((int)(resources.GetObject("lblAddress1.IconPadding"))));
+            resources.ApplyResources(this.lblAddress1, "lblAddress1");
             this.lblAddress1.Name = "lblAddress1";
             this.lblAddress1.RequiredField = false;
             // 
@@ -326,10 +323,7 @@
             resources.ApplyResources(this.txtEmail, "txtEmail");
             this.txtEmail.BackColor = System.Drawing.SystemColors.Window;
             this.txtEmail.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.errProvider.SetError(this.txtEmail, resources.GetString("txtEmail.Error"));
             this.txtEmail.Format = null;
-            this.errProvider.SetIconAlignment(this.txtEmail, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("txtEmail.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.txtEmail, ((int)(resources.GetObject("txtEmail.IconPadding"))));
             this.txtEmail.isAllowNegative = false;
             this.txtEmail.isAllowSpecialChar = false;
             this.txtEmail.isNumbersOnly = false;
@@ -354,10 +348,7 @@
             resources.ApplyResources(this.txtMobile, "txtMobile");
             this.txtMobile.BackColor = System.Drawing.SystemColors.Window;
             this.txtMobile.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.errProvider.SetError(this.txtMobile, resources.GetString("txtMobile.Error"));
             this.txtMobile.Format = null;
-            this.errProvider.SetIconAlignment(this.txtMobile, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("txtMobile.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.txtMobile, ((int)(resources.GetObject("txtMobile.IconPadding"))));
             this.txtMobile.isAllowNegative = false;
             this.txtMobile.isAllowSpecialChar = true;
             this.txtMobile.isNumbersOnly = false;
@@ -381,10 +372,7 @@
             resources.ApplyResources(this.txtTelephone, "txtTelephone");
             this.txtTelephone.BackColor = System.Drawing.SystemColors.Window;
             this.txtTelephone.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.errProvider.SetError(this.txtTelephone, resources.GetString("txtTelephone.Error"));
             this.txtTelephone.Format = null;
-            this.errProvider.SetIconAlignment(this.txtTelephone, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("txtTelephone.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.txtTelephone, ((int)(resources.GetObject("txtTelephone.IconPadding"))));
             this.txtTelephone.isAllowNegative = false;
             this.txtTelephone.isAllowSpecialChar = true;
             this.txtTelephone.isNumbersOnly = false;
@@ -408,10 +396,7 @@
             resources.ApplyResources(this.txtPostalcode, "txtPostalcode");
             this.txtPostalcode.BackColor = System.Drawing.SystemColors.Window;
             this.txtPostalcode.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.errProvider.SetError(this.txtPostalcode, resources.GetString("txtPostalcode.Error"));
             this.txtPostalcode.Format = null;
-            this.errProvider.SetIconAlignment(this.txtPostalcode, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("txtPostalcode.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.txtPostalcode, ((int)(resources.GetObject("txtPostalcode.IconPadding"))));
             this.txtPostalcode.isAllowNegative = false;
             this.txtPostalcode.isAllowSpecialChar = true;
             this.txtPostalcode.isNumbersOnly = false;
@@ -435,10 +420,7 @@
             resources.ApplyResources(this.txtCity, "txtCity");
             this.txtCity.BackColor = System.Drawing.SystemColors.Window;
             this.txtCity.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.errProvider.SetError(this.txtCity, resources.GetString("txtCity.Error"));
             this.txtCity.Format = null;
-            this.errProvider.SetIconAlignment(this.txtCity, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("txtCity.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.txtCity, ((int)(resources.GetObject("txtCity.IconPadding"))));
             this.txtCity.isAllowNegative = false;
             this.txtCity.isAllowSpecialChar = false;
             this.txtCity.isNumbersOnly = false;
@@ -462,10 +444,7 @@
             resources.ApplyResources(this.txtAdd3, "txtAdd3");
             this.txtAdd3.BackColor = System.Drawing.SystemColors.Window;
             this.txtAdd3.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.errProvider.SetError(this.txtAdd3, resources.GetString("txtAdd3.Error"));
             this.txtAdd3.Format = null;
-            this.errProvider.SetIconAlignment(this.txtAdd3, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("txtAdd3.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.txtAdd3, ((int)(resources.GetObject("txtAdd3.IconPadding"))));
             this.txtAdd3.isAllowNegative = false;
             this.txtAdd3.isAllowSpecialChar = false;
             this.txtAdd3.isNumbersOnly = false;
@@ -489,10 +468,7 @@
             resources.ApplyResources(this.txtAdd2, "txtAdd2");
             this.txtAdd2.BackColor = System.Drawing.SystemColors.Window;
             this.txtAdd2.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.errProvider.SetError(this.txtAdd2, resources.GetString("txtAdd2.Error"));
             this.txtAdd2.Format = null;
-            this.errProvider.SetIconAlignment(this.txtAdd2, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("txtAdd2.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.txtAdd2, ((int)(resources.GetObject("txtAdd2.IconPadding"))));
             this.txtAdd2.isAllowNegative = false;
             this.txtAdd2.isAllowSpecialChar = false;
             this.txtAdd2.isNumbersOnly = false;
@@ -516,10 +492,7 @@
             resources.ApplyResources(this.txtAdd1, "txtAdd1");
             this.txtAdd1.BackColor = System.Drawing.SystemColors.Window;
             this.txtAdd1.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.errProvider.SetError(this.txtAdd1, resources.GetString("txtAdd1.Error"));
             this.txtAdd1.Format = null;
-            this.errProvider.SetIconAlignment(this.txtAdd1, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("txtAdd1.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.txtAdd1, ((int)(resources.GetObject("txtAdd1.IconPadding"))));
             this.txtAdd1.isAllowNegative = false;
             this.txtAdd1.isAllowSpecialChar = false;
             this.txtAdd1.isNumbersOnly = false;
@@ -540,12 +513,9 @@
             // 
             // lblContactPerson
             // 
-            resources.ApplyResources(this.lblContactPerson, "lblContactPerson");
             this.lblContactPerson.Editable = false;
             this.lblContactPerson.Edited = false;
-            this.errProvider.SetError(this.lblContactPerson, resources.GetString("lblContactPerson.Error"));
-            this.errProvider.SetIconAlignment(this.lblContactPerson, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("lblContactPerson.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.lblContactPerson, ((int)(resources.GetObject("lblContactPerson.IconPadding"))));
+            resources.ApplyResources(this.lblContactPerson, "lblContactPerson");
             this.lblContactPerson.Name = "lblContactPerson";
             this.lblContactPerson.RequiredField = false;
             // 
@@ -554,10 +524,7 @@
             resources.ApplyResources(this.txtContactPerson, "txtContactPerson");
             this.txtContactPerson.BackColor = System.Drawing.SystemColors.Window;
             this.txtContactPerson.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.errProvider.SetError(this.txtContactPerson, resources.GetString("txtContactPerson.Error"));
             this.txtContactPerson.Format = null;
-            this.errProvider.SetIconAlignment(this.txtContactPerson, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("txtContactPerson.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.txtContactPerson, ((int)(resources.GetObject("txtContactPerson.IconPadding"))));
             this.txtContactPerson.isAllowNegative = false;
             this.txtContactPerson.isAllowSpecialChar = false;
             this.txtContactPerson.isNumbersOnly = false;
@@ -583,10 +550,7 @@
             this.CmbCountry.AutoCompleteSource = System.Windows.Forms.AutoCompleteSource.ListItems;
             this.CmbCountry.DropDownHeight = 300;
             this.CmbCountry.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
-            this.errProvider.SetError(this.CmbCountry, resources.GetString("CmbCountry.Error"));
             this.CmbCountry.FormattingEnabled = true;
-            this.errProvider.SetIconAlignment(this.CmbCountry, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("CmbCountry.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.CmbCountry, ((int)(resources.GetObject("CmbCountry.IconPadding"))));
             this.CmbCountry.Name = "CmbCountry";
             // 
             // txtState
@@ -594,10 +558,7 @@
             resources.ApplyResources(this.txtState, "txtState");
             this.txtState.BackColor = System.Drawing.SystemColors.Window;
             this.txtState.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.errProvider.SetError(this.txtState, resources.GetString("txtState.Error"));
             this.txtState.Format = null;
-            this.errProvider.SetIconAlignment(this.txtState, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("txtState.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.txtState, ((int)(resources.GetObject("txtState.IconPadding"))));
             this.txtState.isAllowNegative = false;
             this.txtState.isAllowSpecialChar = false;
             this.txtState.isNumbersOnly = false;
@@ -621,10 +582,7 @@
             resources.ApplyResources(this.txtCode, "txtCode");
             this.txtCode.BackColor = System.Drawing.SystemColors.Window;
             this.txtCode.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.errProvider.SetError(this.txtCode, resources.GetString("txtCode.Error"));
             this.txtCode.Format = null;
-            this.errProvider.SetIconAlignment(this.txtCode, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("txtCode.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.txtCode, ((int)(resources.GetObject("txtCode.IconPadding"))));
             this.txtCode.isAllowNegative = false;
             this.txtCode.isAllowSpecialChar = false;
             this.txtCode.isNumbersOnly = false;
@@ -649,10 +607,7 @@
             resources.ApplyResources(this.txtAccount, "txtAccount");
             this.txtAccount.BackColor = System.Drawing.SystemColors.Window;
             this.txtAccount.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.errProvider.SetError(this.txtAccount, resources.GetString("txtAccount.Error"));
             this.txtAccount.Format = null;
-            this.errProvider.SetIconAlignment(this.txtAccount, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("txtAccount.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.txtAccount, ((int)(resources.GetObject("txtAccount.IconPadding"))));
             this.txtAccount.isAllowNegative = false;
             this.txtAccount.isAllowSpecialChar = false;
             this.txtAccount.isNumbersOnly = false;
@@ -678,10 +633,7 @@
             resources.ApplyResources(this.txtExRate, "txtExRate");
             this.txtExRate.BackColor = System.Drawing.SystemColors.Window;
             this.txtExRate.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.errProvider.SetError(this.txtExRate, resources.GetString("txtExRate.Error"));
             this.txtExRate.Format = null;
-            this.errProvider.SetIconAlignment(this.txtExRate, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("txtExRate.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.txtExRate, ((int)(resources.GetObject("txtExRate.IconPadding"))));
             this.txtExRate.isAllowNegative = false;
             this.txtExRate.isAllowSpecialChar = false;
             this.txtExRate.isNumbersOnly = false;
@@ -707,10 +659,7 @@
             this.CmbCurrency.AutoCompleteSource = System.Windows.Forms.AutoCompleteSource.ListItems;
             this.CmbCurrency.DropDownHeight = 300;
             this.CmbCurrency.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
-            this.errProvider.SetError(this.CmbCurrency, resources.GetString("CmbCurrency.Error"));
             this.CmbCurrency.FormattingEnabled = true;
-            this.errProvider.SetIconAlignment(this.CmbCurrency, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("CmbCurrency.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.CmbCurrency, ((int)(resources.GetObject("CmbCurrency.IconPadding"))));
             this.CmbCurrency.Name = "CmbCurrency";
             this.CmbCurrency.SelectedIndexChanged += new System.EventHandler(this.CmbCurrency_SelectedIndexChanged);
             this.CmbCurrency.SelectedValueChanged += new System.EventHandler(this.CmbCurrency_SelectedValueChanged);
@@ -718,9 +667,6 @@
             // rbtInactive
             // 
             resources.ApplyResources(this.rbtInactive, "rbtInactive");
-            this.errProvider.SetError(this.rbtInactive, resources.GetString("rbtInactive.Error"));
-            this.errProvider.SetIconAlignment(this.rbtInactive, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("rbtInactive.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.rbtInactive, ((int)(resources.GetObject("rbtInactive.IconPadding"))));
             this.rbtInactive.Name = "rbtInactive";
             this.rbtInactive.UseVisualStyleBackColor = true;
             this.rbtInactive.KeyDown += new System.Windows.Forms.KeyEventHandler(this.rbtInactive_KeyDown);
@@ -730,9 +676,6 @@
             resources.ApplyResources(this.lblStatus, "lblStatus");
             this.lblStatus.Editable = false;
             this.lblStatus.Edited = false;
-            this.errProvider.SetError(this.lblStatus, resources.GetString("lblStatus.Error"));
-            this.errProvider.SetIconAlignment(this.lblStatus, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("lblStatus.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.lblStatus, ((int)(resources.GetObject("lblStatus.IconPadding"))));
             this.lblStatus.Name = "lblStatus";
             this.lblStatus.RequiredField = false;
             // 
@@ -740,9 +683,6 @@
             // 
             resources.ApplyResources(this.rbtActive, "rbtActive");
             this.rbtActive.Checked = true;
-            this.errProvider.SetError(this.rbtActive, resources.GetString("rbtActive.Error"));
-            this.errProvider.SetIconAlignment(this.rbtActive, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("rbtActive.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.rbtActive, ((int)(resources.GetObject("rbtActive.IconPadding"))));
             this.rbtActive.Name = "rbtActive";
             this.rbtActive.TabStop = true;
             this.rbtActive.UseVisualStyleBackColor = true;
@@ -753,10 +693,7 @@
             resources.ApplyResources(this.txtName, "txtName");
             this.txtName.BackColor = System.Drawing.SystemColors.Window;
             this.txtName.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.errProvider.SetError(this.txtName, resources.GetString("txtName.Error"));
             this.txtName.Format = null;
-            this.errProvider.SetIconAlignment(this.txtName, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("txtName.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.txtName, ((int)(resources.GetObject("txtName.IconPadding"))));
             this.txtName.isAllowNegative = false;
             this.txtName.isAllowSpecialChar = false;
             this.txtName.isNumbersOnly = false;
@@ -781,89 +718,62 @@
             resources.ApplyResources(this.lblExRate, "lblExRate");
             this.lblExRate.Editable = false;
             this.lblExRate.Edited = false;
-            this.errProvider.SetError(this.lblExRate, resources.GetString("lblExRate.Error"));
-            this.errProvider.SetIconAlignment(this.lblExRate, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("lblExRate.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.lblExRate, ((int)(resources.GetObject("lblExRate.IconPadding"))));
             this.lblExRate.Name = "lblExRate";
             this.lblExRate.RequiredField = false;
             // 
             // lblMandatory1
             // 
             resources.ApplyResources(this.lblMandatory1, "lblMandatory1");
-            this.errProvider.SetError(this.lblMandatory1, resources.GetString("lblMandatory1.Error"));
             this.lblMandatory1.ForeColor = System.Drawing.Color.Crimson;
-            this.errProvider.SetIconAlignment(this.lblMandatory1, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("lblMandatory1.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.lblMandatory1, ((int)(resources.GetObject("lblMandatory1.IconPadding"))));
             this.lblMandatory1.Name = "lblMandatory1";
             // 
             // lblMandatory2
             // 
             resources.ApplyResources(this.lblMandatory2, "lblMandatory2");
-            this.errProvider.SetError(this.lblMandatory2, resources.GetString("lblMandatory2.Error"));
             this.lblMandatory2.ForeColor = System.Drawing.Color.Crimson;
-            this.errProvider.SetIconAlignment(this.lblMandatory2, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("lblMandatory2.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.lblMandatory2, ((int)(resources.GetObject("lblMandatory2.IconPadding"))));
             this.lblMandatory2.Name = "lblMandatory2";
             // 
             // lblMandatory3
             // 
             resources.ApplyResources(this.lblMandatory3, "lblMandatory3");
-            this.errProvider.SetError(this.lblMandatory3, resources.GetString("lblMandatory3.Error"));
             this.lblMandatory3.ForeColor = System.Drawing.Color.Crimson;
-            this.errProvider.SetIconAlignment(this.lblMandatory3, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("lblMandatory3.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.lblMandatory3, ((int)(resources.GetObject("lblMandatory3.IconPadding"))));
             this.lblMandatory3.Name = "lblMandatory3";
             // 
             // lblMandatory4
             // 
             resources.ApplyResources(this.lblMandatory4, "lblMandatory4");
-            this.errProvider.SetError(this.lblMandatory4, resources.GetString("lblMandatory4.Error"));
             this.lblMandatory4.ForeColor = System.Drawing.Color.Crimson;
-            this.errProvider.SetIconAlignment(this.lblMandatory4, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("lblMandatory4.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.lblMandatory4, ((int)(resources.GetObject("lblMandatory4.IconPadding"))));
             this.lblMandatory4.Name = "lblMandatory4";
             // 
             // lblCurrency
             // 
-            resources.ApplyResources(this.lblCurrency, "lblCurrency");
             this.lblCurrency.Editable = false;
             this.lblCurrency.Edited = false;
-            this.errProvider.SetError(this.lblCurrency, resources.GetString("lblCurrency.Error"));
-            this.errProvider.SetIconAlignment(this.lblCurrency, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("lblCurrency.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.lblCurrency, ((int)(resources.GetObject("lblCurrency.IconPadding"))));
+            resources.ApplyResources(this.lblCurrency, "lblCurrency");
             this.lblCurrency.Name = "lblCurrency";
             this.lblCurrency.RequiredField = false;
             // 
             // lblAccount
             // 
-            resources.ApplyResources(this.lblAccount, "lblAccount");
             this.lblAccount.Editable = false;
             this.lblAccount.Edited = false;
-            this.errProvider.SetError(this.lblAccount, resources.GetString("lblAccount.Error"));
-            this.errProvider.SetIconAlignment(this.lblAccount, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("lblAccount.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.lblAccount, ((int)(resources.GetObject("lblAccount.IconPadding"))));
+            resources.ApplyResources(this.lblAccount, "lblAccount");
             this.lblAccount.Name = "lblAccount";
             this.lblAccount.RequiredField = false;
             // 
             // lblCode
             // 
-            resources.ApplyResources(this.lblCode, "lblCode");
             this.lblCode.Editable = false;
             this.lblCode.Edited = false;
-            this.errProvider.SetError(this.lblCode, resources.GetString("lblCode.Error"));
-            this.errProvider.SetIconAlignment(this.lblCode, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("lblCode.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.lblCode, ((int)(resources.GetObject("lblCode.IconPadding"))));
+            resources.ApplyResources(this.lblCode, "lblCode");
             this.lblCode.Name = "lblCode";
             this.lblCode.RequiredField = false;
             // 
             // lblName
             // 
-            resources.ApplyResources(this.lblName, "lblName");
             this.lblName.Editable = false;
             this.lblName.Edited = false;
-            this.errProvider.SetError(this.lblName, resources.GetString("lblName.Error"));
-            this.errProvider.SetIconAlignment(this.lblName, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("lblName.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.lblName, ((int)(resources.GetObject("lblName.IconPadding"))));
+            resources.ApplyResources(this.lblName, "lblName");
             this.lblName.Name = "lblName";
             this.lblName.RequiredField = false;
             // 
@@ -874,64 +784,46 @@
             this.cmbShippingCountry.AutoCompleteSource = System.Windows.Forms.AutoCompleteSource.ListItems;
             this.cmbShippingCountry.DropDownHeight = 300;
             this.cmbShippingCountry.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
-            this.errProvider.SetError(this.cmbShippingCountry, resources.GetString("cmbShippingCountry.Error"));
             this.cmbShippingCountry.FormattingEnabled = true;
-            this.errProvider.SetIconAlignment(this.cmbShippingCountry, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("cmbShippingCountry.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.cmbShippingCountry, ((int)(resources.GetObject("cmbShippingCountry.IconPadding"))));
             this.cmbShippingCountry.Name = "cmbShippingCountry";
             // 
             // lblRemarks
             // 
-            resources.ApplyResources(this.lblRemarks, "lblRemarks");
             this.lblRemarks.Editable = false;
             this.lblRemarks.Edited = false;
-            this.errProvider.SetError(this.lblRemarks, resources.GetString("lblRemarks.Error"));
-            this.errProvider.SetIconAlignment(this.lblRemarks, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("lblRemarks.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.lblRemarks, ((int)(resources.GetObject("lblRemarks.IconPadding"))));
+            resources.ApplyResources(this.lblRemarks, "lblRemarks");
             this.lblRemarks.Name = "lblRemarks";
             this.lblRemarks.RequiredField = false;
             // 
             // lblCountry
             // 
-            resources.ApplyResources(this.lblCountry, "lblCountry");
             this.lblCountry.Editable = false;
             this.lblCountry.Edited = false;
-            this.errProvider.SetError(this.lblCountry, resources.GetString("lblCountry.Error"));
-            this.errProvider.SetIconAlignment(this.lblCountry, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("lblCountry.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.lblCountry, ((int)(resources.GetObject("lblCountry.IconPadding"))));
+            resources.ApplyResources(this.lblCountry, "lblCountry");
             this.lblCountry.Name = "lblCountry";
             this.lblCountry.RequiredField = false;
             // 
             // lblPhoneNumber
             // 
-            resources.ApplyResources(this.lblPhoneNumber, "lblPhoneNumber");
             this.lblPhoneNumber.Editable = false;
             this.lblPhoneNumber.Edited = false;
-            this.errProvider.SetError(this.lblPhoneNumber, resources.GetString("lblPhoneNumber.Error"));
-            this.errProvider.SetIconAlignment(this.lblPhoneNumber, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("lblPhoneNumber.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.lblPhoneNumber, ((int)(resources.GetObject("lblPhoneNumber.IconPadding"))));
+            resources.ApplyResources(this.lblPhoneNumber, "lblPhoneNumber");
             this.lblPhoneNumber.Name = "lblPhoneNumber";
             this.lblPhoneNumber.RequiredField = false;
             // 
             // lblShippingAddress1
             // 
-            resources.ApplyResources(this.lblShippingAddress1, "lblShippingAddress1");
             this.lblShippingAddress1.Editable = false;
             this.lblShippingAddress1.Edited = false;
-            this.errProvider.SetError(this.lblShippingAddress1, resources.GetString("lblShippingAddress1.Error"));
-            this.errProvider.SetIconAlignment(this.lblShippingAddress1, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("lblShippingAddress1.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.lblShippingAddress1, ((int)(resources.GetObject("lblShippingAddress1.IconPadding"))));
+            resources.ApplyResources(this.lblShippingAddress1, "lblShippingAddress1");
             this.lblShippingAddress1.Name = "lblShippingAddress1";
             this.lblShippingAddress1.RequiredField = false;
             // 
             // lblShippingContactPerson
             // 
-            resources.ApplyResources(this.lblShippingContactPerson, "lblShippingContactPerson");
             this.lblShippingContactPerson.Editable = false;
             this.lblShippingContactPerson.Edited = false;
-            this.errProvider.SetError(this.lblShippingContactPerson, resources.GetString("lblShippingContactPerson.Error"));
-            this.errProvider.SetIconAlignment(this.lblShippingContactPerson, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("lblShippingContactPerson.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.lblShippingContactPerson, ((int)(resources.GetObject("lblShippingContactPerson.IconPadding"))));
+            resources.ApplyResources(this.lblShippingContactPerson, "lblShippingContactPerson");
             this.lblShippingContactPerson.Name = "lblShippingContactPerson";
             this.lblShippingContactPerson.RequiredField = false;
             // 
@@ -940,10 +832,7 @@
             resources.ApplyResources(this.txtShippingRemarks, "txtShippingRemarks");
             this.txtShippingRemarks.BackColor = System.Drawing.SystemColors.Window;
             this.txtShippingRemarks.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.errProvider.SetError(this.txtShippingRemarks, resources.GetString("txtShippingRemarks.Error"));
             this.txtShippingRemarks.Format = null;
-            this.errProvider.SetIconAlignment(this.txtShippingRemarks, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("txtShippingRemarks.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.txtShippingRemarks, ((int)(resources.GetObject("txtShippingRemarks.IconPadding"))));
             this.txtShippingRemarks.isAllowNegative = false;
             this.txtShippingRemarks.isAllowSpecialChar = false;
             this.txtShippingRemarks.isNumbersOnly = false;
@@ -968,10 +857,7 @@
             resources.ApplyResources(this.txtShippingPhoneNumber, "txtShippingPhoneNumber");
             this.txtShippingPhoneNumber.BackColor = System.Drawing.SystemColors.Window;
             this.txtShippingPhoneNumber.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.errProvider.SetError(this.txtShippingPhoneNumber, resources.GetString("txtShippingPhoneNumber.Error"));
             this.txtShippingPhoneNumber.Format = null;
-            this.errProvider.SetIconAlignment(this.txtShippingPhoneNumber, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("txtShippingPhoneNumber.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.txtShippingPhoneNumber, ((int)(resources.GetObject("txtShippingPhoneNumber.IconPadding"))));
             this.txtShippingPhoneNumber.isAllowNegative = false;
             this.txtShippingPhoneNumber.isAllowSpecialChar = true;
             this.txtShippingPhoneNumber.isNumbersOnly = false;
@@ -995,10 +881,7 @@
             resources.ApplyResources(this.txtShippingAddress1, "txtShippingAddress1");
             this.txtShippingAddress1.BackColor = System.Drawing.SystemColors.Window;
             this.txtShippingAddress1.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.errProvider.SetError(this.txtShippingAddress1, resources.GetString("txtShippingAddress1.Error"));
             this.txtShippingAddress1.Format = null;
-            this.errProvider.SetIconAlignment(this.txtShippingAddress1, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("txtShippingAddress1.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.txtShippingAddress1, ((int)(resources.GetObject("txtShippingAddress1.IconPadding"))));
             this.txtShippingAddress1.isAllowNegative = false;
             this.txtShippingAddress1.isAllowSpecialChar = false;
             this.txtShippingAddress1.isNumbersOnly = false;
@@ -1022,10 +905,7 @@
             resources.ApplyResources(this.txtShippingContactPerson, "txtShippingContactPerson");
             this.txtShippingContactPerson.BackColor = System.Drawing.SystemColors.Window;
             this.txtShippingContactPerson.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.errProvider.SetError(this.txtShippingContactPerson, resources.GetString("txtShippingContactPerson.Error"));
             this.txtShippingContactPerson.Format = null;
-            this.errProvider.SetIconAlignment(this.txtShippingContactPerson, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("txtShippingContactPerson.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.txtShippingContactPerson, ((int)(resources.GetObject("txtShippingContactPerson.IconPadding"))));
             this.txtShippingContactPerson.isAllowNegative = false;
             this.txtShippingContactPerson.isAllowSpecialChar = false;
             this.txtShippingContactPerson.isNumbersOnly = false;
@@ -1053,26 +933,20 @@
             this.tabParty.Controls.Add(this.tabTransactionDetails);
             this.tabParty.Controls.Add(this.tabOtherDetails);
             this.tabParty.Controls.Add(this.tabMeasurements);
-            this.errProvider.SetError(this.tabParty, resources.GetString("tabParty.Error"));
-            this.errProvider.SetIconAlignment(this.tabParty, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("tabParty.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.tabParty, ((int)(resources.GetObject("tabParty.IconPadding"))));
+            this.tabParty.Controls.Add(this.tabDocuments);
             this.tabParty.Name = "tabParty";
             this.tabParty.SelectedIndex = 0;
             this.tabParty.TabStop = false;
             // 
             // tabContactDetails
             // 
-            resources.ApplyResources(this.tabContactDetails, "tabContactDetails");
             this.tabContactDetails.BackColor = System.Drawing.SystemColors.Window;
             this.tabContactDetails.Controls.Add(this.pnlContactDetails);
-            this.errProvider.SetError(this.tabContactDetails, resources.GetString("tabContactDetails.Error"));
-            this.errProvider.SetIconAlignment(this.tabContactDetails, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("tabContactDetails.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.tabContactDetails, ((int)(resources.GetObject("tabContactDetails.IconPadding"))));
+            resources.ApplyResources(this.tabContactDetails, "tabContactDetails");
             this.tabContactDetails.Name = "tabContactDetails";
             // 
             // pnlContactDetails
             // 
-            resources.ApplyResources(this.pnlContactDetails, "pnlContactDetails");
             this.pnlContactDetails.BackColor = System.Drawing.SystemColors.Window;
             this.pnlContactDetails.Controls.Add(this.txtAraMobile);
             this.pnlContactDetails.Controls.Add(this.txtAraTelephone);
@@ -1107,9 +981,7 @@
             this.pnlContactDetails.Controls.Add(this.lblPostalCode);
             this.pnlContactDetails.Controls.Add(this.txtCity);
             this.pnlContactDetails.Controls.Add(this.lblEmail);
-            this.errProvider.SetError(this.pnlContactDetails, resources.GetString("pnlContactDetails.Error"));
-            this.errProvider.SetIconAlignment(this.pnlContactDetails, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("pnlContactDetails.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.pnlContactDetails, ((int)(resources.GetObject("pnlContactDetails.IconPadding"))));
+            resources.ApplyResources(this.pnlContactDetails, "pnlContactDetails");
             this.pnlContactDetails.Name = "pnlContactDetails";
             // 
             // txtAraMobile
@@ -1117,10 +989,7 @@
             resources.ApplyResources(this.txtAraMobile, "txtAraMobile");
             this.txtAraMobile.BackColor = System.Drawing.SystemColors.Window;
             this.txtAraMobile.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.errProvider.SetError(this.txtAraMobile, resources.GetString("txtAraMobile.Error"));
             this.txtAraMobile.Format = null;
-            this.errProvider.SetIconAlignment(this.txtAraMobile, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("txtAraMobile.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.txtAraMobile, ((int)(resources.GetObject("txtAraMobile.IconPadding"))));
             this.txtAraMobile.isAllowNegative = false;
             this.txtAraMobile.isAllowSpecialChar = true;
             this.txtAraMobile.isNumbersOnly = false;
@@ -1144,10 +1013,7 @@
             resources.ApplyResources(this.txtAraTelephone, "txtAraTelephone");
             this.txtAraTelephone.BackColor = System.Drawing.SystemColors.Window;
             this.txtAraTelephone.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.errProvider.SetError(this.txtAraTelephone, resources.GetString("txtAraTelephone.Error"));
             this.txtAraTelephone.Format = null;
-            this.errProvider.SetIconAlignment(this.txtAraTelephone, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("txtAraTelephone.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.txtAraTelephone, ((int)(resources.GetObject("txtAraTelephone.IconPadding"))));
             this.txtAraTelephone.isAllowNegative = false;
             this.txtAraTelephone.isAllowSpecialChar = true;
             this.txtAraTelephone.isNumbersOnly = false;
@@ -1171,10 +1037,7 @@
             resources.ApplyResources(this.txtAraAdd3, "txtAraAdd3");
             this.txtAraAdd3.BackColor = System.Drawing.SystemColors.Window;
             this.txtAraAdd3.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.errProvider.SetError(this.txtAraAdd3, resources.GetString("txtAraAdd3.Error"));
             this.txtAraAdd3.Format = null;
-            this.errProvider.SetIconAlignment(this.txtAraAdd3, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("txtAraAdd3.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.txtAraAdd3, ((int)(resources.GetObject("txtAraAdd3.IconPadding"))));
             this.txtAraAdd3.isAllowNegative = false;
             this.txtAraAdd3.isAllowSpecialChar = false;
             this.txtAraAdd3.isNumbersOnly = false;
@@ -1198,10 +1061,7 @@
             resources.ApplyResources(this.txtAraPostalcode, "txtAraPostalcode");
             this.txtAraPostalcode.BackColor = System.Drawing.SystemColors.Window;
             this.txtAraPostalcode.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.errProvider.SetError(this.txtAraPostalcode, resources.GetString("txtAraPostalcode.Error"));
             this.txtAraPostalcode.Format = null;
-            this.errProvider.SetIconAlignment(this.txtAraPostalcode, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("txtAraPostalcode.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.txtAraPostalcode, ((int)(resources.GetObject("txtAraPostalcode.IconPadding"))));
             this.txtAraPostalcode.isAllowNegative = false;
             this.txtAraPostalcode.isAllowSpecialChar = false;
             this.txtAraPostalcode.isNumbersOnly = false;
@@ -1225,10 +1085,7 @@
             resources.ApplyResources(this.txtAraCountry, "txtAraCountry");
             this.txtAraCountry.BackColor = System.Drawing.SystemColors.Window;
             this.txtAraCountry.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.errProvider.SetError(this.txtAraCountry, resources.GetString("txtAraCountry.Error"));
             this.txtAraCountry.Format = null;
-            this.errProvider.SetIconAlignment(this.txtAraCountry, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("txtAraCountry.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.txtAraCountry, ((int)(resources.GetObject("txtAraCountry.IconPadding"))));
             this.txtAraCountry.isAllowNegative = false;
             this.txtAraCountry.isAllowSpecialChar = false;
             this.txtAraCountry.isNumbersOnly = false;
@@ -1252,10 +1109,7 @@
             resources.ApplyResources(this.txtAraState, "txtAraState");
             this.txtAraState.BackColor = System.Drawing.SystemColors.Window;
             this.txtAraState.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.errProvider.SetError(this.txtAraState, resources.GetString("txtAraState.Error"));
             this.txtAraState.Format = null;
-            this.errProvider.SetIconAlignment(this.txtAraState, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("txtAraState.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.txtAraState, ((int)(resources.GetObject("txtAraState.IconPadding"))));
             this.txtAraState.isAllowNegative = false;
             this.txtAraState.isAllowSpecialChar = false;
             this.txtAraState.isNumbersOnly = false;
@@ -1279,10 +1133,7 @@
             resources.ApplyResources(this.txtAraCity, "txtAraCity");
             this.txtAraCity.BackColor = System.Drawing.SystemColors.Window;
             this.txtAraCity.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.errProvider.SetError(this.txtAraCity, resources.GetString("txtAraCity.Error"));
             this.txtAraCity.Format = null;
-            this.errProvider.SetIconAlignment(this.txtAraCity, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("txtAraCity.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.txtAraCity, ((int)(resources.GetObject("txtAraCity.IconPadding"))));
             this.txtAraCity.isAllowNegative = false;
             this.txtAraCity.isAllowSpecialChar = false;
             this.txtAraCity.isNumbersOnly = false;
@@ -1306,10 +1157,7 @@
             resources.ApplyResources(this.txtAraAdd2, "txtAraAdd2");
             this.txtAraAdd2.BackColor = System.Drawing.SystemColors.Window;
             this.txtAraAdd2.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.errProvider.SetError(this.txtAraAdd2, resources.GetString("txtAraAdd2.Error"));
             this.txtAraAdd2.Format = null;
-            this.errProvider.SetIconAlignment(this.txtAraAdd2, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("txtAraAdd2.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.txtAraAdd2, ((int)(resources.GetObject("txtAraAdd2.IconPadding"))));
             this.txtAraAdd2.isAllowNegative = false;
             this.txtAraAdd2.isAllowSpecialChar = false;
             this.txtAraAdd2.isNumbersOnly = false;
@@ -1333,10 +1181,7 @@
             resources.ApplyResources(this.txtAraAdd1, "txtAraAdd1");
             this.txtAraAdd1.BackColor = System.Drawing.SystemColors.Window;
             this.txtAraAdd1.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.errProvider.SetError(this.txtAraAdd1, resources.GetString("txtAraAdd1.Error"));
             this.txtAraAdd1.Format = null;
-            this.errProvider.SetIconAlignment(this.txtAraAdd1, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("txtAraAdd1.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.txtAraAdd1, ((int)(resources.GetObject("txtAraAdd1.IconPadding"))));
             this.txtAraAdd1.isAllowNegative = false;
             this.txtAraAdd1.isAllowSpecialChar = false;
             this.txtAraAdd1.isNumbersOnly = false;
@@ -1357,61 +1202,45 @@
             // 
             // atLabel2
             // 
-            resources.ApplyResources(this.atLabel2, "atLabel2");
             this.atLabel2.Editable = false;
             this.atLabel2.Edited = false;
-            this.errProvider.SetError(this.atLabel2, resources.GetString("atLabel2.Error"));
-            this.errProvider.SetIconAlignment(this.atLabel2, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("atLabel2.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.atLabel2, ((int)(resources.GetObject("atLabel2.IconPadding"))));
+            resources.ApplyResources(this.atLabel2, "atLabel2");
             this.atLabel2.Name = "atLabel2";
             this.atLabel2.RequiredField = false;
             // 
             // atLabel1
             // 
-            resources.ApplyResources(this.atLabel1, "atLabel1");
             this.atLabel1.Editable = false;
             this.atLabel1.Edited = false;
-            this.errProvider.SetError(this.atLabel1, resources.GetString("atLabel1.Error"));
-            this.errProvider.SetIconAlignment(this.atLabel1, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("atLabel1.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.atLabel1, ((int)(resources.GetObject("atLabel1.IconPadding"))));
+            resources.ApplyResources(this.atLabel1, "atLabel1");
             this.atLabel1.Name = "atLabel1";
             this.atLabel1.RequiredField = false;
             // 
             // lblContry
             // 
-            resources.ApplyResources(this.lblContry, "lblContry");
             this.lblContry.Editable = false;
             this.lblContry.Edited = false;
-            this.errProvider.SetError(this.lblContry, resources.GetString("lblContry.Error"));
-            this.errProvider.SetIconAlignment(this.lblContry, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("lblContry.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.lblContry, ((int)(resources.GetObject("lblContry.IconPadding"))));
+            resources.ApplyResources(this.lblContry, "lblContry");
             this.lblContry.Name = "lblContry";
             this.lblContry.RequiredField = false;
             // 
             // lblState
             // 
-            resources.ApplyResources(this.lblState, "lblState");
             this.lblState.Editable = false;
             this.lblState.Edited = false;
-            this.errProvider.SetError(this.lblState, resources.GetString("lblState.Error"));
-            this.errProvider.SetIconAlignment(this.lblState, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("lblState.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.lblState, ((int)(resources.GetObject("lblState.IconPadding"))));
+            resources.ApplyResources(this.lblState, "lblState");
             this.lblState.Name = "lblState";
             this.lblState.RequiredField = false;
             // 
             // tabShippingDetails
             // 
-            resources.ApplyResources(this.tabShippingDetails, "tabShippingDetails");
             this.tabShippingDetails.BackColor = System.Drawing.SystemColors.Window;
             this.tabShippingDetails.Controls.Add(this.pnlShippingDetails);
-            this.errProvider.SetError(this.tabShippingDetails, resources.GetString("tabShippingDetails.Error"));
-            this.errProvider.SetIconAlignment(this.tabShippingDetails, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("tabShippingDetails.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.tabShippingDetails, ((int)(resources.GetObject("tabShippingDetails.IconPadding"))));
+            resources.ApplyResources(this.tabShippingDetails, "tabShippingDetails");
             this.tabShippingDetails.Name = "tabShippingDetails";
             // 
             // pnlShippingDetails
             // 
-            resources.ApplyResources(this.pnlShippingDetails, "pnlShippingDetails");
             this.pnlShippingDetails.BackColor = System.Drawing.SystemColors.Window;
             this.pnlShippingDetails.Controls.Add(this.txtShippingContactPerson);
             this.pnlShippingDetails.Controls.Add(this.txtShippingRemarks);
@@ -1427,30 +1256,22 @@
             this.pnlShippingDetails.Controls.Add(this.txtShippingAddress1);
             this.pnlShippingDetails.Controls.Add(this.lblPhoneNumber);
             this.pnlShippingDetails.Controls.Add(this.txtShippingAddress2);
-            this.errProvider.SetError(this.pnlShippingDetails, resources.GetString("pnlShippingDetails.Error"));
-            this.errProvider.SetIconAlignment(this.pnlShippingDetails, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("pnlShippingDetails.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.pnlShippingDetails, ((int)(resources.GetObject("pnlShippingDetails.IconPadding"))));
+            resources.ApplyResources(this.pnlShippingDetails, "pnlShippingDetails");
             this.pnlShippingDetails.Name = "pnlShippingDetails";
             // 
             // lblShippingAddress3
             // 
-            resources.ApplyResources(this.lblShippingAddress3, "lblShippingAddress3");
             this.lblShippingAddress3.Editable = false;
             this.lblShippingAddress3.Edited = false;
-            this.errProvider.SetError(this.lblShippingAddress3, resources.GetString("lblShippingAddress3.Error"));
-            this.errProvider.SetIconAlignment(this.lblShippingAddress3, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("lblShippingAddress3.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.lblShippingAddress3, ((int)(resources.GetObject("lblShippingAddress3.IconPadding"))));
+            resources.ApplyResources(this.lblShippingAddress3, "lblShippingAddress3");
             this.lblShippingAddress3.Name = "lblShippingAddress3";
             this.lblShippingAddress3.RequiredField = false;
             // 
             // lblShippingAddress2
             // 
-            resources.ApplyResources(this.lblShippingAddress2, "lblShippingAddress2");
             this.lblShippingAddress2.Editable = false;
             this.lblShippingAddress2.Edited = false;
-            this.errProvider.SetError(this.lblShippingAddress2, resources.GetString("lblShippingAddress2.Error"));
-            this.errProvider.SetIconAlignment(this.lblShippingAddress2, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("lblShippingAddress2.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.lblShippingAddress2, ((int)(resources.GetObject("lblShippingAddress2.IconPadding"))));
+            resources.ApplyResources(this.lblShippingAddress2, "lblShippingAddress2");
             this.lblShippingAddress2.Name = "lblShippingAddress2";
             this.lblShippingAddress2.RequiredField = false;
             // 
@@ -1459,10 +1280,7 @@
             resources.ApplyResources(this.txtShippingAddress3, "txtShippingAddress3");
             this.txtShippingAddress3.BackColor = System.Drawing.SystemColors.Window;
             this.txtShippingAddress3.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.errProvider.SetError(this.txtShippingAddress3, resources.GetString("txtShippingAddress3.Error"));
             this.txtShippingAddress3.Format = null;
-            this.errProvider.SetIconAlignment(this.txtShippingAddress3, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("txtShippingAddress3.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.txtShippingAddress3, ((int)(resources.GetObject("txtShippingAddress3.IconPadding"))));
             this.txtShippingAddress3.isAllowNegative = false;
             this.txtShippingAddress3.isAllowSpecialChar = false;
             this.txtShippingAddress3.isNumbersOnly = false;
@@ -1486,10 +1304,7 @@
             resources.ApplyResources(this.txtShippingAddress2, "txtShippingAddress2");
             this.txtShippingAddress2.BackColor = System.Drawing.SystemColors.Window;
             this.txtShippingAddress2.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.errProvider.SetError(this.txtShippingAddress2, resources.GetString("txtShippingAddress2.Error"));
             this.txtShippingAddress2.Format = null;
-            this.errProvider.SetIconAlignment(this.txtShippingAddress2, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("txtShippingAddress2.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.txtShippingAddress2, ((int)(resources.GetObject("txtShippingAddress2.IconPadding"))));
             this.txtShippingAddress2.isAllowNegative = false;
             this.txtShippingAddress2.isAllowSpecialChar = false;
             this.txtShippingAddress2.isNumbersOnly = false;
@@ -1510,17 +1325,13 @@
             // 
             // tabTransactionDetails
             // 
-            resources.ApplyResources(this.tabTransactionDetails, "tabTransactionDetails");
             this.tabTransactionDetails.BackColor = System.Drawing.SystemColors.Window;
             this.tabTransactionDetails.Controls.Add(this.pnlTransactionDetails);
-            this.errProvider.SetError(this.tabTransactionDetails, resources.GetString("tabTransactionDetails.Error"));
-            this.errProvider.SetIconAlignment(this.tabTransactionDetails, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("tabTransactionDetails.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.tabTransactionDetails, ((int)(resources.GetObject("tabTransactionDetails.IconPadding"))));
+            resources.ApplyResources(this.tabTransactionDetails, "tabTransactionDetails");
             this.tabTransactionDetails.Name = "tabTransactionDetails";
             // 
             // pnlTransactionDetails
             // 
-            resources.ApplyResources(this.pnlTransactionDetails, "pnlTransactionDetails");
             this.pnlTransactionDetails.BackColor = System.Drawing.SystemColors.Window;
             this.pnlTransactionDetails.Controls.Add(this.lblCommAmt);
             this.pnlTransactionDetails.Controls.Add(this.txtCommission);
@@ -1553,20 +1364,15 @@
             this.pnlTransactionDetails.Controls.Add(this.txtDueDays);
             this.pnlTransactionDetails.Controls.Add(this.lblMinimumBalance);
             this.pnlTransactionDetails.Controls.Add(this.lblType);
-            this.errProvider.SetError(this.pnlTransactionDetails, resources.GetString("pnlTransactionDetails.Error"));
-            this.errProvider.SetIconAlignment(this.pnlTransactionDetails, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("pnlTransactionDetails.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.pnlTransactionDetails, ((int)(resources.GetObject("pnlTransactionDetails.IconPadding"))));
+            resources.ApplyResources(this.pnlTransactionDetails, "pnlTransactionDetails");
             this.pnlTransactionDetails.Name = "pnlTransactionDetails";
             this.pnlTransactionDetails.Paint += new System.Windows.Forms.PaintEventHandler(this.pnlTransactionDetails_Paint);
             // 
             // lblCommAmt
             // 
-            resources.ApplyResources(this.lblCommAmt, "lblCommAmt");
             this.lblCommAmt.Editable = false;
             this.lblCommAmt.Edited = false;
-            this.errProvider.SetError(this.lblCommAmt, resources.GetString("lblCommAmt.Error"));
-            this.errProvider.SetIconAlignment(this.lblCommAmt, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("lblCommAmt.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.lblCommAmt, ((int)(resources.GetObject("lblCommAmt.IconPadding"))));
+            resources.ApplyResources(this.lblCommAmt, "lblCommAmt");
             this.lblCommAmt.Name = "lblCommAmt";
             this.lblCommAmt.RequiredField = false;
             // 
@@ -1575,10 +1381,7 @@
             resources.ApplyResources(this.txtCommission, "txtCommission");
             this.txtCommission.BackColor = System.Drawing.SystemColors.Window;
             this.txtCommission.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.errProvider.SetError(this.txtCommission, resources.GetString("txtCommission.Error"));
             this.txtCommission.Format = null;
-            this.errProvider.SetIconAlignment(this.txtCommission, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("txtCommission.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.txtCommission, ((int)(resources.GetObject("txtCommission.IconPadding"))));
             this.txtCommission.isAllowNegative = false;
             this.txtCommission.isAllowSpecialChar = false;
             this.txtCommission.isNumbersOnly = false;
@@ -1611,10 +1414,7 @@
             this.dtOBDate.DisableCheckingFinancialPeriod = false;
             this.dtOBDate.DisbaleDateTimeFormat = false;
             this.dtOBDate.DisbaleShortDateTimeFormat = false;
-            this.errProvider.SetError(this.dtOBDate, resources.GetString("dtOBDate.Error"));
             this.dtOBDate.Format = System.Windows.Forms.DateTimePickerFormat.Short;
-            this.errProvider.SetIconAlignment(this.dtOBDate, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("dtOBDate.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.dtOBDate, ((int)(resources.GetObject("dtOBDate.IconPadding"))));
             this.dtOBDate.MaxDate = new System.DateTime(9998, 12, 31, 0, 0, 0, 0);
             this.dtOBDate.MinDate = new System.DateTime(1753, 1, 1, 0, 0, 0, 0);
             this.dtOBDate.Name = "dtOBDate";
@@ -1622,38 +1422,31 @@
             // 
             // cmbStateCode
             // 
-            resources.ApplyResources(this.cmbStateCode, "cmbStateCode");
             this.cmbStateCode.AutoCompleteMode = System.Windows.Forms.AutoCompleteMode.SuggestAppend;
             this.cmbStateCode.AutoCompleteSource = System.Windows.Forms.AutoCompleteSource.ListItems;
             this.cmbStateCode.DropDownHeight = 300;
             this.cmbStateCode.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
-            this.errProvider.SetError(this.cmbStateCode, resources.GetString("cmbStateCode.Error"));
+            resources.ApplyResources(this.cmbStateCode, "cmbStateCode");
             this.cmbStateCode.FormattingEnabled = true;
             this.errProvider.SetIconAlignment(this.cmbStateCode, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("cmbStateCode.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.cmbStateCode, ((int)(resources.GetObject("cmbStateCode.IconPadding"))));
             this.cmbStateCode.Name = "cmbStateCode";
             this.cmbStateCode.KeyDown += new System.Windows.Forms.KeyEventHandler(this.cmbStateCode_KeyDown);
             // 
             // lblStateCode
             // 
-            resources.ApplyResources(this.lblStateCode, "lblStateCode");
             this.lblStateCode.Editable = false;
             this.lblStateCode.Edited = false;
-            this.errProvider.SetError(this.lblStateCode, resources.GetString("lblStateCode.Error"));
+            resources.ApplyResources(this.lblStateCode, "lblStateCode");
             this.errProvider.SetIconAlignment(this.lblStateCode, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("lblStateCode.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.lblStateCode, ((int)(resources.GetObject("lblStateCode.IconPadding"))));
             this.lblStateCode.Name = "lblStateCode";
             this.lblStateCode.RequiredField = false;
             // 
             // btnBillWise
             // 
-            resources.ApplyResources(this.btnBillWise, "btnBillWise");
             this.btnBillWise.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(61)))), ((int)(((byte)(77)))), ((int)(((byte)(125)))));
-            this.errProvider.SetError(this.btnBillWise, resources.GetString("btnBillWise.Error"));
             this.btnBillWise.FlatAppearance.BorderSize = 0;
+            resources.ApplyResources(this.btnBillWise, "btnBillWise");
             this.btnBillWise.ForeColor = System.Drawing.Color.White;
-            this.errProvider.SetIconAlignment(this.btnBillWise, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("btnBillWise.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.btnBillWise, ((int)(resources.GetObject("btnBillWise.IconPadding"))));
             this.btnBillWise.Name = "btnBillWise";
             this.btnBillWise.TabStop = false;
             this.btnBillWise.UseVisualStyleBackColor = false;
@@ -1664,10 +1457,7 @@
             resources.ApplyResources(this.txtTax3, "txtTax3");
             this.txtTax3.BackColor = System.Drawing.SystemColors.Window;
             this.txtTax3.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.errProvider.SetError(this.txtTax3, resources.GetString("txtTax3.Error"));
             this.txtTax3.Format = null;
-            this.errProvider.SetIconAlignment(this.txtTax3, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("txtTax3.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.txtTax3, ((int)(resources.GetObject("txtTax3.IconPadding"))));
             this.txtTax3.isAllowNegative = false;
             this.txtTax3.isAllowSpecialChar = false;
             this.txtTax3.isNumbersOnly = false;
@@ -1694,21 +1484,15 @@
             this.CmbType.AutoCompleteSource = System.Windows.Forms.AutoCompleteSource.ListItems;
             this.CmbType.DropDownHeight = 300;
             this.CmbType.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
-            this.errProvider.SetError(this.CmbType, resources.GetString("CmbType.Error"));
             this.CmbType.FormattingEnabled = true;
-            this.errProvider.SetIconAlignment(this.CmbType, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("CmbType.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.CmbType, ((int)(resources.GetObject("CmbType.IconPadding"))));
             this.CmbType.Name = "CmbType";
             this.CmbType.KeyDown += new System.Windows.Forms.KeyEventHandler(this.CmbCustomerType_KeyDown);
             // 
             // lblDayLimit
             // 
-            resources.ApplyResources(this.lblDayLimit, "lblDayLimit");
             this.lblDayLimit.Editable = false;
             this.lblDayLimit.Edited = false;
-            this.errProvider.SetError(this.lblDayLimit, resources.GetString("lblDayLimit.Error"));
-            this.errProvider.SetIconAlignment(this.lblDayLimit, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("lblDayLimit.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.lblDayLimit, ((int)(resources.GetObject("lblDayLimit.IconPadding"))));
+            resources.ApplyResources(this.lblDayLimit, "lblDayLimit");
             this.lblDayLimit.Name = "lblDayLimit";
             this.lblDayLimit.RequiredField = false;
             // 
@@ -1719,10 +1503,7 @@
             this.CmbOpeningBalanceType.AutoCompleteSource = System.Windows.Forms.AutoCompleteSource.ListItems;
             this.CmbOpeningBalanceType.DropDownHeight = 300;
             this.CmbOpeningBalanceType.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
-            this.errProvider.SetError(this.CmbOpeningBalanceType, resources.GetString("CmbOpeningBalanceType.Error"));
             this.CmbOpeningBalanceType.FormattingEnabled = true;
-            this.errProvider.SetIconAlignment(this.CmbOpeningBalanceType, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("CmbOpeningBalanceType.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.CmbOpeningBalanceType, ((int)(resources.GetObject("CmbOpeningBalanceType.IconPadding"))));
             this.CmbOpeningBalanceType.Name = "CmbOpeningBalanceType";
             // 
             // txtCreditLimit
@@ -1730,10 +1511,7 @@
             resources.ApplyResources(this.txtCreditLimit, "txtCreditLimit");
             this.txtCreditLimit.BackColor = System.Drawing.SystemColors.Window;
             this.txtCreditLimit.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.errProvider.SetError(this.txtCreditLimit, resources.GetString("txtCreditLimit.Error"));
             this.txtCreditLimit.Format = null;
-            this.errProvider.SetIconAlignment(this.txtCreditLimit, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("txtCreditLimit.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.txtCreditLimit, ((int)(resources.GetObject("txtCreditLimit.IconPadding"))));
             this.txtCreditLimit.isAllowNegative = false;
             this.txtCreditLimit.isAllowSpecialChar = false;
             this.txtCreditLimit.isNumbersOnly = false;
@@ -1757,10 +1535,7 @@
             resources.ApplyResources(this.txtTax1, "txtTax1");
             this.txtTax1.BackColor = System.Drawing.SystemColors.Window;
             this.txtTax1.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.errProvider.SetError(this.txtTax1, resources.GetString("txtTax1.Error"));
             this.txtTax1.Format = null;
-            this.errProvider.SetIconAlignment(this.txtTax1, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("txtTax1.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.txtTax1, ((int)(resources.GetObject("txtTax1.IconPadding"))));
             this.txtTax1.isAllowNegative = false;
             this.txtTax1.isAllowSpecialChar = false;
             this.txtTax1.isNumbersOnly = false;
@@ -1781,12 +1556,9 @@
             // 
             // lblTax2No
             // 
-            resources.ApplyResources(this.lblTax2No, "lblTax2No");
             this.lblTax2No.Editable = false;
             this.lblTax2No.Edited = false;
-            this.errProvider.SetError(this.lblTax2No, resources.GetString("lblTax2No.Error"));
-            this.errProvider.SetIconAlignment(this.lblTax2No, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("lblTax2No.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.lblTax2No, ((int)(resources.GetObject("lblTax2No.IconPadding"))));
+            resources.ApplyResources(this.lblTax2No, "lblTax2No");
             this.lblTax2No.Name = "lblTax2No";
             this.lblTax2No.RequiredField = false;
             // 
@@ -1795,10 +1567,7 @@
             resources.ApplyResources(this.txtMinBalance, "txtMinBalance");
             this.txtMinBalance.BackColor = System.Drawing.SystemColors.Window;
             this.txtMinBalance.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.errProvider.SetError(this.txtMinBalance, resources.GetString("txtMinBalance.Error"));
             this.txtMinBalance.Format = null;
-            this.errProvider.SetIconAlignment(this.txtMinBalance, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("txtMinBalance.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.txtMinBalance, ((int)(resources.GetObject("txtMinBalance.IconPadding"))));
             this.txtMinBalance.isAllowNegative = false;
             this.txtMinBalance.isAllowSpecialChar = false;
             this.txtMinBalance.isNumbersOnly = false;
@@ -1819,12 +1588,9 @@
             // 
             // lblTax3No
             // 
-            resources.ApplyResources(this.lblTax3No, "lblTax3No");
             this.lblTax3No.Editable = false;
             this.lblTax3No.Edited = false;
-            this.errProvider.SetError(this.lblTax3No, resources.GetString("lblTax3No.Error"));
-            this.errProvider.SetIconAlignment(this.lblTax3No, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("lblTax3No.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.lblTax3No, ((int)(resources.GetObject("lblTax3No.IconPadding"))));
+            resources.ApplyResources(this.lblTax3No, "lblTax3No");
             this.lblTax3No.Name = "lblTax3No";
             this.lblTax3No.RequiredField = false;
             // 
@@ -1835,10 +1601,7 @@
             this.CmbSalesMan.AutoCompleteSource = System.Windows.Forms.AutoCompleteSource.ListItems;
             this.CmbSalesMan.DropDownHeight = 300;
             this.CmbSalesMan.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
-            this.errProvider.SetError(this.CmbSalesMan, resources.GetString("CmbSalesMan.Error"));
             this.CmbSalesMan.FormattingEnabled = true;
-            this.errProvider.SetIconAlignment(this.CmbSalesMan, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("CmbSalesMan.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.CmbSalesMan, ((int)(resources.GetObject("CmbSalesMan.IconPadding"))));
             this.CmbSalesMan.Name = "CmbSalesMan";
             // 
             // txtTax2
@@ -1846,10 +1609,7 @@
             resources.ApplyResources(this.txtTax2, "txtTax2");
             this.txtTax2.BackColor = System.Drawing.SystemColors.Window;
             this.txtTax2.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.errProvider.SetError(this.txtTax2, resources.GetString("txtTax2.Error"));
             this.txtTax2.Format = null;
-            this.errProvider.SetIconAlignment(this.txtTax2, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("txtTax2.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.txtTax2, ((int)(resources.GetObject("txtTax2.IconPadding"))));
             this.txtTax2.isAllowNegative = false;
             this.txtTax2.isAllowSpecialChar = false;
             this.txtTax2.isNumbersOnly = false;
@@ -1870,45 +1630,33 @@
             // 
             // lblCreditLimit
             // 
-            resources.ApplyResources(this.lblCreditLimit, "lblCreditLimit");
             this.lblCreditLimit.Editable = false;
             this.lblCreditLimit.Edited = false;
-            this.errProvider.SetError(this.lblCreditLimit, resources.GetString("lblCreditLimit.Error"));
-            this.errProvider.SetIconAlignment(this.lblCreditLimit, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("lblCreditLimit.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.lblCreditLimit, ((int)(resources.GetObject("lblCreditLimit.IconPadding"))));
+            resources.ApplyResources(this.lblCreditLimit, "lblCreditLimit");
             this.lblCreditLimit.Name = "lblCreditLimit";
             this.lblCreditLimit.RequiredField = false;
             // 
             // lblDiscountPercentage
             // 
-            resources.ApplyResources(this.lblDiscountPercentage, "lblDiscountPercentage");
             this.lblDiscountPercentage.Editable = false;
             this.lblDiscountPercentage.Edited = false;
-            this.errProvider.SetError(this.lblDiscountPercentage, resources.GetString("lblDiscountPercentage.Error"));
-            this.errProvider.SetIconAlignment(this.lblDiscountPercentage, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("lblDiscountPercentage.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.lblDiscountPercentage, ((int)(resources.GetObject("lblDiscountPercentage.IconPadding"))));
+            resources.ApplyResources(this.lblDiscountPercentage, "lblDiscountPercentage");
             this.lblDiscountPercentage.Name = "lblDiscountPercentage";
             this.lblDiscountPercentage.RequiredField = false;
             // 
             // lblDueDays
             // 
-            resources.ApplyResources(this.lblDueDays, "lblDueDays");
             this.lblDueDays.Editable = false;
             this.lblDueDays.Edited = false;
-            this.errProvider.SetError(this.lblDueDays, resources.GetString("lblDueDays.Error"));
-            this.errProvider.SetIconAlignment(this.lblDueDays, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("lblDueDays.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.lblDueDays, ((int)(resources.GetObject("lblDueDays.IconPadding"))));
+            resources.ApplyResources(this.lblDueDays, "lblDueDays");
             this.lblDueDays.Name = "lblDueDays";
             this.lblDueDays.RequiredField = false;
             // 
             // lblOpeningBalance
             // 
-            resources.ApplyResources(this.lblOpeningBalance, "lblOpeningBalance");
             this.lblOpeningBalance.Editable = false;
             this.lblOpeningBalance.Edited = false;
-            this.errProvider.SetError(this.lblOpeningBalance, resources.GetString("lblOpeningBalance.Error"));
-            this.errProvider.SetIconAlignment(this.lblOpeningBalance, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("lblOpeningBalance.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.lblOpeningBalance, ((int)(resources.GetObject("lblOpeningBalance.IconPadding"))));
+            resources.ApplyResources(this.lblOpeningBalance, "lblOpeningBalance");
             this.lblOpeningBalance.Name = "lblOpeningBalance";
             this.lblOpeningBalance.RequiredField = false;
             // 
@@ -1917,10 +1665,7 @@
             resources.ApplyResources(this.txtDayLimit, "txtDayLimit");
             this.txtDayLimit.BackColor = System.Drawing.SystemColors.Window;
             this.txtDayLimit.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.errProvider.SetError(this.txtDayLimit, resources.GetString("txtDayLimit.Error"));
             this.txtDayLimit.Format = null;
-            this.errProvider.SetIconAlignment(this.txtDayLimit, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("txtDayLimit.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.txtDayLimit, ((int)(resources.GetObject("txtDayLimit.IconPadding"))));
             this.txtDayLimit.isAllowNegative = false;
             this.txtDayLimit.isAllowSpecialChar = false;
             this.txtDayLimit.isNumbersOnly = false;
@@ -1944,10 +1689,7 @@
             resources.ApplyResources(this.txtOpeningBalance, "txtOpeningBalance");
             this.txtOpeningBalance.BackColor = System.Drawing.SystemColors.Window;
             this.txtOpeningBalance.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.errProvider.SetError(this.txtOpeningBalance, resources.GetString("txtOpeningBalance.Error"));
             this.txtOpeningBalance.Format = null;
-            this.errProvider.SetIconAlignment(this.txtOpeningBalance, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("txtOpeningBalance.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.txtOpeningBalance, ((int)(resources.GetObject("txtOpeningBalance.IconPadding"))));
             this.txtOpeningBalance.isAllowNegative = false;
             this.txtOpeningBalance.isAllowSpecialChar = false;
             this.txtOpeningBalance.isNumbersOnly = false;
@@ -1969,12 +1711,9 @@
             // 
             // lblTax1No
             // 
-            resources.ApplyResources(this.lblTax1No, "lblTax1No");
             this.lblTax1No.Editable = false;
             this.lblTax1No.Edited = false;
-            this.errProvider.SetError(this.lblTax1No, resources.GetString("lblTax1No.Error"));
-            this.errProvider.SetIconAlignment(this.lblTax1No, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("lblTax1No.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.lblTax1No, ((int)(resources.GetObject("lblTax1No.IconPadding"))));
+            resources.ApplyResources(this.lblTax1No, "lblTax1No");
             this.lblTax1No.Name = "lblTax1No";
             this.lblTax1No.RequiredField = false;
             // 
@@ -1983,10 +1722,7 @@
             resources.ApplyResources(this.txtDiscPerc, "txtDiscPerc");
             this.txtDiscPerc.BackColor = System.Drawing.SystemColors.Window;
             this.txtDiscPerc.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.errProvider.SetError(this.txtDiscPerc, resources.GetString("txtDiscPerc.Error"));
             this.txtDiscPerc.Format = null;
-            this.errProvider.SetIconAlignment(this.txtDiscPerc, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("txtDiscPerc.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.txtDiscPerc, ((int)(resources.GetObject("txtDiscPerc.IconPadding"))));
             this.txtDiscPerc.isAllowNegative = false;
             this.txtDiscPerc.isAllowSpecialChar = false;
             this.txtDiscPerc.isNumbersOnly = false;
@@ -2012,31 +1748,22 @@
             this.CmbMultiRate.AutoCompleteSource = System.Windows.Forms.AutoCompleteSource.ListItems;
             this.CmbMultiRate.DropDownHeight = 300;
             this.CmbMultiRate.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
-            this.errProvider.SetError(this.CmbMultiRate, resources.GetString("CmbMultiRate.Error"));
             this.CmbMultiRate.FormattingEnabled = true;
-            this.errProvider.SetIconAlignment(this.CmbMultiRate, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("CmbMultiRate.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.CmbMultiRate, ((int)(resources.GetObject("CmbMultiRate.IconPadding"))));
             this.CmbMultiRate.Name = "CmbMultiRate";
             // 
             // lblSalesman
             // 
-            resources.ApplyResources(this.lblSalesman, "lblSalesman");
             this.lblSalesman.Editable = false;
             this.lblSalesman.Edited = false;
-            this.errProvider.SetError(this.lblSalesman, resources.GetString("lblSalesman.Error"));
-            this.errProvider.SetIconAlignment(this.lblSalesman, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("lblSalesman.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.lblSalesman, ((int)(resources.GetObject("lblSalesman.IconPadding"))));
+            resources.ApplyResources(this.lblSalesman, "lblSalesman");
             this.lblSalesman.Name = "lblSalesman";
             this.lblSalesman.RequiredField = false;
             // 
             // lblMultiRate
             // 
-            resources.ApplyResources(this.lblMultiRate, "lblMultiRate");
             this.lblMultiRate.Editable = false;
             this.lblMultiRate.Edited = false;
-            this.errProvider.SetError(this.lblMultiRate, resources.GetString("lblMultiRate.Error"));
-            this.errProvider.SetIconAlignment(this.lblMultiRate, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("lblMultiRate.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.lblMultiRate, ((int)(resources.GetObject("lblMultiRate.IconPadding"))));
+            resources.ApplyResources(this.lblMultiRate, "lblMultiRate");
             this.lblMultiRate.Name = "lblMultiRate";
             this.lblMultiRate.RequiredField = false;
             // 
@@ -2045,10 +1772,7 @@
             resources.ApplyResources(this.txtDueDays, "txtDueDays");
             this.txtDueDays.BackColor = System.Drawing.SystemColors.Window;
             this.txtDueDays.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.errProvider.SetError(this.txtDueDays, resources.GetString("txtDueDays.Error"));
             this.txtDueDays.Format = null;
-            this.errProvider.SetIconAlignment(this.txtDueDays, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("txtDueDays.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.txtDueDays, ((int)(resources.GetObject("txtDueDays.IconPadding"))));
             this.txtDueDays.isAllowNegative = false;
             this.txtDueDays.isAllowSpecialChar = false;
             this.txtDueDays.isNumbersOnly = true;
@@ -2069,39 +1793,29 @@
             // 
             // lblMinimumBalance
             // 
-            resources.ApplyResources(this.lblMinimumBalance, "lblMinimumBalance");
             this.lblMinimumBalance.Editable = false;
             this.lblMinimumBalance.Edited = false;
-            this.errProvider.SetError(this.lblMinimumBalance, resources.GetString("lblMinimumBalance.Error"));
-            this.errProvider.SetIconAlignment(this.lblMinimumBalance, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("lblMinimumBalance.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.lblMinimumBalance, ((int)(resources.GetObject("lblMinimumBalance.IconPadding"))));
+            resources.ApplyResources(this.lblMinimumBalance, "lblMinimumBalance");
             this.lblMinimumBalance.Name = "lblMinimumBalance";
             this.lblMinimumBalance.RequiredField = false;
             // 
             // lblType
             // 
-            resources.ApplyResources(this.lblType, "lblType");
             this.lblType.Editable = false;
             this.lblType.Edited = false;
-            this.errProvider.SetError(this.lblType, resources.GetString("lblType.Error"));
-            this.errProvider.SetIconAlignment(this.lblType, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("lblType.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.lblType, ((int)(resources.GetObject("lblType.IconPadding"))));
+            resources.ApplyResources(this.lblType, "lblType");
             this.lblType.Name = "lblType";
             this.lblType.RequiredField = false;
             // 
             // tabOtherDetails
             // 
-            resources.ApplyResources(this.tabOtherDetails, "tabOtherDetails");
             this.tabOtherDetails.BackColor = System.Drawing.SystemColors.Window;
             this.tabOtherDetails.Controls.Add(this.pnlOtherDetails);
-            this.errProvider.SetError(this.tabOtherDetails, resources.GetString("tabOtherDetails.Error"));
-            this.errProvider.SetIconAlignment(this.tabOtherDetails, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("tabOtherDetails.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.tabOtherDetails, ((int)(resources.GetObject("tabOtherDetails.IconPadding"))));
+            resources.ApplyResources(this.tabOtherDetails, "tabOtherDetails");
             this.tabOtherDetails.Name = "tabOtherDetails";
             // 
             // pnlOtherDetails
             // 
-            resources.ApplyResources(this.pnlOtherDetails, "pnlOtherDetails");
             this.pnlOtherDetails.BackColor = System.Drawing.SystemColors.Window;
             this.pnlOtherDetails.Controls.Add(this.cmbAgent);
             this.pnlOtherDetails.Controls.Add(this.lblAgent);
@@ -2123,45 +1837,34 @@
             this.pnlOtherDetails.Controls.Add(this.txtUserField4);
             this.pnlOtherDetails.Controls.Add(this.txtUserField2);
             this.pnlOtherDetails.Controls.Add(this.lblUserField3);
-            this.errProvider.SetError(this.pnlOtherDetails, resources.GetString("pnlOtherDetails.Error"));
-            this.errProvider.SetIconAlignment(this.pnlOtherDetails, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("pnlOtherDetails.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.pnlOtherDetails, ((int)(resources.GetObject("pnlOtherDetails.IconPadding"))));
+            resources.ApplyResources(this.pnlOtherDetails, "pnlOtherDetails");
             this.pnlOtherDetails.Name = "pnlOtherDetails";
             // 
             // cmbAgent
             // 
-            resources.ApplyResources(this.cmbAgent, "cmbAgent");
             this.cmbAgent.AutoCompleteMode = System.Windows.Forms.AutoCompleteMode.SuggestAppend;
             this.cmbAgent.AutoCompleteSource = System.Windows.Forms.AutoCompleteSource.ListItems;
             this.cmbAgent.DropDownHeight = 300;
             this.cmbAgent.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
-            this.errProvider.SetError(this.cmbAgent, resources.GetString("cmbAgent.Error"));
+            resources.ApplyResources(this.cmbAgent, "cmbAgent");
             this.cmbAgent.FormattingEnabled = true;
-            this.errProvider.SetIconAlignment(this.cmbAgent, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("cmbAgent.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.cmbAgent, ((int)(resources.GetObject("cmbAgent.IconPadding"))));
             this.cmbAgent.Name = "cmbAgent";
             // 
             // lblAgent
             // 
-            resources.ApplyResources(this.lblAgent, "lblAgent");
             this.lblAgent.Editable = false;
             this.lblAgent.Edited = false;
-            this.errProvider.SetError(this.lblAgent, resources.GetString("lblAgent.Error"));
-            this.errProvider.SetIconAlignment(this.lblAgent, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("lblAgent.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.lblAgent, ((int)(resources.GetObject("lblAgent.IconPadding"))));
+            resources.ApplyResources(this.lblAgent, "lblAgent");
             this.lblAgent.Name = "lblAgent";
             this.lblAgent.RequiredField = false;
             // 
             // CmbPartyGroup
             // 
-            resources.ApplyResources(this.CmbPartyGroup, "CmbPartyGroup");
             this.CmbPartyGroup.AutoCompleteMode = System.Windows.Forms.AutoCompleteMode.SuggestAppend;
             this.CmbPartyGroup.AutoCompleteSource = System.Windows.Forms.AutoCompleteSource.ListItems;
             this.CmbPartyGroup.DropDownHeight = 300;
-            this.errProvider.SetError(this.CmbPartyGroup, resources.GetString("CmbPartyGroup.Error"));
+            resources.ApplyResources(this.CmbPartyGroup, "CmbPartyGroup");
             this.CmbPartyGroup.FormattingEnabled = true;
-            this.errProvider.SetIconAlignment(this.CmbPartyGroup, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("CmbPartyGroup.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.CmbPartyGroup, ((int)(resources.GetObject("CmbPartyGroup.IconPadding"))));
             this.CmbPartyGroup.Name = "CmbPartyGroup";
             this.CmbPartyGroup.KeyDown += new System.Windows.Forms.KeyEventHandler(this.CmbPartyGroup_KeyDown);
             // 
@@ -2170,10 +1873,7 @@
             resources.ApplyResources(this.txtUserField1, "txtUserField1");
             this.txtUserField1.BackColor = System.Drawing.SystemColors.Window;
             this.txtUserField1.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.errProvider.SetError(this.txtUserField1, resources.GetString("txtUserField1.Error"));
             this.txtUserField1.Format = null;
-            this.errProvider.SetIconAlignment(this.txtUserField1, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("txtUserField1.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.txtUserField1, ((int)(resources.GetObject("txtUserField1.IconPadding"))));
             this.txtUserField1.isAllowNegative = false;
             this.txtUserField1.isAllowSpecialChar = false;
             this.txtUserField1.isNumbersOnly = false;
@@ -2194,23 +1894,17 @@
             // 
             // lblBankName
             // 
-            resources.ApplyResources(this.lblBankName, "lblBankName");
             this.lblBankName.Editable = false;
             this.lblBankName.Edited = false;
-            this.errProvider.SetError(this.lblBankName, resources.GetString("lblBankName.Error"));
-            this.errProvider.SetIconAlignment(this.lblBankName, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("lblBankName.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.lblBankName, ((int)(resources.GetObject("lblBankName.IconPadding"))));
+            resources.ApplyResources(this.lblBankName, "lblBankName");
             this.lblBankName.Name = "lblBankName";
             this.lblBankName.RequiredField = false;
             // 
             // lblPartyGroup
             // 
-            resources.ApplyResources(this.lblPartyGroup, "lblPartyGroup");
             this.lblPartyGroup.Editable = false;
             this.lblPartyGroup.Edited = false;
-            this.errProvider.SetError(this.lblPartyGroup, resources.GetString("lblPartyGroup.Error"));
-            this.errProvider.SetIconAlignment(this.lblPartyGroup, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("lblPartyGroup.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.lblPartyGroup, ((int)(resources.GetObject("lblPartyGroup.IconPadding"))));
+            resources.ApplyResources(this.lblPartyGroup, "lblPartyGroup");
             this.lblPartyGroup.Name = "lblPartyGroup";
             this.lblPartyGroup.RequiredField = false;
             // 
@@ -2219,10 +1913,7 @@
             resources.ApplyResources(this.txtBankName, "txtBankName");
             this.txtBankName.BackColor = System.Drawing.SystemColors.Window;
             this.txtBankName.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.errProvider.SetError(this.txtBankName, resources.GetString("txtBankName.Error"));
             this.txtBankName.Format = null;
-            this.errProvider.SetIconAlignment(this.txtBankName, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("txtBankName.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.txtBankName, ((int)(resources.GetObject("txtBankName.IconPadding"))));
             this.txtBankName.isAllowNegative = false;
             this.txtBankName.isAllowSpecialChar = false;
             this.txtBankName.isNumbersOnly = false;
@@ -2244,12 +1935,9 @@
             // 
             // lblAccountNo
             // 
-            resources.ApplyResources(this.lblAccountNo, "lblAccountNo");
             this.lblAccountNo.Editable = false;
             this.lblAccountNo.Edited = false;
-            this.errProvider.SetError(this.lblAccountNo, resources.GetString("lblAccountNo.Error"));
-            this.errProvider.SetIconAlignment(this.lblAccountNo, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("lblAccountNo.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.lblAccountNo, ((int)(resources.GetObject("lblAccountNo.IconPadding"))));
+            resources.ApplyResources(this.lblAccountNo, "lblAccountNo");
             this.lblAccountNo.Name = "lblAccountNo";
             this.lblAccountNo.RequiredField = false;
             // 
@@ -2258,10 +1946,7 @@
             resources.ApplyResources(this.txtAccountNo, "txtAccountNo");
             this.txtAccountNo.BackColor = System.Drawing.SystemColors.Window;
             this.txtAccountNo.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.errProvider.SetError(this.txtAccountNo, resources.GetString("txtAccountNo.Error"));
             this.txtAccountNo.Format = null;
-            this.errProvider.SetIconAlignment(this.txtAccountNo, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("txtAccountNo.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.txtAccountNo, ((int)(resources.GetObject("txtAccountNo.IconPadding"))));
             this.txtAccountNo.isAllowNegative = false;
             this.txtAccountNo.isAllowSpecialChar = false;
             this.txtAccountNo.isNumbersOnly = false;
@@ -2285,10 +1970,7 @@
             resources.ApplyResources(this.txtUserField3, "txtUserField3");
             this.txtUserField3.BackColor = System.Drawing.SystemColors.Window;
             this.txtUserField3.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.errProvider.SetError(this.txtUserField3, resources.GetString("txtUserField3.Error"));
             this.txtUserField3.Format = null;
-            this.errProvider.SetIconAlignment(this.txtUserField3, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("txtUserField3.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.txtUserField3, ((int)(resources.GetObject("txtUserField3.IconPadding"))));
             this.txtUserField3.isAllowNegative = false;
             this.txtUserField3.isAllowSpecialChar = false;
             this.txtUserField3.isNumbersOnly = false;
@@ -2309,23 +1991,17 @@
             // 
             // lblAccountName
             // 
-            resources.ApplyResources(this.lblAccountName, "lblAccountName");
             this.lblAccountName.Editable = false;
             this.lblAccountName.Edited = false;
-            this.errProvider.SetError(this.lblAccountName, resources.GetString("lblAccountName.Error"));
-            this.errProvider.SetIconAlignment(this.lblAccountName, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("lblAccountName.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.lblAccountName, ((int)(resources.GetObject("lblAccountName.IconPadding"))));
+            resources.ApplyResources(this.lblAccountName, "lblAccountName");
             this.lblAccountName.Name = "lblAccountName";
             this.lblAccountName.RequiredField = false;
             // 
             // lblUserField1
             // 
-            resources.ApplyResources(this.lblUserField1, "lblUserField1");
             this.lblUserField1.Editable = false;
             this.lblUserField1.Edited = false;
-            this.errProvider.SetError(this.lblUserField1, resources.GetString("lblUserField1.Error"));
-            this.errProvider.SetIconAlignment(this.lblUserField1, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("lblUserField1.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.lblUserField1, ((int)(resources.GetObject("lblUserField1.IconPadding"))));
+            resources.ApplyResources(this.lblUserField1, "lblUserField1");
             this.lblUserField1.Name = "lblUserField1";
             this.lblUserField1.RequiredField = false;
             // 
@@ -2334,10 +2010,7 @@
             resources.ApplyResources(this.txtSWIFTCode, "txtSWIFTCode");
             this.txtSWIFTCode.BackColor = System.Drawing.SystemColors.Window;
             this.txtSWIFTCode.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.errProvider.SetError(this.txtSWIFTCode, resources.GetString("txtSWIFTCode.Error"));
             this.txtSWIFTCode.Format = null;
-            this.errProvider.SetIconAlignment(this.txtSWIFTCode, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("txtSWIFTCode.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.txtSWIFTCode, ((int)(resources.GetObject("txtSWIFTCode.IconPadding"))));
             this.txtSWIFTCode.isAllowNegative = false;
             this.txtSWIFTCode.isAllowSpecialChar = false;
             this.txtSWIFTCode.isNumbersOnly = false;
@@ -2358,12 +2031,9 @@
             // 
             // lblSWIFTCode
             // 
-            resources.ApplyResources(this.lblSWIFTCode, "lblSWIFTCode");
             this.lblSWIFTCode.Editable = false;
             this.lblSWIFTCode.Edited = false;
-            this.errProvider.SetError(this.lblSWIFTCode, resources.GetString("lblSWIFTCode.Error"));
-            this.errProvider.SetIconAlignment(this.lblSWIFTCode, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("lblSWIFTCode.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.lblSWIFTCode, ((int)(resources.GetObject("lblSWIFTCode.IconPadding"))));
+            resources.ApplyResources(this.lblSWIFTCode, "lblSWIFTCode");
             this.lblSWIFTCode.Name = "lblSWIFTCode";
             this.lblSWIFTCode.RequiredField = false;
             // 
@@ -2372,10 +2042,7 @@
             resources.ApplyResources(this.txtBankAccountName, "txtBankAccountName");
             this.txtBankAccountName.BackColor = System.Drawing.SystemColors.Window;
             this.txtBankAccountName.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.errProvider.SetError(this.txtBankAccountName, resources.GetString("txtBankAccountName.Error"));
             this.txtBankAccountName.Format = null;
-            this.errProvider.SetIconAlignment(this.txtBankAccountName, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("txtBankAccountName.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.txtBankAccountName, ((int)(resources.GetObject("txtBankAccountName.IconPadding"))));
             this.txtBankAccountName.isAllowNegative = false;
             this.txtBankAccountName.isAllowSpecialChar = false;
             this.txtBankAccountName.isNumbersOnly = false;
@@ -2396,23 +2063,17 @@
             // 
             // lblUserField2
             // 
-            resources.ApplyResources(this.lblUserField2, "lblUserField2");
             this.lblUserField2.Editable = false;
             this.lblUserField2.Edited = false;
-            this.errProvider.SetError(this.lblUserField2, resources.GetString("lblUserField2.Error"));
-            this.errProvider.SetIconAlignment(this.lblUserField2, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("lblUserField2.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.lblUserField2, ((int)(resources.GetObject("lblUserField2.IconPadding"))));
+            resources.ApplyResources(this.lblUserField2, "lblUserField2");
             this.lblUserField2.Name = "lblUserField2";
             this.lblUserField2.RequiredField = false;
             // 
             // lblUserField4
             // 
-            resources.ApplyResources(this.lblUserField4, "lblUserField4");
             this.lblUserField4.Editable = false;
             this.lblUserField4.Edited = false;
-            this.errProvider.SetError(this.lblUserField4, resources.GetString("lblUserField4.Error"));
-            this.errProvider.SetIconAlignment(this.lblUserField4, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("lblUserField4.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.lblUserField4, ((int)(resources.GetObject("lblUserField4.IconPadding"))));
+            resources.ApplyResources(this.lblUserField4, "lblUserField4");
             this.lblUserField4.Name = "lblUserField4";
             this.lblUserField4.RequiredField = false;
             // 
@@ -2421,10 +2082,7 @@
             resources.ApplyResources(this.txtUserField4, "txtUserField4");
             this.txtUserField4.BackColor = System.Drawing.SystemColors.Window;
             this.txtUserField4.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.errProvider.SetError(this.txtUserField4, resources.GetString("txtUserField4.Error"));
             this.txtUserField4.Format = null;
-            this.errProvider.SetIconAlignment(this.txtUserField4, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("txtUserField4.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.txtUserField4, ((int)(resources.GetObject("txtUserField4.IconPadding"))));
             this.txtUserField4.isAllowNegative = false;
             this.txtUserField4.isAllowSpecialChar = false;
             this.txtUserField4.isNumbersOnly = false;
@@ -2448,10 +2106,7 @@
             resources.ApplyResources(this.txtUserField2, "txtUserField2");
             this.txtUserField2.BackColor = System.Drawing.SystemColors.Window;
             this.txtUserField2.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.errProvider.SetError(this.txtUserField2, resources.GetString("txtUserField2.Error"));
             this.txtUserField2.Format = null;
-            this.errProvider.SetIconAlignment(this.txtUserField2, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("txtUserField2.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.txtUserField2, ((int)(resources.GetObject("txtUserField2.IconPadding"))));
             this.txtUserField2.isAllowNegative = false;
             this.txtUserField2.isAllowSpecialChar = false;
             this.txtUserField2.isNumbersOnly = false;
@@ -2472,18 +2127,14 @@
             // 
             // lblUserField3
             // 
-            resources.ApplyResources(this.lblUserField3, "lblUserField3");
             this.lblUserField3.Editable = false;
             this.lblUserField3.Edited = false;
-            this.errProvider.SetError(this.lblUserField3, resources.GetString("lblUserField3.Error"));
-            this.errProvider.SetIconAlignment(this.lblUserField3, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("lblUserField3.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.lblUserField3, ((int)(resources.GetObject("lblUserField3.IconPadding"))));
+            resources.ApplyResources(this.lblUserField3, "lblUserField3");
             this.lblUserField3.Name = "lblUserField3";
             this.lblUserField3.RequiredField = false;
             // 
             // tabMeasurements
             // 
-            resources.ApplyResources(this.tabMeasurements, "tabMeasurements");
             this.tabMeasurements.BackColor = System.Drawing.SystemColors.Window;
             this.tabMeasurements.Controls.Add(this.txtNote4);
             this.tabMeasurements.Controls.Add(this.lblNote4);
@@ -2515,9 +2166,7 @@
             this.tabMeasurements.Controls.Add(this.lblShoulder);
             this.tabMeasurements.Controls.Add(this.lblSleeve);
             this.tabMeasurements.Controls.Add(this.txtStomach);
-            this.errProvider.SetError(this.tabMeasurements, resources.GetString("tabMeasurements.Error"));
-            this.errProvider.SetIconAlignment(this.tabMeasurements, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("tabMeasurements.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.tabMeasurements, ((int)(resources.GetObject("tabMeasurements.IconPadding"))));
+            resources.ApplyResources(this.tabMeasurements, "tabMeasurements");
             this.tabMeasurements.Name = "tabMeasurements";
             // 
             // txtNote4
@@ -2525,10 +2174,7 @@
             resources.ApplyResources(this.txtNote4, "txtNote4");
             this.txtNote4.BackColor = System.Drawing.SystemColors.Window;
             this.txtNote4.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.errProvider.SetError(this.txtNote4, resources.GetString("txtNote4.Error"));
             this.txtNote4.Format = null;
-            this.errProvider.SetIconAlignment(this.txtNote4, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("txtNote4.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.txtNote4, ((int)(resources.GetObject("txtNote4.IconPadding"))));
             this.txtNote4.isAllowNegative = false;
             this.txtNote4.isAllowSpecialChar = false;
             this.txtNote4.isNumbersOnly = false;
@@ -2550,12 +2196,9 @@
             // 
             // lblNote4
             // 
-            resources.ApplyResources(this.lblNote4, "lblNote4");
             this.lblNote4.Editable = false;
             this.lblNote4.Edited = false;
-            this.errProvider.SetError(this.lblNote4, resources.GetString("lblNote4.Error"));
-            this.errProvider.SetIconAlignment(this.lblNote4, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("lblNote4.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.lblNote4, ((int)(resources.GetObject("lblNote4.IconPadding"))));
+            resources.ApplyResources(this.lblNote4, "lblNote4");
             this.lblNote4.Name = "lblNote4";
             this.lblNote4.RequiredField = false;
             // 
@@ -2564,10 +2207,7 @@
             resources.ApplyResources(this.txtNote3, "txtNote3");
             this.txtNote3.BackColor = System.Drawing.SystemColors.Window;
             this.txtNote3.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.errProvider.SetError(this.txtNote3, resources.GetString("txtNote3.Error"));
             this.txtNote3.Format = null;
-            this.errProvider.SetIconAlignment(this.txtNote3, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("txtNote3.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.txtNote3, ((int)(resources.GetObject("txtNote3.IconPadding"))));
             this.txtNote3.isAllowNegative = false;
             this.txtNote3.isAllowSpecialChar = false;
             this.txtNote3.isNumbersOnly = false;
@@ -2588,12 +2228,9 @@
             // 
             // lblNote3
             // 
-            resources.ApplyResources(this.lblNote3, "lblNote3");
             this.lblNote3.Editable = false;
             this.lblNote3.Edited = false;
-            this.errProvider.SetError(this.lblNote3, resources.GetString("lblNote3.Error"));
-            this.errProvider.SetIconAlignment(this.lblNote3, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("lblNote3.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.lblNote3, ((int)(resources.GetObject("lblNote3.IconPadding"))));
+            resources.ApplyResources(this.lblNote3, "lblNote3");
             this.lblNote3.Name = "lblNote3";
             this.lblNote3.RequiredField = false;
             // 
@@ -2602,10 +2239,7 @@
             resources.ApplyResources(this.txtNote2, "txtNote2");
             this.txtNote2.BackColor = System.Drawing.SystemColors.Window;
             this.txtNote2.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.errProvider.SetError(this.txtNote2, resources.GetString("txtNote2.Error"));
             this.txtNote2.Format = null;
-            this.errProvider.SetIconAlignment(this.txtNote2, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("txtNote2.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.txtNote2, ((int)(resources.GetObject("txtNote2.IconPadding"))));
             this.txtNote2.isAllowNegative = false;
             this.txtNote2.isAllowSpecialChar = false;
             this.txtNote2.isNumbersOnly = false;
@@ -2626,12 +2260,9 @@
             // 
             // lblNote2
             // 
-            resources.ApplyResources(this.lblNote2, "lblNote2");
             this.lblNote2.Editable = false;
             this.lblNote2.Edited = false;
-            this.errProvider.SetError(this.lblNote2, resources.GetString("lblNote2.Error"));
-            this.errProvider.SetIconAlignment(this.lblNote2, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("lblNote2.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.lblNote2, ((int)(resources.GetObject("lblNote2.IconPadding"))));
+            resources.ApplyResources(this.lblNote2, "lblNote2");
             this.lblNote2.Name = "lblNote2";
             this.lblNote2.RequiredField = false;
             // 
@@ -2640,10 +2271,7 @@
             resources.ApplyResources(this.txtNote1, "txtNote1");
             this.txtNote1.BackColor = System.Drawing.SystemColors.Window;
             this.txtNote1.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.errProvider.SetError(this.txtNote1, resources.GetString("txtNote1.Error"));
             this.txtNote1.Format = null;
-            this.errProvider.SetIconAlignment(this.txtNote1, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("txtNote1.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.txtNote1, ((int)(resources.GetObject("txtNote1.IconPadding"))));
             this.txtNote1.isAllowNegative = false;
             this.txtNote1.isAllowSpecialChar = false;
             this.txtNote1.isNumbersOnly = false;
@@ -2664,12 +2292,9 @@
             // 
             // lblNote1
             // 
-            resources.ApplyResources(this.lblNote1, "lblNote1");
             this.lblNote1.Editable = false;
             this.lblNote1.Edited = false;
-            this.errProvider.SetError(this.lblNote1, resources.GetString("lblNote1.Error"));
-            this.errProvider.SetIconAlignment(this.lblNote1, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("lblNote1.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.lblNote1, ((int)(resources.GetObject("lblNote1.IconPadding"))));
+            resources.ApplyResources(this.lblNote1, "lblNote1");
             this.lblNote1.Name = "lblNote1";
             this.lblNote1.RequiredField = false;
             // 
@@ -2678,10 +2303,7 @@
             resources.ApplyResources(this.txtKnee, "txtKnee");
             this.txtKnee.BackColor = System.Drawing.SystemColors.Window;
             this.txtKnee.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.errProvider.SetError(this.txtKnee, resources.GetString("txtKnee.Error"));
             this.txtKnee.Format = null;
-            this.errProvider.SetIconAlignment(this.txtKnee, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("txtKnee.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.txtKnee, ((int)(resources.GetObject("txtKnee.IconPadding"))));
             this.txtKnee.isAllowNegative = false;
             this.txtKnee.isAllowSpecialChar = false;
             this.txtKnee.isNumbersOnly = false;
@@ -2706,10 +2328,7 @@
             resources.ApplyResources(this.txtSleeveBottom, "txtSleeveBottom");
             this.txtSleeveBottom.BackColor = System.Drawing.SystemColors.Window;
             this.txtSleeveBottom.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.errProvider.SetError(this.txtSleeveBottom, resources.GetString("txtSleeveBottom.Error"));
             this.txtSleeveBottom.Format = null;
-            this.errProvider.SetIconAlignment(this.txtSleeveBottom, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("txtSleeveBottom.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.txtSleeveBottom, ((int)(resources.GetObject("txtSleeveBottom.IconPadding"))));
             this.txtSleeveBottom.isAllowNegative = false;
             this.txtSleeveBottom.isAllowSpecialChar = false;
             this.txtSleeveBottom.isNumbersOnly = false;
@@ -2730,12 +2349,9 @@
             // 
             // lblArmour
             // 
-            resources.ApplyResources(this.lblArmour, "lblArmour");
             this.lblArmour.Editable = false;
             this.lblArmour.Edited = false;
-            this.errProvider.SetError(this.lblArmour, resources.GetString("lblArmour.Error"));
-            this.errProvider.SetIconAlignment(this.lblArmour, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("lblArmour.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.lblArmour, ((int)(resources.GetObject("lblArmour.IconPadding"))));
+            resources.ApplyResources(this.lblArmour, "lblArmour");
             this.lblArmour.Name = "lblArmour";
             this.lblArmour.RequiredField = false;
             // 
@@ -2744,10 +2360,7 @@
             resources.ApplyResources(this.txtChest, "txtChest");
             this.txtChest.BackColor = System.Drawing.SystemColors.Window;
             this.txtChest.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.errProvider.SetError(this.txtChest, resources.GetString("txtChest.Error"));
             this.txtChest.Format = null;
-            this.errProvider.SetIconAlignment(this.txtChest, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("txtChest.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.txtChest, ((int)(resources.GetObject("txtChest.IconPadding"))));
             this.txtChest.isAllowNegative = false;
             this.txtChest.isAllowSpecialChar = false;
             this.txtChest.isNumbersOnly = false;
@@ -2768,12 +2381,9 @@
             // 
             // lblKnee
             // 
-            resources.ApplyResources(this.lblKnee, "lblKnee");
             this.lblKnee.Editable = false;
             this.lblKnee.Edited = false;
-            this.errProvider.SetError(this.lblKnee, resources.GetString("lblKnee.Error"));
-            this.errProvider.SetIconAlignment(this.lblKnee, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("lblKnee.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.lblKnee, ((int)(resources.GetObject("lblKnee.IconPadding"))));
+            resources.ApplyResources(this.lblKnee, "lblKnee");
             this.lblKnee.Name = "lblKnee";
             this.lblKnee.RequiredField = false;
             // 
@@ -2782,10 +2392,7 @@
             resources.ApplyResources(this.txtNeck, "txtNeck");
             this.txtNeck.BackColor = System.Drawing.SystemColors.Window;
             this.txtNeck.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.errProvider.SetError(this.txtNeck, resources.GetString("txtNeck.Error"));
             this.txtNeck.Format = null;
-            this.errProvider.SetIconAlignment(this.txtNeck, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("txtNeck.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.txtNeck, ((int)(resources.GetObject("txtNeck.IconPadding"))));
             this.txtNeck.isAllowNegative = false;
             this.txtNeck.isAllowSpecialChar = false;
             this.txtNeck.isNumbersOnly = false;
@@ -2806,34 +2413,25 @@
             // 
             // lblSleeveBottom
             // 
-            resources.ApplyResources(this.lblSleeveBottom, "lblSleeveBottom");
             this.lblSleeveBottom.Editable = false;
             this.lblSleeveBottom.Edited = false;
-            this.errProvider.SetError(this.lblSleeveBottom, resources.GetString("lblSleeveBottom.Error"));
-            this.errProvider.SetIconAlignment(this.lblSleeveBottom, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("lblSleeveBottom.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.lblSleeveBottom, ((int)(resources.GetObject("lblSleeveBottom.IconPadding"))));
+            resources.ApplyResources(this.lblSleeveBottom, "lblSleeveBottom");
             this.lblSleeveBottom.Name = "lblSleeveBottom";
             this.lblSleeveBottom.RequiredField = false;
             // 
             // lblChest
             // 
-            resources.ApplyResources(this.lblChest, "lblChest");
             this.lblChest.Editable = false;
             this.lblChest.Edited = false;
-            this.errProvider.SetError(this.lblChest, resources.GetString("lblChest.Error"));
-            this.errProvider.SetIconAlignment(this.lblChest, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("lblChest.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.lblChest, ((int)(resources.GetObject("lblChest.IconPadding"))));
+            resources.ApplyResources(this.lblChest, "lblChest");
             this.lblChest.Name = "lblChest";
             this.lblChest.RequiredField = false;
             // 
             // lblNeck
             // 
-            resources.ApplyResources(this.lblNeck, "lblNeck");
             this.lblNeck.Editable = false;
             this.lblNeck.Edited = false;
-            this.errProvider.SetError(this.lblNeck, resources.GetString("lblNeck.Error"));
-            this.errProvider.SetIconAlignment(this.lblNeck, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("lblNeck.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.lblNeck, ((int)(resources.GetObject("lblNeck.IconPadding"))));
+            resources.ApplyResources(this.lblNeck, "lblNeck");
             this.lblNeck.Name = "lblNeck";
             this.lblNeck.RequiredField = false;
             // 
@@ -2842,10 +2440,7 @@
             resources.ApplyResources(this.txtArmour, "txtArmour");
             this.txtArmour.BackColor = System.Drawing.SystemColors.Window;
             this.txtArmour.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.errProvider.SetError(this.txtArmour, resources.GetString("txtArmour.Error"));
             this.txtArmour.Format = null;
-            this.errProvider.SetIconAlignment(this.txtArmour, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("txtArmour.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.txtArmour, ((int)(resources.GetObject("txtArmour.IconPadding"))));
             this.txtArmour.isAllowNegative = false;
             this.txtArmour.isAllowSpecialChar = false;
             this.txtArmour.isNumbersOnly = false;
@@ -2869,10 +2464,7 @@
             resources.ApplyResources(this.txtBottom, "txtBottom");
             this.txtBottom.BackColor = System.Drawing.SystemColors.Window;
             this.txtBottom.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.errProvider.SetError(this.txtBottom, resources.GetString("txtBottom.Error"));
             this.txtBottom.Format = null;
-            this.errProvider.SetIconAlignment(this.txtBottom, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("txtBottom.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.txtBottom, ((int)(resources.GetObject("txtBottom.IconPadding"))));
             this.txtBottom.isAllowNegative = false;
             this.txtBottom.isAllowSpecialChar = false;
             this.txtBottom.isNumbersOnly = false;
@@ -2896,10 +2488,7 @@
             resources.ApplyResources(this.txtBody, "txtBody");
             this.txtBody.BackColor = System.Drawing.SystemColors.Window;
             this.txtBody.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.errProvider.SetError(this.txtBody, resources.GetString("txtBody.Error"));
             this.txtBody.Format = null;
-            this.errProvider.SetIconAlignment(this.txtBody, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("txtBody.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.txtBody, ((int)(resources.GetObject("txtBody.IconPadding"))));
             this.txtBody.isAllowNegative = false;
             this.txtBody.isAllowSpecialChar = false;
             this.txtBody.isNumbersOnly = false;
@@ -2920,12 +2509,9 @@
             // 
             // lblStomach
             // 
-            resources.ApplyResources(this.lblStomach, "lblStomach");
             this.lblStomach.Editable = false;
             this.lblStomach.Edited = false;
-            this.errProvider.SetError(this.lblStomach, resources.GetString("lblStomach.Error"));
-            this.errProvider.SetIconAlignment(this.lblStomach, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("lblStomach.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.lblStomach, ((int)(resources.GetObject("lblStomach.IconPadding"))));
+            resources.ApplyResources(this.lblStomach, "lblStomach");
             this.lblStomach.Name = "lblStomach";
             this.lblStomach.RequiredField = false;
             // 
@@ -2934,10 +2520,7 @@
             resources.ApplyResources(this.txtShoulder, "txtShoulder");
             this.txtShoulder.BackColor = System.Drawing.SystemColors.Window;
             this.txtShoulder.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.errProvider.SetError(this.txtShoulder, resources.GetString("txtShoulder.Error"));
             this.txtShoulder.Format = null;
-            this.errProvider.SetIconAlignment(this.txtShoulder, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("txtShoulder.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.txtShoulder, ((int)(resources.GetObject("txtShoulder.IconPadding"))));
             this.txtShoulder.isAllowNegative = false;
             this.txtShoulder.isAllowSpecialChar = false;
             this.txtShoulder.isNumbersOnly = false;
@@ -2958,23 +2541,17 @@
             // 
             // lblBottom
             // 
-            resources.ApplyResources(this.lblBottom, "lblBottom");
             this.lblBottom.Editable = false;
             this.lblBottom.Edited = false;
-            this.errProvider.SetError(this.lblBottom, resources.GetString("lblBottom.Error"));
-            this.errProvider.SetIconAlignment(this.lblBottom, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("lblBottom.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.lblBottom, ((int)(resources.GetObject("lblBottom.IconPadding"))));
+            resources.ApplyResources(this.lblBottom, "lblBottom");
             this.lblBottom.Name = "lblBottom";
             this.lblBottom.RequiredField = false;
             // 
             // lblLength
             // 
-            resources.ApplyResources(this.lblLength, "lblLength");
             this.lblLength.Editable = false;
             this.lblLength.Edited = false;
-            this.errProvider.SetError(this.lblLength, resources.GetString("lblLength.Error"));
-            this.errProvider.SetIconAlignment(this.lblLength, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("lblLength.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.lblLength, ((int)(resources.GetObject("lblLength.IconPadding"))));
+            resources.ApplyResources(this.lblLength, "lblLength");
             this.lblLength.Name = "lblLength";
             this.lblLength.RequiredField = false;
             // 
@@ -2983,10 +2560,7 @@
             resources.ApplyResources(this.txtSleeve, "txtSleeve");
             this.txtSleeve.BackColor = System.Drawing.SystemColors.Window;
             this.txtSleeve.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.errProvider.SetError(this.txtSleeve, resources.GetString("txtSleeve.Error"));
             this.txtSleeve.Format = null;
-            this.errProvider.SetIconAlignment(this.txtSleeve, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("txtSleeve.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.txtSleeve, ((int)(resources.GetObject("txtSleeve.IconPadding"))));
             this.txtSleeve.isAllowNegative = false;
             this.txtSleeve.isAllowSpecialChar = false;
             this.txtSleeve.isNumbersOnly = false;
@@ -3010,10 +2584,7 @@
             resources.ApplyResources(this.txtLength, "txtLength");
             this.txtLength.BackColor = System.Drawing.SystemColors.Window;
             this.txtLength.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.errProvider.SetError(this.txtLength, resources.GetString("txtLength.Error"));
             this.txtLength.Format = null;
-            this.errProvider.SetIconAlignment(this.txtLength, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("txtLength.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.txtLength, ((int)(resources.GetObject("txtLength.IconPadding"))));
             this.txtLength.isAllowNegative = false;
             this.txtLength.isAllowSpecialChar = false;
             this.txtLength.isNumbersOnly = false;
@@ -3034,34 +2605,25 @@
             // 
             // lblBody
             // 
-            resources.ApplyResources(this.lblBody, "lblBody");
             this.lblBody.Editable = false;
             this.lblBody.Edited = false;
-            this.errProvider.SetError(this.lblBody, resources.GetString("lblBody.Error"));
-            this.errProvider.SetIconAlignment(this.lblBody, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("lblBody.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.lblBody, ((int)(resources.GetObject("lblBody.IconPadding"))));
+            resources.ApplyResources(this.lblBody, "lblBody");
             this.lblBody.Name = "lblBody";
             this.lblBody.RequiredField = false;
             // 
             // lblShoulder
             // 
-            resources.ApplyResources(this.lblShoulder, "lblShoulder");
             this.lblShoulder.Editable = false;
             this.lblShoulder.Edited = false;
-            this.errProvider.SetError(this.lblShoulder, resources.GetString("lblShoulder.Error"));
-            this.errProvider.SetIconAlignment(this.lblShoulder, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("lblShoulder.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.lblShoulder, ((int)(resources.GetObject("lblShoulder.IconPadding"))));
+            resources.ApplyResources(this.lblShoulder, "lblShoulder");
             this.lblShoulder.Name = "lblShoulder";
             this.lblShoulder.RequiredField = false;
             // 
             // lblSleeve
             // 
-            resources.ApplyResources(this.lblSleeve, "lblSleeve");
             this.lblSleeve.Editable = false;
             this.lblSleeve.Edited = false;
-            this.errProvider.SetError(this.lblSleeve, resources.GetString("lblSleeve.Error"));
-            this.errProvider.SetIconAlignment(this.lblSleeve, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("lblSleeve.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.lblSleeve, ((int)(resources.GetObject("lblSleeve.IconPadding"))));
+            resources.ApplyResources(this.lblSleeve, "lblSleeve");
             this.lblSleeve.Name = "lblSleeve";
             this.lblSleeve.RequiredField = false;
             // 
@@ -3070,10 +2632,7 @@
             resources.ApplyResources(this.txtStomach, "txtStomach");
             this.txtStomach.BackColor = System.Drawing.SystemColors.Window;
             this.txtStomach.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.errProvider.SetError(this.txtStomach, resources.GetString("txtStomach.Error"));
             this.txtStomach.Format = null;
-            this.errProvider.SetIconAlignment(this.txtStomach, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("txtStomach.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.txtStomach, ((int)(resources.GetObject("txtStomach.IconPadding"))));
             this.txtStomach.isAllowNegative = false;
             this.txtStomach.isAllowSpecialChar = false;
             this.txtStomach.isNumbersOnly = false;
@@ -3097,10 +2656,7 @@
             resources.ApplyResources(this.txtName2, "txtName2");
             this.txtName2.BackColor = System.Drawing.SystemColors.Window;
             this.txtName2.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.errProvider.SetError(this.txtName2, resources.GetString("txtName2.Error"));
             this.txtName2.Format = null;
-            this.errProvider.SetIconAlignment(this.txtName2, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("txtName2.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.txtName2, ((int)(resources.GetObject("txtName2.IconPadding"))));
             this.txtName2.isAllowNegative = false;
             this.txtName2.isAllowSpecialChar = false;
             this.txtName2.isNumbersOnly = false;
@@ -3124,85 +2680,67 @@
             resources.ApplyResources(this.lblAccountDescription, "lblAccountDescription");
             this.lblAccountDescription.Editable = false;
             this.lblAccountDescription.Edited = false;
-            this.errProvider.SetError(this.lblAccountDescription, resources.GetString("lblAccountDescription.Error"));
-            this.errProvider.SetIconAlignment(this.lblAccountDescription, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("lblAccountDescription.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.lblAccountDescription, ((int)(resources.GetObject("lblAccountDescription.IconPadding"))));
             this.lblAccountDescription.Name = "lblAccountDescription";
             this.lblAccountDescription.RequiredField = false;
             // 
             // atImageframe
             // 
-            resources.ApplyResources(this.atImageframe, "atImageframe");
             this.atImageframe.AllowDrop = true;
             this.atImageframe.BackColor = System.Drawing.Color.Transparent;
             this.atImageframe.CurrentImage = null;
-            this.errProvider.SetError(this.atImageframe, resources.GetString("atImageframe.Error"));
+            resources.ApplyResources(this.atImageframe, "atImageframe");
             this.atImageframe.ForeColor = System.Drawing.Color.Transparent;
-            this.errProvider.SetIconAlignment(this.atImageframe, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("atImageframe.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.atImageframe, ((int)(resources.GetObject("atImageframe.IconPadding"))));
             this.atImageframe.ImageData = null;
             this.atImageframe.Name = "atImageframe";
             // 
             // btnTransactionDetails
             // 
-            resources.ApplyResources(this.btnTransactionDetails, "btnTransactionDetails");
             this.btnTransactionDetails.BackColor = System.Drawing.Color.Transparent;
-            this.errProvider.SetError(this.btnTransactionDetails, resources.GetString("btnTransactionDetails.Error"));
             this.btnTransactionDetails.FlatAppearance.BorderColor = System.Drawing.Color.White;
             this.btnTransactionDetails.FlatAppearance.BorderSize = 0;
             this.btnTransactionDetails.FlatAppearance.CheckedBackColor = System.Drawing.Color.Transparent;
             this.btnTransactionDetails.FlatAppearance.MouseDownBackColor = System.Drawing.Color.Transparent;
+            resources.ApplyResources(this.btnTransactionDetails, "btnTransactionDetails");
             this.btnTransactionDetails.ForeColor = System.Drawing.SystemColors.Window;
-            this.errProvider.SetIconAlignment(this.btnTransactionDetails, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("btnTransactionDetails.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.btnTransactionDetails, ((int)(resources.GetObject("btnTransactionDetails.IconPadding"))));
             this.btnTransactionDetails.Name = "btnTransactionDetails";
             this.btnTransactionDetails.UseVisualStyleBackColor = false;
             this.btnTransactionDetails.Click += new System.EventHandler(this.btnTransactionDetails_Click);
             // 
             // btnOtherDetails
             // 
-            resources.ApplyResources(this.btnOtherDetails, "btnOtherDetails");
             this.btnOtherDetails.BackColor = System.Drawing.Color.Transparent;
-            this.errProvider.SetError(this.btnOtherDetails, resources.GetString("btnOtherDetails.Error"));
             this.btnOtherDetails.FlatAppearance.BorderColor = System.Drawing.Color.White;
             this.btnOtherDetails.FlatAppearance.BorderSize = 0;
             this.btnOtherDetails.FlatAppearance.CheckedBackColor = System.Drawing.Color.Transparent;
             this.btnOtherDetails.FlatAppearance.MouseDownBackColor = System.Drawing.Color.Transparent;
+            resources.ApplyResources(this.btnOtherDetails, "btnOtherDetails");
             this.btnOtherDetails.ForeColor = System.Drawing.SystemColors.Window;
-            this.errProvider.SetIconAlignment(this.btnOtherDetails, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("btnOtherDetails.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.btnOtherDetails, ((int)(resources.GetObject("btnOtherDetails.IconPadding"))));
             this.btnOtherDetails.Name = "btnOtherDetails";
             this.btnOtherDetails.UseVisualStyleBackColor = false;
             this.btnOtherDetails.Click += new System.EventHandler(this.btnOtherDetails_Click);
             // 
             // btnShippingDetails
             // 
-            resources.ApplyResources(this.btnShippingDetails, "btnShippingDetails");
             this.btnShippingDetails.BackColor = System.Drawing.Color.Transparent;
-            this.errProvider.SetError(this.btnShippingDetails, resources.GetString("btnShippingDetails.Error"));
             this.btnShippingDetails.FlatAppearance.BorderColor = System.Drawing.Color.White;
             this.btnShippingDetails.FlatAppearance.BorderSize = 0;
             this.btnShippingDetails.FlatAppearance.CheckedBackColor = System.Drawing.Color.Transparent;
             this.btnShippingDetails.FlatAppearance.MouseDownBackColor = System.Drawing.Color.Transparent;
+            resources.ApplyResources(this.btnShippingDetails, "btnShippingDetails");
             this.btnShippingDetails.ForeColor = System.Drawing.SystemColors.Window;
-            this.errProvider.SetIconAlignment(this.btnShippingDetails, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("btnShippingDetails.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.btnShippingDetails, ((int)(resources.GetObject("btnShippingDetails.IconPadding"))));
             this.btnShippingDetails.Name = "btnShippingDetails";
             this.btnShippingDetails.UseVisualStyleBackColor = false;
             this.btnShippingDetails.Click += new System.EventHandler(this.btnShippingDetails_Click);
             // 
             // btnContactDetails
             // 
-            resources.ApplyResources(this.btnContactDetails, "btnContactDetails");
             this.btnContactDetails.BackColor = System.Drawing.Color.White;
-            this.errProvider.SetError(this.btnContactDetails, resources.GetString("btnContactDetails.Error"));
             this.btnContactDetails.FlatAppearance.BorderColor = System.Drawing.Color.White;
             this.btnContactDetails.FlatAppearance.BorderSize = 0;
             this.btnContactDetails.FlatAppearance.CheckedBackColor = System.Drawing.Color.Transparent;
             this.btnContactDetails.FlatAppearance.MouseDownBackColor = System.Drawing.Color.Transparent;
+            resources.ApplyResources(this.btnContactDetails, "btnContactDetails");
             this.btnContactDetails.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(61)))), ((int)(((byte)(77)))), ((int)(((byte)(125)))));
-            this.errProvider.SetIconAlignment(this.btnContactDetails, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("btnContactDetails.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.btnContactDetails, ((int)(resources.GetObject("btnContactDetails.IconPadding"))));
             this.btnContactDetails.Name = "btnContactDetails";
             this.btnContactDetails.UseVisualStyleBackColor = false;
             this.btnContactDetails.Click += new System.EventHandler(this.btnContactDetails_Click);
@@ -3233,18 +2771,12 @@
             this.pnlMain.Controls.Add(this.lblAccount);
             this.pnlMain.Controls.Add(this.lblCurrency);
             this.pnlMain.Controls.Add(this.lblParentGroup);
-            this.errProvider.SetError(this.pnlMain, resources.GetString("pnlMain.Error"));
-            this.errProvider.SetIconAlignment(this.pnlMain, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("pnlMain.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.pnlMain, ((int)(resources.GetObject("pnlMain.IconPadding"))));
             this.pnlMain.Name = "pnlMain";
             // 
             // lblMandatory5
             // 
             resources.ApplyResources(this.lblMandatory5, "lblMandatory5");
-            this.errProvider.SetError(this.lblMandatory5, resources.GetString("lblMandatory5.Error"));
             this.lblMandatory5.ForeColor = System.Drawing.Color.Crimson;
-            this.errProvider.SetIconAlignment(this.lblMandatory5, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("lblMandatory5.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.lblMandatory5, ((int)(resources.GetObject("lblMandatory5.IconPadding"))));
             this.lblMandatory5.Name = "lblMandatory5";
             // 
             // cmbParentGroup
@@ -3254,10 +2786,7 @@
             this.cmbParentGroup.AutoCompleteSource = System.Windows.Forms.AutoCompleteSource.ListItems;
             this.cmbParentGroup.DropDownHeight = 300;
             this.cmbParentGroup.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
-            this.errProvider.SetError(this.cmbParentGroup, resources.GetString("cmbParentGroup.Error"));
             this.cmbParentGroup.FormattingEnabled = true;
-            this.errProvider.SetIconAlignment(this.cmbParentGroup, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("cmbParentGroup.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.cmbParentGroup, ((int)(resources.GetObject("cmbParentGroup.IconPadding"))));
             this.cmbParentGroup.Name = "cmbParentGroup";
             // 
             // lblParentGroup
@@ -3265,19 +2794,17 @@
             resources.ApplyResources(this.lblParentGroup, "lblParentGroup");
             this.lblParentGroup.Editable = false;
             this.lblParentGroup.Edited = false;
-            this.errProvider.SetError(this.lblParentGroup, resources.GetString("lblParentGroup.Error"));
-            this.errProvider.SetIconAlignment(this.lblParentGroup, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("lblParentGroup.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.lblParentGroup, ((int)(resources.GetObject("lblParentGroup.IconPadding"))));
             this.lblParentGroup.Name = "lblParentGroup";
             this.lblParentGroup.RequiredField = false;
             // 
             // pnlOptionalBar
             // 
-            resources.ApplyResources(this.pnlOptionalBar, "pnlOptionalBar");
             this.pnlOptionalBar.AllowMultiSelect = false;
+            resources.ApplyResources(this.pnlOptionalBar, "pnlOptionalBar");
             this.pnlOptionalBar.Angle = 120F;
             this.pnlOptionalBar.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(61)))), ((int)(((byte)(77)))), ((int)(((byte)(125)))));
             this.pnlOptionalBar.BottomColor = System.Drawing.Color.FromArgb(((int)(((byte)(53)))), ((int)(((byte)(67)))), ((int)(((byte)(108)))));
+            this.pnlOptionalBar.Controls.Add(this.btnDocuments);
             this.pnlOptionalBar.Controls.Add(this.btnMeasurements);
             this.pnlOptionalBar.Controls.Add(this.btnSelected);
             this.pnlOptionalBar.Controls.Add(this.btnTransactionDetails);
@@ -3285,9 +2812,6 @@
             this.pnlOptionalBar.Controls.Add(this.btnOtherDetails);
             this.pnlOptionalBar.Controls.Add(this.btnShippingDetails);
             this.pnlOptionalBar.Controls.Add(this.btnContactDetails);
-            this.errProvider.SetError(this.pnlOptionalBar, resources.GetString("pnlOptionalBar.Error"));
-            this.errProvider.SetIconAlignment(this.pnlOptionalBar, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("pnlOptionalBar.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.pnlOptionalBar, ((int)(resources.GetObject("pnlOptionalBar.IconPadding"))));
             this.pnlOptionalBar.Name = "pnlOptionalBar";
             this.pnlOptionalBar.Selected = false;
             this.pnlOptionalBar.TextAdjestmentHeight = 0;
@@ -3296,30 +2820,24 @@
             // 
             // btnMeasurements
             // 
-            resources.ApplyResources(this.btnMeasurements, "btnMeasurements");
             this.btnMeasurements.BackColor = System.Drawing.Color.Transparent;
-            this.errProvider.SetError(this.btnMeasurements, resources.GetString("btnMeasurements.Error"));
             this.btnMeasurements.FlatAppearance.BorderColor = System.Drawing.Color.White;
             this.btnMeasurements.FlatAppearance.BorderSize = 0;
             this.btnMeasurements.FlatAppearance.CheckedBackColor = System.Drawing.Color.Transparent;
             this.btnMeasurements.FlatAppearance.MouseDownBackColor = System.Drawing.Color.Transparent;
+            resources.ApplyResources(this.btnMeasurements, "btnMeasurements");
             this.btnMeasurements.ForeColor = System.Drawing.SystemColors.Window;
-            this.errProvider.SetIconAlignment(this.btnMeasurements, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("btnMeasurements.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.btnMeasurements, ((int)(resources.GetObject("btnMeasurements.IconPadding"))));
             this.btnMeasurements.Name = "btnMeasurements";
             this.btnMeasurements.UseVisualStyleBackColor = false;
             this.btnMeasurements.Click += new System.EventHandler(this.btnMeasurements_Click);
             // 
             // btnSelected
             // 
-            resources.ApplyResources(this.btnSelected, "btnSelected");
             this.btnSelected.AllowMultiSelect = false;
             this.btnSelected.Angle = 110F;
             this.btnSelected.BackColor = System.Drawing.Color.SteelBlue;
             this.btnSelected.BottomColor = System.Drawing.Color.MediumSpringGreen;
-            this.errProvider.SetError(this.btnSelected, resources.GetString("btnSelected.Error"));
-            this.errProvider.SetIconAlignment(this.btnSelected, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("btnSelected.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.btnSelected, ((int)(resources.GetObject("btnSelected.IconPadding"))));
+            resources.ApplyResources(this.btnSelected, "btnSelected");
             this.btnSelected.Name = "btnSelected";
             this.btnSelected.Selected = false;
             this.btnSelected.TextAdjestmentHeight = 0;
@@ -3331,16 +2849,339 @@
             resources.ApplyResources(this.pnlTabContain, "pnlTabContain");
             this.pnlTabContain.BackColor = System.Drawing.SystemColors.Window;
             this.pnlTabContain.Controls.Add(this.tabParty);
-            this.errProvider.SetError(this.pnlTabContain, resources.GetString("pnlTabContain.Error"));
-            this.errProvider.SetIconAlignment(this.pnlTabContain, ((System.Windows.Forms.ErrorIconAlignment)(resources.GetObject("pnlTabContain.IconAlignment"))));
-            this.errProvider.SetIconPadding(this.pnlTabContain, ((int)(resources.GetObject("pnlTabContain.IconPadding"))));
             this.pnlTabContain.Name = "pnlTabContain";
+            // 
+            // btnDocuments
+            // 
+            this.btnDocuments.BackColor = System.Drawing.Color.Transparent;
+            this.btnDocuments.FlatAppearance.BorderColor = System.Drawing.Color.White;
+            this.btnDocuments.FlatAppearance.BorderSize = 0;
+            this.btnDocuments.FlatAppearance.CheckedBackColor = System.Drawing.Color.Transparent;
+            this.btnDocuments.FlatAppearance.MouseDownBackColor = System.Drawing.Color.Transparent;
+            resources.ApplyResources(this.btnDocuments, "btnDocuments");
+            this.btnDocuments.ForeColor = System.Drawing.SystemColors.Window;
+            this.btnDocuments.Name = "btnDocuments";
+            this.btnDocuments.UseVisualStyleBackColor = false;
+            this.btnDocuments.Click += new System.EventHandler(this.btnDocuments_Click);
+            // 
+            // tabDocuments
+            // 
+            this.tabDocuments.Controls.Add(this.gvDocuments);
+            this.tabDocuments.Controls.Add(this.txtDocumentNo);
+            this.tabDocuments.Controls.Add(this.afDocAttach);
+            this.tabDocuments.Controls.Add(this.btnDocAdd);
+            this.tabDocuments.Controls.Add(this.lblDocRemarks);
+            this.tabDocuments.Controls.Add(this.lblDocumentName);
+            this.tabDocuments.Controls.Add(this.lblDocumentNo);
+            this.tabDocuments.Controls.Add(this.dtDocExpiryDate);
+            this.tabDocuments.Controls.Add(this.lblDocDescription);
+            this.tabDocuments.Controls.Add(this.dtDocIssueDate);
+            this.tabDocuments.Controls.Add(this.txtDocumentName);
+            this.tabDocuments.Controls.Add(this.lblDocExpiryDate);
+            this.tabDocuments.Controls.Add(this.txtDocDescription);
+            this.tabDocuments.Controls.Add(this.lblDocIssueDate);
+            this.tabDocuments.Controls.Add(this.txtDocRemarks);
+            resources.ApplyResources(this.tabDocuments, "tabDocuments");
+            this.tabDocuments.Name = "tabDocuments";
+            this.tabDocuments.UseVisualStyleBackColor = true;
+            // 
+            // gvDocuments
+            // 
+            dataGridViewCellStyle3.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
+            this.gvDocuments.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle3;
+            this.gvDocuments.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
+            dataGridViewCellStyle4.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle4.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(61)))), ((int)(((byte)(77)))), ((int)(((byte)(125)))));
+            dataGridViewCellStyle4.Font = new System.Drawing.Font("Open Sans", 9F);
+            dataGridViewCellStyle4.ForeColor = System.Drawing.Color.White;
+            dataGridViewCellStyle4.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle4.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle4.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.gvDocuments.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle4;
+            this.gvDocuments.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.gvDocuments.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
+            this.ColEmpDocId,
+            this.ColEmpDocName,
+            this.ColEmpDocNo,
+            this.ColEmpDocDesc,
+            this.ColEmpDocIssueDate,
+            this.ColEmpDocExpDate,
+            this.ColEmpDocRemarks});
+            this.gvDocuments.EnableHeadersVisualStyles = false;
+            this.gvDocuments.EnterKeyNavigation = false;
+            this.gvDocuments.LastKey = System.Windows.Forms.Keys.None;
+            resources.ApplyResources(this.gvDocuments, "gvDocuments");
+            this.gvDocuments.Name = "gvDocuments";
+            this.gvDocuments.ReadOnly = true;
+            this.gvDocuments.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
+            this.gvDocuments.sGridID = null;
+            this.gvDocuments.CellMouseDoubleClick += new System.Windows.Forms.DataGridViewCellMouseEventHandler(this.gvDocuments_CellMouseDoubleClick);
+            // 
+            // ColEmpDocId
+            // 
+            resources.ApplyResources(this.ColEmpDocId, "ColEmpDocId");
+            this.ColEmpDocId.Name = "ColEmpDocId";
+            this.ColEmpDocId.ReadOnly = true;
+            this.ColEmpDocId.Resizable = System.Windows.Forms.DataGridViewTriState.False;
+            // 
+            // ColEmpDocName
+            // 
+            this.ColEmpDocName.DataPropertyName = "DocumentName";
+            resources.ApplyResources(this.ColEmpDocName, "ColEmpDocName");
+            this.ColEmpDocName.Name = "ColEmpDocName";
+            this.ColEmpDocName.ReadOnly = true;
+            // 
+            // ColEmpDocNo
+            // 
+            this.ColEmpDocNo.DataPropertyName = "DocumentNo";
+            resources.ApplyResources(this.ColEmpDocNo, "ColEmpDocNo");
+            this.ColEmpDocNo.Name = "ColEmpDocNo";
+            this.ColEmpDocNo.ReadOnly = true;
+            // 
+            // ColEmpDocDesc
+            // 
+            this.ColEmpDocDesc.DataPropertyName = "Description";
+            resources.ApplyResources(this.ColEmpDocDesc, "ColEmpDocDesc");
+            this.ColEmpDocDesc.Name = "ColEmpDocDesc";
+            this.ColEmpDocDesc.ReadOnly = true;
+            // 
+            // ColEmpDocIssueDate
+            // 
+            this.ColEmpDocIssueDate.DataPropertyName = "IssueDate";
+            resources.ApplyResources(this.ColEmpDocIssueDate, "ColEmpDocIssueDate");
+            this.ColEmpDocIssueDate.Name = "ColEmpDocIssueDate";
+            this.ColEmpDocIssueDate.ReadOnly = true;
+            this.ColEmpDocIssueDate.Resizable = System.Windows.Forms.DataGridViewTriState.True;
+            this.ColEmpDocIssueDate.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.Automatic;
+            // 
+            // ColEmpDocExpDate
+            // 
+            this.ColEmpDocExpDate.DataPropertyName = "ExpiryDate";
+            resources.ApplyResources(this.ColEmpDocExpDate, "ColEmpDocExpDate");
+            this.ColEmpDocExpDate.Name = "ColEmpDocExpDate";
+            this.ColEmpDocExpDate.ReadOnly = true;
+            this.ColEmpDocExpDate.Resizable = System.Windows.Forms.DataGridViewTriState.True;
+            this.ColEmpDocExpDate.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.Automatic;
+            // 
+            // ColEmpDocRemarks
+            // 
+            this.ColEmpDocRemarks.DataPropertyName = "Remarks";
+            resources.ApplyResources(this.ColEmpDocRemarks, "ColEmpDocRemarks");
+            this.ColEmpDocRemarks.Name = "ColEmpDocRemarks";
+            this.ColEmpDocRemarks.ReadOnly = true;
+            // 
+            // txtDocumentNo
+            // 
+            resources.ApplyResources(this.txtDocumentNo, "txtDocumentNo");
+            this.txtDocumentNo.BackColor = System.Drawing.SystemColors.Window;
+            this.txtDocumentNo.BorderStyle = System.Windows.Forms.BorderStyle.None;
+            this.txtDocumentNo.Format = null;
+            this.txtDocumentNo.isAllowNegative = false;
+            this.txtDocumentNo.isAllowSpecialChar = false;
+            this.txtDocumentNo.isNumbersOnly = false;
+            this.txtDocumentNo.isNumeric = false;
+            this.txtDocumentNo.isReverseSign = false;
+            this.txtDocumentNo.isTouchable = false;
+            this.txtDocumentNo.Name = "txtDocumentNo";
+            this.txtDocumentNo.Value = new decimal(new int[] {
+            0,
+            0,
+            0,
+            0});
+            this.txtDocumentNo.Value2 = new decimal(new int[] {
+            0,
+            0,
+            0,
+            0});
+            // 
+            // afDocAttach
+            // 
+            this.afDocAttach.AllowDrop = true;
+            this.afDocAttach.BackColor = System.Drawing.Color.Transparent;
+            this.afDocAttach.CurrentImage = null;
+            resources.ApplyResources(this.afDocAttach, "afDocAttach");
+            this.afDocAttach.ImageData = null;
+            this.afDocAttach.Name = "afDocAttach";
+            // 
+            // btnDocAdd
+            // 
+            this.btnDocAdd.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(61)))), ((int)(((byte)(77)))), ((int)(((byte)(125)))));
+            this.btnDocAdd.FlatAppearance.BorderSize = 0;
+            resources.ApplyResources(this.btnDocAdd, "btnDocAdd");
+            this.btnDocAdd.ForeColor = System.Drawing.Color.White;
+            this.btnDocAdd.Name = "btnDocAdd";
+            this.btnDocAdd.UseVisualStyleBackColor = false;
+            this.btnDocAdd.Click += new System.EventHandler(this.btnDocAdd_Click);
+            // 
+            // lblDocRemarks
+            // 
+            resources.ApplyResources(this.lblDocRemarks, "lblDocRemarks");
+            this.lblDocRemarks.Editable = false;
+            this.lblDocRemarks.Edited = false;
+            this.lblDocRemarks.Name = "lblDocRemarks";
+            this.lblDocRemarks.RequiredField = false;
+            // 
+            // lblDocumentName
+            // 
+            resources.ApplyResources(this.lblDocumentName, "lblDocumentName");
+            this.lblDocumentName.Editable = false;
+            this.lblDocumentName.Edited = false;
+            this.lblDocumentName.Name = "lblDocumentName";
+            this.lblDocumentName.RequiredField = false;
+            // 
+            // lblDocumentNo
+            // 
+            resources.ApplyResources(this.lblDocumentNo, "lblDocumentNo");
+            this.lblDocumentNo.Editable = false;
+            this.lblDocumentNo.Edited = false;
+            this.lblDocumentNo.Name = "lblDocumentNo";
+            this.lblDocumentNo.RequiredField = false;
+            // 
+            // dtDocExpiryDate
+            // 
+            resources.ApplyResources(this.dtDocExpiryDate, "dtDocExpiryDate");
+            this.dtDocExpiryDate.BackColor = System.Drawing.Color.Transparent;
+            this.dtDocExpiryDate.CalendarFont = new System.Drawing.Font("Open Sans", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.dtDocExpiryDate.CalendarForeColor = System.Drawing.SystemColors.ControlText;
+            this.dtDocExpiryDate.CalendarMonthBackground = System.Drawing.SystemColors.Window;
+            this.dtDocExpiryDate.CalendarTitleBackColor = System.Drawing.SystemColors.ActiveCaption;
+            this.dtDocExpiryDate.CalendarTitleForeColor = System.Drawing.SystemColors.ActiveCaptionText;
+            this.dtDocExpiryDate.CalendarTrailingForeColor = System.Drawing.SystemColors.GrayText;
+            this.dtDocExpiryDate.Checked = true;
+            this.dtDocExpiryDate.DisableCheckingFinancialPeriod = false;
+            this.dtDocExpiryDate.DisbaleDateTimeFormat = true;
+            this.dtDocExpiryDate.DisbaleShortDateTimeFormat = false;
+            this.dtDocExpiryDate.Format = System.Windows.Forms.DateTimePickerFormat.Short;
+            this.dtDocExpiryDate.MaxDate = new System.DateTime(9998, 12, 31, 0, 0, 0, 0);
+            this.dtDocExpiryDate.MinDate = new System.DateTime(1753, 1, 1, 0, 0, 0, 0);
+            this.dtDocExpiryDate.Name = "dtDocExpiryDate";
+            this.dtDocExpiryDate.Value = new System.DateTime(2019, 5, 18, 12, 49, 16, 211);
+            this.dtDocExpiryDate.ValueChanged += new System.EventHandler(this.dtDocExpiryDate_ValueChanged);
+            // 
+            // lblDocDescription
+            // 
+            resources.ApplyResources(this.lblDocDescription, "lblDocDescription");
+            this.lblDocDescription.Editable = false;
+            this.lblDocDescription.Edited = false;
+            this.lblDocDescription.Name = "lblDocDescription";
+            this.lblDocDescription.RequiredField = false;
+            // 
+            // dtDocIssueDate
+            // 
+            resources.ApplyResources(this.dtDocIssueDate, "dtDocIssueDate");
+            this.dtDocIssueDate.BackColor = System.Drawing.Color.Transparent;
+            this.dtDocIssueDate.CalendarFont = new System.Drawing.Font("Open Sans", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.dtDocIssueDate.CalendarForeColor = System.Drawing.SystemColors.ControlText;
+            this.dtDocIssueDate.CalendarMonthBackground = System.Drawing.SystemColors.Window;
+            this.dtDocIssueDate.CalendarTitleBackColor = System.Drawing.SystemColors.ActiveCaption;
+            this.dtDocIssueDate.CalendarTitleForeColor = System.Drawing.SystemColors.ActiveCaptionText;
+            this.dtDocIssueDate.CalendarTrailingForeColor = System.Drawing.SystemColors.GrayText;
+            this.dtDocIssueDate.Checked = true;
+            this.dtDocIssueDate.DisableCheckingFinancialPeriod = false;
+            this.dtDocIssueDate.DisbaleDateTimeFormat = true;
+            this.dtDocIssueDate.DisbaleShortDateTimeFormat = false;
+            this.dtDocIssueDate.Format = System.Windows.Forms.DateTimePickerFormat.Short;
+            this.dtDocIssueDate.MaxDate = new System.DateTime(9998, 12, 31, 0, 0, 0, 0);
+            this.dtDocIssueDate.MinDate = new System.DateTime(1753, 1, 1, 0, 0, 0, 0);
+            this.dtDocIssueDate.Name = "dtDocIssueDate";
+            this.dtDocIssueDate.Value = new System.DateTime(2019, 5, 18, 12, 49, 16, 211);
+            this.dtDocIssueDate.ValueChanged += new System.EventHandler(this.dtDocIssueDate_ValueChanged);
+            // 
+            // txtDocumentName
+            // 
+            resources.ApplyResources(this.txtDocumentName, "txtDocumentName");
+            this.txtDocumentName.BackColor = System.Drawing.SystemColors.Window;
+            this.txtDocumentName.BorderStyle = System.Windows.Forms.BorderStyle.None;
+            this.txtDocumentName.Format = null;
+            this.txtDocumentName.isAllowNegative = false;
+            this.txtDocumentName.isAllowSpecialChar = false;
+            this.txtDocumentName.isNumbersOnly = false;
+            this.txtDocumentName.isNumeric = false;
+            this.txtDocumentName.isReverseSign = false;
+            this.txtDocumentName.isTouchable = false;
+            this.txtDocumentName.Name = "txtDocumentName";
+            this.txtDocumentName.Value = new decimal(new int[] {
+            0,
+            0,
+            0,
+            0});
+            this.txtDocumentName.Value2 = new decimal(new int[] {
+            0,
+            0,
+            0,
+            0});
+            // 
+            // lblDocExpiryDate
+            // 
+            resources.ApplyResources(this.lblDocExpiryDate, "lblDocExpiryDate");
+            this.lblDocExpiryDate.Editable = false;
+            this.lblDocExpiryDate.Edited = false;
+            this.lblDocExpiryDate.Name = "lblDocExpiryDate";
+            this.lblDocExpiryDate.RequiredField = false;
+            // 
+            // txtDocDescription
+            // 
+            resources.ApplyResources(this.txtDocDescription, "txtDocDescription");
+            this.txtDocDescription.BackColor = System.Drawing.SystemColors.Window;
+            this.txtDocDescription.BorderStyle = System.Windows.Forms.BorderStyle.None;
+            this.txtDocDescription.Format = null;
+            this.txtDocDescription.isAllowNegative = false;
+            this.txtDocDescription.isAllowSpecialChar = false;
+            this.txtDocDescription.isNumbersOnly = false;
+            this.txtDocDescription.isNumeric = false;
+            this.txtDocDescription.isReverseSign = false;
+            this.txtDocDescription.isTouchable = false;
+            this.txtDocDescription.Name = "txtDocDescription";
+            this.txtDocDescription.Value = new decimal(new int[] {
+            0,
+            0,
+            0,
+            0});
+            this.txtDocDescription.Value2 = new decimal(new int[] {
+            0,
+            0,
+            0,
+            0});
+            this.txtDocDescription.TextChanged += new System.EventHandler(this.txtDocDescription_TextChanged);
+            // 
+            // lblDocIssueDate
+            // 
+            resources.ApplyResources(this.lblDocIssueDate, "lblDocIssueDate");
+            this.lblDocIssueDate.Editable = false;
+            this.lblDocIssueDate.Edited = false;
+            this.lblDocIssueDate.Name = "lblDocIssueDate";
+            this.lblDocIssueDate.RequiredField = false;
+            // 
+            // txtDocRemarks
+            // 
+            resources.ApplyResources(this.txtDocRemarks, "txtDocRemarks");
+            this.txtDocRemarks.BackColor = System.Drawing.SystemColors.Window;
+            this.txtDocRemarks.BorderStyle = System.Windows.Forms.BorderStyle.None;
+            this.txtDocRemarks.Format = null;
+            this.txtDocRemarks.isAllowNegative = false;
+            this.txtDocRemarks.isAllowSpecialChar = false;
+            this.txtDocRemarks.isNumbersOnly = false;
+            this.txtDocRemarks.isNumeric = false;
+            this.txtDocRemarks.isReverseSign = false;
+            this.txtDocRemarks.isTouchable = false;
+            this.txtDocRemarks.Name = "txtDocRemarks";
+            this.txtDocRemarks.Value = new decimal(new int[] {
+            0,
+            0,
+            0,
+            0});
+            this.txtDocRemarks.Value2 = new decimal(new int[] {
+            0,
+            0,
+            0,
+            0});
+            this.txtDocRemarks.TextChanged += new System.EventHandler(this.txtDocRemarks_TextChanged);
             // 
             // PartyView
             // 
-            resources.ApplyResources(this, "$this");
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.None;
             this.BackColor = System.Drawing.SystemColors.Window;
+            resources.ApplyResources(this, "$this");
             this.Controls.Add(this.pnlOptionalBar);
             this.Controls.Add(this.pnlTabContain);
             this.Controls.Add(this.pnlMain);
@@ -3383,6 +3224,10 @@
             this.pnlMain.PerformLayout();
             this.pnlOptionalBar.ResumeLayout(false);
             this.pnlTabContain.ResumeLayout(false);
+            this.tabDocuments.ResumeLayout(false);
+            this.tabDocuments.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.gvDocuments)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.bindDocuments)).EndInit();
             this.ResumeLayout(false);
 
         }
@@ -3559,5 +3404,30 @@
         private atACCFramework.UserControls.TextBoxExt txtAraPostalcode;
         private atACCFramework.UserControls.TextBoxExt txtAraCountry;
         private atACCFramework.UserControls.TextBoxExt txtAraState;
+        private System.Windows.Forms.Button btnDocuments;
+        private System.Windows.Forms.TabPage tabDocuments;
+        private atACCFramework.UserControls.atGridView gvDocuments;
+        private System.Windows.Forms.DataGridViewTextBoxColumn ColEmpDocId;
+        private System.Windows.Forms.DataGridViewTextBoxColumn ColEmpDocName;
+        private System.Windows.Forms.DataGridViewTextBoxColumn ColEmpDocNo;
+        private System.Windows.Forms.DataGridViewTextBoxColumn ColEmpDocDesc;
+        private atACCFramework.UserControls.CalendarColumn ColEmpDocIssueDate;
+        private atACCFramework.UserControls.CalendarColumn ColEmpDocExpDate;
+        private System.Windows.Forms.DataGridViewTextBoxColumn ColEmpDocRemarks;
+        private atACCFramework.UserControls.TextBoxExt txtDocumentNo;
+        private atACCFramework.UserControls.atAttachFrame afDocAttach;
+        private atACCFramework.UserControls.atButton btnDocAdd;
+        private atACCFramework.UserControls.atLabel lblDocRemarks;
+        private atACCFramework.UserControls.atLabel lblDocumentName;
+        private atACCFramework.UserControls.atLabel lblDocumentNo;
+        private atACCFramework.UserControls.atDateTimePicker dtDocExpiryDate;
+        private atACCFramework.UserControls.atLabel lblDocDescription;
+        private atACCFramework.UserControls.atDateTimePicker dtDocIssueDate;
+        private atACCFramework.UserControls.TextBoxExt txtDocumentName;
+        private atACCFramework.UserControls.atLabel lblDocExpiryDate;
+        private atACCFramework.UserControls.TextBoxExt txtDocDescription;
+        private atACCFramework.UserControls.atLabel lblDocIssueDate;
+        private atACCFramework.UserControls.TextBoxExt txtDocRemarks;
+        private System.Windows.Forms.BindingSource bindDocuments;
     }
 }

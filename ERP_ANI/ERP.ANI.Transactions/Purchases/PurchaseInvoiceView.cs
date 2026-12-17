@@ -3963,11 +3963,15 @@ namespace atACC.ANI.Transactions
         {
             if (e.RowIndex == -1) { return; }
             string sCurrentColName = dgDetails.CurrentCell.OwningColumn.Name;
-            if (sCurrentColName == col_Qty.Name || sCurrentColName == col_Rate.Name)
+            if (sCurrentColName == col_Qty.Name ||
+                sCurrentColName == col_Rate.Name ||
+                sCurrentColName == col_InclusiveRate.Name)
             {
-                if (e.FormattedValue == null || e.FormattedValue.ToString2().Trim() == "")
+                if (e.FormattedValue.ToString().ToDecimal() > GlobalFunctions.dcQtyRateLimit)
                 {
-                    //    e.Cancel = true;
+                    Console.Beep(600, 1000);
+                    atMessageBox.Show("Limit exceed for the column " + dgDetails.CurrentCell.OwningColumn.HeaderText);
+                    e.Cancel = true;
                 }
             }
             if (sCurrentColName == colDisc2.Name || sCurrentColName == colDisc2Percentage.Name || sCurrentColName == col_SpcialDiscount.Name || sCurrentColName == col_SpcialDiscountPerc.Name || sCurrentColName == col_Rate.Name || sCurrentColName == col_Qty.Name)

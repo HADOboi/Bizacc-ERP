@@ -11,7 +11,7 @@
 <# 
 	SqlConnection conn;
 	SqlDataAdapter dad;
-	string connStr = "Data Source=HP\\SQLEXPRESS_2014;Initial Catalog=development;User ID=atUser;Password=at123";
+	string connStr = "Data Source=NAZ\\SQLSERVER;Initial Catalog=development;User ID=atUser;Password=at123";
 	//Mastertypes
 	conn = new SqlConnection(connStr);
 	dad = new SqlDataAdapter("select Replace(Name,' ','') as Name,id from [TB_ADM_MasterType] where Name!='' ", conn);

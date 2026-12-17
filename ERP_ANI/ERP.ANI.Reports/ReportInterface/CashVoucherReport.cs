@@ -483,10 +483,13 @@ namespace atACC.ANI.Reports
                         e.DataSource = ds;
                     }
                 }
-                if (rbtDetailed.Checked == true)
+                if (rbtDetailed.Checked == true || rbtDetailed_2.Checked == true)
                 {
                     //SetSubReportConditions();
-                    e.ReportPath = Application.StartupPath + "\\ANI.Reports\\rptCashVoucherDetail.rdlc";
+                    if(rbtDetailed.Checked)
+                        e.ReportPath = Application.StartupPath + "\\ANI.Reports\\rptCashVoucherDetail.rdlc";
+                    else
+                        e.ReportPath = Application.StartupPath + "\\ANI.Reports\\rptCashVoucherDetail_2.rdlc";
                     string sReportCaption;
                     if (GlobalFunctions.LanguageCulture == "ar-QA")
                     {
@@ -532,7 +535,10 @@ namespace atACC.ANI.Reports
                     sqlParameters.Add(new SqlParameter("ComCur", rbtCompany.Checked ? 0 : 1));
                     sqlParameters.Add(new SqlParameter("CashierID", cmbCashier.Text == MessageKeys.MsgAll ? 0 : cmbCashier.SelectedValue));
                     SqlHelper sqlh = new SqlHelper();
-                    ds = sqlh.ExecuteProcedure("SPCashVoucherDetail", sqlParameters);
+                    if(rbtDetailed.Checked)
+                        ds = sqlh.ExecuteProcedure("SPCashVoucherDetail", sqlParameters);
+                    else
+                        ds = sqlh.ExecuteProcedure("SPCashVoucherDetail_2", sqlParameters);
                     ds.Tables[0].TableName = "dsCashVoucherDetail";
                     if (ds.Tables[0].Rows.Count >= 1)
                     {
@@ -663,6 +669,8 @@ namespace atACC.ANI.Reports
                 {
                     e.ReportPath = Application.StartupPath + "\\ANI.Reports\\rptCashVoucherDetail.rdlc";
                 }
+                else
+                    e.ReportPath = Application.StartupPath + "\\ANI.Reports\\rptCashVoucherDetail_2.rdlc";
             }
             catch (Exception ex)
             {

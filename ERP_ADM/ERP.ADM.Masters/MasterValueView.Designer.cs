@@ -39,6 +39,8 @@
             this.lblMandatory1 = new System.Windows.Forms.Label();
             this.lblMandatory2 = new System.Windows.Forms.Label();
             this.pnlOptionalBar = new atACCFramework.UserControls.atGradientPanel();
+            this.txtValue = new atACCFramework.UserControls.TextBoxExt();
+            this.lblValue = new atACCFramework.UserControls.atLabel();
             ((System.ComponentModel.ISupportInitialize)(this.errProvider)).BeginInit();
             this.pnlMain.SuspendLayout();
             this.SuspendLayout();
@@ -53,12 +55,16 @@
             // 
             // lblDescription
             // 
+            this.lblDescription.Editable = false;
+            this.lblDescription.Edited = false;
             resources.ApplyResources(this.lblDescription, "lblDescription");
             this.lblDescription.Name = "lblDescription";
             this.lblDescription.RequiredField = false;
             // 
             // lblName
             // 
+            this.lblName.Editable = false;
+            this.lblName.Edited = false;
             resources.ApplyResources(this.lblName, "lblName");
             this.lblName.Name = "lblName";
             this.lblName.RequiredField = false;
@@ -73,9 +79,15 @@
             this.txtDescription.isAllowSpecialChar = false;
             this.txtDescription.isNumbersOnly = false;
             this.txtDescription.isNumeric = false;
+            this.txtDescription.isReverseSign = false;
             this.txtDescription.isTouchable = false;
             this.txtDescription.Name = "txtDescription";
             this.txtDescription.Value = new decimal(new int[] {
+            0,
+            0,
+            0,
+            0});
+            this.txtDescription.Value2 = new decimal(new int[] {
             0,
             0,
             0,
@@ -91,9 +103,15 @@
             this.txtName.isAllowSpecialChar = false;
             this.txtName.isNumbersOnly = false;
             this.txtName.isNumeric = false;
+            this.txtName.isReverseSign = false;
             this.txtName.isTouchable = false;
             this.txtName.Name = "txtName";
             this.txtName.Value = new decimal(new int[] {
+            0,
+            0,
+            0,
+            0});
+            this.txtName.Value2 = new decimal(new int[] {
             0,
             0,
             0,
@@ -102,6 +120,8 @@
             // 
             // lblMasterType
             // 
+            this.lblMasterType.Editable = false;
+            this.lblMasterType.Edited = false;
             resources.ApplyResources(this.lblMasterType, "lblMasterType");
             this.lblMasterType.Name = "lblMasterType";
             this.lblMasterType.RequiredField = false;
@@ -115,12 +135,15 @@
             this.CbMasterType.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             this.CbMasterType.FormattingEnabled = true;
             this.CbMasterType.Name = "CbMasterType";
+            this.CbMasterType.SelectedValueChanged += new System.EventHandler(this.CbMasterType_SelectedValueChanged);
             this.CbMasterType.KeyDown += new System.Windows.Forms.KeyEventHandler(this.CbMasterType_KeyDown);
             // 
             // pnlMain
             // 
             resources.ApplyResources(this.pnlMain, "pnlMain");
             this.pnlMain.BackColor = System.Drawing.SystemColors.Window;
+            this.pnlMain.Controls.Add(this.txtValue);
+            this.pnlMain.Controls.Add(this.lblValue);
             this.pnlMain.Controls.Add(this.CbMasterType);
             this.pnlMain.Controls.Add(this.txtDescription);
             this.pnlMain.Controls.Add(this.txtName);
@@ -155,6 +178,38 @@
             this.pnlOptionalBar.TextAdjestmentHeight = 0;
             this.pnlOptionalBar.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             this.pnlOptionalBar.TopColor = System.Drawing.Color.FromArgb(((int)(((byte)(223)))), ((int)(((byte)(227)))), ((int)(((byte)(240)))));
+            // 
+            // txtValue
+            // 
+            resources.ApplyResources(this.txtValue, "txtValue");
+            this.txtValue.BackColor = System.Drawing.SystemColors.Window;
+            this.txtValue.BorderStyle = System.Windows.Forms.BorderStyle.None;
+            this.txtValue.Format = null;
+            this.txtValue.isAllowNegative = false;
+            this.txtValue.isAllowSpecialChar = false;
+            this.txtValue.isNumbersOnly = false;
+            this.txtValue.isNumeric = false;
+            this.txtValue.isReverseSign = false;
+            this.txtValue.isTouchable = false;
+            this.txtValue.Name = "txtValue";
+            this.txtValue.Value = new decimal(new int[] {
+            0,
+            0,
+            0,
+            0});
+            this.txtValue.Value2 = new decimal(new int[] {
+            0,
+            0,
+            0,
+            0});
+            // 
+            // lblValue
+            // 
+            this.lblValue.Editable = false;
+            this.lblValue.Edited = false;
+            resources.ApplyResources(this.lblValue, "lblValue");
+            this.lblValue.Name = "lblValue";
+            this.lblValue.RequiredField = false;
             // 
             // MasterValueView
             // 
@@ -198,5 +253,7 @@
         private System.Windows.Forms.Label lblMandatory1;
         private System.Windows.Forms.Label lblMandatory2;
         private atACCFramework.UserControls.atGradientPanel pnlOptionalBar;
+        private atACCFramework.UserControls.TextBoxExt txtValue;
+        private atACCFramework.UserControls.atLabel lblValue;
     }
 }

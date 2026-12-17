@@ -225,6 +225,10 @@ namespace atACC.ANI.Transactions
                     cashAllocationDtl.Payment = 0;
                     if (dcmAllocateAmount > 0)
                     {
+                        if (cashAllocationDtl.Balance.ToDecimal() != cashAllocationDtl.Balance.ToRoundNo())
+                        {
+                            cashAllocationDtl.Discount += cashAllocationDtl.Balance.ToDecimal() - cashAllocationDtl.Balance.ToRoundNo();
+                        }
                         decimal dcmBalance = cashAllocationDtl.Balance.ToDecimal() - cashAllocationDtl.Discount.ToDecimal();
                         if (dcmBalance <= 0) { continue; }
                         if (dcmAllocateAmount > dcmBalance)
@@ -258,6 +262,10 @@ namespace atACC.ANI.Transactions
                 CashAllocationDTL dtl = (CashAllocationDTL)dgDetails.CurrentRow.DataBoundItem;
                 if (dtl != null && dtl.Selected == true)
                 {
+                    if (dtl.Balance.ToDecimal() != dtl.Balance.ToRoundNo())
+                    {
+                        dtl.Discount += dtl.Balance.ToDecimal() - dtl.Balance.ToRoundNo();
+                    }
                     dtl.Payment = dtl.Balance - dtl.Discount;
                 }
             }
@@ -282,7 +290,7 @@ namespace atACC.ANI.Transactions
             foreach (DataGridViewRow grow in dgDetails.Rows)
             {
                 CashAllocationDTL cashAllocationDtl = (CashAllocationDTL)grow.DataBoundItem;
-                if (cashAllocationDtl != null && (cashAllocationDtl.VoucherNo.ToUpper()==txtsearch.Text.ToUpper()))
+                if (cashAllocationDtl != null && cashAllocationDtl.VoucherNo.ToUpper().Contains(txtsearch.Text.ToUpper()))
                 {
                     dgDetails.CurrentCell= grow.Cells[col_Payment.Name];
                     return;

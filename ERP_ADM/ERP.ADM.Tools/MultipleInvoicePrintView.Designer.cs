@@ -30,7 +30,7 @@
         {
             this.components = new System.ComponentModel.Container();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(MultipleInvoicePrintView));
-            this.atGroupBox1 = new atACCFramework.UserControls.atGroupBox();
+            this.gbBody = new atACCFramework.UserControls.atGroupBox();
             this.chkAll = new System.Windows.Forms.CheckBox();
             this.lblUpdateCap = new atACCFramework.UserControls.atLabel();
             this.lblUpdateStatus = new atACCFramework.UserControls.atLabel();
@@ -49,6 +49,8 @@
             this.cmbSupplierParty = new atACCFramework.UserControls.ComboBoxExt();
             this.lblSupplierOrParty = new atACCFramework.UserControls.atLabel();
             this.pnlFooter = new atACCFramework.UserControls.atPanel();
+            this.chkExportPDF = new System.Windows.Forms.CheckBox();
+            this.chkPrintPreview = new System.Windows.Forms.CheckBox();
             this.btnStop = new atACCFramework.UserControls.atButton();
             this.btnStart = new atACCFramework.UserControls.atButton();
             this.atLabel6 = new atACCFramework.UserControls.atLabel();
@@ -62,9 +64,8 @@
             this.radSalesEstimation = new atACCFramework.UserControls.atRadioButton();
             this.radSales = new atACCFramework.UserControls.atRadioButton();
             this.errPrvdr = new System.Windows.Forms.ErrorProvider(this.components);
-            this.chkPrintPreview = new System.Windows.Forms.CheckBox();
             this.pnlHeader2.SuspendLayout();
-            this.atGroupBox1.SuspendLayout();
+            this.gbBody.SuspendLayout();
             this.atGroupBox2.SuspendLayout();
             this.pnlFooter.SuspendLayout();
             this.atGroupBox3.SuspendLayout();
@@ -76,23 +77,23 @@
             this.pnlHeader2.Controls.Add(this.atLabel6);
             resources.ApplyResources(this.pnlHeader2, "pnlHeader2");
             // 
-            // atGroupBox1
+            // gbBody
             // 
-            this.atGroupBox1.BackColor = System.Drawing.Color.Transparent;
-            this.atGroupBox1.Controls.Add(this.chkAll);
-            this.atGroupBox1.Controls.Add(this.lblUpdateCap);
-            this.atGroupBox1.Controls.Add(this.lblUpdateStatus);
-            this.atGroupBox1.Controls.Add(this.pbar);
-            this.atGroupBox1.Controls.Add(this.atGroupBox2);
-            this.atGroupBox1.Controls.Add(this.lblTo);
-            this.atGroupBox1.Controls.Add(this.dtToDate);
-            this.atGroupBox1.Controls.Add(this.lblFrom);
-            this.atGroupBox1.Controls.Add(this.dtFromDate);
-            this.atGroupBox1.Controls.Add(this.cmbSupplierParty);
-            this.atGroupBox1.Controls.Add(this.lblSupplierOrParty);
-            resources.ApplyResources(this.atGroupBox1, "atGroupBox1");
-            this.atGroupBox1.Name = "atGroupBox1";
-            this.atGroupBox1.TabStop = false;
+            this.gbBody.BackColor = System.Drawing.Color.Transparent;
+            this.gbBody.Controls.Add(this.chkAll);
+            this.gbBody.Controls.Add(this.lblUpdateCap);
+            this.gbBody.Controls.Add(this.lblUpdateStatus);
+            this.gbBody.Controls.Add(this.pbar);
+            this.gbBody.Controls.Add(this.atGroupBox2);
+            this.gbBody.Controls.Add(this.lblTo);
+            this.gbBody.Controls.Add(this.dtToDate);
+            this.gbBody.Controls.Add(this.lblFrom);
+            this.gbBody.Controls.Add(this.dtFromDate);
+            this.gbBody.Controls.Add(this.cmbSupplierParty);
+            this.gbBody.Controls.Add(this.lblSupplierOrParty);
+            resources.ApplyResources(this.gbBody, "gbBody");
+            this.gbBody.Name = "gbBody";
+            this.gbBody.TabStop = false;
             // 
             // chkAll
             // 
@@ -309,10 +310,23 @@
             // 
             resources.ApplyResources(this.pnlFooter, "pnlFooter");
             this.pnlFooter.BackColor = System.Drawing.SystemColors.Window;
+            this.pnlFooter.Controls.Add(this.chkExportPDF);
             this.pnlFooter.Controls.Add(this.chkPrintPreview);
             this.pnlFooter.Controls.Add(this.btnStop);
             this.pnlFooter.Controls.Add(this.btnStart);
             this.pnlFooter.Name = "pnlFooter";
+            // 
+            // chkExportPDF
+            // 
+            resources.ApplyResources(this.chkExportPDF, "chkExportPDF");
+            this.chkExportPDF.Name = "chkExportPDF";
+            this.chkExportPDF.UseVisualStyleBackColor = true;
+            // 
+            // chkPrintPreview
+            // 
+            resources.ApplyResources(this.chkPrintPreview, "chkPrintPreview");
+            this.chkPrintPreview.Name = "chkPrintPreview";
+            this.chkPrintPreview.UseVisualStyleBackColor = true;
             // 
             // btnStop
             // 
@@ -418,27 +432,21 @@
             // 
             this.errPrvdr.ContainerControl = this;
             // 
-            // chkPrintPreview
-            // 
-            resources.ApplyResources(this.chkPrintPreview, "chkPrintPreview");
-            this.chkPrintPreview.Name = "chkPrintPreview";
-            this.chkPrintPreview.UseVisualStyleBackColor = true;
-            // 
             // MultipleInvoicePrintView
             // 
             resources.ApplyResources(this, "$this");
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.Controls.Add(this.atGroupBox3);
             this.Controls.Add(this.pnlFooter);
-            this.Controls.Add(this.atGroupBox1);
+            this.Controls.Add(this.gbBody);
             this.Name = "MultipleInvoicePrintView";
-            this.Controls.SetChildIndex(this.atGroupBox1, 0);
+            this.Controls.SetChildIndex(this.gbBody, 0);
             this.Controls.SetChildIndex(this.pnlFooter, 0);
             this.Controls.SetChildIndex(this.atGroupBox3, 0);
             this.pnlHeader2.ResumeLayout(false);
             this.pnlHeader2.PerformLayout();
-            this.atGroupBox1.ResumeLayout(false);
-            this.atGroupBox1.PerformLayout();
+            this.gbBody.ResumeLayout(false);
+            this.gbBody.PerformLayout();
             this.atGroupBox2.ResumeLayout(false);
             this.atGroupBox2.PerformLayout();
             this.pnlFooter.ResumeLayout(false);
@@ -452,7 +460,7 @@
 
         #endregion
 
-        private atACCFramework.UserControls.atGroupBox atGroupBox1;
+        private atACCFramework.UserControls.atGroupBox gbBody;
         private atACCFramework.UserControls.atLabel lblSupplierOrParty;
         private atACCFramework.UserControls.TextBoxExt txtTo;
         private atACCFramework.UserControls.atLabel atLabel4;
@@ -485,5 +493,6 @@
         private atACCFramework.UserControls.TextBoxExt txtAlphaPart;
         private atACCFramework.UserControls.atLabel atLabel7;
         private System.Windows.Forms.CheckBox chkPrintPreview;
+        private System.Windows.Forms.CheckBox chkExportPDF;
     }
 }

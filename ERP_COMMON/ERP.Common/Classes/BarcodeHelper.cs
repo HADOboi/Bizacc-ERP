@@ -352,7 +352,7 @@ namespace atACC.Common
             string sEANCode_8 = "10000007";
             string sEANCode_12 = "100000000007";
             string sEANCode_13 = "1000000000009";
-            string sEANCode = sEANCode_13;
+            string sEANCode = "";
             string sPRNFileName_5 = barcodeSetting.PRNFileName.Replace(".prn", "#5.prn");
             if(File.Exists(sPRNFileName_5))
             {
@@ -574,8 +574,15 @@ namespace atACC.Common
                         tmpData = tmpData.Replace("@InternationalBarcode@" + sColChar, p.InterNationalBarcode);
                         tmpData = tmpData.Replace("@ItemNote@" + sColChar, purchaseDTL.ItemNote);
 
-                        tmpData = tmpData.Replace(sEANCode.Substring(0, barcodeLength - 1), barcode.Substring(0, barcodeLength - 1));
-
+                        if(sEANCode != "")
+                            tmpData = tmpData.Replace(sEANCode.Substring(0, barcodeLength - 1), barcode.Substring(0, barcodeLength - 1));
+                        if (purchaseDTL.TextilesBarcode != null)
+                        {
+                            tmpData = tmpData.Replace("@TexBarcode@" + sColChar, purchaseDTL.TextilesBarcode);
+                            tmpData = tmpData.Replace("@SalesQty@" + sColChar, purchaseDTL.SalesQty.ToString(NumberFormat));
+                            tmpData = tmpData.Replace("@SalesRate@" + sColChar, purchaseDTL.SalesRate.ToString(NumberFormat));
+                            tmpData = tmpData.Replace("@SalesAmount@" + sColChar, purchaseDTL.SalesAmount.ToString(NumberFormat));
+                        }
                         if (GlobalFunctions.blnSerialNumberTracking && sArr.Length > 0 && i < purchaseDTL.Qty)
                         {
                             if (i < sArr.Length)

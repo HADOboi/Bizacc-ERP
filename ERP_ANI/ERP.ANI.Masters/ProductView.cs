@@ -1,28 +1,29 @@
-﻿using System;
+﻿using atACC.ADM.Masters;
+using atACC.Common;
+using atACC.Common.SubForms;
+using atACC.CommonExtensions;
+using atACC.CommonMessages;
+using atACCFramework;
+using atACCFramework.BaseClasses;
+using atACCFramework.Common;
+using atACCFramework.ReportBases;
+using atACCFramework.UserControls;
+using atACCORM;
+using LocalORM;
+using OfficeOpenXml;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
+using System.Data.SqlClient;
 using System.Drawing;
+using System.Drawing.Printing;
+using System.IO;
 using System.Linq;
+using System.Net;
+using System.Reflection;
 using System.Text;
 using System.Windows.Forms;
-using atACCORM;
-using atACC.Common;
-using atACC.CommonExtensions;
-using atACC.CommonMessages;
-using atACCFramework.BaseClasses;
-using atACCFramework.Common;
-using atACCFramework.UserControls;
-using atACCFramework;
-using atACC.ADM.Masters;
-using System.Reflection;
-using atACC.Common.SubForms;
-using System.Data.SqlClient;
-using System.Net;
-using System.IO;
-using System.Drawing.Printing;
-using atACCFramework.ReportBases;
-using LocalORM;
 
 namespace atACC.ANI.Masters
 {
@@ -589,10 +590,17 @@ namespace atACC.ANI.Masters
         private string GetUnitDesc(TextBoxExt txtUnit, TextBoxExt txtRevCF, TextBoxExt txtCF)
         {
             return txtRevCF.Value >= 1
-                ? txtRevCF.Value.ToString("0") + " " + txtUnit.Text + " = 1 " + txtBaseUnit.Text
+                ? GetIntOrDecFormat(txtRevCF.Value) + " " + txtUnit.Text + " = 1 " + txtBaseUnit.Text
                 : (txtCF.Value > 1 
-                    ? "1 " + txtUnit.Text + " = " + txtCF.Text + " " + txtBaseUnit.Text
+                    ? "1 " + txtUnit.Text + " = " + GetIntOrDecFormat(txtCF.Value) + " " + txtBaseUnit.Text
                     : "---");
+        }
+        private string GetIntOrDecFormat(decimal value)
+        {
+            if (value % 1 == 0)
+                return value.ToString("0");
+            else
+                return value.ToString("0.00");
         }
         private void FillDefaultUnitAndOpenStkUnitCombos()
         {
@@ -7018,6 +7026,45 @@ m_ProductOpeningStock);
             ApplyVATInclChanges();
         }
 
+        public static System.Data.DataTable ExcelToDataTable(string filePath, int sheetIndex)
+        {
+            FileInfo fileInfo = new FileInfo(filePath);
+            using (ExcelPackage package = new ExcelPackage(fileInfo))
+            {
+                ExcelWorksheet worksheet = package.Workbook.Worksheets[sheetIndex];
+
+                if (worksheet == null)
+                    throw new Exception($"Worksheet '{sheetIndex}' not found!");
+
+                int colCount = worksheet.Dimension.Columns;
+                int rowCount = worksheet.Dimension.Rows;
+
+                // Get all data as a 2D array (fastest way)
+                object[,] data = worksheet.Cells[1, 1, rowCount, colCount].Value as object[,];
+
+                // Create DataTable
+                System.Data.DataTable dt = new System.Data.DataTable();
+
+                // Add columns using the first row (assumed to be headers)
+                for (int col = 0; col < colCount; col++)
+                {
+                    dt.Columns.Add(data[0, col]?.ToString() ?? $"Column{col + 1}");
+                }
+
+                // Add rows (starting from row index 1 to skip headers)
+                for (int row = 1; row < rowCount; row++)
+                {
+                    DataRow newRow = dt.NewRow();
+                    for (int col = 0; col < colCount; col++)
+                    {
+                        newRow[col] = data[row, col] ?? DBNull.Value;
+                    }
+                    dt.Rows.Add(newRow);
+                }
+
+                return dt;
+            }
+        }
         private void CalcVATPurchaseAndSalesRate(TextBoxExt sender)
         {
             int purVatSlabID = cmbPurVAT.SelectedValue.ToInt32();
@@ -7063,6 +7110,24 @@ m_ProductOpeningStock);
         private void txtVATSalesRate_KeyUp(object sender, KeyEventArgs e)
         {
             CalcVATPurchaseAndSalesRate(sender as TextBoxExt);
+        }
+
+        private void btnImportMultiCode_Click(object sender, EventArgs e)
+        {
+            OpenFileDialog ofd = new OpenFileDialog();
+            ofd.Filter = "Excel files (*.xlsx)|*.xlsx";
+            if (ofd.ShowDialog() == DialogResult.OK)
+            {
+                int i = 1;
+                DataTable dt = ExcelToDataTable(ofd.FileName,1);
+                m_MultiCodes = dt.AsEnumerable().Select(x =>
+                new ProductMultiCode
+                {
+                    SlNO = i++,
+                    Code = x[0].ToString()
+                }).ToList();
+                BindMultiCodeGrid();
+            }
         }
 
         private void ProductView_atAfterDelete(object source)

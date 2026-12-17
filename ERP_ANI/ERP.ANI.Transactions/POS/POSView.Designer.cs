@@ -1213,6 +1213,7 @@
             this.dgItems.RowTemplate.Height = 35;
             this.dgItems.CellEndEdit += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgItems_CellEndEdit);
             this.dgItems.CellMouseDoubleClick += new System.Windows.Forms.DataGridViewCellMouseEventHandler(this.dgItems_CellMouseDoubleClick);
+            this.dgItems.CellValidating += new System.Windows.Forms.DataGridViewCellValidatingEventHandler(this.dgItems_CellValidating);
             this.dgItems.CurrentCellChanged += new System.EventHandler(this.dgItems_CurrentCellChanged);
             this.dgItems.DataError += new System.Windows.Forms.DataGridViewDataErrorEventHandler(this.dgItems_DataError);
             this.dgItems.EditingControlShowing += new System.Windows.Forms.DataGridViewEditingControlShowingEventHandler(this.dgItems_EditingControlShowing);

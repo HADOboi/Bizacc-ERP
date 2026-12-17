@@ -1,23 +1,27 @@
-﻿using System;
+﻿using atACC.Common;
+using atACC.CommonExtensions;
+using atACC.CommonMessages;
+using atACCFramework.BaseClasses;
+using atACCFramework.Common;
+using atACCFramework.UserControls;
+using atACCORM;
+using LocalORM;
+using Microsoft.SqlServer.Server;
+using OfficeOpenXml.FormulaParsing.Excel.Functions.DateTime;
+using OfficeOpenXml.FormulaParsing.Excel.Functions.Text;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
+using System.Data.Objects;
+using System.Data.SqlClient;
+using System.Diagnostics;
 using System.Drawing;
+using System.Globalization;
+using System.IO;
 using System.Linq;
 using System.Text;
 using System.Windows.Forms;
-using atACCORM;
-using atACCFramework.BaseClasses;
-using atACCFramework.Common;
-using LocalORM;
-using atACC.CommonExtensions;
-using atACC.CommonMessages;
-using atACC.Common;
-using System.Data.Objects;
-using System.Data.SqlClient;
-using OfficeOpenXml.FormulaParsing.Excel.Functions.DateTime;
-using Microsoft.SqlServer.Server;
-using System.Globalization;
 
 namespace atACC.ADM.Tools
 {
@@ -27,6 +31,8 @@ namespace atACC.ADM.Tools
         public string m_NumberFormat;
         #endregion
 
+        public bool IsEmpty { get; set; }
+        public DataTable DataSource { get; set; }
         #region Constructor
         public DocumentReminderView()
         {
@@ -49,8 +55,11 @@ namespace atACC.ADM.Tools
             ds = _sqlhelper.ExecuteProcedure("SPDocumentReminder", sqlParameters);
 
             dgDetails.AutoGenerateColumns = false;
-            dgDetails.DataSource = ds.Tables[0];
+            dgDetails.DataSource = this.DataSource = ds.Tables[0];
+            IsEmpty = dgDetails.Rows.Count == 0;
         }
+        
+
         #endregion
 
         #region Form Events
@@ -65,15 +74,63 @@ namespace atACC.ADM.Tools
                 {
                     aniHelper.DrillDownTransactionAsNewTab(EnContextID.PRS_EmployeeView, _ID);
                 }
-                
+                else if( _Type == "Com")
+                {
+                    aniHelper.DrillDownTransactionAsNewTab(EnContextID.ADM_CompanyDocumentsView, _ID);
+                }
             }
         }
         private void DocumentReminderView_Load(object sender, EventArgs e)
         {
             dgDetails.CurrentCell = null;
         }
+
         #endregion
 
+        private void dgDetails_CellContentClick(object sender, DataGridViewCellEventArgs e)
+        {
+            if(e.ColumnIndex == ColView.Index)
+            {
+                DataRowView drv = dgDetails.CurrentRow.DataBoundItem as DataRowView;
+                if (drv != null)
+                {
+                    if (drv[ColTransactionType.DataPropertyName].ToString() == "Com")
+                    {
+                        int docId = drv[ColID.DataPropertyName].ToInt32();
+                        using (atACCContextEntities db = atContext.CreateContext())
+                        {
+                            CompanyDocument doc = db.CompanyDocuments.FirstOrDefault(x => x.id == docId);
+                            if (doc != null && doc.Attachment != null)
+                            {
+                                Image img = GlobalFunctions2.byteArrayToImage(doc.Attachment);
+                                if (img != null)
+                                {
+                                    ImageViewer frm = new ImageViewer();
+                                    frm.StartPosition = FormStartPosition.CenterParent;
+                                    frm.picImage.BackgroundImage = img;
+                                    frm.ShowDialog();
+                                }
+                                else
+                                {
+                                    try
+                                    {
+                                        byte[] filebytes = doc.Attachment;
+                                        string sExtension = GlobalFunctions.GetExtensionFromByteArray(filebytes);
+                                        string sTemFile = Application.StartupPath + "\\Attachment." + sExtension;
+                                        File.WriteAllBytes(sTemFile, filebytes);
+                                        Process.Start(sTemFile);
+                                    }
+                                    catch (Exception ex)
+                                    {
+                                        MessageBox.Show(ex.Message);
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
 
+            }
+        }
     }
 }

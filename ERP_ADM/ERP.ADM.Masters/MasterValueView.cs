@@ -161,6 +161,7 @@ namespace atACC.ADM.Masters
                 txtName.Focus();
                 PopulateMasterValues();
                 if (_MasterTypeID > 0) CbMasterType.SelectedValue = _MasterTypeID;
+                txtName.Enabled = txtDescription.Enabled = CbMasterType.Enabled = true;
             }
             catch (Exception ex)
             {
@@ -175,11 +176,11 @@ namespace atACC.ADM.Masters
             {
                 if (txtName.Text.Trim() == "") { errProvider.SetError(txtName, MessageKeys.MsgNameMustBeEntered.GetMsg()); txtName.Focus(); return false; }
                 if (CbMasterType.Text.Trim() == "") { errProvider.SetError(CbMasterType, MessageKeys.MsgMasterTypeMustBeSelected.GetMsg()); CbMasterType.Focus(); return false; }
-                if (NewRecord==false && m_MasterValue.isUserDefined == false)
-                {
-                    errProvider.SetError(txtName, MessageKeys.MsgCouldNotEditBuiltInMasterValue);
-                    return false;
-                }
+                //if (NewRecord==false && m_MasterValue.isUserDefined == false)
+                //{
+                //    errProvider.SetError(txtName, MessageKeys.MsgCouldNotEditBuiltInMasterValue);
+                //    return false;
+                //}
                 return true;
             }
             catch (Exception ex)
@@ -196,14 +197,15 @@ namespace atACC.ADM.Masters
                 if (NewRecord)
                 {
                     m_MasterValue = new MasterValue();
+                    m_MasterValue.isUserDefined = true;
                 }
                 m_MasterValue.ContextID = iContextID;
                 m_MasterValue.LocationID = GlobalFunctions.LoginLocationID;
                 m_MasterValue.LoginUserID = GlobalFunctions.LoginUserID;
-                m_MasterValue.isUserDefined = true;
                 m_MasterValue.Name = txtName.Text;
                 m_MasterValue.Description = txtDescription.Text;
                 m_MasterValue.FK_MasterTypeID = Convert.ToInt32(CbMasterType.SelectedValue.ToString());
+                m_MasterValue.Value = txtValue.Text;
                 if (NewRecord)
                 {
                     db.MasterValues.AddObject(m_MasterValue);
@@ -263,6 +265,7 @@ namespace atACC.ADM.Masters
                     txtName.Text = m_MasterValue.Name;
                     txtDescription.Text = m_MasterValue.Description;
                     CbMasterType.SelectedValue = m_MasterValue.FK_MasterTypeID.ToString().ToInt32();
+                    txtValue.Text = m_MasterValue.Value;
                 }
             }
             catch (Exception)
@@ -270,6 +273,7 @@ namespace atACC.ADM.Masters
                 throw;
             }
         }
+
         private bool MasterValueView_atAfterSearch(object source, AfterSearchEventArgs e)
         {
             try
@@ -294,7 +298,9 @@ namespace atACC.ADM.Masters
 
             try
             {
-                txtName.Focus();
+                txtName.Enabled = txtDescription.Enabled = CbMasterType.Enabled = m_MasterValue.isUserDefined ?? false;
+                if(txtName.Enabled)
+                    txtName.Focus();
             }
             catch (Exception ex)
             {
@@ -337,5 +343,19 @@ namespace atACC.ADM.Masters
             }
         }
         #endregion
+
+        private void CbMasterType_SelectedValueChanged(object sender, EventArgs e)
+        {
+            int iType = CbMasterType.SelectedValue.ToInt32();
+            if (GlobalFunctions.blnCardCommision && iType ==(int)ENMasterTypeT4.CardTypes)
+            {
+                lblValue.Text = "Comm.";
+                lblValue.Visible = txtValue.Visible = true;
+            }
+            else
+            {
+                lblValue.Visible = txtValue.Visible = false;
+            }
+        }
     }
 }

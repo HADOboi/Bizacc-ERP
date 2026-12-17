@@ -31,7 +31,7 @@ namespace atACC.ANI.Transactions.SubForms
             chkEnablePoleDisplay.Checked = GlobalFunctions.blnEnablePoleDisplay;
             chksendEmailWhileSaving.Checked = GlobalFunctions.blnSendEmailWhileSavingSales;
             chkShowProfit.Checked = GlobalFunctions.blnShowProfitinSales;
-
+            chkMergeItem.Checked = GlobalFunctions.blnMergeItemWhileUsingBarcode;
             chkPurchaseHistory.Enabled = GlobalFunctions.blnShowPurchaseRateWhileSelling && !GlobalFunctions.blnUsrHidePurchaseRateWhileSelling;
         }
         private void SaveSettings()
@@ -44,6 +44,7 @@ namespace atACC.ANI.Transactions.SubForms
             GlobalFunctions.SetLocalSettings((int)ENLocalSettings.EnablePoleDisplay, chkEnablePoleDisplay.Checked);
             GlobalFunctions.SetLocalSettings((int)ENLocalSettings.SendEmailWhileSavingSales, chksendEmailWhileSaving.Checked);
             GlobalFunctions.SetLocalSettings((int)ENLocalSettings.ShowProfitInSales, chkShowProfit.Checked);
+            GlobalFunctions.SetLocalSettings((int)ENLocalSettings.MergeItemWhileUsingBarcode, chkMergeItem.Checked);
         }
         private void btnApply_Click(object sender, EventArgs e)
         {

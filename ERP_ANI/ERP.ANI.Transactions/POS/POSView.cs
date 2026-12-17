@@ -60,11 +60,13 @@ namespace atACC.ANI.Transactions
         List<POSAnalysisDTL> entPOSAnalysisDTLs;
         List<POSAnalysisDTL> entOldPOSAnalysisDTLs;
         decimal TotalSalesmanCommissionValue = 0;
+        decimal CardCommissionValue = 0;
         int iTmr = 0;
         int iTmrHold = 0;
         PoleDisplay entPoleDisplay;
         VoucherHDR entVoucherHdr;
         VoucherHDR entVoucherHdrPayment;
+        VoucherHDR entVoucherHdrCardCommission;
         Bank entDefaultBank;
         Bank entDefaultBankOnline;
         List<UpDownData> _Vouchers;
@@ -1296,6 +1298,7 @@ namespace atACC.ANI.Transactions
             lblCurrentBillPoints.Value = 0;
             lblLoyaltyDiscount.Value = 0;
             lblLoyaltyDiscountPercentage.Value = 0;
+            CardCommissionValue = 0;
             NewRecord = true;
             lblGross.Value = 0;
             chCurrentMobileNoKey = "";
@@ -1772,7 +1775,10 @@ namespace atACC.ANI.Transactions
                         {
                             entPOSHdr.FK_SalesmanCommissionVoucherHDRID = entVoucherHdrSalesmanCommission.id;
                         }
-
+                        if (CardCommissionValue != 0)
+                        {
+                            entPOSHdr.FK_CardCommissionVoucherHDRID = entVoucherHdrCardCommission.id;
+                        }
                     }
                 }
                 else
@@ -2292,6 +2298,7 @@ namespace atACC.ANI.Transactions
             aniHelper.DeleteVoucher(entPOSHdr.FK_VoucherHdrID, ref db);
             aniHelper.DeleteVoucher(entPOSHdr.FK_PaymentHDRID, ref db);
             aniHelper.DeleteVoucher(entPOSHdr.FK_SalesmanCommissionVoucherHDRID, ref db);
+            aniHelper.DeleteVoucher(entPOSHdr.FK_CardCommissionVoucherHDRID, ref db);
             if (entLoyaltyTransaction != null)
             {
                 db.LoyaltyTransactions.DeleteObject(entLoyaltyTransaction);
@@ -2332,6 +2339,8 @@ namespace atACC.ANI.Transactions
             aniHelper.DeleteVoucher(entPOSHdr.FK_VoucherHdrID, ref db);
             aniHelper.DeleteVoucher(entPOSHdr.FK_PaymentHDRID, ref db);
             aniHelper.DeleteVoucher(entPOSHdr.FK_SalesmanCommissionVoucherHDRID, ref db);
+            aniHelper.DeleteVoucher(entPOSHdr.FK_CardCommissionVoucherHDRID, ref db);
+
             db.ObjectStateManager.ChangeObjectState(entPOSHdr, System.Data.EntityState.Modified);
             if (entLoyaltyTransaction != null)
             {
@@ -2871,6 +2880,16 @@ namespace atACC.ANI.Transactions
                     decimal dcmRateInBarcode = sBarcodeID.Substring(1).ToDecimal();
                     AddProduct(product, null, null, dcmRateInBarcode);
                 }
+                return true;
+            }
+            else if (sBarcodeID.Length == 20 && db.Products.Where(ANICommon.TextilesBarcodeMatch(sBarcodeID)).Any())
+            {
+                Product product = db.Products.Where(ANICommon.TextilesBarcodeMatch(sBarcodeID)).FirstOrDefault();
+
+                dcmCurrentQty = ANICommon.GetTextilesBarcodeQty(sBarcodeID);
+                decimal dcAmountInBarcode = ANICommon.GetTextilesBarcodeAmount(sBarcodeID);
+                decimal dcRate = dcAmountInBarcode / (dcmCurrentQty == 0 ? 1 : dcmCurrentQty);
+                AddProduct(product, null, null, dcRate);
                 return true;
             }
             else
@@ -5552,6 +5571,7 @@ namespace atACC.ANI.Transactions
             {
                 entVoucherHdr = new VoucherHDR();
                 entVoucherHdrPayment = new VoucherHDR();
+                entVoucherHdrCardCommission = new VoucherHDR();
                 blnNewRecord = true;
             }
             else
@@ -5812,7 +5832,63 @@ namespace atACC.ANI.Transactions
             }
             #endregion
 
+            #region Card Commission Posting
+            if (GlobalFunctions.blnCardCommision)
+            {
+                bool blnNewCardCommission;
+                entPOSHdr.FK_CardCommissionVoucherHDRID = db.POSHDRs.Where(x => x.id == entPOSHdr.id).Select(x => x.FK_CardCommissionVoucherHDRID).SingleOrDefault();
+                entVoucherHdrCardCommission = aniHelper.GetVoucherHDR(db, NewRecord, entPOSHdr.FK_CardCommissionVoucherHDRID, out blnNewCardCommission);
 
+                List<VoucherDTL> entVoucherDtlsCardCommission = new List<VoucherDTL>();
+                if (entPOSPayments.Count() > 0) // Payment Found
+                {
+                    if (entVoucherHdrCardCommission.id == 0)
+                    {
+                        entVoucherHdrCardCommission.id = -5;
+                    }
+                    //Voucher Hdr Entry
+                    aniHelper.DecorateVoucherHdr(entVoucherHdrCardCommission, iContextID, "", dtVoucherDate.Value
+                        , iCurrencyID, lblGrandAmount.Value, txtVoucherNo.Text, "POS-CC-COM");
+
+                }
+
+                int iCardCommAccountID = (int)ENAccountLedgers.ProvisionforCardCommission_193;
+                string SCardCommAccountName = aniHelper.getLedNameFromAccountID(iCardCommAccountID);
+                foreach (POSPayment payment in entPOSPayments)
+                {
+                    if (payment.FK_MVInstrumentTypeID == (int)ENMVInstrumentType.CreditCard)
+                    {
+                        MasterValue mvCard = db.MasterValues.FirstOrDefault(x => x.id == payment.FK_MVCardType);
+                        if (mvCard != null && mvCard.Value.ToDecimal() > 0)
+                        {
+                            decimal dcCardCommAmount = payment.Payment.ToDecimal() * mvCard.Value.ToDecimal() / 100;
+                            decimal dcVATRate = db.Slabs.Select(x => x.Value).Max().ToDecimal();
+                            decimal dcCardCommVatAmount = dcCardCommAmount * dcVATRate / 100;
+                            decimal dCardCommNetAmount = dcCardCommAmount + dcCardCommVatAmount;
+                            int iSelectedBankAccount = payment.FK_AccountID == null ? iDefaultBankAccount : (int)payment.FK_AccountID;
+                            string sBankName = aniHelper.getLedNameFromAccountID(iSelectedBankAccount);
+                            CardCommissionValue += dcCardCommAmount;
+
+                            // Debit to Card Commision
+                            aniHelper.AddVoucherDtl(entVoucherDtlsCardCommission, -1, iCardCommAccountID, sBankName, dcExRate, dcCardCommAmount * dcExRate, dcCardCommAmount, "", txtRemarks.Text);
+                            // Debit to vat on exp
+                            aniHelper.AddVoucherDtl(entVoucherDtlsCardCommission, -1, (int)ENAccountLedgers.VATonExpenses_302430, sBankName, dcExRate, dcCardCommVatAmount * dcExRate, dcCardCommVatAmount, "", txtRemarks.Text);
+                            //Credit Bank Account
+                            aniHelper.AddVoucherDtl(entVoucherDtlsCardCommission, -1, iSelectedBankAccount, SCardCommAccountName, dcExRate, (dCardCommNetAmount * dcExRate) * (-1), dCardCommNetAmount * (-1), "", txtRemarks.Text);
+                        }
+
+                    }
+                }
+                if (entVoucherDtlsCardCommission.Count > 0)
+                {
+                    aniHelper.PostVoucher(blnNewCardCommission, entVoucherHdrCardCommission, entVoucherDtlsCardCommission, ref db, false, entAnalysisDTLs);
+                }
+                else if (entPOSHdr.FK_CardCommissionVoucherHDRID != null && entPOSHdr.FK_CardCommissionVoucherHDRID != 0)
+                {
+                    aniHelper.DeleteVoucher(entPOSHdr.FK_CardCommissionVoucherHDRID, ref db);
+                }
+            }
+            #endregion
 
 
         }
@@ -6305,6 +6381,21 @@ namespace atACC.ANI.Transactions
             } while (lblGrandAmount.Value < dcRounded);
             CalculateAdditionalDiscountPercentage();
             fnRefreshOnDiscount();
+        }
+
+        private void dgItems_CellValidating(object sender, DataGridViewCellValidatingEventArgs e)
+        {
+            if (e.RowIndex == -1) { return; }
+            string sCurrentColName = dgItems.CurrentCell.OwningColumn.Name;
+            if (sCurrentColName == colQty.Name || sCurrentColName == colRate.Name)
+            {
+                if (e.FormattedValue.ToString().ToDecimal() > GlobalFunctions.dcQtyRateLimit)
+                {
+                    Console.Beep(600, 1000);
+                    atMessageBox.Show("Limit exceed for the column " + dgItems.CurrentCell.OwningColumn.HeaderText);
+                    e.Cancel = true;
+                }
+            }
         }
 
         private void btnCurrency_Click(object sender, EventArgs e)

@@ -20,6 +20,7 @@ using System.Xml.Serialization;
 using System.Data.SqlServerCe;
 using OfficeOpenXml.FormulaParsing.Excel.Functions.Math;
 using MySql.Data.MySqlClient;
+using atACCFramework;
 
 namespace atACC.UI.UIClasses
 {
@@ -174,6 +175,19 @@ namespace atACC.UI.UIClasses
            imageIn.Save(ms, System.Drawing.Imaging.ImageFormat.Png);
            return ms.ToArray();
        }
+        public static void EncryptAllUserPasswords()
+        {
+            atACCContextEntities db = atContext.CreateContext();
+            List<LoginUser> users = db.LoginUsers.Where(x => x.Password.Length < 15).ToList();
+            if (users.Count > 0)
+            {
+                foreach (LoginUser user in users)
+                {
+                    user.Password = PasswordEncryption.Encrypt(user.Password);
+                }
+                db.SaveChanges();
+            }
+        }
        public void ShowCompanyLogo()
        {
            atACCContextEntities db = atContext.CreateContext();

@@ -502,10 +502,13 @@ namespace atACC.ANI.Reports
                         e.DataSource = ds;
                     }
                 }
-                else if (rbtDetailed.Checked == true)
+                else if (rbtDetailed.Checked == true || rbtDetailed_2.Checked == true)
                 {
                     //SetSubReportConditions();
-                    e.ReportPath = Application.StartupPath + "\\ANI.Reports\\rptBankVoucherDetail.rdlc";
+                    if(rbtDetailed.Checked)
+                        e.ReportPath = Application.StartupPath + "\\ANI.Reports\\rptBankVoucherDetail.rdlc";
+                    else
+                        e.ReportPath = Application.StartupPath + "\\ANI.Reports\\rptBankVoucherDetail_2.rdlc";
                     string sReportCaption;
                     if (GlobalFunctions.LanguageCulture == "ar-QA")
                     {
@@ -551,7 +554,10 @@ namespace atACC.ANI.Reports
                     sqlParameters.Add(new SqlParameter("ComCur", rbtCompany.Checked ? 0 : 1));
                     sqlParameters.Add(new SqlParameter("CashierID", cmbCashier.Text == MessageKeys.MsgAll ? 0 : cmbCashier.SelectedValue));
                     SqlHelper sqlh = new SqlHelper();
-                    ds = sqlh.ExecuteProcedure("SPBankVoucherDetail", sqlParameters);
+                    if(rbtDetailed.Checked)
+                        ds = sqlh.ExecuteProcedure("SPBankVoucherDetail", sqlParameters);
+                    else
+                        ds = sqlh.ExecuteProcedure("SPBankVoucherDetail_2", sqlParameters);
                     ds.Tables[0].TableName = "dsBankVoucherDetail";
                     if (ds.Tables[0].Rows.Count >= 1)
                     {
@@ -683,6 +689,11 @@ namespace atACC.ANI.Reports
                 {
                     //SetSubReportConditions();
                     e.ReportPath = Application.StartupPath + "\\ANI.Reports\\rptBankVoucherDetail.rdlc";
+                }
+                else if (rbtDetailed_2.Checked == true)
+                {
+                    //SetSubReportConditions();
+                    e.ReportPath = Application.StartupPath + "\\ANI.Reports\\rptBankVoucherDetail_2.rdlc";
                 }
             }
             catch (Exception ex)

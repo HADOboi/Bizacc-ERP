@@ -41,6 +41,9 @@
             this.groupBox1 = new System.Windows.Forms.GroupBox();
             this.txtRegistrationNo = new atACCFramework.UserControls.TextBoxExt();
             this.pnlCustomerDetails = new atACCFramework.UserControls.atGroupBox();
+            this.cmbServerClient = new atACCFramework.UserControls.ComboBoxExt();
+            this.atLabel12 = new atACCFramework.UserControls.atLabel();
+            this.label14 = new System.Windows.Forms.Label();
             this.lblMandatory1 = new System.Windows.Forms.Label();
             this.txtCustomerName = new atACCFramework.UserControls.TextBoxExt();
             this.atLabel1 = new atACCFramework.UserControls.atLabel();
@@ -98,9 +101,6 @@
             this.txtCDKeyActivate = new atACCFramework.UserControls.TextBoxExt();
             this.atLabel10 = new atACCFramework.UserControls.atLabel();
             this.cmbEditionActivate = new atACCFramework.UserControls.ComboBoxExt();
-            this.cmbServerClient = new atACCFramework.UserControls.ComboBoxExt();
-            this.atLabel12 = new atACCFramework.UserControls.atLabel();
-            this.label14 = new System.Windows.Forms.Label();
             this.pnlFooter.SuspendLayout();
             this.pnlOnline.SuspendLayout();
             this.groupBox1.SuspendLayout();
@@ -140,11 +140,11 @@
             // lblStatus
             // 
             this.lblStatus.AutoSize = true;
-            this.lblStatus.Font = new System.Drawing.Font("Open Sans", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblStatus.Font = new System.Drawing.Font("Open Sans", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblStatus.ForeColor = System.Drawing.SystemColors.Highlight;
             this.lblStatus.Location = new System.Drawing.Point(9, 12);
             this.lblStatus.Name = "lblStatus";
-            this.lblStatus.Size = new System.Drawing.Size(146, 18);
+            this.lblStatus.Size = new System.Drawing.Size(164, 18);
             this.lblStatus.TabIndex = 8;
             this.lblStatus.Text = "Checking Registration...";
             this.lblStatus.Visible = false;
@@ -311,6 +311,54 @@
             this.pnlCustomerDetails.TabIndex = 0;
             this.pnlCustomerDetails.TabStop = false;
             this.pnlCustomerDetails.Text = "Online Registration";
+            // 
+            // cmbServerClient
+            // 
+            this.cmbServerClient.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.cmbServerClient.AutoCompleteMode = System.Windows.Forms.AutoCompleteMode.SuggestAppend;
+            this.cmbServerClient.AutoCompleteSource = System.Windows.Forms.AutoCompleteSource.ListItems;
+            this.cmbServerClient.DropDownHeight = 300;
+            this.cmbServerClient.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.cmbServerClient.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.cmbServerClient.Font = new System.Drawing.Font("Open Sans", 9.75F);
+            this.cmbServerClient.FormattingEnabled = true;
+            this.cmbServerClient.IntegralHeight = false;
+            this.cmbServerClient.Items.AddRange(new object[] {
+            "Server",
+            "Client"});
+            this.cmbServerClient.Location = new System.Drawing.Point(124, 82);
+            this.cmbServerClient.Name = "cmbServerClient";
+            this.cmbServerClient.Size = new System.Drawing.Size(300, 26);
+            this.cmbServerClient.TabIndex = 2;
+            // 
+            // atLabel12
+            // 
+            this.atLabel12.AutoSize = true;
+            this.atLabel12.Editable = false;
+            this.atLabel12.Edited = false;
+            this.atLabel12.Font = new System.Drawing.Font("Open Sans", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.atLabel12.ImeMode = System.Windows.Forms.ImeMode.NoControl;
+            this.atLabel12.Location = new System.Drawing.Point(21, 85);
+            this.atLabel12.Name = "atLabel12";
+            this.atLabel12.RequiredField = false;
+            this.atLabel12.Size = new System.Drawing.Size(97, 18);
+            this.atLabel12.TabIndex = 60;
+            this.atLabel12.Tag = "";
+            this.atLabel12.Text = "Server / Client :";
+            this.atLabel12.TextAlign = System.Drawing.ContentAlignment.TopRight;
+            // 
+            // label14
+            // 
+            this.label14.AutoSize = true;
+            this.label14.Font = new System.Drawing.Font("Open Sans", 9.75F);
+            this.label14.ForeColor = System.Drawing.Color.Crimson;
+            this.label14.ImeMode = System.Windows.Forms.ImeMode.NoControl;
+            this.label14.Location = new System.Drawing.Point(8, 86);
+            this.label14.Name = "label14";
+            this.label14.Size = new System.Drawing.Size(15, 18);
+            this.label14.TabIndex = 61;
+            this.label14.Text = "*";
             // 
             // lblMandatory1
             // 
@@ -1228,54 +1276,6 @@
             this.cmbEditionActivate.Name = "cmbEditionActivate";
             this.cmbEditionActivate.Size = new System.Drawing.Size(339, 26);
             this.cmbEditionActivate.TabIndex = 1;
-            // 
-            // cmbServerClient
-            // 
-            this.cmbServerClient.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
-            | System.Windows.Forms.AnchorStyles.Right)));
-            this.cmbServerClient.AutoCompleteMode = System.Windows.Forms.AutoCompleteMode.SuggestAppend;
-            this.cmbServerClient.AutoCompleteSource = System.Windows.Forms.AutoCompleteSource.ListItems;
-            this.cmbServerClient.DropDownHeight = 300;
-            this.cmbServerClient.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
-            this.cmbServerClient.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.cmbServerClient.Font = new System.Drawing.Font("Open Sans", 9.75F);
-            this.cmbServerClient.FormattingEnabled = true;
-            this.cmbServerClient.IntegralHeight = false;
-            this.cmbServerClient.Items.AddRange(new object[] {
-            "Server",
-            "Client"});
-            this.cmbServerClient.Location = new System.Drawing.Point(124, 82);
-            this.cmbServerClient.Name = "cmbServerClient";
-            this.cmbServerClient.Size = new System.Drawing.Size(300, 26);
-            this.cmbServerClient.TabIndex = 2;
-            // 
-            // atLabel12
-            // 
-            this.atLabel12.AutoSize = true;
-            this.atLabel12.Editable = false;
-            this.atLabel12.Edited = false;
-            this.atLabel12.Font = new System.Drawing.Font("Open Sans", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.atLabel12.ImeMode = System.Windows.Forms.ImeMode.NoControl;
-            this.atLabel12.Location = new System.Drawing.Point(21, 85);
-            this.atLabel12.Name = "atLabel12";
-            this.atLabel12.RequiredField = false;
-            this.atLabel12.Size = new System.Drawing.Size(97, 18);
-            this.atLabel12.TabIndex = 60;
-            this.atLabel12.Tag = "";
-            this.atLabel12.Text = "Server / Client :";
-            this.atLabel12.TextAlign = System.Drawing.ContentAlignment.TopRight;
-            // 
-            // label14
-            // 
-            this.label14.AutoSize = true;
-            this.label14.Font = new System.Drawing.Font("Open Sans", 9.75F);
-            this.label14.ForeColor = System.Drawing.Color.Crimson;
-            this.label14.ImeMode = System.Windows.Forms.ImeMode.NoControl;
-            this.label14.Location = new System.Drawing.Point(8, 86);
-            this.label14.Name = "label14";
-            this.label14.Size = new System.Drawing.Size(15, 18);
-            this.label14.TabIndex = 61;
-            this.label14.Text = "*";
             // 
             // SubscriptionView
             // 

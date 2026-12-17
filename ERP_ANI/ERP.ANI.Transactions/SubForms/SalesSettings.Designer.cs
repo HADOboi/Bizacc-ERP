@@ -38,13 +38,14 @@
             this.atLabel5 = new atACCFramework.UserControls.atLabel();
             this.chkEnablePoleDisplay = new atACCFramework.UserControls.atCheckBox();
             this.pnlMiddle = new atACCFramework.UserControls.atPanel();
+            this.chkShowProfit = new atACCFramework.UserControls.atCheckBox();
             this.chkPurchaseHistory = new atACCFramework.UserControls.atCheckBox();
             this.btnPoleDisplay = new atACCFramework.UserControls.atButton();
             this.btnWeighScale = new atACCFramework.UserControls.atButton();
             this.chksendEmailWhileSaving = new atACCFramework.UserControls.atCheckBox();
             this.btnSeperator2 = new System.Windows.Forms.Button();
             this.btnClose = new System.Windows.Forms.Button();
-            this.chkShowProfit = new atACCFramework.UserControls.atCheckBox();
+            this.chkMergeItem = new atACCFramework.UserControls.atCheckBox();
             this.pnlBottom.SuspendLayout();
             this.pnlMiddle.SuspendLayout();
             this.SuspendLayout();
@@ -108,6 +109,7 @@
             // 
             resources.ApplyResources(this.pnlMiddle, "pnlMiddle");
             this.pnlMiddle.BackColor = System.Drawing.SystemColors.Window;
+            this.pnlMiddle.Controls.Add(this.chkMergeItem);
             this.pnlMiddle.Controls.Add(this.chkShowProfit);
             this.pnlMiddle.Controls.Add(this.chkPurchaseHistory);
             this.pnlMiddle.Controls.Add(this.btnPoleDisplay);
@@ -119,6 +121,12 @@
             this.pnlMiddle.Controls.Add(this.chkSetFocusToGrid);
             this.pnlMiddle.Controls.Add(this.chkSalesHistory);
             this.pnlMiddle.Name = "pnlMiddle";
+            // 
+            // chkShowProfit
+            // 
+            resources.ApplyResources(this.chkShowProfit, "chkShowProfit");
+            this.chkShowProfit.Name = "chkShowProfit";
+            this.chkShowProfit.UseVisualStyleBackColor = true;
             // 
             // chkPurchaseHistory
             // 
@@ -175,11 +183,11 @@
             this.btnClose.MouseEnter += new System.EventHandler(this.btnClose_MouseEnter);
             this.btnClose.MouseLeave += new System.EventHandler(this.btnClose_MouseLeave);
             // 
-            // chkShowProfit
+            // chkMergeItem
             // 
-            resources.ApplyResources(this.chkShowProfit, "chkShowProfit");
-            this.chkShowProfit.Name = "chkShowProfit";
-            this.chkShowProfit.UseVisualStyleBackColor = true;
+            resources.ApplyResources(this.chkMergeItem, "chkMergeItem");
+            this.chkMergeItem.Name = "chkMergeItem";
+            this.chkMergeItem.UseVisualStyleBackColor = true;
             // 
             // SalesSettings
             // 
@@ -218,5 +226,6 @@
         private System.Windows.Forms.Button btnClose;
         private atACCFramework.UserControls.atCheckBox chkPurchaseHistory;
         private atACCFramework.UserControls.atCheckBox chkShowProfit;
+        private atACCFramework.UserControls.atCheckBox chkMergeItem;
     }
 }

@@ -8,7 +8,7 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-[assembly: System.Data.Mapping.EntityViewGenerationAttribute(typeof(Edm_EntityMappingGeneratedViews.ViewsForBaseEntitySetsB012ECA64571B93F148A374FD6CEED10B4F73F68E2D3D62360C0F31AF2CAFE62))]
+[assembly: System.Data.Mapping.EntityViewGenerationAttribute(typeof(Edm_EntityMappingGeneratedViews.ViewsForBaseEntitySetsAB193A04F34D9338B93CAE325D8525C221D853A260D32977BACFD3F8E29599FC))]
 
 namespace Edm_EntityMappingGeneratedViews
 {
@@ -17,19 +17,19 @@ namespace Edm_EntityMappingGeneratedViews
     /// <Summary>
     /// The type contains views for EntitySets and AssociationSets that were generated at design time.
     /// </Summary>
-    public sealed class ViewsForBaseEntitySetsB012ECA64571B93F148A374FD6CEED10B4F73F68E2D3D62360C0F31AF2CAFE62 : System.Data.Mapping.EntityViewContainer
+    public sealed class ViewsForBaseEntitySetsAB193A04F34D9338B93CAE325D8525C221D853A260D32977BACFD3F8E29599FC : System.Data.Mapping.EntityViewContainer
     {
         
         /// <Summary>
         /// The constructor stores the views for the extents and also the hash values generated based on the metadata and mapping closure and views.
         /// </Summary>
-        public ViewsForBaseEntitySetsB012ECA64571B93F148A374FD6CEED10B4F73F68E2D3D62360C0F31AF2CAFE62()
+        public ViewsForBaseEntitySetsAB193A04F34D9338B93CAE325D8525C221D853A260D32977BACFD3F8E29599FC()
         {
             this.EdmEntityContainerName = "atACCContextEntities";
             this.StoreEntityContainerName = "atACCORModelStoreContainer";
-            this.HashOverMappingClosure = "6c470f874cc324593b91bd4db7cf6056681560411371c1aba015d9d3583d08e1";
-            this.HashOverAllExtentViews = "6b7149749fbd2b99eb012e2a50f95115611e031af6f85d615b2030cfb3129888";
-            this.ViewCount = 622;
+            this.HashOverMappingClosure = "ef70cda8b4a04f94c3d881d68e5e933c7e9e789cd6ad9c138fea91149c74b150";
+            this.HashOverAllExtentViews = "a19e975a421b6dc48822abff3f31690233c30c96c591a27f2f2b561a7cd58eeb";
+            this.ViewCount = 628;
         }
         
         /// <Summary>
@@ -2525,6 +2525,30 @@ namespace Edm_EntityMappingGeneratedViews
             {
                 return GetView621();
             }
+            if ((index == 622))
+            {
+                return GetView622();
+            }
+            if ((index == 623))
+            {
+                return GetView623();
+            }
+            if ((index == 624))
+            {
+                return GetView624();
+            }
+            if ((index == 625))
+            {
+                return GetView625();
+            }
+            if ((index == 626))
+            {
+                return GetView626();
+            }
+            if ((index == 627))
+            {
+                return GetView627();
+            }
             throw new System.IndexOutOfRangeException();
         }
         
@@ -2816,19 +2840,20 @@ namespace Edm_EntityMappingGeneratedViews
                     "sterValue.LoginUserID], T1.[TB_ADM_MasterValue.LocationID], T1.[TB_ADM_MasterVal" +
                     "ue.Name], T1.[TB_ADM_MasterValue.Description], T1.[TB_ADM_MasterValue.isUserDefi" +
                     "ned], T1.[TB_ADM_MasterValue.FK_MasterTypeID], T1.[TB_ADM_MasterValue.ArabicName" +
-                    "])\r\n    FROM (\r\n        SELECT \r\n            T.id AS [TB_ADM_MasterValue.id], \r\n" +
-                    "            CAST(NULL AS [Edm.Int32]) AS [TB_ADM_MasterValue.iVersion], \r\n      " +
-                    "      CAST(NULL AS [Edm.String]) AS [TB_ADM_MasterValue.cAction], \r\n            " +
-                    "CAST(NULL AS [Edm.DateTime]) AS [TB_ADM_MasterValue.CreatedDate], \r\n            " +
-                    "CAST(NULL AS [Edm.DateTime]) AS [TB_ADM_MasterValue.ModifiedDate], \r\n           " +
-                    " T.ContextID AS [TB_ADM_MasterValue.ContextID], \r\n            T.LoginUserID AS [" +
-                    "TB_ADM_MasterValue.LoginUserID], \r\n            T.LocationID AS [TB_ADM_MasterVal" +
-                    "ue.LocationID], \r\n            T.Name AS [TB_ADM_MasterValue.Name], \r\n           " +
-                    " T.Description AS [TB_ADM_MasterValue.Description], \r\n            T.isUserDefine" +
-                    "d AS [TB_ADM_MasterValue.isUserDefined], \r\n            T.FK_MasterTypeID AS [TB_" +
-                    "ADM_MasterValue.FK_MasterTypeID], \r\n            T.ArabicName AS [TB_ADM_MasterVa" +
-                    "lue.ArabicName], \r\n            True AS _from0\r\n        FROM atACCContextEntities" +
-                    ".MasterValues AS T\r\n    ) AS T1");
+                    "], T1.[TB_ADM_MasterValue.Value])\r\n    FROM (\r\n        SELECT \r\n            T.id" +
+                    " AS [TB_ADM_MasterValue.id], \r\n            CAST(NULL AS [Edm.Int32]) AS [TB_ADM_" +
+                    "MasterValue.iVersion], \r\n            CAST(NULL AS [Edm.String]) AS [TB_ADM_Maste" +
+                    "rValue.cAction], \r\n            CAST(NULL AS [Edm.DateTime]) AS [TB_ADM_MasterVal" +
+                    "ue.CreatedDate], \r\n            CAST(NULL AS [Edm.DateTime]) AS [TB_ADM_MasterVal" +
+                    "ue.ModifiedDate], \r\n            T.ContextID AS [TB_ADM_MasterValue.ContextID], \r" +
+                    "\n            T.LoginUserID AS [TB_ADM_MasterValue.LoginUserID], \r\n            T." +
+                    "LocationID AS [TB_ADM_MasterValue.LocationID], \r\n            T.Name AS [TB_ADM_M" +
+                    "asterValue.Name], \r\n            T.Description AS [TB_ADM_MasterValue.Description" +
+                    "], \r\n            T.isUserDefined AS [TB_ADM_MasterValue.isUserDefined], \r\n      " +
+                    "      T.FK_MasterTypeID AS [TB_ADM_MasterValue.FK_MasterTypeID], \r\n            T" +
+                    ".ArabicName AS [TB_ADM_MasterValue.ArabicName], \r\n            T.[Value] AS [TB_A" +
+                    "DM_MasterValue.Value], \r\n            True AS _from0\r\n        FROM atACCContextEn" +
+                    "tities.MasterValues AS T\r\n    ) AS T1");
         }
         
         /// <Summary>
@@ -3303,21 +3328,22 @@ namespace Edm_EntityMappingGeneratedViews
                     ".[TB_ANI_OpeningBalanceHDR.LocationID], T1.[TB_ANI_OpeningBalanceHDR.VoucherNo]," +
                     " T1.[TB_ANI_OpeningBalanceHDR.VoucherDate], T1.[TB_ANI_OpeningBalanceHDR.Sanctio" +
                     "ned], T1.[TB_ANI_OpeningBalanceHDR.FK_VoucherHDRID], T1.[TB_ANI_OpeningBalanceHD" +
-                    "R.Cancelled], T1.[TB_ANI_OpeningBalanceHDR.FinancialPeriodID])\r\n    FROM (\r\n    " +
-                    "    SELECT \r\n            T.id AS [TB_ANI_OpeningBalanceHDR.id], \r\n            T." +
-                    "iVersion AS [TB_ANI_OpeningBalanceHDR.iVersion], \r\n            T.cAction AS [TB_" +
-                    "ANI_OpeningBalanceHDR.cAction], \r\n            T.CreatedDate AS [TB_ANI_OpeningBa" +
-                    "lanceHDR.CreatedDate], \r\n            T.ModifiedDate AS [TB_ANI_OpeningBalanceHDR" +
-                    ".ModifiedDate], \r\n            T.ContextID AS [TB_ANI_OpeningBalanceHDR.ContextID" +
-                    "], \r\n            T.LoginUserID AS [TB_ANI_OpeningBalanceHDR.LoginUserID], \r\n    " +
-                    "        T.LocationID AS [TB_ANI_OpeningBalanceHDR.LocationID], \r\n            T.V" +
-                    "oucherNo AS [TB_ANI_OpeningBalanceHDR.VoucherNo], \r\n            T.VoucherDate AS" +
-                    " [TB_ANI_OpeningBalanceHDR.VoucherDate], \r\n            T.Sanctioned AS [TB_ANI_O" +
-                    "peningBalanceHDR.Sanctioned], \r\n            T.FK_VoucherHDRID AS [TB_ANI_Opening" +
-                    "BalanceHDR.FK_VoucherHDRID], \r\n            T.Cancelled AS [TB_ANI_OpeningBalance" +
-                    "HDR.Cancelled], \r\n            T.FinancialPeriodID AS [TB_ANI_OpeningBalanceHDR.F" +
-                    "inancialPeriodID], \r\n            True AS _from0\r\n        FROM atACCContextEntiti" +
-                    "es.OpeningBalanceHDRs AS T\r\n    ) AS T1");
+                    "R.Cancelled], T1.[TB_ANI_OpeningBalanceHDR.FinancialPeriodID], T1.[TB_ANI_Openin" +
+                    "gBalanceHDR.RecordStatus])\r\n    FROM (\r\n        SELECT \r\n            T.id AS [TB" +
+                    "_ANI_OpeningBalanceHDR.id], \r\n            T.iVersion AS [TB_ANI_OpeningBalanceHD" +
+                    "R.iVersion], \r\n            T.cAction AS [TB_ANI_OpeningBalanceHDR.cAction], \r\n  " +
+                    "          T.CreatedDate AS [TB_ANI_OpeningBalanceHDR.CreatedDate], \r\n           " +
+                    " T.ModifiedDate AS [TB_ANI_OpeningBalanceHDR.ModifiedDate], \r\n            T.Cont" +
+                    "extID AS [TB_ANI_OpeningBalanceHDR.ContextID], \r\n            T.LoginUserID AS [T" +
+                    "B_ANI_OpeningBalanceHDR.LoginUserID], \r\n            T.LocationID AS [TB_ANI_Open" +
+                    "ingBalanceHDR.LocationID], \r\n            T.VoucherNo AS [TB_ANI_OpeningBalanceHD" +
+                    "R.VoucherNo], \r\n            T.VoucherDate AS [TB_ANI_OpeningBalanceHDR.VoucherDa" +
+                    "te], \r\n            T.Sanctioned AS [TB_ANI_OpeningBalanceHDR.Sanctioned], \r\n    " +
+                    "        T.FK_VoucherHDRID AS [TB_ANI_OpeningBalanceHDR.FK_VoucherHDRID], \r\n     " +
+                    "       T.Cancelled AS [TB_ANI_OpeningBalanceHDR.Cancelled], \r\n            T.Fina" +
+                    "ncialPeriodID AS [TB_ANI_OpeningBalanceHDR.FinancialPeriodID], \r\n            T.R" +
+                    "ecordStatus AS [TB_ANI_OpeningBalanceHDR.RecordStatus], \r\n            True AS _f" +
+                    "rom0\r\n        FROM atACCContextEntities.OpeningBalanceHDRs AS T\r\n    ) AS T1");
         }
         
         /// <Summary>
@@ -3471,7 +3497,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// </Summary>
         private System.Collections.Generic.KeyValuePair<string, string> GetView32()
         {
-            System.Text.StringBuilder viewString = new System.Text.StringBuilder(2056);
+            System.Text.StringBuilder viewString = new System.Text.StringBuilder(2169);
             viewString.Append("\r\n    SELECT VALUE -- Constructing TB_ANI_JournalEntryHDR\r\n        [atACCORModel");
             viewString.Append(".Store.TB_ANI_JournalEntryHDR](T1.[TB_ANI_JournalEntryHDR.id], T1.[TB_ANI_Journa");
             viewString.Append("lEntryHDR.iVersion], T1.[TB_ANI_JournalEntryHDR.cAction], T1.[TB_ANI_JournalEntr");
@@ -3481,23 +3507,25 @@ namespace Edm_EntityMappingGeneratedViews
             viewString.Append("tryHDR.VoucherDate], T1.[TB_ANI_JournalEntryHDR.FK_CurrencyHdrID], T1.[TB_ANI_Jo");
             viewString.Append("urnalEntryHDR.ExRate], T1.[TB_ANI_JournalEntryHDR.Sanctioned], T1.[TB_ANI_Journa");
             viewString.Append("lEntryHDR.FK_VoucherHDRID], T1.[TB_ANI_JournalEntryHDR.Remarks], T1.[TB_ANI_Jour");
-            viewString.Append("nalEntryHDR.Cancelled], T1.[TB_ANI_JournalEntryHDR.FinancialPeriodID])\r\n    FROM");
-            viewString.Append(" (\r\n        SELECT \r\n            T.id AS [TB_ANI_JournalEntryHDR.id], \r\n        ");
-            viewString.Append("    T.iVersion AS [TB_ANI_JournalEntryHDR.iVersion], \r\n            T.cAction AS ");
-            viewString.Append("[TB_ANI_JournalEntryHDR.cAction], \r\n            T.CreatedDate AS [TB_ANI_Journal");
-            viewString.Append("EntryHDR.CreatedDate], \r\n            T.ModifiedDate AS [TB_ANI_JournalEntryHDR.M");
-            viewString.Append("odifiedDate], \r\n            T.ContextID AS [TB_ANI_JournalEntryHDR.ContextID], \r");
-            viewString.Append("\n            T.LoginUserID AS [TB_ANI_JournalEntryHDR.LoginUserID], \r\n          ");
-            viewString.Append("  T.LocationID AS [TB_ANI_JournalEntryHDR.LocationID], \r\n            T.VoucherNo");
-            viewString.Append(" AS [TB_ANI_JournalEntryHDR.VoucherNo], \r\n            T.VoucherDate AS [TB_ANI_J");
-            viewString.Append("ournalEntryHDR.VoucherDate], \r\n            T.FK_CurrencyHdrID AS [TB_ANI_Journal");
-            viewString.Append("EntryHDR.FK_CurrencyHdrID], \r\n            T.ExRate AS [TB_ANI_JournalEntryHDR.Ex");
-            viewString.Append("Rate], \r\n            T.Sanctioned AS [TB_ANI_JournalEntryHDR.Sanctioned], \r\n    ");
-            viewString.Append("        T.FK_VoucherHDRID AS [TB_ANI_JournalEntryHDR.FK_VoucherHDRID], \r\n       ");
-            viewString.Append("     T.Remarks AS [TB_ANI_JournalEntryHDR.Remarks], \r\n            T.Cancelled AS");
-            viewString.Append(" [TB_ANI_JournalEntryHDR.Cancelled], \r\n            T.FinancialPeriodID AS [TB_AN");
-            viewString.Append("I_JournalEntryHDR.FinancialPeriodID], \r\n            True AS _from0\r\n        FROM");
-            viewString.Append(" atACCContextEntities.JournalEntryHDRs AS T\r\n    ) AS T1");
+            viewString.Append("nalEntryHDR.Cancelled], T1.[TB_ANI_JournalEntryHDR.FinancialPeriodID], T1.[TB_AN");
+            viewString.Append("I_JournalEntryHDR.RecordStatus])\r\n    FROM (\r\n        SELECT \r\n            T.id ");
+            viewString.Append("AS [TB_ANI_JournalEntryHDR.id], \r\n            T.iVersion AS [TB_ANI_JournalEntry");
+            viewString.Append("HDR.iVersion], \r\n            T.cAction AS [TB_ANI_JournalEntryHDR.cAction], \r\n  ");
+            viewString.Append("          T.CreatedDate AS [TB_ANI_JournalEntryHDR.CreatedDate], \r\n            T");
+            viewString.Append(".ModifiedDate AS [TB_ANI_JournalEntryHDR.ModifiedDate], \r\n            T.ContextI");
+            viewString.Append("D AS [TB_ANI_JournalEntryHDR.ContextID], \r\n            T.LoginUserID AS [TB_ANI_");
+            viewString.Append("JournalEntryHDR.LoginUserID], \r\n            T.LocationID AS [TB_ANI_JournalEntry");
+            viewString.Append("HDR.LocationID], \r\n            T.VoucherNo AS [TB_ANI_JournalEntryHDR.VoucherNo]");
+            viewString.Append(", \r\n            T.VoucherDate AS [TB_ANI_JournalEntryHDR.VoucherDate], \r\n       ");
+            viewString.Append("     T.FK_CurrencyHdrID AS [TB_ANI_JournalEntryHDR.FK_CurrencyHdrID], \r\n        ");
+            viewString.Append("    T.ExRate AS [TB_ANI_JournalEntryHDR.ExRate], \r\n            T.Sanctioned AS [");
+            viewString.Append("TB_ANI_JournalEntryHDR.Sanctioned], \r\n            T.FK_VoucherHDRID AS [TB_ANI_J");
+            viewString.Append("ournalEntryHDR.FK_VoucherHDRID], \r\n            T.Remarks AS [TB_ANI_JournalEntry");
+            viewString.Append("HDR.Remarks], \r\n            T.Cancelled AS [TB_ANI_JournalEntryHDR.Cancelled], \r");
+            viewString.Append("\n            T.FinancialPeriodID AS [TB_ANI_JournalEntryHDR.FinancialPeriodID], ");
+            viewString.Append("\r\n            T.RecordStatus AS [TB_ANI_JournalEntryHDR.RecordStatus], \r\n       ");
+            viewString.Append("     True AS _from0\r\n        FROM atACCContextEntities.JournalEntryHDRs AS T\r\n  ");
+            viewString.Append("  ) AS T1");
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCORModelStoreContainer.TB_ANI_JournalEntryHDR", viewString.ToString());
         }
         
@@ -3747,7 +3775,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// </Summary>
         private System.Collections.Generic.KeyValuePair<string, string> GetView37()
         {
-            System.Text.StringBuilder viewString = new System.Text.StringBuilder(2832);
+            System.Text.StringBuilder viewString = new System.Text.StringBuilder(2934);
             viewString.Append("\r\n    SELECT VALUE -- Constructing TB_ADM_EmployeeDTL\r\n        [atACCORModel.Sto");
             viewString.Append("re.TB_ADM_EmployeeDTL](T1.[TB_ADM_EmployeeDTL.id], T1.[TB_ADM_EmployeeDTL.iVersi");
             viewString.Append("on], T1.[TB_ADM_EmployeeDTL.cAction], T1.[TB_ADM_EmployeeDTL.CreatedDate], T1.[T");
@@ -3761,29 +3789,30 @@ namespace Edm_EntityMappingGeneratedViews
             viewString.Append("_ADM_EmployeeDTL.FK_Gender], T1.[TB_ADM_EmployeeDTL.DateofBirth], T1.[TB_ADM_Emp");
             viewString.Append("loyeeDTL.Religion], T1.[TB_ADM_EmployeeDTL.FK_BloodGroup], T1.[TB_ADM_EmployeeDT");
             viewString.Append("L.FK_MaritalStatus], T1.[TB_ADM_EmployeeDTL.FatherName], T1.[TB_ADM_EmployeeDTL.");
-            viewString.Append("SpouseName])\r\n    FROM (\r\n        SELECT \r\n            T.id AS [TB_ADM_EmployeeD");
-            viewString.Append("TL.id], \r\n            T.iVersion AS [TB_ADM_EmployeeDTL.iVersion], \r\n           ");
-            viewString.Append(" T.cAction AS [TB_ADM_EmployeeDTL.cAction], \r\n            T.CreatedDate AS [TB_A");
-            viewString.Append("DM_EmployeeDTL.CreatedDate], \r\n            T.ModifiedDate AS [TB_ADM_EmployeeDTL");
-            viewString.Append(".ModifiedDate], \r\n            T.ContextID AS [TB_ADM_EmployeeDTL.ContextID], \r\n ");
-            viewString.Append("           T.LoginUserID AS [TB_ADM_EmployeeDTL.LoginUserID], \r\n            T.Lo");
-            viewString.Append("cationID AS [TB_ADM_EmployeeDTL.LocationID], \r\n            T.FK_EmployeeID AS [T");
-            viewString.Append("B_ADM_EmployeeDTL.FK_EmployeeID], \r\n            T.Address1 AS [TB_ADM_EmployeeDT");
-            viewString.Append("L.Address1], \r\n            T.Address2 AS [TB_ADM_EmployeeDTL.Address2], \r\n      ");
-            viewString.Append("      T.Address3 AS [TB_ADM_EmployeeDTL.Address3], \r\n            T.City AS [TB_A");
-            viewString.Append("DM_EmployeeDTL.City], \r\n            T.PostalCode AS [TB_ADM_EmployeeDTL.PostalCo");
-            viewString.Append("de], \r\n            T.Telephone AS [TB_ADM_EmployeeDTL.Telephone], \r\n            ");
-            viewString.Append("T.Mobile AS [TB_ADM_EmployeeDTL.Mobile], \r\n            T.Email AS [TB_ADM_Employ");
-            viewString.Append("eeDTL.Email], \r\n            T.State AS [TB_ADM_EmployeeDTL.State], \r\n           ");
-            viewString.Append(" T.FK_CountryID AS [TB_ADM_EmployeeDTL.FK_CountryID], \r\n            T.EmployeeIm");
-            viewString.Append("age AS [TB_ADM_EmployeeDTL.EmployeeImage], \r\n            T.FK_Gender AS [TB_ADM_");
-            viewString.Append("EmployeeDTL.FK_Gender], \r\n            T.DateofBirth AS [TB_ADM_EmployeeDTL.Dateo");
-            viewString.Append("fBirth], \r\n            T.Religion AS [TB_ADM_EmployeeDTL.Religion], \r\n          ");
-            viewString.Append("  T.FK_BloodGroup AS [TB_ADM_EmployeeDTL.FK_BloodGroup], \r\n            T.FK_Mari");
-            viewString.Append("talStatus AS [TB_ADM_EmployeeDTL.FK_MaritalStatus], \r\n            T.FatherName A");
-            viewString.Append("S [TB_ADM_EmployeeDTL.FatherName], \r\n            T.SpouseName AS [TB_ADM_Employe");
-            viewString.Append("eDTL.SpouseName], \r\n            True AS _from0\r\n        FROM atACCContextEntitie");
-            viewString.Append("s.EmployeeDTLs AS T\r\n    ) AS T1");
+            viewString.Append("SpouseName], T1.[TB_ADM_EmployeeDTL.CreditLimit])\r\n    FROM (\r\n        SELECT \r\n");
+            viewString.Append("            T.id AS [TB_ADM_EmployeeDTL.id], \r\n            T.iVersion AS [TB_ADM");
+            viewString.Append("_EmployeeDTL.iVersion], \r\n            T.cAction AS [TB_ADM_EmployeeDTL.cAction],");
+            viewString.Append(" \r\n            T.CreatedDate AS [TB_ADM_EmployeeDTL.CreatedDate], \r\n            ");
+            viewString.Append("T.ModifiedDate AS [TB_ADM_EmployeeDTL.ModifiedDate], \r\n            T.ContextID A");
+            viewString.Append("S [TB_ADM_EmployeeDTL.ContextID], \r\n            T.LoginUserID AS [TB_ADM_Employe");
+            viewString.Append("eDTL.LoginUserID], \r\n            T.LocationID AS [TB_ADM_EmployeeDTL.LocationID]");
+            viewString.Append(", \r\n            T.FK_EmployeeID AS [TB_ADM_EmployeeDTL.FK_EmployeeID], \r\n       ");
+            viewString.Append("     T.Address1 AS [TB_ADM_EmployeeDTL.Address1], \r\n            T.Address2 AS [T");
+            viewString.Append("B_ADM_EmployeeDTL.Address2], \r\n            T.Address3 AS [TB_ADM_EmployeeDTL.Add");
+            viewString.Append("ress3], \r\n            T.City AS [TB_ADM_EmployeeDTL.City], \r\n            T.Posta");
+            viewString.Append("lCode AS [TB_ADM_EmployeeDTL.PostalCode], \r\n            T.Telephone AS [TB_ADM_E");
+            viewString.Append("mployeeDTL.Telephone], \r\n            T.Mobile AS [TB_ADM_EmployeeDTL.Mobile], \r\n");
+            viewString.Append("            T.Email AS [TB_ADM_EmployeeDTL.Email], \r\n            T.State AS [TB_");
+            viewString.Append("ADM_EmployeeDTL.State], \r\n            T.FK_CountryID AS [TB_ADM_EmployeeDTL.FK_C");
+            viewString.Append("ountryID], \r\n            T.EmployeeImage AS [TB_ADM_EmployeeDTL.EmployeeImage], ");
+            viewString.Append("\r\n            T.FK_Gender AS [TB_ADM_EmployeeDTL.FK_Gender], \r\n            T.Dat");
+            viewString.Append("eofBirth AS [TB_ADM_EmployeeDTL.DateofBirth], \r\n            T.Religion AS [TB_AD");
+            viewString.Append("M_EmployeeDTL.Religion], \r\n            T.FK_BloodGroup AS [TB_ADM_EmployeeDTL.FK");
+            viewString.Append("_BloodGroup], \r\n            T.FK_MaritalStatus AS [TB_ADM_EmployeeDTL.FK_Marital");
+            viewString.Append("Status], \r\n            T.FatherName AS [TB_ADM_EmployeeDTL.FatherName], \r\n      ");
+            viewString.Append("      T.SpouseName AS [TB_ADM_EmployeeDTL.SpouseName], \r\n            T.CreditLim");
+            viewString.Append("it AS [TB_ADM_EmployeeDTL.CreditLimit], \r\n            True AS _from0\r\n        FR");
+            viewString.Append("OM atACCContextEntities.EmployeeDTLs AS T\r\n    ) AS T1");
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCORModelStoreContainer.TB_ADM_EmployeeDTL", viewString.ToString());
         }
         
@@ -4200,7 +4229,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// </Summary>
         private System.Collections.Generic.KeyValuePair<string, string> GetView48()
         {
-            System.Text.StringBuilder viewString = new System.Text.StringBuilder(5399);
+            System.Text.StringBuilder viewString = new System.Text.StringBuilder(5514);
             viewString.Append("\r\n    SELECT VALUE -- Constructing TB_ANI_PurchaseOrderHDR\r\n        [atACCORMode");
             viewString.Append("l.Store.TB_ANI_PurchaseOrderHDR](T1.[TB_ANI_PurchaseOrderHDR.id], T1.[TB_ANI_Pur");
             viewString.Append("chaseOrderHDR.iVersion], T1.[TB_ANI_PurchaseOrderHDR.cAction], T1.[TB_ANI_Purcha");
@@ -4226,49 +4255,50 @@ namespace Edm_EntityMappingGeneratedViews
             viewString.Append("DR.Attachment2], T1.[TB_ANI_PurchaseOrderHDR.Attachment3], T1.[TB_ANI_PurchaseOr");
             viewString.Append("derHDR.FK_SalesOrderHDRID], T1.[TB_ANI_PurchaseOrderHDR.FinancialPeriodID], T1.[");
             viewString.Append("TB_ANI_PurchaseOrderHDR.FK_AgentID], T1.[TB_ANI_PurchaseOrderHDR.SanctioningLeve");
-            viewString.Append("l], T1.[TB_ANI_PurchaseOrderHDR.SanctioningStatus])\r\n    FROM (\r\n        SELECT ");
-            viewString.Append("\r\n            T.id AS [TB_ANI_PurchaseOrderHDR.id], \r\n            T.iVersion AS ");
-            viewString.Append("[TB_ANI_PurchaseOrderHDR.iVersion], \r\n            T.cAction AS [TB_ANI_PurchaseO");
-            viewString.Append("rderHDR.cAction], \r\n            T.CreatedDate AS [TB_ANI_PurchaseOrderHDR.Create");
-            viewString.Append("dDate], \r\n            T.ModifiedDate AS [TB_ANI_PurchaseOrderHDR.ModifiedDate], ");
-            viewString.Append("\r\n            T.ContextID AS [TB_ANI_PurchaseOrderHDR.ContextID], \r\n            ");
-            viewString.Append("T.LoginUserID AS [TB_ANI_PurchaseOrderHDR.LoginUserID], \r\n            T.Location");
-            viewString.Append("ID AS [TB_ANI_PurchaseOrderHDR.LocationID], \r\n            T.VoucherNo AS [TB_ANI");
-            viewString.Append("_PurchaseOrderHDR.VoucherNo], \r\n            T.VoucherDate AS [TB_ANI_PurchaseOrd");
-            viewString.Append("erHDR.VoucherDate], \r\n            T.FK_DepoBranchID AS [TB_ANI_PurchaseOrderHDR.");
-            viewString.Append("FK_DepoBranchID], \r\n            T.FK_CashAccountID AS [TB_ANI_PurchaseOrderHDR.F");
-            viewString.Append("K_CashAccountID], \r\n            T.FK_PurchaseAccountID AS [TB_ANI_PurchaseOrderH");
-            viewString.Append("DR.FK_PurchaseAccountID], \r\n            T.FK_CurrencyHdrID AS [TB_ANI_PurchaseOr");
-            viewString.Append("derHDR.FK_CurrencyHdrID], \r\n            T.ExRate AS [TB_ANI_PurchaseOrderHDR.ExR");
-            viewString.Append("ate], \r\n            T.DueDays AS [TB_ANI_PurchaseOrderHDR.DueDays], \r\n          ");
-            viewString.Append("  T.PartysName AS [TB_ANI_PurchaseOrderHDR.PartysName], \r\n            T.PartysVn");
-            viewString.Append("o AS [TB_ANI_PurchaseOrderHDR.PartysVno], \r\n            T.Remarks AS [TB_ANI_Pur");
-            viewString.Append("chaseOrderHDR.Remarks], \r\n            T.InvoiceDate AS [TB_ANI_PurchaseOrderHDR.");
-            viewString.Append("InvoiceDate], \r\n            T.Mode AS [TB_ANI_PurchaseOrderHDR.Mode], \r\n        ");
-            viewString.Append("    T.Transport AS [TB_ANI_PurchaseOrderHDR.Transport], \r\n            T.RRMRNO A");
-            viewString.Append("S [TB_ANI_PurchaseOrderHDR.RRMRNO], \r\n            T.Cases AS [TB_ANI_PurchaseOrd");
-            viewString.Append("erHDR.Cases], \r\n            T.DocThru AS [TB_ANI_PurchaseOrderHDR.DocThru], \r\n  ");
-            viewString.Append("          T.Note1 AS [TB_ANI_PurchaseOrderHDR.Note1], \r\n            T.Note2 AS [");
-            viewString.Append("TB_ANI_PurchaseOrderHDR.Note2], \r\n            T.Note3 AS [TB_ANI_PurchaseOrderHD");
-            viewString.Append("R.Note3], \r\n            T.Note4 AS [TB_ANI_PurchaseOrderHDR.Note4], \r\n          ");
-            viewString.Append("  T.Note5 AS [TB_ANI_PurchaseOrderHDR.Note5], \r\n            T.Notes AS [TB_ANI_P");
-            viewString.Append("urchaseOrderHDR.Notes], \r\n            T.FK_PurchaseType AS [TB_ANI_PurchaseOrder");
-            viewString.Append("HDR.FK_PurchaseType], \r\n            T.Sanctioned AS [TB_ANI_PurchaseOrderHDR.San");
-            viewString.Append("ctioned], \r\n            T.AddnlDiscountPerc AS [TB_ANI_PurchaseOrderHDR.AddnlDis");
-            viewString.Append("countPerc], \r\n            T.AddnlDiscount AS [TB_ANI_PurchaseOrderHDR.AddnlDisco");
-            viewString.Append("unt], \r\n            T.GrandTotal AS [TB_ANI_PurchaseOrderHDR.GrandTotal], \r\n    ");
-            viewString.Append("        T.AddnlRoundoff AS [TB_ANI_PurchaseOrderHDR.AddnlRoundoff], \r\n          ");
-            viewString.Append("  T.PartyVoucherDate AS [TB_ANI_PurchaseOrderHDR.PartyVoucherDate], \r\n          ");
-            viewString.Append("  T.Cancelled AS [TB_ANI_PurchaseOrderHDR.Cancelled], \r\n            T.Attachment");
-            viewString.Append("1 AS [TB_ANI_PurchaseOrderHDR.Attachment1], \r\n            T.Attachment2 AS [TB_A");
-            viewString.Append("NI_PurchaseOrderHDR.Attachment2], \r\n            T.Attachment3 AS [TB_ANI_Purchas");
-            viewString.Append("eOrderHDR.Attachment3], \r\n            T.FK_SalesOrderHDRID AS [TB_ANI_PurchaseOr");
-            viewString.Append("derHDR.FK_SalesOrderHDRID], \r\n            T.FinancialPeriodID AS [TB_ANI_Purchas");
-            viewString.Append("eOrderHDR.FinancialPeriodID], \r\n            T.FK_AgentID AS [TB_ANI_PurchaseOrde");
-            viewString.Append("rHDR.FK_AgentID], \r\n            T.SanctioningLevel AS [TB_ANI_PurchaseOrderHDR.S");
-            viewString.Append("anctioningLevel], \r\n            T.SanctioningStatus AS [TB_ANI_PurchaseOrderHDR.");
-            viewString.Append("SanctioningStatus], \r\n            True AS _from0\r\n        FROM atACCContextEntit");
-            viewString.Append("ies.PurchaseOrderHDRs AS T\r\n    ) AS T1");
+            viewString.Append("l], T1.[TB_ANI_PurchaseOrderHDR.SanctioningStatus], T1.[TB_ANI_PurchaseOrderHDR.");
+            viewString.Append("RecordStatus])\r\n    FROM (\r\n        SELECT \r\n            T.id AS [TB_ANI_Purchas");
+            viewString.Append("eOrderHDR.id], \r\n            T.iVersion AS [TB_ANI_PurchaseOrderHDR.iVersion], \r");
+            viewString.Append("\n            T.cAction AS [TB_ANI_PurchaseOrderHDR.cAction], \r\n            T.Cre");
+            viewString.Append("atedDate AS [TB_ANI_PurchaseOrderHDR.CreatedDate], \r\n            T.ModifiedDate ");
+            viewString.Append("AS [TB_ANI_PurchaseOrderHDR.ModifiedDate], \r\n            T.ContextID AS [TB_ANI_");
+            viewString.Append("PurchaseOrderHDR.ContextID], \r\n            T.LoginUserID AS [TB_ANI_PurchaseOrde");
+            viewString.Append("rHDR.LoginUserID], \r\n            T.LocationID AS [TB_ANI_PurchaseOrderHDR.Locati");
+            viewString.Append("onID], \r\n            T.VoucherNo AS [TB_ANI_PurchaseOrderHDR.VoucherNo], \r\n     ");
+            viewString.Append("       T.VoucherDate AS [TB_ANI_PurchaseOrderHDR.VoucherDate], \r\n            T.F");
+            viewString.Append("K_DepoBranchID AS [TB_ANI_PurchaseOrderHDR.FK_DepoBranchID], \r\n            T.FK_");
+            viewString.Append("CashAccountID AS [TB_ANI_PurchaseOrderHDR.FK_CashAccountID], \r\n            T.FK_");
+            viewString.Append("PurchaseAccountID AS [TB_ANI_PurchaseOrderHDR.FK_PurchaseAccountID], \r\n         ");
+            viewString.Append("   T.FK_CurrencyHdrID AS [TB_ANI_PurchaseOrderHDR.FK_CurrencyHdrID], \r\n         ");
+            viewString.Append("   T.ExRate AS [TB_ANI_PurchaseOrderHDR.ExRate], \r\n            T.DueDays AS [TB_");
+            viewString.Append("ANI_PurchaseOrderHDR.DueDays], \r\n            T.PartysName AS [TB_ANI_PurchaseOrd");
+            viewString.Append("erHDR.PartysName], \r\n            T.PartysVno AS [TB_ANI_PurchaseOrderHDR.PartysV");
+            viewString.Append("no], \r\n            T.Remarks AS [TB_ANI_PurchaseOrderHDR.Remarks], \r\n           ");
+            viewString.Append(" T.InvoiceDate AS [TB_ANI_PurchaseOrderHDR.InvoiceDate], \r\n            T.Mode AS");
+            viewString.Append(" [TB_ANI_PurchaseOrderHDR.Mode], \r\n            T.Transport AS [TB_ANI_PurchaseOr");
+            viewString.Append("derHDR.Transport], \r\n            T.RRMRNO AS [TB_ANI_PurchaseOrderHDR.RRMRNO], \r");
+            viewString.Append("\n            T.Cases AS [TB_ANI_PurchaseOrderHDR.Cases], \r\n            T.DocThru");
+            viewString.Append(" AS [TB_ANI_PurchaseOrderHDR.DocThru], \r\n            T.Note1 AS [TB_ANI_Purchase");
+            viewString.Append("OrderHDR.Note1], \r\n            T.Note2 AS [TB_ANI_PurchaseOrderHDR.Note2], \r\n   ");
+            viewString.Append("         T.Note3 AS [TB_ANI_PurchaseOrderHDR.Note3], \r\n            T.Note4 AS [T");
+            viewString.Append("B_ANI_PurchaseOrderHDR.Note4], \r\n            T.Note5 AS [TB_ANI_PurchaseOrderHDR");
+            viewString.Append(".Note5], \r\n            T.Notes AS [TB_ANI_PurchaseOrderHDR.Notes], \r\n           ");
+            viewString.Append(" T.FK_PurchaseType AS [TB_ANI_PurchaseOrderHDR.FK_PurchaseType], \r\n            T");
+            viewString.Append(".Sanctioned AS [TB_ANI_PurchaseOrderHDR.Sanctioned], \r\n            T.AddnlDiscou");
+            viewString.Append("ntPerc AS [TB_ANI_PurchaseOrderHDR.AddnlDiscountPerc], \r\n            T.AddnlDisc");
+            viewString.Append("ount AS [TB_ANI_PurchaseOrderHDR.AddnlDiscount], \r\n            T.GrandTotal AS [");
+            viewString.Append("TB_ANI_PurchaseOrderHDR.GrandTotal], \r\n            T.AddnlRoundoff AS [TB_ANI_Pu");
+            viewString.Append("rchaseOrderHDR.AddnlRoundoff], \r\n            T.PartyVoucherDate AS [TB_ANI_Purch");
+            viewString.Append("aseOrderHDR.PartyVoucherDate], \r\n            T.Cancelled AS [TB_ANI_PurchaseOrde");
+            viewString.Append("rHDR.Cancelled], \r\n            T.Attachment1 AS [TB_ANI_PurchaseOrderHDR.Attachm");
+            viewString.Append("ent1], \r\n            T.Attachment2 AS [TB_ANI_PurchaseOrderHDR.Attachment2], \r\n ");
+            viewString.Append("           T.Attachment3 AS [TB_ANI_PurchaseOrderHDR.Attachment3], \r\n           ");
+            viewString.Append(" T.FK_SalesOrderHDRID AS [TB_ANI_PurchaseOrderHDR.FK_SalesOrderHDRID], \r\n       ");
+            viewString.Append("     T.FinancialPeriodID AS [TB_ANI_PurchaseOrderHDR.FinancialPeriodID], \r\n     ");
+            viewString.Append("       T.FK_AgentID AS [TB_ANI_PurchaseOrderHDR.FK_AgentID], \r\n            T.San");
+            viewString.Append("ctioningLevel AS [TB_ANI_PurchaseOrderHDR.SanctioningLevel], \r\n            T.San");
+            viewString.Append("ctioningStatus AS [TB_ANI_PurchaseOrderHDR.SanctioningStatus], \r\n            T.R");
+            viewString.Append("ecordStatus AS [TB_ANI_PurchaseOrderHDR.RecordStatus], \r\n            True AS _fr");
+            viewString.Append("om0\r\n        FROM atACCContextEntities.PurchaseOrderHDRs AS T\r\n    ) AS T1");
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCORModelStoreContainer.TB_ANI_PurchaseOrderHDR", viewString.ToString());
         }
         
@@ -4444,7 +4474,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// </Summary>
         private System.Collections.Generic.KeyValuePair<string, string> GetView52()
         {
-            System.Text.StringBuilder viewString = new System.Text.StringBuilder(5741);
+            System.Text.StringBuilder viewString = new System.Text.StringBuilder(5866);
             viewString.Append("\r\n    SELECT VALUE -- Constructing TB_ANI_PurchaseEstimationHDR\r\n        [atACCO");
             viewString.Append("RModel.Store.TB_ANI_PurchaseEstimationHDR](T1.[TB_ANI_PurchaseEstimationHDR.id],");
             viewString.Append(" T1.[TB_ANI_PurchaseEstimationHDR.iVersion], T1.[TB_ANI_PurchaseEstimationHDR.cA");
@@ -4473,50 +4503,52 @@ namespace Edm_EntityMappingGeneratedViews
             viewString.Append("NI_PurchaseEstimationHDR.Attachment3], T1.[TB_ANI_PurchaseEstimationHDR.Financia");
             viewString.Append("lPeriodID], T1.[TB_ANI_PurchaseEstimationHDR.FK_AgentID], T1.[TB_ANI_PurchaseEst");
             viewString.Append("imationHDR.SanctioningLevel], T1.[TB_ANI_PurchaseEstimationHDR.SanctioningStatus");
-            viewString.Append("])\r\n    FROM (\r\n        SELECT \r\n            T.id AS [TB_ANI_PurchaseEstimationH");
-            viewString.Append("DR.id], \r\n            T.iVersion AS [TB_ANI_PurchaseEstimationHDR.iVersion], \r\n ");
-            viewString.Append("           T.cAction AS [TB_ANI_PurchaseEstimationHDR.cAction], \r\n            T.");
-            viewString.Append("CreatedDate AS [TB_ANI_PurchaseEstimationHDR.CreatedDate], \r\n            T.Modif");
-            viewString.Append("iedDate AS [TB_ANI_PurchaseEstimationHDR.ModifiedDate], \r\n            T.ContextI");
-            viewString.Append("D AS [TB_ANI_PurchaseEstimationHDR.ContextID], \r\n            T.LoginUserID AS [T");
-            viewString.Append("B_ANI_PurchaseEstimationHDR.LoginUserID], \r\n            T.LocationID AS [TB_ANI_");
-            viewString.Append("PurchaseEstimationHDR.LocationID], \r\n            T.VoucherNo AS [TB_ANI_Purchase");
-            viewString.Append("EstimationHDR.VoucherNo], \r\n            T.VoucherDate AS [TB_ANI_PurchaseEstimat");
-            viewString.Append("ionHDR.VoucherDate], \r\n            T.FK_DepoBranchID AS [TB_ANI_PurchaseEstimati");
-            viewString.Append("onHDR.FK_DepoBranchID], \r\n            T.FK_CashAccountID AS [TB_ANI_PurchaseEsti");
-            viewString.Append("mationHDR.FK_CashAccountID], \r\n            T.FK_PurchaseAccountID AS [TB_ANI_Pur");
-            viewString.Append("chaseEstimationHDR.FK_PurchaseAccountID], \r\n            T.FK_CurrencyHdrID AS [T");
-            viewString.Append("B_ANI_PurchaseEstimationHDR.FK_CurrencyHdrID], \r\n            T.ExRate AS [TB_ANI");
-            viewString.Append("_PurchaseEstimationHDR.ExRate], \r\n            T.DueDays AS [TB_ANI_PurchaseEstim");
-            viewString.Append("ationHDR.DueDays], \r\n            T.PartysName AS [TB_ANI_PurchaseEstimationHDR.P");
-            viewString.Append("artysName], \r\n            T.PartysVno AS [TB_ANI_PurchaseEstimationHDR.PartysVno");
-            viewString.Append("], \r\n            T.Remarks AS [TB_ANI_PurchaseEstimationHDR.Remarks], \r\n        ");
-            viewString.Append("    T.InvoiceDate AS [TB_ANI_PurchaseEstimationHDR.InvoiceDate], \r\n            T");
-            viewString.Append(".Mode AS [TB_ANI_PurchaseEstimationHDR.Mode], \r\n            T.Transport AS [TB_A");
-            viewString.Append("NI_PurchaseEstimationHDR.Transport], \r\n            T.RRMRNO AS [TB_ANI_PurchaseE");
-            viewString.Append("stimationHDR.RRMRNO], \r\n            T.Cases AS [TB_ANI_PurchaseEstimationHDR.Cas");
-            viewString.Append("es], \r\n            T.DocThru AS [TB_ANI_PurchaseEstimationHDR.DocThru], \r\n      ");
-            viewString.Append("      T.Note1 AS [TB_ANI_PurchaseEstimationHDR.Note1], \r\n            T.Note2 AS ");
-            viewString.Append("[TB_ANI_PurchaseEstimationHDR.Note2], \r\n            T.Note3 AS [TB_ANI_PurchaseE");
-            viewString.Append("stimationHDR.Note3], \r\n            T.Note4 AS [TB_ANI_PurchaseEstimationHDR.Note");
-            viewString.Append("4], \r\n            T.Note5 AS [TB_ANI_PurchaseEstimationHDR.Note5], \r\n           ");
-            viewString.Append(" T.Notes AS [TB_ANI_PurchaseEstimationHDR.Notes], \r\n            T.FK_PurchaseTyp");
-            viewString.Append("e AS [TB_ANI_PurchaseEstimationHDR.FK_PurchaseType], \r\n            T.Sanctioned ");
-            viewString.Append("AS [TB_ANI_PurchaseEstimationHDR.Sanctioned], \r\n            T.AddnlDiscountPerc ");
-            viewString.Append("AS [TB_ANI_PurchaseEstimationHDR.AddnlDiscountPerc], \r\n            T.AddnlDiscou");
-            viewString.Append("nt AS [TB_ANI_PurchaseEstimationHDR.AddnlDiscount], \r\n            T.GrandTotal A");
-            viewString.Append("S [TB_ANI_PurchaseEstimationHDR.GrandTotal], \r\n            T.AddnlRoundoff AS [T");
-            viewString.Append("B_ANI_PurchaseEstimationHDR.AddnlRoundoff], \r\n            T.PartyVoucherDate AS ");
-            viewString.Append("[TB_ANI_PurchaseEstimationHDR.PartyVoucherDate], \r\n            T.Cancelled AS [T");
-            viewString.Append("B_ANI_PurchaseEstimationHDR.Cancelled], \r\n            T.Attachment1 AS [TB_ANI_P");
-            viewString.Append("urchaseEstimationHDR.Attachment1], \r\n            T.Attachment2 AS [TB_ANI_Purcha");
-            viewString.Append("seEstimationHDR.Attachment2], \r\n            T.Attachment3 AS [TB_ANI_PurchaseEst");
-            viewString.Append("imationHDR.Attachment3], \r\n            T.FinancialPeriodID AS [TB_ANI_PurchaseEs");
-            viewString.Append("timationHDR.FinancialPeriodID], \r\n            T.FK_AgentID AS [TB_ANI_PurchaseEs");
-            viewString.Append("timationHDR.FK_AgentID], \r\n            T.SanctioningLevel AS [TB_ANI_PurchaseEst");
-            viewString.Append("imationHDR.SanctioningLevel], \r\n            T.SanctioningStatus AS [TB_ANI_Purch");
-            viewString.Append("aseEstimationHDR.SanctioningStatus], \r\n            True AS _from0\r\n        FROM ");
-            viewString.Append("atACCContextEntities.PurchaseEstimationHDRs AS T\r\n    ) AS T1");
+            viewString.Append("], T1.[TB_ANI_PurchaseEstimationHDR.RecordStatus])\r\n    FROM (\r\n        SELECT \r");
+            viewString.Append("\n            T.id AS [TB_ANI_PurchaseEstimationHDR.id], \r\n            T.iVersion");
+            viewString.Append(" AS [TB_ANI_PurchaseEstimationHDR.iVersion], \r\n            T.cAction AS [TB_ANI_");
+            viewString.Append("PurchaseEstimationHDR.cAction], \r\n            T.CreatedDate AS [TB_ANI_PurchaseE");
+            viewString.Append("stimationHDR.CreatedDate], \r\n            T.ModifiedDate AS [TB_ANI_PurchaseEstim");
+            viewString.Append("ationHDR.ModifiedDate], \r\n            T.ContextID AS [TB_ANI_PurchaseEstimationH");
+            viewString.Append("DR.ContextID], \r\n            T.LoginUserID AS [TB_ANI_PurchaseEstimationHDR.Logi");
+            viewString.Append("nUserID], \r\n            T.LocationID AS [TB_ANI_PurchaseEstimationHDR.LocationID");
+            viewString.Append("], \r\n            T.VoucherNo AS [TB_ANI_PurchaseEstimationHDR.VoucherNo], \r\n    ");
+            viewString.Append("        T.VoucherDate AS [TB_ANI_PurchaseEstimationHDR.VoucherDate], \r\n         ");
+            viewString.Append("   T.FK_DepoBranchID AS [TB_ANI_PurchaseEstimationHDR.FK_DepoBranchID], \r\n      ");
+            viewString.Append("      T.FK_CashAccountID AS [TB_ANI_PurchaseEstimationHDR.FK_CashAccountID], \r\n ");
+            viewString.Append("           T.FK_PurchaseAccountID AS [TB_ANI_PurchaseEstimationHDR.FK_PurchaseAc");
+            viewString.Append("countID], \r\n            T.FK_CurrencyHdrID AS [TB_ANI_PurchaseEstimationHDR.FK_C");
+            viewString.Append("urrencyHdrID], \r\n            T.ExRate AS [TB_ANI_PurchaseEstimationHDR.ExRate], ");
+            viewString.Append("\r\n            T.DueDays AS [TB_ANI_PurchaseEstimationHDR.DueDays], \r\n           ");
+            viewString.Append(" T.PartysName AS [TB_ANI_PurchaseEstimationHDR.PartysName], \r\n            T.Part");
+            viewString.Append("ysVno AS [TB_ANI_PurchaseEstimationHDR.PartysVno], \r\n            T.Remarks AS [T");
+            viewString.Append("B_ANI_PurchaseEstimationHDR.Remarks], \r\n            T.InvoiceDate AS [TB_ANI_Pur");
+            viewString.Append("chaseEstimationHDR.InvoiceDate], \r\n            T.Mode AS [TB_ANI_PurchaseEstimat");
+            viewString.Append("ionHDR.Mode], \r\n            T.Transport AS [TB_ANI_PurchaseEstimationHDR.Transpo");
+            viewString.Append("rt], \r\n            T.RRMRNO AS [TB_ANI_PurchaseEstimationHDR.RRMRNO], \r\n        ");
+            viewString.Append("    T.Cases AS [TB_ANI_PurchaseEstimationHDR.Cases], \r\n            T.DocThru AS ");
+            viewString.Append("[TB_ANI_PurchaseEstimationHDR.DocThru], \r\n            T.Note1 AS [TB_ANI_Purchas");
+            viewString.Append("eEstimationHDR.Note1], \r\n            T.Note2 AS [TB_ANI_PurchaseEstimationHDR.No");
+            viewString.Append("te2], \r\n            T.Note3 AS [TB_ANI_PurchaseEstimationHDR.Note3], \r\n         ");
+            viewString.Append("   T.Note4 AS [TB_ANI_PurchaseEstimationHDR.Note4], \r\n            T.Note5 AS [TB");
+            viewString.Append("_ANI_PurchaseEstimationHDR.Note5], \r\n            T.Notes AS [TB_ANI_PurchaseEsti");
+            viewString.Append("mationHDR.Notes], \r\n            T.FK_PurchaseType AS [TB_ANI_PurchaseEstimationH");
+            viewString.Append("DR.FK_PurchaseType], \r\n            T.Sanctioned AS [TB_ANI_PurchaseEstimationHDR");
+            viewString.Append(".Sanctioned], \r\n            T.AddnlDiscountPerc AS [TB_ANI_PurchaseEstimationHDR");
+            viewString.Append(".AddnlDiscountPerc], \r\n            T.AddnlDiscount AS [TB_ANI_PurchaseEstimation");
+            viewString.Append("HDR.AddnlDiscount], \r\n            T.GrandTotal AS [TB_ANI_PurchaseEstimationHDR.");
+            viewString.Append("GrandTotal], \r\n            T.AddnlRoundoff AS [TB_ANI_PurchaseEstimationHDR.Addn");
+            viewString.Append("lRoundoff], \r\n            T.PartyVoucherDate AS [TB_ANI_PurchaseEstimationHDR.Pa");
+            viewString.Append("rtyVoucherDate], \r\n            T.Cancelled AS [TB_ANI_PurchaseEstimationHDR.Canc");
+            viewString.Append("elled], \r\n            T.Attachment1 AS [TB_ANI_PurchaseEstimationHDR.Attachment1");
+            viewString.Append("], \r\n            T.Attachment2 AS [TB_ANI_PurchaseEstimationHDR.Attachment2], \r\n");
+            viewString.Append("            T.Attachment3 AS [TB_ANI_PurchaseEstimationHDR.Attachment3], \r\n     ");
+            viewString.Append("       T.FinancialPeriodID AS [TB_ANI_PurchaseEstimationHDR.FinancialPeriodID], ");
+            viewString.Append("\r\n            T.FK_AgentID AS [TB_ANI_PurchaseEstimationHDR.FK_AgentID], \r\n     ");
+            viewString.Append("       T.SanctioningLevel AS [TB_ANI_PurchaseEstimationHDR.SanctioningLevel], \r\n");
+            viewString.Append("            T.SanctioningStatus AS [TB_ANI_PurchaseEstimationHDR.SanctioningStat");
+            viewString.Append("us], \r\n            T.RecordStatus AS [TB_ANI_PurchaseEstimationHDR.RecordStatus]");
+            viewString.Append(", \r\n            True AS _from0\r\n        FROM atACCContextEntities.PurchaseEstima");
+            viewString.Append("tionHDRs AS T\r\n    ) AS T1");
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCORModelStoreContainer.TB_ANI_PurchaseEstimationHDR", viewString.ToString());
         }
         
@@ -4684,7 +4716,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// </Summary>
         private System.Collections.Generic.KeyValuePair<string, string> GetView56()
         {
-            System.Text.StringBuilder viewString = new System.Text.StringBuilder(5191);
+            System.Text.StringBuilder viewString = new System.Text.StringBuilder(5310);
             viewString.Append("\r\n    SELECT VALUE -- Constructing TB_ANI_MaterialReceiptHDR\r\n        [atACCORMo");
             viewString.Append("del.Store.TB_ANI_MaterialReceiptHDR](T1.[TB_ANI_MaterialReceiptHDR.id], T1.[TB_A");
             viewString.Append("NI_MaterialReceiptHDR.iVersion], T1.[TB_ANI_MaterialReceiptHDR.cAction], T1.[TB_");
@@ -4709,47 +4741,49 @@ namespace Edm_EntityMappingGeneratedViews
             viewString.Append("f], T1.[TB_ANI_MaterialReceiptHDR.PartyVoucherDate], T1.[TB_ANI_MaterialReceiptH");
             viewString.Append("DR.Cancelled], T1.[TB_ANI_MaterialReceiptHDR.Attachment1], T1.[TB_ANI_MaterialRe");
             viewString.Append("ceiptHDR.Attachment2], T1.[TB_ANI_MaterialReceiptHDR.Attachment3], T1.[TB_ANI_Ma");
-            viewString.Append("terialReceiptHDR.FinancialPeriodID], T1.[TB_ANI_MaterialReceiptHDR.FK_AgentID])\r");
-            viewString.Append("\n    FROM (\r\n        SELECT \r\n            T.id AS [TB_ANI_MaterialReceiptHDR.id]");
-            viewString.Append(", \r\n            T.iVersion AS [TB_ANI_MaterialReceiptHDR.iVersion], \r\n          ");
-            viewString.Append("  T.cAction AS [TB_ANI_MaterialReceiptHDR.cAction], \r\n            T.CreatedDate ");
-            viewString.Append("AS [TB_ANI_MaterialReceiptHDR.CreatedDate], \r\n            T.ModifiedDate AS [TB_");
-            viewString.Append("ANI_MaterialReceiptHDR.ModifiedDate], \r\n            T.ContextID AS [TB_ANI_Mater");
-            viewString.Append("ialReceiptHDR.ContextID], \r\n            T.LoginUserID AS [TB_ANI_MaterialReceipt");
-            viewString.Append("HDR.LoginUserID], \r\n            T.LocationID AS [TB_ANI_MaterialReceiptHDR.Locat");
-            viewString.Append("ionID], \r\n            T.VoucherNo AS [TB_ANI_MaterialReceiptHDR.VoucherNo], \r\n  ");
-            viewString.Append("          T.VoucherDate AS [TB_ANI_MaterialReceiptHDR.VoucherDate], \r\n          ");
-            viewString.Append("  T.FK_DepoBranchID AS [TB_ANI_MaterialReceiptHDR.FK_DepoBranchID], \r\n          ");
-            viewString.Append("  T.FK_CashAccountID AS [TB_ANI_MaterialReceiptHDR.FK_CashAccountID], \r\n        ");
-            viewString.Append("    T.FK_PurchaseAccountID AS [TB_ANI_MaterialReceiptHDR.FK_PurchaseAccountID], ");
-            viewString.Append("\r\n            T.FK_CurrencyHdrID AS [TB_ANI_MaterialReceiptHDR.FK_CurrencyHdrID]");
-            viewString.Append(", \r\n            T.ExRate AS [TB_ANI_MaterialReceiptHDR.ExRate], \r\n            T.");
-            viewString.Append("DueDays AS [TB_ANI_MaterialReceiptHDR.DueDays], \r\n            T.PartysName AS [T");
-            viewString.Append("B_ANI_MaterialReceiptHDR.PartysName], \r\n            T.PartysVno AS [TB_ANI_Mater");
-            viewString.Append("ialReceiptHDR.PartysVno], \r\n            T.Remarks AS [TB_ANI_MaterialReceiptHDR.");
-            viewString.Append("Remarks], \r\n            T.InvoiceDate AS [TB_ANI_MaterialReceiptHDR.InvoiceDate]");
-            viewString.Append(", \r\n            T.Mode AS [TB_ANI_MaterialReceiptHDR.Mode], \r\n            T.Tran");
-            viewString.Append("sport AS [TB_ANI_MaterialReceiptHDR.Transport], \r\n            T.RRMRNO AS [TB_AN");
-            viewString.Append("I_MaterialReceiptHDR.RRMRNO], \r\n            T.Cases AS [TB_ANI_MaterialReceiptHD");
-            viewString.Append("R.Cases], \r\n            T.DocThru AS [TB_ANI_MaterialReceiptHDR.DocThru], \r\n    ");
-            viewString.Append("        T.Note1 AS [TB_ANI_MaterialReceiptHDR.Note1], \r\n            T.Note2 AS [");
-            viewString.Append("TB_ANI_MaterialReceiptHDR.Note2], \r\n            T.Note3 AS [TB_ANI_MaterialRecei");
-            viewString.Append("ptHDR.Note3], \r\n            T.Note4 AS [TB_ANI_MaterialReceiptHDR.Note4], \r\n    ");
-            viewString.Append("        T.Note5 AS [TB_ANI_MaterialReceiptHDR.Note5], \r\n            T.Notes AS [");
-            viewString.Append("TB_ANI_MaterialReceiptHDR.Notes], \r\n            T.FK_PurchaseType AS [TB_ANI_Mat");
-            viewString.Append("erialReceiptHDR.FK_PurchaseType], \r\n            T.Sanctioned AS [TB_ANI_Material");
-            viewString.Append("ReceiptHDR.Sanctioned], \r\n            T.AddnlDiscountPerc AS [TB_ANI_MaterialRec");
-            viewString.Append("eiptHDR.AddnlDiscountPerc], \r\n            T.AddnlDiscount AS [TB_ANI_MaterialRec");
-            viewString.Append("eiptHDR.AddnlDiscount], \r\n            T.GrandTotal AS [TB_ANI_MaterialReceiptHDR");
-            viewString.Append(".GrandTotal], \r\n            T.AddnlRoundoff AS [TB_ANI_MaterialReceiptHDR.AddnlR");
-            viewString.Append("oundoff], \r\n            T.PartyVoucherDate AS [TB_ANI_MaterialReceiptHDR.PartyVo");
-            viewString.Append("ucherDate], \r\n            T.Cancelled AS [TB_ANI_MaterialReceiptHDR.Cancelled], ");
-            viewString.Append("\r\n            T.Attachment1 AS [TB_ANI_MaterialReceiptHDR.Attachment1], \r\n      ");
-            viewString.Append("      T.Attachment2 AS [TB_ANI_MaterialReceiptHDR.Attachment2], \r\n            T.");
-            viewString.Append("Attachment3 AS [TB_ANI_MaterialReceiptHDR.Attachment3], \r\n            T.Financia");
-            viewString.Append("lPeriodID AS [TB_ANI_MaterialReceiptHDR.FinancialPeriodID], \r\n            T.FK_A");
-            viewString.Append("gentID AS [TB_ANI_MaterialReceiptHDR.FK_AgentID], \r\n            True AS _from0\r\n");
-            viewString.Append("        FROM atACCContextEntities.MaterialReceiptHDRs AS T\r\n    ) AS T1");
+            viewString.Append("terialReceiptHDR.FinancialPeriodID], T1.[TB_ANI_MaterialReceiptHDR.FK_AgentID], ");
+            viewString.Append("T1.[TB_ANI_MaterialReceiptHDR.RecordStatus])\r\n    FROM (\r\n        SELECT \r\n     ");
+            viewString.Append("       T.id AS [TB_ANI_MaterialReceiptHDR.id], \r\n            T.iVersion AS [TB_A");
+            viewString.Append("NI_MaterialReceiptHDR.iVersion], \r\n            T.cAction AS [TB_ANI_MaterialRece");
+            viewString.Append("iptHDR.cAction], \r\n            T.CreatedDate AS [TB_ANI_MaterialReceiptHDR.Creat");
+            viewString.Append("edDate], \r\n            T.ModifiedDate AS [TB_ANI_MaterialReceiptHDR.ModifiedDate");
+            viewString.Append("], \r\n            T.ContextID AS [TB_ANI_MaterialReceiptHDR.ContextID], \r\n       ");
+            viewString.Append("     T.LoginUserID AS [TB_ANI_MaterialReceiptHDR.LoginUserID], \r\n            T.L");
+            viewString.Append("ocationID AS [TB_ANI_MaterialReceiptHDR.LocationID], \r\n            T.VoucherNo A");
+            viewString.Append("S [TB_ANI_MaterialReceiptHDR.VoucherNo], \r\n            T.VoucherDate AS [TB_ANI_");
+            viewString.Append("MaterialReceiptHDR.VoucherDate], \r\n            T.FK_DepoBranchID AS [TB_ANI_Mate");
+            viewString.Append("rialReceiptHDR.FK_DepoBranchID], \r\n            T.FK_CashAccountID AS [TB_ANI_Mat");
+            viewString.Append("erialReceiptHDR.FK_CashAccountID], \r\n            T.FK_PurchaseAccountID AS [TB_A");
+            viewString.Append("NI_MaterialReceiptHDR.FK_PurchaseAccountID], \r\n            T.FK_CurrencyHdrID AS");
+            viewString.Append(" [TB_ANI_MaterialReceiptHDR.FK_CurrencyHdrID], \r\n            T.ExRate AS [TB_ANI");
+            viewString.Append("_MaterialReceiptHDR.ExRate], \r\n            T.DueDays AS [TB_ANI_MaterialReceiptH");
+            viewString.Append("DR.DueDays], \r\n            T.PartysName AS [TB_ANI_MaterialReceiptHDR.PartysName");
+            viewString.Append("], \r\n            T.PartysVno AS [TB_ANI_MaterialReceiptHDR.PartysVno], \r\n       ");
+            viewString.Append("     T.Remarks AS [TB_ANI_MaterialReceiptHDR.Remarks], \r\n            T.InvoiceDa");
+            viewString.Append("te AS [TB_ANI_MaterialReceiptHDR.InvoiceDate], \r\n            T.Mode AS [TB_ANI_M");
+            viewString.Append("aterialReceiptHDR.Mode], \r\n            T.Transport AS [TB_ANI_MaterialReceiptHDR");
+            viewString.Append(".Transport], \r\n            T.RRMRNO AS [TB_ANI_MaterialReceiptHDR.RRMRNO], \r\n   ");
+            viewString.Append("         T.Cases AS [TB_ANI_MaterialReceiptHDR.Cases], \r\n            T.DocThru A");
+            viewString.Append("S [TB_ANI_MaterialReceiptHDR.DocThru], \r\n            T.Note1 AS [TB_ANI_Material");
+            viewString.Append("ReceiptHDR.Note1], \r\n            T.Note2 AS [TB_ANI_MaterialReceiptHDR.Note2], \r");
+            viewString.Append("\n            T.Note3 AS [TB_ANI_MaterialReceiptHDR.Note3], \r\n            T.Note4");
+            viewString.Append(" AS [TB_ANI_MaterialReceiptHDR.Note4], \r\n            T.Note5 AS [TB_ANI_Material");
+            viewString.Append("ReceiptHDR.Note5], \r\n            T.Notes AS [TB_ANI_MaterialReceiptHDR.Notes], \r");
+            viewString.Append("\n            T.FK_PurchaseType AS [TB_ANI_MaterialReceiptHDR.FK_PurchaseType], \r");
+            viewString.Append("\n            T.Sanctioned AS [TB_ANI_MaterialReceiptHDR.Sanctioned], \r\n         ");
+            viewString.Append("   T.AddnlDiscountPerc AS [TB_ANI_MaterialReceiptHDR.AddnlDiscountPerc], \r\n     ");
+            viewString.Append("       T.AddnlDiscount AS [TB_ANI_MaterialReceiptHDR.AddnlDiscount], \r\n         ");
+            viewString.Append("   T.GrandTotal AS [TB_ANI_MaterialReceiptHDR.GrandTotal], \r\n            T.Addnl");
+            viewString.Append("Roundoff AS [TB_ANI_MaterialReceiptHDR.AddnlRoundoff], \r\n            T.PartyVouc");
+            viewString.Append("herDate AS [TB_ANI_MaterialReceiptHDR.PartyVoucherDate], \r\n            T.Cancell");
+            viewString.Append("ed AS [TB_ANI_MaterialReceiptHDR.Cancelled], \r\n            T.Attachment1 AS [TB_");
+            viewString.Append("ANI_MaterialReceiptHDR.Attachment1], \r\n            T.Attachment2 AS [TB_ANI_Mate");
+            viewString.Append("rialReceiptHDR.Attachment2], \r\n            T.Attachment3 AS [TB_ANI_MaterialRece");
+            viewString.Append("iptHDR.Attachment3], \r\n            T.FinancialPeriodID AS [TB_ANI_MaterialReceip");
+            viewString.Append("tHDR.FinancialPeriodID], \r\n            T.FK_AgentID AS [TB_ANI_MaterialReceiptHD");
+            viewString.Append("R.FK_AgentID], \r\n            T.RecordStatus AS [TB_ANI_MaterialReceiptHDR.Record");
+            viewString.Append("Status], \r\n            True AS _from0\r\n        FROM atACCContextEntities.Materia");
+            viewString.Append("lReceiptHDRs AS T\r\n    ) AS T1");
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCORModelStoreContainer.TB_ANI_MaterialReceiptHDR", viewString.ToString());
         }
         
@@ -5041,7 +5075,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// </Summary>
         private System.Collections.Generic.KeyValuePair<string, string> GetView62()
         {
-            System.Text.StringBuilder viewString = new System.Text.StringBuilder(2175);
+            System.Text.StringBuilder viewString = new System.Text.StringBuilder(2288);
             viewString.Append("\r\n    SELECT VALUE -- Constructing TB_ANI_OpeningStockHDR\r\n        [atACCORModel");
             viewString.Append(".Store.TB_ANI_OpeningStockHDR](T1.[TB_ANI_OpeningStockHDR.id], T1.[TB_ANI_Openin");
             viewString.Append("gStockHDR.iVersion], T1.[TB_ANI_OpeningStockHDR.cAction], T1.[TB_ANI_OpeningStoc");
@@ -5052,24 +5086,25 @@ namespace Edm_EntityMappingGeneratedViews
             viewString.Append("ningStockHDR.Remarks], T1.[TB_ANI_OpeningStockHDR.InvoiceDate], T1.[TB_ANI_Openi");
             viewString.Append("ngStockHDR.FK_VoucherHdrID], T1.[TB_ANI_OpeningStockHDR.Sanctioned], T1.[TB_ANI_");
             viewString.Append("OpeningStockHDR.GrandTotal], T1.[TB_ANI_OpeningStockHDR.Cancelled], T1.[TB_ANI_O");
-            viewString.Append("peningStockHDR.FinancialPeriodID])\r\n    FROM (\r\n        SELECT \r\n            T.i");
-            viewString.Append("d AS [TB_ANI_OpeningStockHDR.id], \r\n            T.iVersion AS [TB_ANI_OpeningSto");
-            viewString.Append("ckHDR.iVersion], \r\n            T.cAction AS [TB_ANI_OpeningStockHDR.cAction], \r\n");
-            viewString.Append("            T.CreatedDate AS [TB_ANI_OpeningStockHDR.CreatedDate], \r\n           ");
-            viewString.Append(" T.ModifiedDate AS [TB_ANI_OpeningStockHDR.ModifiedDate], \r\n            T.Contex");
-            viewString.Append("tID AS [TB_ANI_OpeningStockHDR.ContextID], \r\n            T.LoginUserID AS [TB_AN");
-            viewString.Append("I_OpeningStockHDR.LoginUserID], \r\n            T.LocationID AS [TB_ANI_OpeningSto");
-            viewString.Append("ckHDR.LocationID], \r\n            T.VoucherNo AS [TB_ANI_OpeningStockHDR.VoucherN");
-            viewString.Append("o], \r\n            T.VoucherDate AS [TB_ANI_OpeningStockHDR.VoucherDate], \r\n     ");
-            viewString.Append("       T.FK_DepoBranchID AS [TB_ANI_OpeningStockHDR.FK_DepoBranchID], \r\n        ");
-            viewString.Append("    T.Remarks AS [TB_ANI_OpeningStockHDR.Remarks], \r\n            T.InvoiceDate A");
-            viewString.Append("S [TB_ANI_OpeningStockHDR.InvoiceDate], \r\n            T.FK_VoucherHdrID AS [TB_A");
-            viewString.Append("NI_OpeningStockHDR.FK_VoucherHdrID], \r\n            T.Sanctioned AS [TB_ANI_Openi");
-            viewString.Append("ngStockHDR.Sanctioned], \r\n            T.GrandTotal AS [TB_ANI_OpeningStockHDR.Gr");
-            viewString.Append("andTotal], \r\n            T.Cancelled AS [TB_ANI_OpeningStockHDR.Cancelled], \r\n  ");
-            viewString.Append("          T.FinancialPeriodID AS [TB_ANI_OpeningStockHDR.FinancialPeriodID], \r\n ");
-            viewString.Append("           True AS _from0\r\n        FROM atACCContextEntities.OpeningStockHDRs AS");
-            viewString.Append(" T\r\n    ) AS T1");
+            viewString.Append("peningStockHDR.FinancialPeriodID], T1.[TB_ANI_OpeningStockHDR.RecordStatus])\r\n  ");
+            viewString.Append("  FROM (\r\n        SELECT \r\n            T.id AS [TB_ANI_OpeningStockHDR.id], \r\n  ");
+            viewString.Append("          T.iVersion AS [TB_ANI_OpeningStockHDR.iVersion], \r\n            T.cActi");
+            viewString.Append("on AS [TB_ANI_OpeningStockHDR.cAction], \r\n            T.CreatedDate AS [TB_ANI_O");
+            viewString.Append("peningStockHDR.CreatedDate], \r\n            T.ModifiedDate AS [TB_ANI_OpeningStoc");
+            viewString.Append("kHDR.ModifiedDate], \r\n            T.ContextID AS [TB_ANI_OpeningStockHDR.Context");
+            viewString.Append("ID], \r\n            T.LoginUserID AS [TB_ANI_OpeningStockHDR.LoginUserID], \r\n    ");
+            viewString.Append("        T.LocationID AS [TB_ANI_OpeningStockHDR.LocationID], \r\n            T.Vou");
+            viewString.Append("cherNo AS [TB_ANI_OpeningStockHDR.VoucherNo], \r\n            T.VoucherDate AS [TB");
+            viewString.Append("_ANI_OpeningStockHDR.VoucherDate], \r\n            T.FK_DepoBranchID AS [TB_ANI_Op");
+            viewString.Append("eningStockHDR.FK_DepoBranchID], \r\n            T.Remarks AS [TB_ANI_OpeningStockH");
+            viewString.Append("DR.Remarks], \r\n            T.InvoiceDate AS [TB_ANI_OpeningStockHDR.InvoiceDate]");
+            viewString.Append(", \r\n            T.FK_VoucherHdrID AS [TB_ANI_OpeningStockHDR.FK_VoucherHdrID], \r");
+            viewString.Append("\n            T.Sanctioned AS [TB_ANI_OpeningStockHDR.Sanctioned], \r\n            ");
+            viewString.Append("T.GrandTotal AS [TB_ANI_OpeningStockHDR.GrandTotal], \r\n            T.Cancelled A");
+            viewString.Append("S [TB_ANI_OpeningStockHDR.Cancelled], \r\n            T.FinancialPeriodID AS [TB_A");
+            viewString.Append("NI_OpeningStockHDR.FinancialPeriodID], \r\n            T.RecordStatus AS [TB_ANI_O");
+            viewString.Append("peningStockHDR.RecordStatus], \r\n            True AS _from0\r\n        FROM atACCCo");
+            viewString.Append("ntextEntities.OpeningStockHDRs AS T\r\n    ) AS T1");
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCORModelStoreContainer.TB_ANI_OpeningStockHDR", viewString.ToString());
         }
         
@@ -5184,23 +5219,24 @@ namespace Edm_EntityMappingGeneratedViews
                     "ANI_ExcessHDR.VoucherDate], T1.[TB_ANI_ExcessHDR.FK_DepoBranchID], T1.[TB_ANI_Ex" +
                     "cessHDR.Remarks], T1.[TB_ANI_ExcessHDR.InvoiceDate], T1.[TB_ANI_ExcessHDR.FK_Vou" +
                     "cherHdrID], T1.[TB_ANI_ExcessHDR.Sanctioned], T1.[TB_ANI_ExcessHDR.GrandTotal], " +
-                    "T1.[TB_ANI_ExcessHDR.Cancelled], T1.[TB_ANI_ExcessHDR.FinancialPeriodID])\r\n    F" +
-                    "ROM (\r\n        SELECT \r\n            T.id AS [TB_ANI_ExcessHDR.id], \r\n           " +
-                    " T.iVersion AS [TB_ANI_ExcessHDR.iVersion], \r\n            T.cAction AS [TB_ANI_E" +
-                    "xcessHDR.cAction], \r\n            T.CreatedDate AS [TB_ANI_ExcessHDR.CreatedDate]" +
-                    ", \r\n            T.ModifiedDate AS [TB_ANI_ExcessHDR.ModifiedDate], \r\n           " +
-                    " T.ContextID AS [TB_ANI_ExcessHDR.ContextID], \r\n            T.LoginUserID AS [TB" +
-                    "_ANI_ExcessHDR.LoginUserID], \r\n            T.LocationID AS [TB_ANI_ExcessHDR.Loc" +
-                    "ationID], \r\n            T.VoucherNo AS [TB_ANI_ExcessHDR.VoucherNo], \r\n         " +
-                    "   T.VoucherDate AS [TB_ANI_ExcessHDR.VoucherDate], \r\n            T.FK_DepoBranc" +
-                    "hID AS [TB_ANI_ExcessHDR.FK_DepoBranchID], \r\n            T.Remarks AS [TB_ANI_Ex" +
-                    "cessHDR.Remarks], \r\n            T.InvoiceDate AS [TB_ANI_ExcessHDR.InvoiceDate]," +
-                    " \r\n            T.FK_VoucherHdrID AS [TB_ANI_ExcessHDR.FK_VoucherHdrID], \r\n      " +
-                    "      T.Sanctioned AS [TB_ANI_ExcessHDR.Sanctioned], \r\n            T.GrandTotal " +
-                    "AS [TB_ANI_ExcessHDR.GrandTotal], \r\n            T.Cancelled AS [TB_ANI_ExcessHDR" +
-                    ".Cancelled], \r\n            T.FinancialPeriodID AS [TB_ANI_ExcessHDR.FinancialPer" +
-                    "iodID], \r\n            True AS _from0\r\n        FROM atACCContextEntities.ExcessHD" +
-                    "Rs AS T\r\n    ) AS T1");
+                    "T1.[TB_ANI_ExcessHDR.Cancelled], T1.[TB_ANI_ExcessHDR.FinancialPeriodID], T1.[TB" +
+                    "_ANI_ExcessHDR.RecordStatus])\r\n    FROM (\r\n        SELECT \r\n            T.id AS " +
+                    "[TB_ANI_ExcessHDR.id], \r\n            T.iVersion AS [TB_ANI_ExcessHDR.iVersion], " +
+                    "\r\n            T.cAction AS [TB_ANI_ExcessHDR.cAction], \r\n            T.CreatedDa" +
+                    "te AS [TB_ANI_ExcessHDR.CreatedDate], \r\n            T.ModifiedDate AS [TB_ANI_Ex" +
+                    "cessHDR.ModifiedDate], \r\n            T.ContextID AS [TB_ANI_ExcessHDR.ContextID]" +
+                    ", \r\n            T.LoginUserID AS [TB_ANI_ExcessHDR.LoginUserID], \r\n            T" +
+                    ".LocationID AS [TB_ANI_ExcessHDR.LocationID], \r\n            T.VoucherNo AS [TB_A" +
+                    "NI_ExcessHDR.VoucherNo], \r\n            T.VoucherDate AS [TB_ANI_ExcessHDR.Vouche" +
+                    "rDate], \r\n            T.FK_DepoBranchID AS [TB_ANI_ExcessHDR.FK_DepoBranchID], \r" +
+                    "\n            T.Remarks AS [TB_ANI_ExcessHDR.Remarks], \r\n            T.InvoiceDat" +
+                    "e AS [TB_ANI_ExcessHDR.InvoiceDate], \r\n            T.FK_VoucherHdrID AS [TB_ANI_" +
+                    "ExcessHDR.FK_VoucherHdrID], \r\n            T.Sanctioned AS [TB_ANI_ExcessHDR.Sanc" +
+                    "tioned], \r\n            T.GrandTotal AS [TB_ANI_ExcessHDR.GrandTotal], \r\n        " +
+                    "    T.Cancelled AS [TB_ANI_ExcessHDR.Cancelled], \r\n            T.FinancialPeriod" +
+                    "ID AS [TB_ANI_ExcessHDR.FinancialPeriodID], \r\n            T.RecordStatus AS [TB_" +
+                    "ANI_ExcessHDR.RecordStatus], \r\n            True AS _from0\r\n        FROM atACCCon" +
+                    "textEntities.ExcessHDRs AS T\r\n    ) AS T1");
         }
         
         /// <Summary>
@@ -5283,23 +5319,24 @@ namespace Edm_EntityMappingGeneratedViews
                     "ANI_DamageHDR.VoucherDate], T1.[TB_ANI_DamageHDR.FK_DepoBranchID], T1.[TB_ANI_Da" +
                     "mageHDR.Remarks], T1.[TB_ANI_DamageHDR.InvoiceDate], T1.[TB_ANI_DamageHDR.FK_Vou" +
                     "cherHdrID], T1.[TB_ANI_DamageHDR.Sanctioned], T1.[TB_ANI_DamageHDR.GrandTotal], " +
-                    "T1.[TB_ANI_DamageHDR.Cancelled], T1.[TB_ANI_DamageHDR.FinancialPeriodID])\r\n    F" +
-                    "ROM (\r\n        SELECT \r\n            T.id AS [TB_ANI_DamageHDR.id], \r\n           " +
-                    " T.iVersion AS [TB_ANI_DamageHDR.iVersion], \r\n            T.cAction AS [TB_ANI_D" +
-                    "amageHDR.cAction], \r\n            T.CreatedDate AS [TB_ANI_DamageHDR.CreatedDate]" +
-                    ", \r\n            T.ModifiedDate AS [TB_ANI_DamageHDR.ModifiedDate], \r\n           " +
-                    " T.ContextID AS [TB_ANI_DamageHDR.ContextID], \r\n            T.LoginUserID AS [TB" +
-                    "_ANI_DamageHDR.LoginUserID], \r\n            T.LocationID AS [TB_ANI_DamageHDR.Loc" +
-                    "ationID], \r\n            T.VoucherNo AS [TB_ANI_DamageHDR.VoucherNo], \r\n         " +
-                    "   T.VoucherDate AS [TB_ANI_DamageHDR.VoucherDate], \r\n            T.FK_DepoBranc" +
-                    "hID AS [TB_ANI_DamageHDR.FK_DepoBranchID], \r\n            T.Remarks AS [TB_ANI_Da" +
-                    "mageHDR.Remarks], \r\n            T.InvoiceDate AS [TB_ANI_DamageHDR.InvoiceDate]," +
-                    " \r\n            T.FK_VoucherHdrID AS [TB_ANI_DamageHDR.FK_VoucherHdrID], \r\n      " +
-                    "      T.Sanctioned AS [TB_ANI_DamageHDR.Sanctioned], \r\n            T.GrandTotal " +
-                    "AS [TB_ANI_DamageHDR.GrandTotal], \r\n            T.Cancelled AS [TB_ANI_DamageHDR" +
-                    ".Cancelled], \r\n            T.FinancialPeriodID AS [TB_ANI_DamageHDR.FinancialPer" +
-                    "iodID], \r\n            True AS _from0\r\n        FROM atACCContextEntities.DamageHD" +
-                    "Rs AS T\r\n    ) AS T1");
+                    "T1.[TB_ANI_DamageHDR.Cancelled], T1.[TB_ANI_DamageHDR.FinancialPeriodID], T1.[TB" +
+                    "_ANI_DamageHDR.RecordStatus])\r\n    FROM (\r\n        SELECT \r\n            T.id AS " +
+                    "[TB_ANI_DamageHDR.id], \r\n            T.iVersion AS [TB_ANI_DamageHDR.iVersion], " +
+                    "\r\n            T.cAction AS [TB_ANI_DamageHDR.cAction], \r\n            T.CreatedDa" +
+                    "te AS [TB_ANI_DamageHDR.CreatedDate], \r\n            T.ModifiedDate AS [TB_ANI_Da" +
+                    "mageHDR.ModifiedDate], \r\n            T.ContextID AS [TB_ANI_DamageHDR.ContextID]" +
+                    ", \r\n            T.LoginUserID AS [TB_ANI_DamageHDR.LoginUserID], \r\n            T" +
+                    ".LocationID AS [TB_ANI_DamageHDR.LocationID], \r\n            T.VoucherNo AS [TB_A" +
+                    "NI_DamageHDR.VoucherNo], \r\n            T.VoucherDate AS [TB_ANI_DamageHDR.Vouche" +
+                    "rDate], \r\n            T.FK_DepoBranchID AS [TB_ANI_DamageHDR.FK_DepoBranchID], \r" +
+                    "\n            T.Remarks AS [TB_ANI_DamageHDR.Remarks], \r\n            T.InvoiceDat" +
+                    "e AS [TB_ANI_DamageHDR.InvoiceDate], \r\n            T.FK_VoucherHdrID AS [TB_ANI_" +
+                    "DamageHDR.FK_VoucherHdrID], \r\n            T.Sanctioned AS [TB_ANI_DamageHDR.Sanc" +
+                    "tioned], \r\n            T.GrandTotal AS [TB_ANI_DamageHDR.GrandTotal], \r\n        " +
+                    "    T.Cancelled AS [TB_ANI_DamageHDR.Cancelled], \r\n            T.FinancialPeriod" +
+                    "ID AS [TB_ANI_DamageHDR.FinancialPeriodID], \r\n            T.RecordStatus AS [TB_" +
+                    "ANI_DamageHDR.RecordStatus], \r\n            True AS _from0\r\n        FROM atACCCon" +
+                    "textEntities.DamageHDRs AS T\r\n    ) AS T1");
         }
         
         /// <Summary>
@@ -5376,32 +5413,35 @@ namespace Edm_EntityMappingGeneratedViews
         /// </Summary>
         private System.Collections.Generic.KeyValuePair<string, string> GetView72()
         {
-            return new System.Collections.Generic.KeyValuePair<string, string>("atACCORModelStoreContainer.TB_ANI_ShortageHDR", "\r\n    SELECT VALUE -- Constructing TB_ANI_ShortageHDR\r\n        [atACCORModel.Stor" +
-                    "e.TB_ANI_ShortageHDR](T1.[TB_ANI_ShortageHDR.id], T1.[TB_ANI_ShortageHDR.iVersio" +
-                    "n], T1.[TB_ANI_ShortageHDR.cAction], T1.[TB_ANI_ShortageHDR.CreatedDate], T1.[TB" +
-                    "_ANI_ShortageHDR.ModifiedDate], T1.[TB_ANI_ShortageHDR.ContextID], T1.[TB_ANI_Sh" +
-                    "ortageHDR.LoginUserID], T1.[TB_ANI_ShortageHDR.LocationID], T1.[TB_ANI_ShortageH" +
-                    "DR.VoucherNo], T1.[TB_ANI_ShortageHDR.VoucherDate], T1.[TB_ANI_ShortageHDR.FK_De" +
-                    "poBranchID], T1.[TB_ANI_ShortageHDR.Remarks], T1.[TB_ANI_ShortageHDR.InvoiceDate" +
-                    "], T1.[TB_ANI_ShortageHDR.FK_VoucherHdrID], T1.[TB_ANI_ShortageHDR.Sanctioned], " +
-                    "T1.[TB_ANI_ShortageHDR.GrandTotal], T1.[TB_ANI_ShortageHDR.Cancelled], T1.[TB_AN" +
-                    "I_ShortageHDR.FinancialPeriodID])\r\n    FROM (\r\n        SELECT \r\n            T.id" +
-                    " AS [TB_ANI_ShortageHDR.id], \r\n            T.iVersion AS [TB_ANI_ShortageHDR.iVe" +
-                    "rsion], \r\n            T.cAction AS [TB_ANI_ShortageHDR.cAction], \r\n            T" +
-                    ".CreatedDate AS [TB_ANI_ShortageHDR.CreatedDate], \r\n            T.ModifiedDate A" +
-                    "S [TB_ANI_ShortageHDR.ModifiedDate], \r\n            T.ContextID AS [TB_ANI_Shorta" +
-                    "geHDR.ContextID], \r\n            T.LoginUserID AS [TB_ANI_ShortageHDR.LoginUserID" +
-                    "], \r\n            T.LocationID AS [TB_ANI_ShortageHDR.LocationID], \r\n            " +
-                    "T.VoucherNo AS [TB_ANI_ShortageHDR.VoucherNo], \r\n            T.VoucherDate AS [T" +
-                    "B_ANI_ShortageHDR.VoucherDate], \r\n            T.FK_DepoBranchID AS [TB_ANI_Short" +
-                    "ageHDR.FK_DepoBranchID], \r\n            T.Remarks AS [TB_ANI_ShortageHDR.Remarks]" +
-                    ", \r\n            T.InvoiceDate AS [TB_ANI_ShortageHDR.InvoiceDate], \r\n           " +
-                    " T.FK_VoucherHdrID AS [TB_ANI_ShortageHDR.FK_VoucherHdrID], \r\n            T.Sanc" +
-                    "tioned AS [TB_ANI_ShortageHDR.Sanctioned], \r\n            T.GrandTotal AS [TB_ANI" +
-                    "_ShortageHDR.GrandTotal], \r\n            T.Cancelled AS [TB_ANI_ShortageHDR.Cance" +
-                    "lled], \r\n            T.FinancialPeriodID AS [TB_ANI_ShortageHDR.FinancialPeriodI" +
-                    "D], \r\n            True AS _from0\r\n        FROM atACCContextEntities.ShortageHDRs" +
-                    " AS T\r\n    ) AS T1");
+            System.Text.StringBuilder viewString = new System.Text.StringBuilder(2124);
+            viewString.Append("\r\n    SELECT VALUE -- Constructing TB_ANI_ShortageHDR\r\n        [atACCORModel.Sto");
+            viewString.Append("re.TB_ANI_ShortageHDR](T1.[TB_ANI_ShortageHDR.id], T1.[TB_ANI_ShortageHDR.iVersi");
+            viewString.Append("on], T1.[TB_ANI_ShortageHDR.cAction], T1.[TB_ANI_ShortageHDR.CreatedDate], T1.[T");
+            viewString.Append("B_ANI_ShortageHDR.ModifiedDate], T1.[TB_ANI_ShortageHDR.ContextID], T1.[TB_ANI_S");
+            viewString.Append("hortageHDR.LoginUserID], T1.[TB_ANI_ShortageHDR.LocationID], T1.[TB_ANI_Shortage");
+            viewString.Append("HDR.VoucherNo], T1.[TB_ANI_ShortageHDR.VoucherDate], T1.[TB_ANI_ShortageHDR.FK_D");
+            viewString.Append("epoBranchID], T1.[TB_ANI_ShortageHDR.Remarks], T1.[TB_ANI_ShortageHDR.InvoiceDat");
+            viewString.Append("e], T1.[TB_ANI_ShortageHDR.FK_VoucherHdrID], T1.[TB_ANI_ShortageHDR.Sanctioned],");
+            viewString.Append(" T1.[TB_ANI_ShortageHDR.GrandTotal], T1.[TB_ANI_ShortageHDR.Cancelled], T1.[TB_A");
+            viewString.Append("NI_ShortageHDR.FinancialPeriodID], T1.[TB_ANI_ShortageHDR.RecordStatus])\r\n    FR");
+            viewString.Append("OM (\r\n        SELECT \r\n            T.id AS [TB_ANI_ShortageHDR.id], \r\n          ");
+            viewString.Append("  T.iVersion AS [TB_ANI_ShortageHDR.iVersion], \r\n            T.cAction AS [TB_AN");
+            viewString.Append("I_ShortageHDR.cAction], \r\n            T.CreatedDate AS [TB_ANI_ShortageHDR.Creat");
+            viewString.Append("edDate], \r\n            T.ModifiedDate AS [TB_ANI_ShortageHDR.ModifiedDate], \r\n  ");
+            viewString.Append("          T.ContextID AS [TB_ANI_ShortageHDR.ContextID], \r\n            T.LoginUs");
+            viewString.Append("erID AS [TB_ANI_ShortageHDR.LoginUserID], \r\n            T.LocationID AS [TB_ANI_");
+            viewString.Append("ShortageHDR.LocationID], \r\n            T.VoucherNo AS [TB_ANI_ShortageHDR.Vouche");
+            viewString.Append("rNo], \r\n            T.VoucherDate AS [TB_ANI_ShortageHDR.VoucherDate], \r\n       ");
+            viewString.Append("     T.FK_DepoBranchID AS [TB_ANI_ShortageHDR.FK_DepoBranchID], \r\n            T.");
+            viewString.Append("Remarks AS [TB_ANI_ShortageHDR.Remarks], \r\n            T.InvoiceDate AS [TB_ANI_");
+            viewString.Append("ShortageHDR.InvoiceDate], \r\n            T.FK_VoucherHdrID AS [TB_ANI_ShortageHDR");
+            viewString.Append(".FK_VoucherHdrID], \r\n            T.Sanctioned AS [TB_ANI_ShortageHDR.Sanctioned]");
+            viewString.Append(", \r\n            T.GrandTotal AS [TB_ANI_ShortageHDR.GrandTotal], \r\n            T");
+            viewString.Append(".Cancelled AS [TB_ANI_ShortageHDR.Cancelled], \r\n            T.FinancialPeriodID ");
+            viewString.Append("AS [TB_ANI_ShortageHDR.FinancialPeriodID], \r\n            T.RecordStatus AS [TB_A");
+            viewString.Append("NI_ShortageHDR.RecordStatus], \r\n            True AS _from0\r\n        FROM atACCCo");
+            viewString.Append("ntextEntities.ShortageHDRs AS T\r\n    ) AS T1");
+            return new System.Collections.Generic.KeyValuePair<string, string>("atACCORModelStoreContainer.TB_ANI_ShortageHDR", viewString.ToString());
         }
         
         /// <Summary>
@@ -5691,7 +5731,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// </Summary>
         private System.Collections.Generic.KeyValuePair<string, string> GetView80()
         {
-            System.Text.StringBuilder viewString = new System.Text.StringBuilder(6485);
+            System.Text.StringBuilder viewString = new System.Text.StringBuilder(6594);
             viewString.Append("\r\n    SELECT VALUE -- Constructing TB_ANI_SalesOrderHDR\r\n        [atACCORModel.S");
             viewString.Append("tore.TB_ANI_SalesOrderHDR](T1.[TB_ANI_SalesOrderHDR.id], T1.[TB_ANI_SalesOrderHD");
             viewString.Append("R.iVersion], T1.[TB_ANI_SalesOrderHDR.cAction], T1.[TB_ANI_SalesOrderHDR.Created");
@@ -5722,58 +5762,59 @@ namespace Edm_EntityMappingGeneratedViews
             viewString.Append("_ANI_SalesOrderHDR.ShippingPhoneNumber], T1.[TB_ANI_SalesOrderHDR.Attachment1], ");
             viewString.Append("T1.[TB_ANI_SalesOrderHDR.Attachment2], T1.[TB_ANI_SalesOrderHDR.Attachment3], T1");
             viewString.Append(".[TB_ANI_SalesOrderHDR.FinancialPeriodID], T1.[TB_ANI_SalesOrderHDR.VANSalesVouc");
-            viewString.Append("herNo])\r\n    FROM (\r\n        SELECT \r\n            T.id AS [TB_ANI_SalesOrderHDR.");
-            viewString.Append("id], \r\n            T.iVersion AS [TB_ANI_SalesOrderHDR.iVersion], \r\n            ");
-            viewString.Append("T.cAction AS [TB_ANI_SalesOrderHDR.cAction], \r\n            T.CreatedDate AS [TB_");
-            viewString.Append("ANI_SalesOrderHDR.CreatedDate], \r\n            T.ModifiedDate AS [TB_ANI_SalesOrd");
-            viewString.Append("erHDR.ModifiedDate], \r\n            T.ContextID AS [TB_ANI_SalesOrderHDR.ContextI");
-            viewString.Append("D], \r\n            T.LoginUserID AS [TB_ANI_SalesOrderHDR.LoginUserID], \r\n       ");
-            viewString.Append("     T.LocationID AS [TB_ANI_SalesOrderHDR.LocationID], \r\n            T.VoucherN");
-            viewString.Append("o AS [TB_ANI_SalesOrderHDR.VoucherNo], \r\n            T.VoucherDate AS [TB_ANI_Sa");
-            viewString.Append("lesOrderHDR.VoucherDate], \r\n            T.FK_DepoBranchID AS [TB_ANI_SalesOrderH");
-            viewString.Append("DR.FK_DepoBranchID], \r\n            T.FK_CashAccountID AS [TB_ANI_SalesOrderHDR.F");
-            viewString.Append("K_CashAccountID], \r\n            T.FK_SalesAccountID AS [TB_ANI_SalesOrderHDR.FK_");
-            viewString.Append("SalesAccountID], \r\n            T.FK_CurrencyHdrID AS [TB_ANI_SalesOrderHDR.FK_Cu");
-            viewString.Append("rrencyHdrID], \r\n            T.ExRate AS [TB_ANI_SalesOrderHDR.ExRate], \r\n       ");
-            viewString.Append("     T.DueDays AS [TB_ANI_SalesOrderHDR.DueDays], \r\n            T.PartysName AS ");
-            viewString.Append("[TB_ANI_SalesOrderHDR.PartysName], \r\n            T.Remarks AS [TB_ANI_SalesOrder");
-            viewString.Append("HDR.Remarks], \r\n            T.InvoiceDate AS [TB_ANI_SalesOrderHDR.InvoiceDate],");
-            viewString.Append(" \r\n            T.FK_SalesType AS [TB_ANI_SalesOrderHDR.FK_SalesType], \r\n        ");
-            viewString.Append("    T.FK_VoucherHdrID AS [TB_ANI_SalesOrderHDR.FK_VoucherHdrID], \r\n            T");
-            viewString.Append(".Sanctioned AS [TB_ANI_SalesOrderHDR.Sanctioned], \r\n            T.AddnlDiscountP");
-            viewString.Append("erc AS [TB_ANI_SalesOrderHDR.AddnlDiscountPerc], \r\n            T.AddnlDiscount A");
-            viewString.Append("S [TB_ANI_SalesOrderHDR.AddnlDiscount], \r\n            T.GrandTotal AS [TB_ANI_Sa");
-            viewString.Append("lesOrderHDR.GrandTotal], \r\n            T.AddnlRoundoff AS [TB_ANI_SalesOrderHDR.");
-            viewString.Append("AddnlRoundoff], \r\n            T.Cancelled AS [TB_ANI_SalesOrderHDR.Cancelled], \r");
-            viewString.Append("\n            T.FK_SalesmanID AS [TB_ANI_SalesOrderHDR.FK_SalesmanID], \r\n        ");
-            viewString.Append("    T.FK_AgentID AS [TB_ANI_SalesOrderHDR.FK_AgentID], \r\n            T.FK_Doctor");
-            viewString.Append("ID AS [TB_ANI_SalesOrderHDR.FK_DoctorID], \r\n            T.MobileNumber AS [TB_AN");
-            viewString.Append("I_SalesOrderHDR.MobileNumber], \r\n            T.CardNumber AS [TB_ANI_SalesOrderH");
-            viewString.Append("DR.CardNumber], \r\n            T.CashReceivedAmount AS [TB_ANI_SalesOrderHDR.Cash");
-            viewString.Append("ReceivedAmount], \r\n            T.PartyBalance AS [TB_ANI_SalesOrderHDR.PartyBala");
-            viewString.Append("nce], \r\n            T.DeliveryDate AS [TB_ANI_SalesOrderHDR.DeliveryDate], \r\n   ");
-            viewString.Append("         T.FK_StateCode AS [TB_ANI_SalesOrderHDR.FK_StateCode], \r\n            T.");
-            viewString.Append("Mode AS [TB_ANI_SalesOrderHDR.Mode], \r\n            T.Transport AS [TB_ANI_SalesO");
-            viewString.Append("rderHDR.Transport], \r\n            T.RRMRNO AS [TB_ANI_SalesOrderHDR.RRMRNO], \r\n ");
-            viewString.Append("           T.Cases AS [TB_ANI_SalesOrderHDR.Cases], \r\n            T.DocThru AS [");
-            viewString.Append("TB_ANI_SalesOrderHDR.DocThru], \r\n            T.Note1 AS [TB_ANI_SalesOrderHDR.No");
-            viewString.Append("te1], \r\n            T.Note2 AS [TB_ANI_SalesOrderHDR.Note2], \r\n            T.Not");
-            viewString.Append("e3 AS [TB_ANI_SalesOrderHDR.Note3], \r\n            T.Note4 AS [TB_ANI_SalesOrderH");
-            viewString.Append("DR.Note4], \r\n            T.Note5 AS [TB_ANI_SalesOrderHDR.Note5], \r\n            ");
-            viewString.Append("T.Notes AS [TB_ANI_SalesOrderHDR.Notes], \r\n            T.ShippingContactPerson A");
-            viewString.Append("S [TB_ANI_SalesOrderHDR.ShippingContactPerson], \r\n            T.ShippingAddress1");
-            viewString.Append(" AS [TB_ANI_SalesOrderHDR.ShippingAddress1], \r\n            T.ShippingAddress2 AS");
-            viewString.Append(" [TB_ANI_SalesOrderHDR.ShippingAddress2], \r\n            T.ShippingAddress3 AS [T");
-            viewString.Append("B_ANI_SalesOrderHDR.ShippingAddress3], \r\n            T.FK_MVCountryID AS [TB_ANI");
-            viewString.Append("_SalesOrderHDR.FK_MVCountryID], \r\n            T.ShippingRemarks AS [TB_ANI_Sales");
-            viewString.Append("OrderHDR.ShippingRemarks], \r\n            T.ShippingPhoneNumber AS [TB_ANI_SalesO");
-            viewString.Append("rderHDR.ShippingPhoneNumber], \r\n            T.Attachment1 AS [TB_ANI_SalesOrderH");
-            viewString.Append("DR.Attachment1], \r\n            T.Attachment2 AS [TB_ANI_SalesOrderHDR.Attachment");
-            viewString.Append("2], \r\n            T.Attachment3 AS [TB_ANI_SalesOrderHDR.Attachment3], \r\n       ");
-            viewString.Append("     T.FinancialPeriodID AS [TB_ANI_SalesOrderHDR.FinancialPeriodID], \r\n        ");
-            viewString.Append("    T.VANSalesVoucherNo AS [TB_ANI_SalesOrderHDR.VANSalesVoucherNo], \r\n         ");
-            viewString.Append("   True AS _from0\r\n        FROM atACCContextEntities.SalesOrderHDRs AS T\r\n    ) ");
-            viewString.Append("AS T1");
+            viewString.Append("herNo], T1.[TB_ANI_SalesOrderHDR.RecordStatus])\r\n    FROM (\r\n        SELECT \r\n  ");
+            viewString.Append("          T.id AS [TB_ANI_SalesOrderHDR.id], \r\n            T.iVersion AS [TB_ANI");
+            viewString.Append("_SalesOrderHDR.iVersion], \r\n            T.cAction AS [TB_ANI_SalesOrderHDR.cActi");
+            viewString.Append("on], \r\n            T.CreatedDate AS [TB_ANI_SalesOrderHDR.CreatedDate], \r\n      ");
+            viewString.Append("      T.ModifiedDate AS [TB_ANI_SalesOrderHDR.ModifiedDate], \r\n            T.Con");
+            viewString.Append("textID AS [TB_ANI_SalesOrderHDR.ContextID], \r\n            T.LoginUserID AS [TB_A");
+            viewString.Append("NI_SalesOrderHDR.LoginUserID], \r\n            T.LocationID AS [TB_ANI_SalesOrderH");
+            viewString.Append("DR.LocationID], \r\n            T.VoucherNo AS [TB_ANI_SalesOrderHDR.VoucherNo], \r");
+            viewString.Append("\n            T.VoucherDate AS [TB_ANI_SalesOrderHDR.VoucherDate], \r\n            ");
+            viewString.Append("T.FK_DepoBranchID AS [TB_ANI_SalesOrderHDR.FK_DepoBranchID], \r\n            T.FK_");
+            viewString.Append("CashAccountID AS [TB_ANI_SalesOrderHDR.FK_CashAccountID], \r\n            T.FK_Sal");
+            viewString.Append("esAccountID AS [TB_ANI_SalesOrderHDR.FK_SalesAccountID], \r\n            T.FK_Curr");
+            viewString.Append("encyHdrID AS [TB_ANI_SalesOrderHDR.FK_CurrencyHdrID], \r\n            T.ExRate AS ");
+            viewString.Append("[TB_ANI_SalesOrderHDR.ExRate], \r\n            T.DueDays AS [TB_ANI_SalesOrderHDR.");
+            viewString.Append("DueDays], \r\n            T.PartysName AS [TB_ANI_SalesOrderHDR.PartysName], \r\n   ");
+            viewString.Append("         T.Remarks AS [TB_ANI_SalesOrderHDR.Remarks], \r\n            T.InvoiceDat");
+            viewString.Append("e AS [TB_ANI_SalesOrderHDR.InvoiceDate], \r\n            T.FK_SalesType AS [TB_ANI");
+            viewString.Append("_SalesOrderHDR.FK_SalesType], \r\n            T.FK_VoucherHdrID AS [TB_ANI_SalesOr");
+            viewString.Append("derHDR.FK_VoucherHdrID], \r\n            T.Sanctioned AS [TB_ANI_SalesOrderHDR.San");
+            viewString.Append("ctioned], \r\n            T.AddnlDiscountPerc AS [TB_ANI_SalesOrderHDR.AddnlDiscou");
+            viewString.Append("ntPerc], \r\n            T.AddnlDiscount AS [TB_ANI_SalesOrderHDR.AddnlDiscount], ");
+            viewString.Append("\r\n            T.GrandTotal AS [TB_ANI_SalesOrderHDR.GrandTotal], \r\n            T");
+            viewString.Append(".AddnlRoundoff AS [TB_ANI_SalesOrderHDR.AddnlRoundoff], \r\n            T.Cancelle");
+            viewString.Append("d AS [TB_ANI_SalesOrderHDR.Cancelled], \r\n            T.FK_SalesmanID AS [TB_ANI_");
+            viewString.Append("SalesOrderHDR.FK_SalesmanID], \r\n            T.FK_AgentID AS [TB_ANI_SalesOrderHD");
+            viewString.Append("R.FK_AgentID], \r\n            T.FK_DoctorID AS [TB_ANI_SalesOrderHDR.FK_DoctorID]");
+            viewString.Append(", \r\n            T.MobileNumber AS [TB_ANI_SalesOrderHDR.MobileNumber], \r\n       ");
+            viewString.Append("     T.CardNumber AS [TB_ANI_SalesOrderHDR.CardNumber], \r\n            T.CashRece");
+            viewString.Append("ivedAmount AS [TB_ANI_SalesOrderHDR.CashReceivedAmount], \r\n            T.PartyBa");
+            viewString.Append("lance AS [TB_ANI_SalesOrderHDR.PartyBalance], \r\n            T.DeliveryDate AS [T");
+            viewString.Append("B_ANI_SalesOrderHDR.DeliveryDate], \r\n            T.FK_StateCode AS [TB_ANI_Sales");
+            viewString.Append("OrderHDR.FK_StateCode], \r\n            T.Mode AS [TB_ANI_SalesOrderHDR.Mode], \r\n ");
+            viewString.Append("           T.Transport AS [TB_ANI_SalesOrderHDR.Transport], \r\n            T.RRMR");
+            viewString.Append("NO AS [TB_ANI_SalesOrderHDR.RRMRNO], \r\n            T.Cases AS [TB_ANI_SalesOrder");
+            viewString.Append("HDR.Cases], \r\n            T.DocThru AS [TB_ANI_SalesOrderHDR.DocThru], \r\n       ");
+            viewString.Append("     T.Note1 AS [TB_ANI_SalesOrderHDR.Note1], \r\n            T.Note2 AS [TB_ANI_S");
+            viewString.Append("alesOrderHDR.Note2], \r\n            T.Note3 AS [TB_ANI_SalesOrderHDR.Note3], \r\n  ");
+            viewString.Append("          T.Note4 AS [TB_ANI_SalesOrderHDR.Note4], \r\n            T.Note5 AS [TB_");
+            viewString.Append("ANI_SalesOrderHDR.Note5], \r\n            T.Notes AS [TB_ANI_SalesOrderHDR.Notes],");
+            viewString.Append(" \r\n            T.ShippingContactPerson AS [TB_ANI_SalesOrderHDR.ShippingContactP");
+            viewString.Append("erson], \r\n            T.ShippingAddress1 AS [TB_ANI_SalesOrderHDR.ShippingAddres");
+            viewString.Append("s1], \r\n            T.ShippingAddress2 AS [TB_ANI_SalesOrderHDR.ShippingAddress2]");
+            viewString.Append(", \r\n            T.ShippingAddress3 AS [TB_ANI_SalesOrderHDR.ShippingAddress3], \r");
+            viewString.Append("\n            T.FK_MVCountryID AS [TB_ANI_SalesOrderHDR.FK_MVCountryID], \r\n      ");
+            viewString.Append("      T.ShippingRemarks AS [TB_ANI_SalesOrderHDR.ShippingRemarks], \r\n           ");
+            viewString.Append(" T.ShippingPhoneNumber AS [TB_ANI_SalesOrderHDR.ShippingPhoneNumber], \r\n        ");
+            viewString.Append("    T.Attachment1 AS [TB_ANI_SalesOrderHDR.Attachment1], \r\n            T.Attachm");
+            viewString.Append("ent2 AS [TB_ANI_SalesOrderHDR.Attachment2], \r\n            T.Attachment3 AS [TB_A");
+            viewString.Append("NI_SalesOrderHDR.Attachment3], \r\n            T.FinancialPeriodID AS [TB_ANI_Sale");
+            viewString.Append("sOrderHDR.FinancialPeriodID], \r\n            T.VANSalesVoucherNo AS [TB_ANI_Sales");
+            viewString.Append("OrderHDR.VANSalesVoucherNo], \r\n            T.RecordStatus AS [TB_ANI_SalesOrderH");
+            viewString.Append("DR.RecordStatus], \r\n            True AS _from0\r\n        FROM atACCContextEntitie");
+            viewString.Append("s.SalesOrderHDRs AS T\r\n    ) AS T1");
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCORModelStoreContainer.TB_ANI_SalesOrderHDR", viewString.ToString());
         }
         
@@ -5945,7 +5986,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// </Summary>
         private System.Collections.Generic.KeyValuePair<string, string> GetView84()
         {
-            System.Text.StringBuilder viewString = new System.Text.StringBuilder(7221);
+            System.Text.StringBuilder viewString = new System.Text.StringBuilder(7340);
             viewString.Append("\r\n    SELECT VALUE -- Constructing TB_ANI_SalesEstimationHDR\r\n        [atACCORMo");
             viewString.Append("del.Store.TB_ANI_SalesEstimationHDR](T1.[TB_ANI_SalesEstimationHDR.id], T1.[TB_A");
             viewString.Append("NI_SalesEstimationHDR.iVersion], T1.[TB_ANI_SalesEstimationHDR.cAction], T1.[TB_");
@@ -5980,63 +6021,64 @@ namespace Edm_EntityMappingGeneratedViews
             viewString.Append(" T1.[TB_ANI_SalesEstimationHDR.Attachment1], T1.[TB_ANI_SalesEstimationHDR.Attac");
             viewString.Append("hment2], T1.[TB_ANI_SalesEstimationHDR.Attachment3], T1.[TB_ANI_SalesEstimationH");
             viewString.Append("DR.FinancialPeriodID], T1.[TB_ANI_SalesEstimationHDR.SanctioningLevel], T1.[TB_A");
-            viewString.Append("NI_SalesEstimationHDR.SanctioningStatus])\r\n    FROM (\r\n        SELECT \r\n        ");
-            viewString.Append("    T.id AS [TB_ANI_SalesEstimationHDR.id], \r\n            T.iVersion AS [TB_ANI_");
-            viewString.Append("SalesEstimationHDR.iVersion], \r\n            T.cAction AS [TB_ANI_SalesEstimation");
-            viewString.Append("HDR.cAction], \r\n            T.CreatedDate AS [TB_ANI_SalesEstimationHDR.CreatedD");
-            viewString.Append("ate], \r\n            T.ModifiedDate AS [TB_ANI_SalesEstimationHDR.ModifiedDate], ");
-            viewString.Append("\r\n            T.ContextID AS [TB_ANI_SalesEstimationHDR.ContextID], \r\n          ");
-            viewString.Append("  T.LoginUserID AS [TB_ANI_SalesEstimationHDR.LoginUserID], \r\n            T.Loca");
-            viewString.Append("tionID AS [TB_ANI_SalesEstimationHDR.LocationID], \r\n            T.VoucherNo AS [");
-            viewString.Append("TB_ANI_SalesEstimationHDR.VoucherNo], \r\n            T.VoucherDate AS [TB_ANI_Sal");
-            viewString.Append("esEstimationHDR.VoucherDate], \r\n            T.FK_DepoBranchID AS [TB_ANI_SalesEs");
-            viewString.Append("timationHDR.FK_DepoBranchID], \r\n            T.FK_CashAccountID AS [TB_ANI_SalesE");
-            viewString.Append("stimationHDR.FK_CashAccountID], \r\n            T.FK_SalesAccountID AS [TB_ANI_Sal");
-            viewString.Append("esEstimationHDR.FK_SalesAccountID], \r\n            T.FK_CurrencyHdrID AS [TB_ANI_");
-            viewString.Append("SalesEstimationHDR.FK_CurrencyHdrID], \r\n            T.ExRate AS [TB_ANI_SalesEst");
-            viewString.Append("imationHDR.ExRate], \r\n            T.DueDays AS [TB_ANI_SalesEstimationHDR.DueDay");
-            viewString.Append("s], \r\n            T.PartysName AS [TB_ANI_SalesEstimationHDR.PartysName], \r\n    ");
-            viewString.Append("        T.Remarks AS [TB_ANI_SalesEstimationHDR.Remarks], \r\n            T.Invoic");
-            viewString.Append("eDate AS [TB_ANI_SalesEstimationHDR.InvoiceDate], \r\n            T.FK_SalesType A");
-            viewString.Append("S [TB_ANI_SalesEstimationHDR.FK_SalesType], \r\n            T.FK_VoucherHdrID AS [");
-            viewString.Append("TB_ANI_SalesEstimationHDR.FK_VoucherHdrID], \r\n            T.Sanctioned AS [TB_AN");
-            viewString.Append("I_SalesEstimationHDR.Sanctioned], \r\n            T.AddnlDiscountPerc AS [TB_ANI_S");
-            viewString.Append("alesEstimationHDR.AddnlDiscountPerc], \r\n            T.AddnlDiscount AS [TB_ANI_S");
-            viewString.Append("alesEstimationHDR.AddnlDiscount], \r\n            T.GrandTotal AS [TB_ANI_SalesEst");
-            viewString.Append("imationHDR.GrandTotal], \r\n            T.AddnlRoundoff AS [TB_ANI_SalesEstimation");
-            viewString.Append("HDR.AddnlRoundoff], \r\n            T.Cancelled AS [TB_ANI_SalesEstimationHDR.Canc");
-            viewString.Append("elled], \r\n            T.FK_SalesmanID AS [TB_ANI_SalesEstimationHDR.FK_SalesmanI");
-            viewString.Append("D], \r\n            T.FK_AgentID AS [TB_ANI_SalesEstimationHDR.FK_AgentID], \r\n    ");
-            viewString.Append("        T.FK_DoctorID AS [TB_ANI_SalesEstimationHDR.FK_DoctorID], \r\n            ");
-            viewString.Append("T.MobileNumber AS [TB_ANI_SalesEstimationHDR.MobileNumber], \r\n            T.Card");
-            viewString.Append("Number AS [TB_ANI_SalesEstimationHDR.CardNumber], \r\n            T.CashReceivedAm");
-            viewString.Append("ount AS [TB_ANI_SalesEstimationHDR.CashReceivedAmount], \r\n            T.PartyBal");
-            viewString.Append("ance AS [TB_ANI_SalesEstimationHDR.PartyBalance], \r\n            T.DeliveryDate A");
-            viewString.Append("S [TB_ANI_SalesEstimationHDR.DeliveryDate], \r\n            T.FK_StateCode AS [TB_");
-            viewString.Append("ANI_SalesEstimationHDR.FK_StateCode], \r\n            T.Mode AS [TB_ANI_SalesEstim");
-            viewString.Append("ationHDR.Mode], \r\n            T.Transport AS [TB_ANI_SalesEstimationHDR.Transpor");
-            viewString.Append("t], \r\n            T.RRMRNO AS [TB_ANI_SalesEstimationHDR.RRMRNO], \r\n            ");
-            viewString.Append("T.Cases AS [TB_ANI_SalesEstimationHDR.Cases], \r\n            T.DocThru AS [TB_ANI");
-            viewString.Append("_SalesEstimationHDR.DocThru], \r\n            T.Note1 AS [TB_ANI_SalesEstimationHD");
-            viewString.Append("R.Note1], \r\n            T.Note2 AS [TB_ANI_SalesEstimationHDR.Note2], \r\n        ");
-            viewString.Append("    T.Note3 AS [TB_ANI_SalesEstimationHDR.Note3], \r\n            T.Note4 AS [TB_A");
-            viewString.Append("NI_SalesEstimationHDR.Note4], \r\n            T.Note5 AS [TB_ANI_SalesEstimationHD");
-            viewString.Append("R.Note5], \r\n            T.Notes AS [TB_ANI_SalesEstimationHDR.Notes], \r\n        ");
-            viewString.Append("    T.ShippingContactPerson AS [TB_ANI_SalesEstimationHDR.ShippingContactPerson]");
-            viewString.Append(", \r\n            T.ShippingAddress1 AS [TB_ANI_SalesEstimationHDR.ShippingAddress");
-            viewString.Append("1], \r\n            T.ShippingAddress2 AS [TB_ANI_SalesEstimationHDR.ShippingAddre");
-            viewString.Append("ss2], \r\n            T.ShippingAddress3 AS [TB_ANI_SalesEstimationHDR.ShippingAdd");
-            viewString.Append("ress3], \r\n            T.FK_MVCountryID AS [TB_ANI_SalesEstimationHDR.FK_MVCountr");
-            viewString.Append("yID], \r\n            T.ShippingRemarks AS [TB_ANI_SalesEstimationHDR.ShippingRema");
-            viewString.Append("rks], \r\n            T.ShippingPhoneNumber AS [TB_ANI_SalesEstimationHDR.Shipping");
-            viewString.Append("PhoneNumber], \r\n            T.Attachment1 AS [TB_ANI_SalesEstimationHDR.Attachme");
-            viewString.Append("nt1], \r\n            T.Attachment2 AS [TB_ANI_SalesEstimationHDR.Attachment2], \r\n");
-            viewString.Append("            T.Attachment3 AS [TB_ANI_SalesEstimationHDR.Attachment3], \r\n        ");
-            viewString.Append("    T.FinancialPeriodID AS [TB_ANI_SalesEstimationHDR.FinancialPeriodID], \r\n    ");
-            viewString.Append("        T.SanctioningLevel AS [TB_ANI_SalesEstimationHDR.SanctioningLevel], \r\n  ");
-            viewString.Append("          T.SanctioningStatus AS [TB_ANI_SalesEstimationHDR.SanctioningStatus], ");
-            viewString.Append("\r\n            True AS _from0\r\n        FROM atACCContextEntities.SalesEstimationH");
-            viewString.Append("DRs AS T\r\n    ) AS T1");
+            viewString.Append("NI_SalesEstimationHDR.SanctioningStatus], T1.[TB_ANI_SalesEstimationHDR.RecordSt");
+            viewString.Append("atus])\r\n    FROM (\r\n        SELECT \r\n            T.id AS [TB_ANI_SalesEstimation");
+            viewString.Append("HDR.id], \r\n            T.iVersion AS [TB_ANI_SalesEstimationHDR.iVersion], \r\n   ");
+            viewString.Append("         T.cAction AS [TB_ANI_SalesEstimationHDR.cAction], \r\n            T.Creat");
+            viewString.Append("edDate AS [TB_ANI_SalesEstimationHDR.CreatedDate], \r\n            T.ModifiedDate ");
+            viewString.Append("AS [TB_ANI_SalesEstimationHDR.ModifiedDate], \r\n            T.ContextID AS [TB_AN");
+            viewString.Append("I_SalesEstimationHDR.ContextID], \r\n            T.LoginUserID AS [TB_ANI_SalesEst");
+            viewString.Append("imationHDR.LoginUserID], \r\n            T.LocationID AS [TB_ANI_SalesEstimationHD");
+            viewString.Append("R.LocationID], \r\n            T.VoucherNo AS [TB_ANI_SalesEstimationHDR.VoucherNo");
+            viewString.Append("], \r\n            T.VoucherDate AS [TB_ANI_SalesEstimationHDR.VoucherDate], \r\n   ");
+            viewString.Append("         T.FK_DepoBranchID AS [TB_ANI_SalesEstimationHDR.FK_DepoBranchID], \r\n   ");
+            viewString.Append("         T.FK_CashAccountID AS [TB_ANI_SalesEstimationHDR.FK_CashAccountID], \r\n ");
+            viewString.Append("           T.FK_SalesAccountID AS [TB_ANI_SalesEstimationHDR.FK_SalesAccountID],");
+            viewString.Append(" \r\n            T.FK_CurrencyHdrID AS [TB_ANI_SalesEstimationHDR.FK_CurrencyHdrID");
+            viewString.Append("], \r\n            T.ExRate AS [TB_ANI_SalesEstimationHDR.ExRate], \r\n            T");
+            viewString.Append(".DueDays AS [TB_ANI_SalesEstimationHDR.DueDays], \r\n            T.PartysName AS [");
+            viewString.Append("TB_ANI_SalesEstimationHDR.PartysName], \r\n            T.Remarks AS [TB_ANI_SalesE");
+            viewString.Append("stimationHDR.Remarks], \r\n            T.InvoiceDate AS [TB_ANI_SalesEstimationHDR");
+            viewString.Append(".InvoiceDate], \r\n            T.FK_SalesType AS [TB_ANI_SalesEstimationHDR.FK_Sal");
+            viewString.Append("esType], \r\n            T.FK_VoucherHdrID AS [TB_ANI_SalesEstimationHDR.FK_Vouche");
+            viewString.Append("rHdrID], \r\n            T.Sanctioned AS [TB_ANI_SalesEstimationHDR.Sanctioned], \r");
+            viewString.Append("\n            T.AddnlDiscountPerc AS [TB_ANI_SalesEstimationHDR.AddnlDiscountPerc");
+            viewString.Append("], \r\n            T.AddnlDiscount AS [TB_ANI_SalesEstimationHDR.AddnlDiscount], \r");
+            viewString.Append("\n            T.GrandTotal AS [TB_ANI_SalesEstimationHDR.GrandTotal], \r\n         ");
+            viewString.Append("   T.AddnlRoundoff AS [TB_ANI_SalesEstimationHDR.AddnlRoundoff], \r\n            T");
+            viewString.Append(".Cancelled AS [TB_ANI_SalesEstimationHDR.Cancelled], \r\n            T.FK_Salesman");
+            viewString.Append("ID AS [TB_ANI_SalesEstimationHDR.FK_SalesmanID], \r\n            T.FK_AgentID AS [");
+            viewString.Append("TB_ANI_SalesEstimationHDR.FK_AgentID], \r\n            T.FK_DoctorID AS [TB_ANI_Sa");
+            viewString.Append("lesEstimationHDR.FK_DoctorID], \r\n            T.MobileNumber AS [TB_ANI_SalesEsti");
+            viewString.Append("mationHDR.MobileNumber], \r\n            T.CardNumber AS [TB_ANI_SalesEstimationHD");
+            viewString.Append("R.CardNumber], \r\n            T.CashReceivedAmount AS [TB_ANI_SalesEstimationHDR.");
+            viewString.Append("CashReceivedAmount], \r\n            T.PartyBalance AS [TB_ANI_SalesEstimationHDR.");
+            viewString.Append("PartyBalance], \r\n            T.DeliveryDate AS [TB_ANI_SalesEstimationHDR.Delive");
+            viewString.Append("ryDate], \r\n            T.FK_StateCode AS [TB_ANI_SalesEstimationHDR.FK_StateCode");
+            viewString.Append("], \r\n            T.Mode AS [TB_ANI_SalesEstimationHDR.Mode], \r\n            T.Tra");
+            viewString.Append("nsport AS [TB_ANI_SalesEstimationHDR.Transport], \r\n            T.RRMRNO AS [TB_A");
+            viewString.Append("NI_SalesEstimationHDR.RRMRNO], \r\n            T.Cases AS [TB_ANI_SalesEstimationH");
+            viewString.Append("DR.Cases], \r\n            T.DocThru AS [TB_ANI_SalesEstimationHDR.DocThru], \r\n   ");
+            viewString.Append("         T.Note1 AS [TB_ANI_SalesEstimationHDR.Note1], \r\n            T.Note2 AS ");
+            viewString.Append("[TB_ANI_SalesEstimationHDR.Note2], \r\n            T.Note3 AS [TB_ANI_SalesEstimat");
+            viewString.Append("ionHDR.Note3], \r\n            T.Note4 AS [TB_ANI_SalesEstimationHDR.Note4], \r\n   ");
+            viewString.Append("         T.Note5 AS [TB_ANI_SalesEstimationHDR.Note5], \r\n            T.Notes AS ");
+            viewString.Append("[TB_ANI_SalesEstimationHDR.Notes], \r\n            T.ShippingContactPerson AS [TB_");
+            viewString.Append("ANI_SalesEstimationHDR.ShippingContactPerson], \r\n            T.ShippingAddress1 ");
+            viewString.Append("AS [TB_ANI_SalesEstimationHDR.ShippingAddress1], \r\n            T.ShippingAddress");
+            viewString.Append("2 AS [TB_ANI_SalesEstimationHDR.ShippingAddress2], \r\n            T.ShippingAddre");
+            viewString.Append("ss3 AS [TB_ANI_SalesEstimationHDR.ShippingAddress3], \r\n            T.FK_MVCountr");
+            viewString.Append("yID AS [TB_ANI_SalesEstimationHDR.FK_MVCountryID], \r\n            T.ShippingRemar");
+            viewString.Append("ks AS [TB_ANI_SalesEstimationHDR.ShippingRemarks], \r\n            T.ShippingPhone");
+            viewString.Append("Number AS [TB_ANI_SalesEstimationHDR.ShippingPhoneNumber], \r\n            T.Attac");
+            viewString.Append("hment1 AS [TB_ANI_SalesEstimationHDR.Attachment1], \r\n            T.Attachment2 A");
+            viewString.Append("S [TB_ANI_SalesEstimationHDR.Attachment2], \r\n            T.Attachment3 AS [TB_AN");
+            viewString.Append("I_SalesEstimationHDR.Attachment3], \r\n            T.FinancialPeriodID AS [TB_ANI_");
+            viewString.Append("SalesEstimationHDR.FinancialPeriodID], \r\n            T.SanctioningLevel AS [TB_A");
+            viewString.Append("NI_SalesEstimationHDR.SanctioningLevel], \r\n            T.SanctioningStatus AS [T");
+            viewString.Append("B_ANI_SalesEstimationHDR.SanctioningStatus], \r\n            T.RecordStatus AS [TB");
+            viewString.Append("_ANI_SalesEstimationHDR.RecordStatus], \r\n            True AS _from0\r\n        FRO");
+            viewString.Append("M atACCContextEntities.SalesEstimationHDRs AS T\r\n    ) AS T1");
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCORModelStoreContainer.TB_ANI_SalesEstimationHDR", viewString.ToString());
         }
         
@@ -9022,7 +9064,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// </Summary>
         private System.Collections.Generic.KeyValuePair<string, string> GetView150()
         {
-            System.Text.StringBuilder viewString = new System.Text.StringBuilder(2769);
+            System.Text.StringBuilder viewString = new System.Text.StringBuilder(2878);
             viewString.Append("\r\n    SELECT VALUE -- Constructing TB_ANI_CreditNoteHDR\r\n        [atACCORModel.S");
             viewString.Append("tore.TB_ANI_CreditNoteHDR](T1.[TB_ANI_CreditNoteHDR.id], T1.[TB_ANI_CreditNoteHD");
             viewString.Append("R.iVersion], T1.[TB_ANI_CreditNoteHDR.cAction], T1.[TB_ANI_CreditNoteHDR.Created");
@@ -9035,29 +9077,30 @@ namespace Edm_EntityMappingGeneratedViews
             viewString.Append("ate], T1.[TB_ANI_CreditNoteHDR.Note1], T1.[TB_ANI_CreditNoteHDR.Note2], T1.[TB_A");
             viewString.Append("NI_CreditNoteHDR.GrandTotal], T1.[TB_ANI_CreditNoteHDR.Sanctioned], T1.[TB_ANI_C");
             viewString.Append("reditNoteHDR.Cancelled], T1.[TB_ANI_CreditNoteHDR.FK_VoucherHdrID], T1.[TB_ANI_C");
-            viewString.Append("reditNoteHDR.FK_ForexVoucherHdrID], T1.[TB_ANI_CreditNoteHDR.FinancialPeriodID])");
-            viewString.Append("\r\n    FROM (\r\n        SELECT \r\n            T.id AS [TB_ANI_CreditNoteHDR.id], \r\n");
-            viewString.Append("            T.iVersion AS [TB_ANI_CreditNoteHDR.iVersion], \r\n            T.cActi");
-            viewString.Append("on AS [TB_ANI_CreditNoteHDR.cAction], \r\n            T.CreatedDate AS [TB_ANI_Cre");
-            viewString.Append("ditNoteHDR.CreatedDate], \r\n            T.ModifiedDate AS [TB_ANI_CreditNoteHDR.M");
-            viewString.Append("odifiedDate], \r\n            T.ContextID AS [TB_ANI_CreditNoteHDR.ContextID], \r\n ");
-            viewString.Append("           T.LoginUserID AS [TB_ANI_CreditNoteHDR.LoginUserID], \r\n            T.");
-            viewString.Append("LocationID AS [TB_ANI_CreditNoteHDR.LocationID], \r\n            T.VoucherNo AS [T");
-            viewString.Append("B_ANI_CreditNoteHDR.VoucherNo], \r\n            T.VoucherDate AS [TB_ANI_CreditNot");
-            viewString.Append("eHDR.VoucherDate], \r\n            T.FK_PartyorSupplierID AS [TB_ANI_CreditNoteHDR");
-            viewString.Append(".FK_PartyorSupplierID], \r\n            T.Remarks AS [TB_ANI_CreditNoteHDR.Remarks");
-            viewString.Append("], \r\n            T.FK_CurrencyHdrID AS [TB_ANI_CreditNoteHDR.FK_CurrencyHdrID], ");
-            viewString.Append("\r\n            T.ExRate AS [TB_ANI_CreditNoteHDR.ExRate], \r\n            T.PartysV");
-            viewString.Append("oucherNo AS [TB_ANI_CreditNoteHDR.PartysVoucherNo], \r\n            T.PartysVouche");
-            viewString.Append("rDate AS [TB_ANI_CreditNoteHDR.PartysVoucherDate], \r\n            T.Note1 AS [TB_");
-            viewString.Append("ANI_CreditNoteHDR.Note1], \r\n            T.Note2 AS [TB_ANI_CreditNoteHDR.Note2],");
-            viewString.Append(" \r\n            T.GrandTotal AS [TB_ANI_CreditNoteHDR.GrandTotal], \r\n            ");
-            viewString.Append("T.Sanctioned AS [TB_ANI_CreditNoteHDR.Sanctioned], \r\n            T.Cancelled AS ");
-            viewString.Append("[TB_ANI_CreditNoteHDR.Cancelled], \r\n            T.FK_VoucherHdrID AS [TB_ANI_Cre");
-            viewString.Append("ditNoteHDR.FK_VoucherHdrID], \r\n            T.FK_ForexVoucherHdrID AS [TB_ANI_Cre");
-            viewString.Append("ditNoteHDR.FK_ForexVoucherHdrID], \r\n            T.FinancialPeriodID AS [TB_ANI_C");
-            viewString.Append("reditNoteHDR.FinancialPeriodID], \r\n            True AS _from0\r\n        FROM atAC");
-            viewString.Append("CContextEntities.CreditNoteHDRs AS T\r\n    ) AS T1");
+            viewString.Append("reditNoteHDR.FK_ForexVoucherHdrID], T1.[TB_ANI_CreditNoteHDR.FinancialPeriodID],");
+            viewString.Append(" T1.[TB_ANI_CreditNoteHDR.RecordStatus])\r\n    FROM (\r\n        SELECT \r\n         ");
+            viewString.Append("   T.id AS [TB_ANI_CreditNoteHDR.id], \r\n            T.iVersion AS [TB_ANI_Credit");
+            viewString.Append("NoteHDR.iVersion], \r\n            T.cAction AS [TB_ANI_CreditNoteHDR.cAction], \r\n");
+            viewString.Append("            T.CreatedDate AS [TB_ANI_CreditNoteHDR.CreatedDate], \r\n            T");
+            viewString.Append(".ModifiedDate AS [TB_ANI_CreditNoteHDR.ModifiedDate], \r\n            T.ContextID ");
+            viewString.Append("AS [TB_ANI_CreditNoteHDR.ContextID], \r\n            T.LoginUserID AS [TB_ANI_Cred");
+            viewString.Append("itNoteHDR.LoginUserID], \r\n            T.LocationID AS [TB_ANI_CreditNoteHDR.Loca");
+            viewString.Append("tionID], \r\n            T.VoucherNo AS [TB_ANI_CreditNoteHDR.VoucherNo], \r\n      ");
+            viewString.Append("      T.VoucherDate AS [TB_ANI_CreditNoteHDR.VoucherDate], \r\n            T.FK_Pa");
+            viewString.Append("rtyorSupplierID AS [TB_ANI_CreditNoteHDR.FK_PartyorSupplierID], \r\n            T.");
+            viewString.Append("Remarks AS [TB_ANI_CreditNoteHDR.Remarks], \r\n            T.FK_CurrencyHdrID AS [");
+            viewString.Append("TB_ANI_CreditNoteHDR.FK_CurrencyHdrID], \r\n            T.ExRate AS [TB_ANI_Credit");
+            viewString.Append("NoteHDR.ExRate], \r\n            T.PartysVoucherNo AS [TB_ANI_CreditNoteHDR.Partys");
+            viewString.Append("VoucherNo], \r\n            T.PartysVoucherDate AS [TB_ANI_CreditNoteHDR.PartysVou");
+            viewString.Append("cherDate], \r\n            T.Note1 AS [TB_ANI_CreditNoteHDR.Note1], \r\n            ");
+            viewString.Append("T.Note2 AS [TB_ANI_CreditNoteHDR.Note2], \r\n            T.GrandTotal AS [TB_ANI_C");
+            viewString.Append("reditNoteHDR.GrandTotal], \r\n            T.Sanctioned AS [TB_ANI_CreditNoteHDR.Sa");
+            viewString.Append("nctioned], \r\n            T.Cancelled AS [TB_ANI_CreditNoteHDR.Cancelled], \r\n    ");
+            viewString.Append("        T.FK_VoucherHdrID AS [TB_ANI_CreditNoteHDR.FK_VoucherHdrID], \r\n         ");
+            viewString.Append("   T.FK_ForexVoucherHdrID AS [TB_ANI_CreditNoteHDR.FK_ForexVoucherHdrID], \r\n    ");
+            viewString.Append("        T.FinancialPeriodID AS [TB_ANI_CreditNoteHDR.FinancialPeriodID], \r\n     ");
+            viewString.Append("       T.RecordStatus AS [TB_ANI_CreditNoteHDR.RecordStatus], \r\n            True");
+            viewString.Append(" AS _from0\r\n        FROM atACCContextEntities.CreditNoteHDRs AS T\r\n    ) AS T1");
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCORModelStoreContainer.TB_ANI_CreditNoteHDR", viewString.ToString());
         }
         
@@ -9122,7 +9165,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// </Summary>
         private System.Collections.Generic.KeyValuePair<string, string> GetView153()
         {
-            System.Text.StringBuilder viewString = new System.Text.StringBuilder(2718);
+            System.Text.StringBuilder viewString = new System.Text.StringBuilder(2825);
             viewString.Append("\r\n    SELECT VALUE -- Constructing TB_ANI_DebitNoteHDR\r\n        [atACCORModel.St");
             viewString.Append("ore.TB_ANI_DebitNoteHDR](T1.[TB_ANI_DebitNoteHDR.id], T1.[TB_ANI_DebitNoteHDR.iV");
             viewString.Append("ersion], T1.[TB_ANI_DebitNoteHDR.cAction], T1.[TB_ANI_DebitNoteHDR.CreatedDate],");
@@ -9135,28 +9178,30 @@ namespace Edm_EntityMappingGeneratedViews
             viewString.Append("ebitNoteHDR.Note1], T1.[TB_ANI_DebitNoteHDR.Note2], T1.[TB_ANI_DebitNoteHDR.Gran");
             viewString.Append("dTotal], T1.[TB_ANI_DebitNoteHDR.Sanctioned], T1.[TB_ANI_DebitNoteHDR.Cancelled]");
             viewString.Append(", T1.[TB_ANI_DebitNoteHDR.FK_VoucherHdrID], T1.[TB_ANI_DebitNoteHDR.FK_ForexVouc");
-            viewString.Append("herHdrID], T1.[TB_ANI_DebitNoteHDR.FinancialPeriodID])\r\n    FROM (\r\n        SELE");
-            viewString.Append("CT \r\n            T.id AS [TB_ANI_DebitNoteHDR.id], \r\n            T.iVersion AS [");
-            viewString.Append("TB_ANI_DebitNoteHDR.iVersion], \r\n            T.cAction AS [TB_ANI_DebitNoteHDR.c");
-            viewString.Append("Action], \r\n            T.CreatedDate AS [TB_ANI_DebitNoteHDR.CreatedDate], \r\n   ");
-            viewString.Append("         T.ModifiedDate AS [TB_ANI_DebitNoteHDR.ModifiedDate], \r\n            T.C");
-            viewString.Append("ontextID AS [TB_ANI_DebitNoteHDR.ContextID], \r\n            T.LoginUserID AS [TB_");
-            viewString.Append("ANI_DebitNoteHDR.LoginUserID], \r\n            T.LocationID AS [TB_ANI_DebitNoteHD");
-            viewString.Append("R.LocationID], \r\n            T.VoucherNo AS [TB_ANI_DebitNoteHDR.VoucherNo], \r\n ");
-            viewString.Append("           T.VoucherDate AS [TB_ANI_DebitNoteHDR.VoucherDate], \r\n            T.F");
-            viewString.Append("K_PartyorSupplierID AS [TB_ANI_DebitNoteHDR.FK_PartyorSupplierID], \r\n           ");
-            viewString.Append(" T.Remarks AS [TB_ANI_DebitNoteHDR.Remarks], \r\n            T.FK_CurrencyHdrID AS");
-            viewString.Append(" [TB_ANI_DebitNoteHDR.FK_CurrencyHdrID], \r\n            T.ExRate AS [TB_ANI_Debit");
-            viewString.Append("NoteHDR.ExRate], \r\n            T.PartysVoucherNo AS [TB_ANI_DebitNoteHDR.PartysV");
-            viewString.Append("oucherNo], \r\n            T.PartysVoucherDate AS [TB_ANI_DebitNoteHDR.PartysVouch");
-            viewString.Append("erDate], \r\n            T.Note1 AS [TB_ANI_DebitNoteHDR.Note1], \r\n            T.N");
-            viewString.Append("ote2 AS [TB_ANI_DebitNoteHDR.Note2], \r\n            T.GrandTotal AS [TB_ANI_Debit");
-            viewString.Append("NoteHDR.GrandTotal], \r\n            T.Sanctioned AS [TB_ANI_DebitNoteHDR.Sanction");
-            viewString.Append("ed], \r\n            T.Cancelled AS [TB_ANI_DebitNoteHDR.Cancelled], \r\n           ");
-            viewString.Append(" T.FK_VoucherHdrID AS [TB_ANI_DebitNoteHDR.FK_VoucherHdrID], \r\n            T.FK_");
-            viewString.Append("ForexVoucherHdrID AS [TB_ANI_DebitNoteHDR.FK_ForexVoucherHdrID], \r\n            T");
-            viewString.Append(".FinancialPeriodID AS [TB_ANI_DebitNoteHDR.FinancialPeriodID], \r\n            Tru");
-            viewString.Append("e AS _from0\r\n        FROM atACCContextEntities.DebitNoteHDRs AS T\r\n    ) AS T1");
+            viewString.Append("herHdrID], T1.[TB_ANI_DebitNoteHDR.FinancialPeriodID], T1.[TB_ANI_DebitNoteHDR.R");
+            viewString.Append("ecordStatus])\r\n    FROM (\r\n        SELECT \r\n            T.id AS [TB_ANI_DebitNot");
+            viewString.Append("eHDR.id], \r\n            T.iVersion AS [TB_ANI_DebitNoteHDR.iVersion], \r\n        ");
+            viewString.Append("    T.cAction AS [TB_ANI_DebitNoteHDR.cAction], \r\n            T.CreatedDate AS [");
+            viewString.Append("TB_ANI_DebitNoteHDR.CreatedDate], \r\n            T.ModifiedDate AS [TB_ANI_DebitN");
+            viewString.Append("oteHDR.ModifiedDate], \r\n            T.ContextID AS [TB_ANI_DebitNoteHDR.ContextI");
+            viewString.Append("D], \r\n            T.LoginUserID AS [TB_ANI_DebitNoteHDR.LoginUserID], \r\n        ");
+            viewString.Append("    T.LocationID AS [TB_ANI_DebitNoteHDR.LocationID], \r\n            T.VoucherNo ");
+            viewString.Append("AS [TB_ANI_DebitNoteHDR.VoucherNo], \r\n            T.VoucherDate AS [TB_ANI_Debit");
+            viewString.Append("NoteHDR.VoucherDate], \r\n            T.FK_PartyorSupplierID AS [TB_ANI_DebitNoteH");
+            viewString.Append("DR.FK_PartyorSupplierID], \r\n            T.Remarks AS [TB_ANI_DebitNoteHDR.Remark");
+            viewString.Append("s], \r\n            T.FK_CurrencyHdrID AS [TB_ANI_DebitNoteHDR.FK_CurrencyHdrID], ");
+            viewString.Append("\r\n            T.ExRate AS [TB_ANI_DebitNoteHDR.ExRate], \r\n            T.PartysVo");
+            viewString.Append("ucherNo AS [TB_ANI_DebitNoteHDR.PartysVoucherNo], \r\n            T.PartysVoucherD");
+            viewString.Append("ate AS [TB_ANI_DebitNoteHDR.PartysVoucherDate], \r\n            T.Note1 AS [TB_ANI");
+            viewString.Append("_DebitNoteHDR.Note1], \r\n            T.Note2 AS [TB_ANI_DebitNoteHDR.Note2], \r\n  ");
+            viewString.Append("          T.GrandTotal AS [TB_ANI_DebitNoteHDR.GrandTotal], \r\n            T.Sanc");
+            viewString.Append("tioned AS [TB_ANI_DebitNoteHDR.Sanctioned], \r\n            T.Cancelled AS [TB_ANI");
+            viewString.Append("_DebitNoteHDR.Cancelled], \r\n            T.FK_VoucherHdrID AS [TB_ANI_DebitNoteHD");
+            viewString.Append("R.FK_VoucherHdrID], \r\n            T.FK_ForexVoucherHdrID AS [TB_ANI_DebitNoteHDR");
+            viewString.Append(".FK_ForexVoucherHdrID], \r\n            T.FinancialPeriodID AS [TB_ANI_DebitNoteHD");
+            viewString.Append("R.FinancialPeriodID], \r\n            T.RecordStatus AS [TB_ANI_DebitNoteHDR.Recor");
+            viewString.Append("dStatus], \r\n            True AS _from0\r\n        FROM atACCContextEntities.DebitN");
+            viewString.Append("oteHDRs AS T\r\n    ) AS T1");
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCORModelStoreContainer.TB_ANI_DebitNoteHDR", viewString.ToString());
         }
         
@@ -10099,7 +10144,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// </Summary>
         private System.Collections.Generic.KeyValuePair<string, string> GetView183()
         {
-            System.Text.StringBuilder viewString = new System.Text.StringBuilder(3240);
+            System.Text.StringBuilder viewString = new System.Text.StringBuilder(3345);
             viewString.Append("\r\n    SELECT VALUE -- Constructing TB_ANI_BundlingHDR\r\n        [atACCORModel.Sto");
             viewString.Append("re.TB_ANI_BundlingHDR](T1.[TB_ANI_BundlingHDR.id], T1.[TB_ANI_BundlingHDR.iVersi");
             viewString.Append("on], T1.[TB_ANI_BundlingHDR.cAction], T1.[TB_ANI_BundlingHDR.CreatedDate], T1.[T");
@@ -10114,33 +10159,34 @@ namespace Edm_EntityMappingGeneratedViews
             viewString.Append("[TB_ANI_BundlingHDR.Qty], T1.[TB_ANI_BundlingHDR.Amount], T1.[TB_ANI_BundlingHDR");
             viewString.Append(".Cost], T1.[TB_ANI_BundlingHDR.FK_BundlingHdrID], T1.[TB_ANI_BundlingHDR.FK_Vouc");
             viewString.Append("herHdrID], T1.[TB_ANI_BundlingHDR.Sanctioned], T1.[TB_ANI_BundlingHDR.GrandTotal");
-            viewString.Append("], T1.[TB_ANI_BundlingHDR.Cancelled], T1.[TB_ANI_BundlingHDR.FinancialPeriodID])");
-            viewString.Append("\r\n    FROM (\r\n        SELECT \r\n            T.id AS [TB_ANI_BundlingHDR.id], \r\n  ");
-            viewString.Append("          T.iVersion AS [TB_ANI_BundlingHDR.iVersion], \r\n            T.cAction A");
-            viewString.Append("S [TB_ANI_BundlingHDR.cAction], \r\n            T.CreatedDate AS [TB_ANI_BundlingH");
-            viewString.Append("DR.CreatedDate], \r\n            T.ModifiedDate AS [TB_ANI_BundlingHDR.ModifiedDat");
-            viewString.Append("e], \r\n            T.ContextID AS [TB_ANI_BundlingHDR.ContextID], \r\n            T");
-            viewString.Append(".LoginUserID AS [TB_ANI_BundlingHDR.LoginUserID], \r\n            T.LocationID AS ");
-            viewString.Append("[TB_ANI_BundlingHDR.LocationID], \r\n            T.VoucherNo AS [TB_ANI_BundlingHD");
-            viewString.Append("R.VoucherNo], \r\n            T.VoucherDate AS [TB_ANI_BundlingHDR.VoucherDate], \r");
-            viewString.Append("\n            T.FK_DepoBranchID AS [TB_ANI_BundlingHDR.FK_DepoBranchID], \r\n      ");
-            viewString.Append("      T.Remarks AS [TB_ANI_BundlingHDR.Remarks], \r\n            T.UnBundling AS [");
-            viewString.Append("TB_ANI_BundlingHDR.UnBundling], \r\n            T.FK_ProductID AS [TB_ANI_Bundling");
-            viewString.Append("HDR.FK_ProductID], \r\n            T.FK_BatchID AS [TB_ANI_BundlingHDR.FK_BatchID]");
-            viewString.Append(", \r\n            T.FK_UnitID AS [TB_ANI_BundlingHDR.FK_UnitID], \r\n            T.F");
-            viewString.Append("K_RateID AS [TB_ANI_BundlingHDR.FK_RateID], \r\n            T.UserType1 AS [TB_ANI");
-            viewString.Append("_BundlingHDR.UserType1], \r\n            T.UserType2 AS [TB_ANI_BundlingHDR.UserTy");
-            viewString.Append("pe2], \r\n            T.UserType3 AS [TB_ANI_BundlingHDR.UserType3], \r\n           ");
-            viewString.Append(" T.UserType4 AS [TB_ANI_BundlingHDR.UserType4], \r\n            T.Rate AS [TB_ANI_");
-            viewString.Append("BundlingHDR.Rate], \r\n            T.Qty AS [TB_ANI_BundlingHDR.Qty], \r\n          ");
-            viewString.Append("  T.Amount AS [TB_ANI_BundlingHDR.Amount], \r\n            T.Cost AS [TB_ANI_Bundl");
-            viewString.Append("ingHDR.Cost], \r\n            T.FK_BundlingHdrID AS [TB_ANI_BundlingHDR.FK_Bundlin");
-            viewString.Append("gHdrID], \r\n            T.FK_VoucherHdrID AS [TB_ANI_BundlingHDR.FK_VoucherHdrID]");
-            viewString.Append(", \r\n            T.Sanctioned AS [TB_ANI_BundlingHDR.Sanctioned], \r\n            T");
-            viewString.Append(".GrandTotal AS [TB_ANI_BundlingHDR.GrandTotal], \r\n            T.Cancelled AS [TB");
-            viewString.Append("_ANI_BundlingHDR.Cancelled], \r\n            T.FinancialPeriodID AS [TB_ANI_Bundli");
-            viewString.Append("ngHDR.FinancialPeriodID], \r\n            True AS _from0\r\n        FROM atACCContex");
-            viewString.Append("tEntities.BundlingHDRs AS T\r\n    ) AS T1");
+            viewString.Append("], T1.[TB_ANI_BundlingHDR.Cancelled], T1.[TB_ANI_BundlingHDR.FinancialPeriodID],");
+            viewString.Append(" T1.[TB_ANI_BundlingHDR.RecordStatus])\r\n    FROM (\r\n        SELECT \r\n           ");
+            viewString.Append(" T.id AS [TB_ANI_BundlingHDR.id], \r\n            T.iVersion AS [TB_ANI_BundlingHD");
+            viewString.Append("R.iVersion], \r\n            T.cAction AS [TB_ANI_BundlingHDR.cAction], \r\n        ");
+            viewString.Append("    T.CreatedDate AS [TB_ANI_BundlingHDR.CreatedDate], \r\n            T.ModifiedD");
+            viewString.Append("ate AS [TB_ANI_BundlingHDR.ModifiedDate], \r\n            T.ContextID AS [TB_ANI_B");
+            viewString.Append("undlingHDR.ContextID], \r\n            T.LoginUserID AS [TB_ANI_BundlingHDR.LoginU");
+            viewString.Append("serID], \r\n            T.LocationID AS [TB_ANI_BundlingHDR.LocationID], \r\n       ");
+            viewString.Append("     T.VoucherNo AS [TB_ANI_BundlingHDR.VoucherNo], \r\n            T.VoucherDate ");
+            viewString.Append("AS [TB_ANI_BundlingHDR.VoucherDate], \r\n            T.FK_DepoBranchID AS [TB_ANI_");
+            viewString.Append("BundlingHDR.FK_DepoBranchID], \r\n            T.Remarks AS [TB_ANI_BundlingHDR.Rem");
+            viewString.Append("arks], \r\n            T.UnBundling AS [TB_ANI_BundlingHDR.UnBundling], \r\n        ");
+            viewString.Append("    T.FK_ProductID AS [TB_ANI_BundlingHDR.FK_ProductID], \r\n            T.FK_Batc");
+            viewString.Append("hID AS [TB_ANI_BundlingHDR.FK_BatchID], \r\n            T.FK_UnitID AS [TB_ANI_Bun");
+            viewString.Append("dlingHDR.FK_UnitID], \r\n            T.FK_RateID AS [TB_ANI_BundlingHDR.FK_RateID]");
+            viewString.Append(", \r\n            T.UserType1 AS [TB_ANI_BundlingHDR.UserType1], \r\n            T.U");
+            viewString.Append("serType2 AS [TB_ANI_BundlingHDR.UserType2], \r\n            T.UserType3 AS [TB_ANI");
+            viewString.Append("_BundlingHDR.UserType3], \r\n            T.UserType4 AS [TB_ANI_BundlingHDR.UserTy");
+            viewString.Append("pe4], \r\n            T.Rate AS [TB_ANI_BundlingHDR.Rate], \r\n            T.Qty AS ");
+            viewString.Append("[TB_ANI_BundlingHDR.Qty], \r\n            T.Amount AS [TB_ANI_BundlingHDR.Amount],");
+            viewString.Append(" \r\n            T.Cost AS [TB_ANI_BundlingHDR.Cost], \r\n            T.FK_BundlingH");
+            viewString.Append("drID AS [TB_ANI_BundlingHDR.FK_BundlingHdrID], \r\n            T.FK_VoucherHdrID A");
+            viewString.Append("S [TB_ANI_BundlingHDR.FK_VoucherHdrID], \r\n            T.Sanctioned AS [TB_ANI_Bu");
+            viewString.Append("ndlingHDR.Sanctioned], \r\n            T.GrandTotal AS [TB_ANI_BundlingHDR.GrandTo");
+            viewString.Append("tal], \r\n            T.Cancelled AS [TB_ANI_BundlingHDR.Cancelled], \r\n           ");
+            viewString.Append(" T.FinancialPeriodID AS [TB_ANI_BundlingHDR.FinancialPeriodID], \r\n            T.");
+            viewString.Append("RecordStatus AS [TB_ANI_BundlingHDR.RecordStatus], \r\n            True AS _from0\r");
+            viewString.Append("\n        FROM atACCContextEntities.BundlingHDRs AS T\r\n    ) AS T1");
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCORModelStoreContainer.TB_ANI_BundlingHDR", viewString.ToString());
         }
         
@@ -12220,7 +12266,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// </Summary>
         private System.Collections.Generic.KeyValuePair<string, string> GetView247()
         {
-            System.Text.StringBuilder viewString = new System.Text.StringBuilder(6208);
+            System.Text.StringBuilder viewString = new System.Text.StringBuilder(6354);
             viewString.Append("\r\n    SELECT VALUE -- Constructing TB_ANI_POSHDR\r\n        [atACCORModel.Store.TB");
             viewString.Append("_ANI_POSHDR](T1.[TB_ANI_POSHDR.id], T1.[TB_ANI_POSHDR.iVersion], T1.[TB_ANI_POSH");
             viewString.Append("DR.cAction], T1.[TB_ANI_POSHDR.CreatedDate], T1.[TB_ANI_POSHDR.ModifiedDate], T1");
@@ -12248,57 +12294,59 @@ namespace Edm_EntityMappingGeneratedViews
             viewString.Append("DR.FinancialPeriodID], T1.[TB_ANI_POSHDR.DataSyncVNo], T1.[TB_ANI_POSHDR.FK_Sale");
             viewString.Append("smanCommissionVoucherHDRID], T1.[TB_ANI_POSHDR.RecordStatus], T1.[TB_ANI_POSHDR.");
             viewString.Append("PrintCount], T1.[TB_ANI_POSHDR.FK_Table], T1.[TB_ANI_POSHDR.Roundoff], T1.[TB_AN");
-            viewString.Append("I_POSHDR.RoundNo])\r\n    FROM (\r\n        SELECT \r\n            T.id AS [TB_ANI_POS");
-            viewString.Append("HDR.id], \r\n            T.iVersion AS [TB_ANI_POSHDR.iVersion], \r\n            T.c");
-            viewString.Append("Action AS [TB_ANI_POSHDR.cAction], \r\n            T.CreatedDate AS [TB_ANI_POSHDR");
-            viewString.Append(".CreatedDate], \r\n            T.ModifiedDate AS [TB_ANI_POSHDR.ModifiedDate], \r\n ");
-            viewString.Append("           T.ContextID AS [TB_ANI_POSHDR.ContextID], \r\n            T.LoginUserID");
-            viewString.Append(" AS [TB_ANI_POSHDR.LoginUserID], \r\n            T.LocationID AS [TB_ANI_POSHDR.Lo");
-            viewString.Append("cationID], \r\n            T.VoucherNo AS [TB_ANI_POSHDR.VoucherNo], \r\n           ");
-            viewString.Append(" T.VoucherDate AS [TB_ANI_POSHDR.VoucherDate], \r\n            T.FK_DepoBranchID A");
-            viewString.Append("S [TB_ANI_POSHDR.FK_DepoBranchID], \r\n            T.FK_CashAccountID AS [TB_ANI_P");
-            viewString.Append("OSHDR.FK_CashAccountID], \r\n            T.FK_SalesAccountID AS [TB_ANI_POSHDR.FK_");
-            viewString.Append("SalesAccountID], \r\n            T.FK_CurrencyHdrID AS [TB_ANI_POSHDR.FK_CurrencyH");
-            viewString.Append("drID], \r\n            T.ExRate AS [TB_ANI_POSHDR.ExRate], \r\n            T.DueDays");
-            viewString.Append(" AS [TB_ANI_POSHDR.DueDays], \r\n            T.PartysName AS [TB_ANI_POSHDR.Partys");
-            viewString.Append("Name], \r\n            T.Remarks AS [TB_ANI_POSHDR.Remarks], \r\n            T.Invoi");
-            viewString.Append("ceDate AS [TB_ANI_POSHDR.InvoiceDate], \r\n            T.FK_SalesType AS [TB_ANI_P");
-            viewString.Append("OSHDR.FK_SalesType], \r\n            T.FK_VoucherHdrID AS [TB_ANI_POSHDR.FK_Vouche");
-            viewString.Append("rHdrID], \r\n            T.Sanctioned AS [TB_ANI_POSHDR.Sanctioned], \r\n           ");
-            viewString.Append(" T.AddnlDiscountPerc AS [TB_ANI_POSHDR.AddnlDiscountPerc], \r\n            T.Addnl");
-            viewString.Append("Discount AS [TB_ANI_POSHDR.AddnlDiscount], \r\n            T.GrandTotal AS [TB_ANI");
-            viewString.Append("_POSHDR.GrandTotal], \r\n            T.AddnlRoundoff AS [TB_ANI_POSHDR.AddnlRoundo");
-            viewString.Append("ff], \r\n            T.Cancelled AS [TB_ANI_POSHDR.Cancelled], \r\n            T.FK_");
-            viewString.Append("SalesmanID AS [TB_ANI_POSHDR.FK_SalesmanID], \r\n            T.FK_AgentID AS [TB_A");
-            viewString.Append("NI_POSHDR.FK_AgentID], \r\n            T.FK_DoctorID AS [TB_ANI_POSHDR.FK_DoctorID");
-            viewString.Append("], \r\n            T.MobileNumber AS [TB_ANI_POSHDR.MobileNumber], \r\n            T");
-            viewString.Append(".CardNumber AS [TB_ANI_POSHDR.CardNumber], \r\n            T.CashReceivedAmount AS");
-            viewString.Append(" [TB_ANI_POSHDR.CashReceivedAmount], \r\n            T.PartyBalance AS [TB_ANI_POS");
-            viewString.Append("HDR.PartyBalance], \r\n            T.DeliveryDate AS [TB_ANI_POSHDR.DeliveryDate],");
-            viewString.Append(" \r\n            T.FK_StateCode AS [TB_ANI_POSHDR.FK_StateCode], \r\n            T.M");
-            viewString.Append("ode AS [TB_ANI_POSHDR.Mode], \r\n            T.Transport AS [TB_ANI_POSHDR.Transpo");
-            viewString.Append("rt], \r\n            T.RRMRNO AS [TB_ANI_POSHDR.RRMRNO], \r\n            T.Cases AS ");
-            viewString.Append("[TB_ANI_POSHDR.Cases], \r\n            T.DocThru AS [TB_ANI_POSHDR.DocThru], \r\n   ");
-            viewString.Append("         T.Note1 AS [TB_ANI_POSHDR.Note1], \r\n            T.Note2 AS [TB_ANI_POSH");
-            viewString.Append("DR.Note2], \r\n            T.Note3 AS [TB_ANI_POSHDR.Note3], \r\n            T.Note4");
-            viewString.Append(" AS [TB_ANI_POSHDR.Note4], \r\n            T.Note5 AS [TB_ANI_POSHDR.Note5], \r\n   ");
-            viewString.Append("         T.Notes AS [TB_ANI_POSHDR.Notes], \r\n            T.ShippingContactPerson");
-            viewString.Append(" AS [TB_ANI_POSHDR.ShippingContactPerson], \r\n            T.ShippingAddress1 AS [");
-            viewString.Append("TB_ANI_POSHDR.ShippingAddress1], \r\n            T.ShippingAddress2 AS [TB_ANI_POS");
-            viewString.Append("HDR.ShippingAddress2], \r\n            T.ShippingAddress3 AS [TB_ANI_POSHDR.Shippi");
-            viewString.Append("ngAddress3], \r\n            T.FK_MVCountryID AS [TB_ANI_POSHDR.FK_MVCountryID], \r");
-            viewString.Append("\n            T.ShippingRemarks AS [TB_ANI_POSHDR.ShippingRemarks], \r\n           ");
-            viewString.Append(" T.ShippingPhoneNumber AS [TB_ANI_POSHDR.ShippingPhoneNumber], \r\n            T.H");
-            viewString.Append("oldStatus AS [TB_ANI_POSHDR.HoldStatus], \r\n            T.FK_PaymentHDRID AS [TB_");
-            viewString.Append("ANI_POSHDR.FK_PaymentHDRID], \r\n            T.CashPaid AS [TB_ANI_POSHDR.CashPaid");
-            viewString.Append("], \r\n            T.FinancialPeriodID AS [TB_ANI_POSHDR.FinancialPeriodID], \r\n   ");
-            viewString.Append("         T.DataSyncVNo AS [TB_ANI_POSHDR.DataSyncVNo], \r\n            T.FK_Salesm");
-            viewString.Append("anCommissionVoucherHDRID AS [TB_ANI_POSHDR.FK_SalesmanCommissionVoucherHDRID], \r");
-            viewString.Append("\n            T.RecordStatus AS [TB_ANI_POSHDR.RecordStatus], \r\n            T.Pri");
-            viewString.Append("ntCount AS [TB_ANI_POSHDR.PrintCount], \r\n            T.FK_Table AS [TB_ANI_POSHD");
-            viewString.Append("R.FK_Table], \r\n            T.Roundoff AS [TB_ANI_POSHDR.Roundoff], \r\n           ");
-            viewString.Append(" T.RoundNo AS [TB_ANI_POSHDR.RoundNo], \r\n            True AS _from0\r\n        FRO");
-            viewString.Append("M atACCContextEntities.POSHDRs AS T\r\n    ) AS T1");
+            viewString.Append("I_POSHDR.RoundNo], T1.[TB_ANI_POSHDR.FK_CardCommissionVoucherHDRID])\r\n    FROM (");
+            viewString.Append("\r\n        SELECT \r\n            T.id AS [TB_ANI_POSHDR.id], \r\n            T.iVers");
+            viewString.Append("ion AS [TB_ANI_POSHDR.iVersion], \r\n            T.cAction AS [TB_ANI_POSHDR.cActi");
+            viewString.Append("on], \r\n            T.CreatedDate AS [TB_ANI_POSHDR.CreatedDate], \r\n            T");
+            viewString.Append(".ModifiedDate AS [TB_ANI_POSHDR.ModifiedDate], \r\n            T.ContextID AS [TB_");
+            viewString.Append("ANI_POSHDR.ContextID], \r\n            T.LoginUserID AS [TB_ANI_POSHDR.LoginUserID");
+            viewString.Append("], \r\n            T.LocationID AS [TB_ANI_POSHDR.LocationID], \r\n            T.Vou");
+            viewString.Append("cherNo AS [TB_ANI_POSHDR.VoucherNo], \r\n            T.VoucherDate AS [TB_ANI_POSH");
+            viewString.Append("DR.VoucherDate], \r\n            T.FK_DepoBranchID AS [TB_ANI_POSHDR.FK_DepoBranch");
+            viewString.Append("ID], \r\n            T.FK_CashAccountID AS [TB_ANI_POSHDR.FK_CashAccountID], \r\n   ");
+            viewString.Append("         T.FK_SalesAccountID AS [TB_ANI_POSHDR.FK_SalesAccountID], \r\n           ");
+            viewString.Append(" T.FK_CurrencyHdrID AS [TB_ANI_POSHDR.FK_CurrencyHdrID], \r\n            T.ExRate ");
+            viewString.Append("AS [TB_ANI_POSHDR.ExRate], \r\n            T.DueDays AS [TB_ANI_POSHDR.DueDays], \r");
+            viewString.Append("\n            T.PartysName AS [TB_ANI_POSHDR.PartysName], \r\n            T.Remarks");
+            viewString.Append(" AS [TB_ANI_POSHDR.Remarks], \r\n            T.InvoiceDate AS [TB_ANI_POSHDR.Invoi");
+            viewString.Append("ceDate], \r\n            T.FK_SalesType AS [TB_ANI_POSHDR.FK_SalesType], \r\n       ");
+            viewString.Append("     T.FK_VoucherHdrID AS [TB_ANI_POSHDR.FK_VoucherHdrID], \r\n            T.Sanct");
+            viewString.Append("ioned AS [TB_ANI_POSHDR.Sanctioned], \r\n            T.AddnlDiscountPerc AS [TB_AN");
+            viewString.Append("I_POSHDR.AddnlDiscountPerc], \r\n            T.AddnlDiscount AS [TB_ANI_POSHDR.Add");
+            viewString.Append("nlDiscount], \r\n            T.GrandTotal AS [TB_ANI_POSHDR.GrandTotal], \r\n       ");
+            viewString.Append("     T.AddnlRoundoff AS [TB_ANI_POSHDR.AddnlRoundoff], \r\n            T.Cancelled");
+            viewString.Append(" AS [TB_ANI_POSHDR.Cancelled], \r\n            T.FK_SalesmanID AS [TB_ANI_POSHDR.F");
+            viewString.Append("K_SalesmanID], \r\n            T.FK_AgentID AS [TB_ANI_POSHDR.FK_AgentID], \r\n     ");
+            viewString.Append("       T.FK_DoctorID AS [TB_ANI_POSHDR.FK_DoctorID], \r\n            T.MobileNumbe");
+            viewString.Append("r AS [TB_ANI_POSHDR.MobileNumber], \r\n            T.CardNumber AS [TB_ANI_POSHDR.");
+            viewString.Append("CardNumber], \r\n            T.CashReceivedAmount AS [TB_ANI_POSHDR.CashReceivedAm");
+            viewString.Append("ount], \r\n            T.PartyBalance AS [TB_ANI_POSHDR.PartyBalance], \r\n         ");
+            viewString.Append("   T.DeliveryDate AS [TB_ANI_POSHDR.DeliveryDate], \r\n            T.FK_StateCode ");
+            viewString.Append("AS [TB_ANI_POSHDR.FK_StateCode], \r\n            T.Mode AS [TB_ANI_POSHDR.Mode], \r");
+            viewString.Append("\n            T.Transport AS [TB_ANI_POSHDR.Transport], \r\n            T.RRMRNO AS");
+            viewString.Append(" [TB_ANI_POSHDR.RRMRNO], \r\n            T.Cases AS [TB_ANI_POSHDR.Cases], \r\n     ");
+            viewString.Append("       T.DocThru AS [TB_ANI_POSHDR.DocThru], \r\n            T.Note1 AS [TB_ANI_PO");
+            viewString.Append("SHDR.Note1], \r\n            T.Note2 AS [TB_ANI_POSHDR.Note2], \r\n            T.Not");
+            viewString.Append("e3 AS [TB_ANI_POSHDR.Note3], \r\n            T.Note4 AS [TB_ANI_POSHDR.Note4], \r\n ");
+            viewString.Append("           T.Note5 AS [TB_ANI_POSHDR.Note5], \r\n            T.Notes AS [TB_ANI_PO");
+            viewString.Append("SHDR.Notes], \r\n            T.ShippingContactPerson AS [TB_ANI_POSHDR.ShippingCon");
+            viewString.Append("tactPerson], \r\n            T.ShippingAddress1 AS [TB_ANI_POSHDR.ShippingAddress1");
+            viewString.Append("], \r\n            T.ShippingAddress2 AS [TB_ANI_POSHDR.ShippingAddress2], \r\n     ");
+            viewString.Append("       T.ShippingAddress3 AS [TB_ANI_POSHDR.ShippingAddress3], \r\n            T.F");
+            viewString.Append("K_MVCountryID AS [TB_ANI_POSHDR.FK_MVCountryID], \r\n            T.ShippingRemarks");
+            viewString.Append(" AS [TB_ANI_POSHDR.ShippingRemarks], \r\n            T.ShippingPhoneNumber AS [TB_");
+            viewString.Append("ANI_POSHDR.ShippingPhoneNumber], \r\n            T.HoldStatus AS [TB_ANI_POSHDR.Ho");
+            viewString.Append("ldStatus], \r\n            T.FK_PaymentHDRID AS [TB_ANI_POSHDR.FK_PaymentHDRID], \r");
+            viewString.Append("\n            T.CashPaid AS [TB_ANI_POSHDR.CashPaid], \r\n            T.FinancialPe");
+            viewString.Append("riodID AS [TB_ANI_POSHDR.FinancialPeriodID], \r\n            T.DataSyncVNo AS [TB_");
+            viewString.Append("ANI_POSHDR.DataSyncVNo], \r\n            T.FK_SalesmanCommissionVoucherHDRID AS [T");
+            viewString.Append("B_ANI_POSHDR.FK_SalesmanCommissionVoucherHDRID], \r\n            T.RecordStatus AS");
+            viewString.Append(" [TB_ANI_POSHDR.RecordStatus], \r\n            T.PrintCount AS [TB_ANI_POSHDR.Prin");
+            viewString.Append("tCount], \r\n            T.FK_Table AS [TB_ANI_POSHDR.FK_Table], \r\n            T.R");
+            viewString.Append("oundoff AS [TB_ANI_POSHDR.Roundoff], \r\n            T.RoundNo AS [TB_ANI_POSHDR.R");
+            viewString.Append("oundNo], \r\n            T.FK_CardCommissionVoucherHDRID AS [TB_ANI_POSHDR.FK_Card");
+            viewString.Append("CommissionVoucherHDRID], \r\n            True AS _from0\r\n        FROM atACCContext");
+            viewString.Append("Entities.POSHDRs AS T\r\n    ) AS T1");
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCORModelStoreContainer.TB_ANI_POSHDR", viewString.ToString());
         }
         
@@ -12307,7 +12355,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// </Summary>
         private System.Collections.Generic.KeyValuePair<string, string> GetView248()
         {
-            System.Text.StringBuilder viewString = new System.Text.StringBuilder(7215);
+            System.Text.StringBuilder viewString = new System.Text.StringBuilder(7365);
             viewString.Append("\r\n    SELECT VALUE -- Constructing TB_ANI_SalesHDR\r\n        [atACCORModel.Store.");
             viewString.Append("TB_ANI_SalesHDR](T1.[TB_ANI_SalesHDR.id], T1.[TB_ANI_SalesHDR.iVersion], T1.[TB_");
             viewString.Append("ANI_SalesHDR.cAction], T1.[TB_ANI_SalesHDR.CreatedDate], T1.[TB_ANI_SalesHDR.Mod");
@@ -12340,65 +12388,67 @@ namespace Edm_EntityMappingGeneratedViews
             viewString.Append(", T1.[TB_ANI_SalesHDR.RecordStatus], T1.[TB_ANI_SalesHDR.FK_AgentCommissionPayme");
             viewString.Append("ntHDRID], T1.[TB_ANI_SalesHDR.CashOrCredit], T1.[TB_ANI_SalesHDR.PrintCount], T1");
             viewString.Append(".[TB_ANI_SalesHDR.Adjustment], T1.[TB_ANI_SalesHDR.Roundoff], T1.[TB_ANI_SalesHD");
-            viewString.Append("R.RoundNo])\r\n    FROM (\r\n        SELECT \r\n            T.id AS [TB_ANI_SalesHDR.i");
-            viewString.Append("d], \r\n            T.iVersion AS [TB_ANI_SalesHDR.iVersion], \r\n            T.cAct");
-            viewString.Append("ion AS [TB_ANI_SalesHDR.cAction], \r\n            T.CreatedDate AS [TB_ANI_SalesHD");
-            viewString.Append("R.CreatedDate], \r\n            T.ModifiedDate AS [TB_ANI_SalesHDR.ModifiedDate], ");
-            viewString.Append("\r\n            T.ContextID AS [TB_ANI_SalesHDR.ContextID], \r\n            T.LoginU");
-            viewString.Append("serID AS [TB_ANI_SalesHDR.LoginUserID], \r\n            T.LocationID AS [TB_ANI_Sa");
-            viewString.Append("lesHDR.LocationID], \r\n            T.VoucherNo AS [TB_ANI_SalesHDR.VoucherNo], \r\n");
-            viewString.Append("            T.VoucherDate AS [TB_ANI_SalesHDR.VoucherDate], \r\n            T.FK_D");
-            viewString.Append("epoBranchID AS [TB_ANI_SalesHDR.FK_DepoBranchID], \r\n            T.FK_CashAccount");
-            viewString.Append("ID AS [TB_ANI_SalesHDR.FK_CashAccountID], \r\n            T.FK_SalesAccountID AS [");
-            viewString.Append("TB_ANI_SalesHDR.FK_SalesAccountID], \r\n            T.FK_CurrencyHdrID AS [TB_ANI_");
-            viewString.Append("SalesHDR.FK_CurrencyHdrID], \r\n            T.ExRate AS [TB_ANI_SalesHDR.ExRate], ");
-            viewString.Append("\r\n            T.DueDays AS [TB_ANI_SalesHDR.DueDays], \r\n            T.PartysName");
-            viewString.Append(" AS [TB_ANI_SalesHDR.PartysName], \r\n            T.Remarks AS [TB_ANI_SalesHDR.Re");
-            viewString.Append("marks], \r\n            T.InvoiceDate AS [TB_ANI_SalesHDR.InvoiceDate], \r\n        ");
-            viewString.Append("    T.FK_SalesType AS [TB_ANI_SalesHDR.FK_SalesType], \r\n            T.FK_Voucher");
-            viewString.Append("HdrID AS [TB_ANI_SalesHDR.FK_VoucherHdrID], \r\n            T.Sanctioned AS [TB_AN");
-            viewString.Append("I_SalesHDR.Sanctioned], \r\n            T.AddnlDiscountPerc AS [TB_ANI_SalesHDR.Ad");
-            viewString.Append("dnlDiscountPerc], \r\n            T.AddnlDiscount AS [TB_ANI_SalesHDR.AddnlDiscoun");
-            viewString.Append("t], \r\n            T.GrandTotal AS [TB_ANI_SalesHDR.GrandTotal], \r\n            T.");
-            viewString.Append("AddnlRoundoff AS [TB_ANI_SalesHDR.AddnlRoundoff], \r\n            T.Cancelled AS [");
-            viewString.Append("TB_ANI_SalesHDR.Cancelled], \r\n            T.FK_SalesmanID AS [TB_ANI_SalesHDR.FK");
-            viewString.Append("_SalesmanID], \r\n            T.FK_AgentID AS [TB_ANI_SalesHDR.FK_AgentID], \r\n    ");
-            viewString.Append("        T.FK_DoctorID AS [TB_ANI_SalesHDR.FK_DoctorID], \r\n            T.MobileNu");
-            viewString.Append("mber AS [TB_ANI_SalesHDR.MobileNumber], \r\n            T.CardNumber AS [TB_ANI_Sa");
-            viewString.Append("lesHDR.CardNumber], \r\n            T.CashReceivedAmount AS [TB_ANI_SalesHDR.CashR");
-            viewString.Append("eceivedAmount], \r\n            T.PartyBalance AS [TB_ANI_SalesHDR.PartyBalance], ");
-            viewString.Append("\r\n            T.DeliveryDate AS [TB_ANI_SalesHDR.DeliveryDate], \r\n            T.");
-            viewString.Append("FK_StateCode AS [TB_ANI_SalesHDR.FK_StateCode], \r\n            T.Mode AS [TB_ANI_");
-            viewString.Append("SalesHDR.Mode], \r\n            T.Transport AS [TB_ANI_SalesHDR.Transport], \r\n    ");
-            viewString.Append("        T.RRMRNO AS [TB_ANI_SalesHDR.RRMRNO], \r\n            T.Cases AS [TB_ANI_S");
-            viewString.Append("alesHDR.Cases], \r\n            T.DocThru AS [TB_ANI_SalesHDR.DocThru], \r\n        ");
-            viewString.Append("    T.Note1 AS [TB_ANI_SalesHDR.Note1], \r\n            T.Note2 AS [TB_ANI_SalesHD");
-            viewString.Append("R.Note2], \r\n            T.Note3 AS [TB_ANI_SalesHDR.Note3], \r\n            T.Note");
-            viewString.Append("4 AS [TB_ANI_SalesHDR.Note4], \r\n            T.Note5 AS [TB_ANI_SalesHDR.Note5], ");
-            viewString.Append("\r\n            T.Notes AS [TB_ANI_SalesHDR.Notes], \r\n            T.ShippingContac");
-            viewString.Append("tPerson AS [TB_ANI_SalesHDR.ShippingContactPerson], \r\n            T.ShippingAddr");
-            viewString.Append("ess1 AS [TB_ANI_SalesHDR.ShippingAddress1], \r\n            T.ShippingAddress2 AS ");
-            viewString.Append("[TB_ANI_SalesHDR.ShippingAddress2], \r\n            T.ShippingAddress3 AS [TB_ANI_");
-            viewString.Append("SalesHDR.ShippingAddress3], \r\n            T.FK_MVCountryID AS [TB_ANI_SalesHDR.F");
-            viewString.Append("K_MVCountryID], \r\n            T.ShippingRemarks AS [TB_ANI_SalesHDR.ShippingRema");
-            viewString.Append("rks], \r\n            T.ShippingPhoneNumber AS [TB_ANI_SalesHDR.ShippingPhoneNumbe");
-            viewString.Append("r], \r\n            T.FK_PaymentVoucherHDRID AS [TB_ANI_SalesHDR.FK_PaymentVoucher");
-            viewString.Append("HDRID], \r\n            T.Attachment1 AS [TB_ANI_SalesHDR.Attachment1], \r\n        ");
-            viewString.Append("    T.Attachment2 AS [TB_ANI_SalesHDR.Attachment2], \r\n            T.Attachment3 ");
-            viewString.Append("AS [TB_ANI_SalesHDR.Attachment3], \r\n            T.FinancialPeriodID AS [TB_ANI_S");
-            viewString.Append("alesHDR.FinancialPeriodID], \r\n            T.CashPaid AS [TB_ANI_SalesHDR.CashPai");
-            viewString.Append("d], \r\n            T.VANSalesVoucherNo AS [TB_ANI_SalesHDR.VANSalesVoucherNo], \r\n");
-            viewString.Append("            T.DataSyncVNo AS [TB_ANI_SalesHDR.DataSyncVNo], \r\n            T.FK_A");
-            viewString.Append("gentCommissionVoucherHDRID AS [TB_ANI_SalesHDR.FK_AgentCommissionVoucherHDRID], ");
-            viewString.Append("\r\n            T.FK_SalesmanCommissionVoucherHDRID AS [TB_ANI_SalesHDR.FK_Salesma");
-            viewString.Append("nCommissionVoucherHDRID], \r\n            T.RecordStatus AS [TB_ANI_SalesHDR.Recor");
-            viewString.Append("dStatus], \r\n            T.FK_AgentCommissionPaymentHDRID AS [TB_ANI_SalesHDR.FK_");
-            viewString.Append("AgentCommissionPaymentHDRID], \r\n            T.CashOrCredit AS [TB_ANI_SalesHDR.C");
-            viewString.Append("ashOrCredit], \r\n            T.PrintCount AS [TB_ANI_SalesHDR.PrintCount], \r\n    ");
-            viewString.Append("        T.Adjustment AS [TB_ANI_SalesHDR.Adjustment], \r\n            T.Roundoff A");
-            viewString.Append("S [TB_ANI_SalesHDR.Roundoff], \r\n            T.RoundNo AS [TB_ANI_SalesHDR.RoundN");
-            viewString.Append("o], \r\n            True AS _from0\r\n        FROM atACCContextEntities.SalesHDRs AS");
-            viewString.Append(" T\r\n    ) AS T1");
+            viewString.Append("R.RoundNo], T1.[TB_ANI_SalesHDR.FK_CardCommissionVoucherHDRID])\r\n    FROM (\r\n   ");
+            viewString.Append("     SELECT \r\n            T.id AS [TB_ANI_SalesHDR.id], \r\n            T.iVersion");
+            viewString.Append(" AS [TB_ANI_SalesHDR.iVersion], \r\n            T.cAction AS [TB_ANI_SalesHDR.cAct");
+            viewString.Append("ion], \r\n            T.CreatedDate AS [TB_ANI_SalesHDR.CreatedDate], \r\n          ");
+            viewString.Append("  T.ModifiedDate AS [TB_ANI_SalesHDR.ModifiedDate], \r\n            T.ContextID AS");
+            viewString.Append(" [TB_ANI_SalesHDR.ContextID], \r\n            T.LoginUserID AS [TB_ANI_SalesHDR.Lo");
+            viewString.Append("ginUserID], \r\n            T.LocationID AS [TB_ANI_SalesHDR.LocationID], \r\n      ");
+            viewString.Append("      T.VoucherNo AS [TB_ANI_SalesHDR.VoucherNo], \r\n            T.VoucherDate AS");
+            viewString.Append(" [TB_ANI_SalesHDR.VoucherDate], \r\n            T.FK_DepoBranchID AS [TB_ANI_Sales");
+            viewString.Append("HDR.FK_DepoBranchID], \r\n            T.FK_CashAccountID AS [TB_ANI_SalesHDR.FK_Ca");
+            viewString.Append("shAccountID], \r\n            T.FK_SalesAccountID AS [TB_ANI_SalesHDR.FK_SalesAcco");
+            viewString.Append("untID], \r\n            T.FK_CurrencyHdrID AS [TB_ANI_SalesHDR.FK_CurrencyHdrID], ");
+            viewString.Append("\r\n            T.ExRate AS [TB_ANI_SalesHDR.ExRate], \r\n            T.DueDays AS [");
+            viewString.Append("TB_ANI_SalesHDR.DueDays], \r\n            T.PartysName AS [TB_ANI_SalesHDR.PartysN");
+            viewString.Append("ame], \r\n            T.Remarks AS [TB_ANI_SalesHDR.Remarks], \r\n            T.Invo");
+            viewString.Append("iceDate AS [TB_ANI_SalesHDR.InvoiceDate], \r\n            T.FK_SalesType AS [TB_AN");
+            viewString.Append("I_SalesHDR.FK_SalesType], \r\n            T.FK_VoucherHdrID AS [TB_ANI_SalesHDR.FK");
+            viewString.Append("_VoucherHdrID], \r\n            T.Sanctioned AS [TB_ANI_SalesHDR.Sanctioned], \r\n  ");
+            viewString.Append("          T.AddnlDiscountPerc AS [TB_ANI_SalesHDR.AddnlDiscountPerc], \r\n        ");
+            viewString.Append("    T.AddnlDiscount AS [TB_ANI_SalesHDR.AddnlDiscount], \r\n            T.GrandTot");
+            viewString.Append("al AS [TB_ANI_SalesHDR.GrandTotal], \r\n            T.AddnlRoundoff AS [TB_ANI_Sal");
+            viewString.Append("esHDR.AddnlRoundoff], \r\n            T.Cancelled AS [TB_ANI_SalesHDR.Cancelled], ");
+            viewString.Append("\r\n            T.FK_SalesmanID AS [TB_ANI_SalesHDR.FK_SalesmanID], \r\n            ");
+            viewString.Append("T.FK_AgentID AS [TB_ANI_SalesHDR.FK_AgentID], \r\n            T.FK_DoctorID AS [TB");
+            viewString.Append("_ANI_SalesHDR.FK_DoctorID], \r\n            T.MobileNumber AS [TB_ANI_SalesHDR.Mob");
+            viewString.Append("ileNumber], \r\n            T.CardNumber AS [TB_ANI_SalesHDR.CardNumber], \r\n      ");
+            viewString.Append("      T.CashReceivedAmount AS [TB_ANI_SalesHDR.CashReceivedAmount], \r\n          ");
+            viewString.Append("  T.PartyBalance AS [TB_ANI_SalesHDR.PartyBalance], \r\n            T.DeliveryDate");
+            viewString.Append(" AS [TB_ANI_SalesHDR.DeliveryDate], \r\n            T.FK_StateCode AS [TB_ANI_Sale");
+            viewString.Append("sHDR.FK_StateCode], \r\n            T.Mode AS [TB_ANI_SalesHDR.Mode], \r\n          ");
+            viewString.Append("  T.Transport AS [TB_ANI_SalesHDR.Transport], \r\n            T.RRMRNO AS [TB_ANI_");
+            viewString.Append("SalesHDR.RRMRNO], \r\n            T.Cases AS [TB_ANI_SalesHDR.Cases], \r\n          ");
+            viewString.Append("  T.DocThru AS [TB_ANI_SalesHDR.DocThru], \r\n            T.Note1 AS [TB_ANI_Sales");
+            viewString.Append("HDR.Note1], \r\n            T.Note2 AS [TB_ANI_SalesHDR.Note2], \r\n            T.No");
+            viewString.Append("te3 AS [TB_ANI_SalesHDR.Note3], \r\n            T.Note4 AS [TB_ANI_SalesHDR.Note4]");
+            viewString.Append(", \r\n            T.Note5 AS [TB_ANI_SalesHDR.Note5], \r\n            T.Notes AS [TB");
+            viewString.Append("_ANI_SalesHDR.Notes], \r\n            T.ShippingContactPerson AS [TB_ANI_SalesHDR.");
+            viewString.Append("ShippingContactPerson], \r\n            T.ShippingAddress1 AS [TB_ANI_SalesHDR.Shi");
+            viewString.Append("ppingAddress1], \r\n            T.ShippingAddress2 AS [TB_ANI_SalesHDR.ShippingAdd");
+            viewString.Append("ress2], \r\n            T.ShippingAddress3 AS [TB_ANI_SalesHDR.ShippingAddress3], ");
+            viewString.Append("\r\n            T.FK_MVCountryID AS [TB_ANI_SalesHDR.FK_MVCountryID], \r\n          ");
+            viewString.Append("  T.ShippingRemarks AS [TB_ANI_SalesHDR.ShippingRemarks], \r\n            T.Shippi");
+            viewString.Append("ngPhoneNumber AS [TB_ANI_SalesHDR.ShippingPhoneNumber], \r\n            T.FK_Payme");
+            viewString.Append("ntVoucherHDRID AS [TB_ANI_SalesHDR.FK_PaymentVoucherHDRID], \r\n            T.Atta");
+            viewString.Append("chment1 AS [TB_ANI_SalesHDR.Attachment1], \r\n            T.Attachment2 AS [TB_ANI");
+            viewString.Append("_SalesHDR.Attachment2], \r\n            T.Attachment3 AS [TB_ANI_SalesHDR.Attachme");
+            viewString.Append("nt3], \r\n            T.FinancialPeriodID AS [TB_ANI_SalesHDR.FinancialPeriodID], ");
+            viewString.Append("\r\n            T.CashPaid AS [TB_ANI_SalesHDR.CashPaid], \r\n            T.VANSales");
+            viewString.Append("VoucherNo AS [TB_ANI_SalesHDR.VANSalesVoucherNo], \r\n            T.DataSyncVNo AS");
+            viewString.Append(" [TB_ANI_SalesHDR.DataSyncVNo], \r\n            T.FK_AgentCommissionVoucherHDRID A");
+            viewString.Append("S [TB_ANI_SalesHDR.FK_AgentCommissionVoucherHDRID], \r\n            T.FK_SalesmanC");
+            viewString.Append("ommissionVoucherHDRID AS [TB_ANI_SalesHDR.FK_SalesmanCommissionVoucherHDRID], \r\n");
+            viewString.Append("            T.RecordStatus AS [TB_ANI_SalesHDR.RecordStatus], \r\n            T.FK");
+            viewString.Append("_AgentCommissionPaymentHDRID AS [TB_ANI_SalesHDR.FK_AgentCommissionPaymentHDRID]");
+            viewString.Append(", \r\n            T.CashOrCredit AS [TB_ANI_SalesHDR.CashOrCredit], \r\n            ");
+            viewString.Append("T.PrintCount AS [TB_ANI_SalesHDR.PrintCount], \r\n            T.Adjustment AS [TB_");
+            viewString.Append("ANI_SalesHDR.Adjustment], \r\n            T.Roundoff AS [TB_ANI_SalesHDR.Roundoff]");
+            viewString.Append(", \r\n            T.RoundNo AS [TB_ANI_SalesHDR.RoundNo], \r\n            T.FK_CardC");
+            viewString.Append("ommissionVoucherHDRID AS [TB_ANI_SalesHDR.FK_CardCommissionVoucherHDRID], \r\n    ");
+            viewString.Append("        True AS _from0\r\n        FROM atACCContextEntities.SalesHDRs AS T\r\n    ) ");
+            viewString.Append("AS T1");
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCORModelStoreContainer.TB_ANI_SalesHDR", viewString.ToString());
         }
         
@@ -12440,7 +12490,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// </Summary>
         private System.Collections.Generic.KeyValuePair<string, string> GetView250()
         {
-            System.Text.StringBuilder viewString = new System.Text.StringBuilder(2781);
+            System.Text.StringBuilder viewString = new System.Text.StringBuilder(2890);
             viewString.Append("\r\n    SELECT VALUE -- Constructing TB_ANI_ContraVoucher\r\n        [atACCORModel.S");
             viewString.Append("tore.TB_ANI_ContraVoucher](T1.[TB_ANI_ContraVoucher.id], T1.[TB_ANI_ContraVouche");
             viewString.Append("r.iVersion], T1.[TB_ANI_ContraVoucher.cAction], T1.[TB_ANI_ContraVoucher.Created");
@@ -12454,28 +12504,30 @@ namespace Edm_EntityMappingGeneratedViews
             viewString.Append("er.FK_ToAccountID], T1.[TB_ANI_ContraVoucher.Amount], T1.[TB_ANI_ContraVoucher.F");
             viewString.Append("K_CashierID], T1.[TB_ANI_ContraVoucher.ExRate], T1.[TB_ANI_ContraVoucher.Instrum");
             viewString.Append("entNo], T1.[TB_ANI_ContraVoucher.InstrumentDate], T1.[TB_ANI_ContraVoucher.Remar");
-            viewString.Append("ks])\r\n    FROM (\r\n        SELECT \r\n            T.id AS [TB_ANI_ContraVoucher.id]");
-            viewString.Append(", \r\n            T.iVersion AS [TB_ANI_ContraVoucher.iVersion], \r\n            T.c");
-            viewString.Append("Action AS [TB_ANI_ContraVoucher.cAction], \r\n            T.CreatedDate AS [TB_ANI");
-            viewString.Append("_ContraVoucher.CreatedDate], \r\n            T.ModifiedDate AS [TB_ANI_ContraVouch");
-            viewString.Append("er.ModifiedDate], \r\n            T.ContextID AS [TB_ANI_ContraVoucher.ContextID],");
-            viewString.Append(" \r\n            T.LoginUserID AS [TB_ANI_ContraVoucher.LoginUserID], \r\n          ");
-            viewString.Append("  T.LocationID AS [TB_ANI_ContraVoucher.LocationID], \r\n            T.VoucherNo A");
-            viewString.Append("S [TB_ANI_ContraVoucher.VoucherNo], \r\n            T.VoucherDate AS [TB_ANI_Contr");
-            viewString.Append("aVoucher.VoucherDate], \r\n            T.FK_CurrencyHDRID AS [TB_ANI_ContraVoucher");
-            viewString.Append(".FK_CurrencyHDRID], \r\n            T.FinancialPeriodID AS [TB_ANI_ContraVoucher.F");
-            viewString.Append("inancialPeriodID], \r\n            T.FromLocationID AS [TB_ANI_ContraVoucher.FromL");
-            viewString.Append("ocationID], \r\n            T.ToLocationID AS [TB_ANI_ContraVoucher.ToLocationID],");
-            viewString.Append(" \r\n            T.FK_FromVoucherID AS [TB_ANI_ContraVoucher.FK_FromVoucherID], \r\n");
-            viewString.Append("            T.FK_ToVoucherID AS [TB_ANI_ContraVoucher.FK_ToVoucherID], \r\n       ");
-            viewString.Append("     T.FK_FromAccountID AS [TB_ANI_ContraVoucher.FK_FromAccountID], \r\n          ");
-            viewString.Append("  T.FK_ToAccountID AS [TB_ANI_ContraVoucher.FK_ToAccountID], \r\n            T.Amo");
-            viewString.Append("unt AS [TB_ANI_ContraVoucher.Amount], \r\n            T.FK_CashierID AS [TB_ANI_Co");
-            viewString.Append("ntraVoucher.FK_CashierID], \r\n            T.ExRate AS [TB_ANI_ContraVoucher.ExRat");
-            viewString.Append("e], \r\n            T.InstrumentNo AS [TB_ANI_ContraVoucher.InstrumentNo], \r\n     ");
-            viewString.Append("       T.InstrumentDate AS [TB_ANI_ContraVoucher.InstrumentDate], \r\n            ");
-            viewString.Append("T.Remarks AS [TB_ANI_ContraVoucher.Remarks], \r\n            True AS _from0\r\n     ");
-            viewString.Append("   FROM atACCContextEntities.ContraVouchers AS T\r\n    ) AS T1");
+            viewString.Append("ks], T1.[TB_ANI_ContraVoucher.RecordStatus])\r\n    FROM (\r\n        SELECT \r\n     ");
+            viewString.Append("       T.id AS [TB_ANI_ContraVoucher.id], \r\n            T.iVersion AS [TB_ANI_Co");
+            viewString.Append("ntraVoucher.iVersion], \r\n            T.cAction AS [TB_ANI_ContraVoucher.cAction]");
+            viewString.Append(", \r\n            T.CreatedDate AS [TB_ANI_ContraVoucher.CreatedDate], \r\n         ");
+            viewString.Append("   T.ModifiedDate AS [TB_ANI_ContraVoucher.ModifiedDate], \r\n            T.Contex");
+            viewString.Append("tID AS [TB_ANI_ContraVoucher.ContextID], \r\n            T.LoginUserID AS [TB_ANI_");
+            viewString.Append("ContraVoucher.LoginUserID], \r\n            T.LocationID AS [TB_ANI_ContraVoucher.");
+            viewString.Append("LocationID], \r\n            T.VoucherNo AS [TB_ANI_ContraVoucher.VoucherNo], \r\n  ");
+            viewString.Append("          T.VoucherDate AS [TB_ANI_ContraVoucher.VoucherDate], \r\n            T.F");
+            viewString.Append("K_CurrencyHDRID AS [TB_ANI_ContraVoucher.FK_CurrencyHDRID], \r\n            T.Fina");
+            viewString.Append("ncialPeriodID AS [TB_ANI_ContraVoucher.FinancialPeriodID], \r\n            T.FromL");
+            viewString.Append("ocationID AS [TB_ANI_ContraVoucher.FromLocationID], \r\n            T.ToLocationID");
+            viewString.Append(" AS [TB_ANI_ContraVoucher.ToLocationID], \r\n            T.FK_FromVoucherID AS [TB");
+            viewString.Append("_ANI_ContraVoucher.FK_FromVoucherID], \r\n            T.FK_ToVoucherID AS [TB_ANI_");
+            viewString.Append("ContraVoucher.FK_ToVoucherID], \r\n            T.FK_FromAccountID AS [TB_ANI_Contr");
+            viewString.Append("aVoucher.FK_FromAccountID], \r\n            T.FK_ToAccountID AS [TB_ANI_ContraVouc");
+            viewString.Append("her.FK_ToAccountID], \r\n            T.Amount AS [TB_ANI_ContraVoucher.Amount], \r\n");
+            viewString.Append("            T.FK_CashierID AS [TB_ANI_ContraVoucher.FK_CashierID], \r\n           ");
+            viewString.Append(" T.ExRate AS [TB_ANI_ContraVoucher.ExRate], \r\n            T.InstrumentNo AS [TB_");
+            viewString.Append("ANI_ContraVoucher.InstrumentNo], \r\n            T.InstrumentDate AS [TB_ANI_Contr");
+            viewString.Append("aVoucher.InstrumentDate], \r\n            T.Remarks AS [TB_ANI_ContraVoucher.Remar");
+            viewString.Append("ks], \r\n            T.RecordStatus AS [TB_ANI_ContraVoucher.RecordStatus], \r\n    ");
+            viewString.Append("        True AS _from0\r\n        FROM atACCContextEntities.ContraVouchers AS T\r\n ");
+            viewString.Append("   ) AS T1");
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCORModelStoreContainer.TB_ANI_ContraVoucher", viewString.ToString());
         }
         
@@ -14176,9 +14228,41 @@ namespace Edm_EntityMappingGeneratedViews
         }
         
         /// <Summary>
-        /// return view for atACCContextEntities.MasterTypes
+        /// return view for atACCORModelStoreContainer.TB_ADM_PartyDocumentDTL
         /// </Summary>
         private System.Collections.Generic.KeyValuePair<string, string> GetView295()
+        {
+            return new System.Collections.Generic.KeyValuePair<string, string>("atACCORModelStoreContainer.TB_ADM_PartyDocumentDTL", "\r\n    SELECT VALUE -- Constructing TB_ADM_PartyDocumentDTL\r\n        [atACCORModel" +
+                    ".Store.TB_ADM_PartyDocumentDTL](T1.[TB_ADM_PartyDocumentDTL.id], T1.[TB_ADM_Part" +
+                    "yDocumentDTL.iVersion], T1.[TB_ADM_PartyDocumentDTL.cAction], T1.[TB_ADM_PartyDo" +
+                    "cumentDTL.CreatedDate], T1.[TB_ADM_PartyDocumentDTL.ModifiedDate], T1.[TB_ADM_Pa" +
+                    "rtyDocumentDTL.ContextID], T1.[TB_ADM_PartyDocumentDTL.LoginUserID], T1.[TB_ADM_" +
+                    "PartyDocumentDTL.LocationID], T1.[TB_ADM_PartyDocumentDTL.FK_PartyID], T1.[TB_AD" +
+                    "M_PartyDocumentDTL.DocumentName], T1.[TB_ADM_PartyDocumentDTL.DocumentNo], T1.[T" +
+                    "B_ADM_PartyDocumentDTL.Description], T1.[TB_ADM_PartyDocumentDTL.IssueDate], T1." +
+                    "[TB_ADM_PartyDocumentDTL.ExpiryDate], T1.[TB_ADM_PartyDocumentDTL.Attachment], T" +
+                    "1.[TB_ADM_PartyDocumentDTL.Remarks])\r\n    FROM (\r\n        SELECT \r\n            T" +
+                    ".id AS [TB_ADM_PartyDocumentDTL.id], \r\n            T.iVersion AS [TB_ADM_PartyDo" +
+                    "cumentDTL.iVersion], \r\n            T.cAction AS [TB_ADM_PartyDocumentDTL.cAction" +
+                    "], \r\n            T.CreatedDate AS [TB_ADM_PartyDocumentDTL.CreatedDate], \r\n     " +
+                    "       T.ModifiedDate AS [TB_ADM_PartyDocumentDTL.ModifiedDate], \r\n            T" +
+                    ".ContextID AS [TB_ADM_PartyDocumentDTL.ContextID], \r\n            T.LoginUserID A" +
+                    "S [TB_ADM_PartyDocumentDTL.LoginUserID], \r\n            T.LocationID AS [TB_ADM_P" +
+                    "artyDocumentDTL.LocationID], \r\n            T.FK_PartyID AS [TB_ADM_PartyDocument" +
+                    "DTL.FK_PartyID], \r\n            T.DocumentName AS [TB_ADM_PartyDocumentDTL.Docume" +
+                    "ntName], \r\n            T.DocumentNo AS [TB_ADM_PartyDocumentDTL.DocumentNo], \r\n " +
+                    "           T.Description AS [TB_ADM_PartyDocumentDTL.Description], \r\n           " +
+                    " T.IssueDate AS [TB_ADM_PartyDocumentDTL.IssueDate], \r\n            T.ExpiryDate " +
+                    "AS [TB_ADM_PartyDocumentDTL.ExpiryDate], \r\n            T.Attachment AS [TB_ADM_P" +
+                    "artyDocumentDTL.Attachment], \r\n            T.Remarks AS [TB_ADM_PartyDocumentDTL" +
+                    ".Remarks], \r\n            True AS _from0\r\n        FROM atACCContextEntities.Party" +
+                    "DocumentDTLs AS T\r\n    ) AS T1");
+        }
+        
+        /// <Summary>
+        /// return view for atACCContextEntities.MasterTypes
+        /// </Summary>
+        private System.Collections.Generic.KeyValuePair<string, string> GetView296()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.MasterTypes", @"
     SELECT VALUE -- Constructing MasterTypes
@@ -14200,11 +14284,11 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.MasterValues
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView296()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView297()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.MasterValues", @"
     SELECT VALUE -- Constructing MasterValues
-        [atACCORModel.MasterValue](T1.MasterValue_id, T1.MasterValue_ContextID, T1.MasterValue_LoginUserID, T1.MasterValue_LocationID, T1.MasterValue_Name, T1.MasterValue_Description, T1.MasterValue_isUserDefined, T1.[MasterValue.FK_MasterTypeID], T1.MasterValue_ArabicName)
+        [atACCORModel.MasterValue](T1.MasterValue_id, T1.MasterValue_ContextID, T1.MasterValue_LoginUserID, T1.MasterValue_LocationID, T1.MasterValue_Name, T1.MasterValue_Description, T1.MasterValue_isUserDefined, T1.[MasterValue.FK_MasterTypeID], T1.MasterValue_ArabicName, T1.MasterValue_Value)
     FROM (
         SELECT 
             T.id AS MasterValue_id, 
@@ -14216,6 +14300,7 @@ namespace Edm_EntityMappingGeneratedViews
             T.isUserDefined AS MasterValue_isUserDefined, 
             T.FK_MasterTypeID AS [MasterValue.FK_MasterTypeID], 
             T.ArabicName AS MasterValue_ArabicName, 
+            T.[Value] AS MasterValue_Value, 
             True AS _from0
         FROM atACCORModelStoreContainer.TB_ADM_MasterValue AS T
     ) AS T1");
@@ -14224,7 +14309,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.FinanPeriods
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView297()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView298()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.FinanPeriods", @"
     SELECT VALUE -- Constructing FinanPeriods
@@ -14248,7 +14333,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.FinanPeriodDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView298()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView299()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.FinanPeriodDTLs", @"
     SELECT VALUE -- Constructing FinanPeriodDTLs
@@ -14270,7 +14355,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.AccountLedgers
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView299()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView300()
         {
             System.Text.StringBuilder viewString = new System.Text.StringBuilder(2049);
             viewString.Append("\r\n    SELECT VALUE -- Constructing AccountLedgers\r\n        [atACCORModel.Account");
@@ -14305,7 +14390,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.Suppliers
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView300()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView301()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.Suppliers", @"
     SELECT VALUE -- Constructing Suppliers
@@ -14334,7 +14419,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.Parties
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView301()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView302()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.Parties", @"
     SELECT VALUE -- Constructing Parties
@@ -14363,7 +14448,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.AccountGroups
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView302()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView303()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.AccountGroups", @"
     SELECT VALUE -- Constructing AccountGroups
@@ -14389,7 +14474,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.Products
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView303()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView304()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.Products", "\r\n    SELECT VALUE -- Constructing Products\r\n        [atACCORModel.Product](T1.Pr" +
                     "oduct_id, T1.Product_iVersion, T1.Product_cAction, T1.Product_CreatedDate, T1.Pr" +
@@ -14419,7 +14504,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.ProductBatches
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView304()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView305()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.ProductBatches", @"
     SELECT VALUE -- Constructing ProductBatches
@@ -14448,7 +14533,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.ProductSlabs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView305()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView306()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.ProductSlabs", @"
     SELECT VALUE -- Constructing ProductSlabs
@@ -14475,7 +14560,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.ProductUnits
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView306()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView307()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.ProductUnits", @"
     SELECT VALUE -- Constructing ProductUnits
@@ -14504,7 +14589,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.Slabs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView307()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView308()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.Slabs", "\r\n    SELECT VALUE -- Constructing Slabs\r\n        [atACCORModel.Slab](T1.Slab_id," +
                     " T1.Slab_iVersion, T1.Slab_cAction, T1.Slab_CreatedDate, T1.Slab_ModifiedDate, T" +
@@ -14533,7 +14618,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.ProductSupplierMappings
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView308()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView309()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.ProductSupplierMappings", @"
     SELECT VALUE -- Constructing ProductSupplierMappings
@@ -14558,7 +14643,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.CurrencyDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView309()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView310()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.CurrencyDTLs", @"
     SELECT VALUE -- Constructing CurrencyDTLs
@@ -14584,7 +14669,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.CurrencyHDRs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView310()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView311()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.CurrencyHDRs", "\r\n    SELECT VALUE -- Constructing CurrencyHDRs\r\n        [atACCORModel.CurrencyHD" +
                     "R](T1.CurrencyHDR_id, T1.CurrencyHDR_iVersion, T1.CurrencyHDR_cAction, T1.Curren" +
@@ -14610,7 +14695,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.OpeningBalanceDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView311()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView312()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.OpeningBalanceDTLs", "\r\n    SELECT VALUE -- Constructing OpeningBalanceDTLs\r\n        [atACCORModel.Open" +
                     "ingBalanceDTL](T1.OpeningBalanceDTL_id, T1.OpeningBalanceDTL_iVersion, T1.Openin" +
@@ -14639,7 +14724,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.OpeningBalanceHDRs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView312()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView313()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.OpeningBalanceHDRs", "\r\n    SELECT VALUE -- Constructing OpeningBalanceHDRs\r\n        [atACCORModel.Open" +
                     "ingBalanceHDR](T1.OpeningBalanceHDR_id, T1.OpeningBalanceHDR_iVersion, T1.Openin" +
@@ -14647,26 +14732,27 @@ namespace Edm_EntityMappingGeneratedViews
                     "fiedDate, T1.OpeningBalanceHDR_ContextID, T1.OpeningBalanceHDR_LoginUserID, T1.O" +
                     "peningBalanceHDR_LocationID, T1.OpeningBalanceHDR_VoucherNo, T1.OpeningBalanceHD" +
                     "R_VoucherDate, T1.OpeningBalanceHDR_Sanctioned, T1.[OpeningBalanceHDR.FK_Voucher" +
-                    "HDRID], T1.OpeningBalanceHDR_Cancelled, T1.OpeningBalanceHDR_FinancialPeriodID)\r" +
-                    "\n    FROM (\r\n        SELECT \r\n            T.id AS OpeningBalanceHDR_id, \r\n      " +
-                    "      T.iVersion AS OpeningBalanceHDR_iVersion, \r\n            T.cAction AS Openi" +
-                    "ngBalanceHDR_cAction, \r\n            T.CreatedDate AS OpeningBalanceHDR_CreatedDa" +
-                    "te, \r\n            T.ModifiedDate AS OpeningBalanceHDR_ModifiedDate, \r\n          " +
-                    "  T.ContextID AS OpeningBalanceHDR_ContextID, \r\n            T.LoginUserID AS Ope" +
-                    "ningBalanceHDR_LoginUserID, \r\n            T.LocationID AS OpeningBalanceHDR_Loca" +
-                    "tionID, \r\n            T.VoucherNo AS OpeningBalanceHDR_VoucherNo, \r\n            " +
-                    "T.VoucherDate AS OpeningBalanceHDR_VoucherDate, \r\n            T.Sanctioned AS Op" +
-                    "eningBalanceHDR_Sanctioned, \r\n            T.FK_VoucherHDRID AS [OpeningBalanceHD" +
-                    "R.FK_VoucherHDRID], \r\n            T.Cancelled AS OpeningBalanceHDR_Cancelled, \r\n" +
-                    "            T.FinancialPeriodID AS OpeningBalanceHDR_FinancialPeriodID, \r\n      " +
-                    "      True AS _from0\r\n        FROM atACCORModelStoreContainer.TB_ANI_OpeningBala" +
-                    "nceHDR AS T\r\n    ) AS T1");
+                    "HDRID], T1.OpeningBalanceHDR_Cancelled, T1.OpeningBalanceHDR_FinancialPeriodID, " +
+                    "T1.OpeningBalanceHDR_RecordStatus)\r\n    FROM (\r\n        SELECT \r\n            T.i" +
+                    "d AS OpeningBalanceHDR_id, \r\n            T.iVersion AS OpeningBalanceHDR_iVersio" +
+                    "n, \r\n            T.cAction AS OpeningBalanceHDR_cAction, \r\n            T.Created" +
+                    "Date AS OpeningBalanceHDR_CreatedDate, \r\n            T.ModifiedDate AS OpeningBa" +
+                    "lanceHDR_ModifiedDate, \r\n            T.ContextID AS OpeningBalanceHDR_ContextID," +
+                    " \r\n            T.LoginUserID AS OpeningBalanceHDR_LoginUserID, \r\n            T.L" +
+                    "ocationID AS OpeningBalanceHDR_LocationID, \r\n            T.VoucherNo AS OpeningB" +
+                    "alanceHDR_VoucherNo, \r\n            T.VoucherDate AS OpeningBalanceHDR_VoucherDat" +
+                    "e, \r\n            T.Sanctioned AS OpeningBalanceHDR_Sanctioned, \r\n            T.F" +
+                    "K_VoucherHDRID AS [OpeningBalanceHDR.FK_VoucherHDRID], \r\n            T.Cancelled" +
+                    " AS OpeningBalanceHDR_Cancelled, \r\n            T.FinancialPeriodID AS OpeningBal" +
+                    "anceHDR_FinancialPeriodID, \r\n            T.RecordStatus AS OpeningBalanceHDR_Rec" +
+                    "ordStatus, \r\n            True AS _from0\r\n        FROM atACCORModelStoreContainer" +
+                    ".TB_ANI_OpeningBalanceHDR AS T\r\n    ) AS T1");
         }
         
         /// <Summary>
         /// return view for atACCContextEntities.Companies
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView313()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView314()
         {
             System.Text.StringBuilder viewString = new System.Text.StringBuilder(3315);
             viewString.Append("\r\n    SELECT VALUE -- Constructing Companies\r\n        [atACCORModel.Company](T1.");
@@ -14717,7 +14803,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.LoginUsers
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView314()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView315()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.LoginUsers", "\r\n    SELECT VALUE -- Constructing LoginUsers\r\n        [atACCORModel.LoginUser](T" +
                     "1.LoginUser_id, T1.LoginUser_iVersion, T1.LoginUser_cAction, T1.LoginUser_Create" +
@@ -14744,7 +14830,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.UserRoles
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView315()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView316()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.UserRoles", @"
     SELECT VALUE -- Constructing UserRoles
@@ -14769,7 +14855,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.JournalEntryDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView316()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView317()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.JournalEntryDTLs", "\r\n    SELECT VALUE -- Constructing JournalEntryDTLs\r\n        [atACCORModel.Journa" +
                     "lEntryDTL](T1.JournalEntryDTL_id, T1.JournalEntryDTL_iVersion, T1.JournalEntryDT" +
@@ -14795,7 +14881,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.JournalEntryHDRs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView317()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView318()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.JournalEntryHDRs", "\r\n    SELECT VALUE -- Constructing JournalEntryHDRs\r\n        [atACCORModel.Journa" +
                     "lEntryHDR](T1.JournalEntryHDR_id, T1.JournalEntryHDR_iVersion, T1.JournalEntryHD" +
@@ -14804,27 +14890,29 @@ namespace Edm_EntityMappingGeneratedViews
                     "ationID, T1.JournalEntryHDR_VoucherNo, T1.JournalEntryHDR_VoucherDate, T1.[Journ" +
                     "alEntryHDR.FK_CurrencyHdrID], T1.JournalEntryHDR_ExRate, T1.JournalEntryHDR_Sanc" +
                     "tioned, T1.[JournalEntryHDR.FK_VoucherHDRID], T1.JournalEntryHDR_Remarks, T1.Jou" +
-                    "rnalEntryHDR_Cancelled, T1.JournalEntryHDR_FinancialPeriodID)\r\n    FROM (\r\n     " +
-                    "   SELECT \r\n            T.id AS JournalEntryHDR_id, \r\n            T.iVersion AS " +
-                    "JournalEntryHDR_iVersion, \r\n            T.cAction AS JournalEntryHDR_cAction, \r\n" +
-                    "            T.CreatedDate AS JournalEntryHDR_CreatedDate, \r\n            T.Modifi" +
-                    "edDate AS JournalEntryHDR_ModifiedDate, \r\n            T.ContextID AS JournalEntr" +
-                    "yHDR_ContextID, \r\n            T.LoginUserID AS JournalEntryHDR_LoginUserID, \r\n  " +
-                    "          T.LocationID AS JournalEntryHDR_LocationID, \r\n            T.VoucherNo " +
-                    "AS JournalEntryHDR_VoucherNo, \r\n            T.VoucherDate AS JournalEntryHDR_Vou" +
-                    "cherDate, \r\n            T.FK_CurrencyHdrID AS [JournalEntryHDR.FK_CurrencyHdrID]" +
-                    ", \r\n            T.ExRate AS JournalEntryHDR_ExRate, \r\n            T.Sanctioned A" +
-                    "S JournalEntryHDR_Sanctioned, \r\n            T.FK_VoucherHDRID AS [JournalEntryHD" +
-                    "R.FK_VoucherHDRID], \r\n            T.Remarks AS JournalEntryHDR_Remarks, \r\n      " +
-                    "      T.Cancelled AS JournalEntryHDR_Cancelled, \r\n            T.FinancialPeriodI" +
-                    "D AS JournalEntryHDR_FinancialPeriodID, \r\n            True AS _from0\r\n        FR" +
-                    "OM atACCORModelStoreContainer.TB_ANI_JournalEntryHDR AS T\r\n    ) AS T1");
+                    "rnalEntryHDR_Cancelled, T1.JournalEntryHDR_FinancialPeriodID, T1.JournalEntryHDR" +
+                    "_RecordStatus)\r\n    FROM (\r\n        SELECT \r\n            T.id AS JournalEntryHDR" +
+                    "_id, \r\n            T.iVersion AS JournalEntryHDR_iVersion, \r\n            T.cActi" +
+                    "on AS JournalEntryHDR_cAction, \r\n            T.CreatedDate AS JournalEntryHDR_Cr" +
+                    "eatedDate, \r\n            T.ModifiedDate AS JournalEntryHDR_ModifiedDate, \r\n     " +
+                    "       T.ContextID AS JournalEntryHDR_ContextID, \r\n            T.LoginUserID AS " +
+                    "JournalEntryHDR_LoginUserID, \r\n            T.LocationID AS JournalEntryHDR_Locat" +
+                    "ionID, \r\n            T.VoucherNo AS JournalEntryHDR_VoucherNo, \r\n            T.V" +
+                    "oucherDate AS JournalEntryHDR_VoucherDate, \r\n            T.FK_CurrencyHdrID AS [" +
+                    "JournalEntryHDR.FK_CurrencyHdrID], \r\n            T.ExRate AS JournalEntryHDR_ExR" +
+                    "ate, \r\n            T.Sanctioned AS JournalEntryHDR_Sanctioned, \r\n            T.F" +
+                    "K_VoucherHDRID AS [JournalEntryHDR.FK_VoucherHDRID], \r\n            T.Remarks AS " +
+                    "JournalEntryHDR_Remarks, \r\n            T.Cancelled AS JournalEntryHDR_Cancelled," +
+                    " \r\n            T.FinancialPeriodID AS JournalEntryHDR_FinancialPeriodID, \r\n     " +
+                    "       T.RecordStatus AS JournalEntryHDR_RecordStatus, \r\n            True AS _fr" +
+                    "om0\r\n        FROM atACCORModelStoreContainer.TB_ANI_JournalEntryHDR AS T\r\n    ) " +
+                    "AS T1");
         }
         
         /// <Summary>
         /// return view for atACCContextEntities.PartyDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView318()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView319()
         {
             System.Text.StringBuilder viewString = new System.Text.StringBuilder(6322);
             viewString.Append("\r\n    SELECT VALUE -- Constructing PartyDTLs\r\n        [atACCORModel.PartyDTL](T1");
@@ -14913,7 +15001,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.SupplierDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView319()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView320()
         {
             System.Text.StringBuilder viewString = new System.Text.StringBuilder(4031);
             viewString.Append("\r\n    SELECT VALUE -- Constructing SupplierDTLs\r\n        [atACCORModel.SupplierD");
@@ -14973,7 +15061,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.ANIDecimalSettings
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView320()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView321()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.ANIDecimalSettings", @"
     SELECT VALUE -- Constructing ANIDecimalSettings
@@ -14991,7 +15079,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.ProductRates
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView321()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView322()
         {
             System.Text.StringBuilder viewString = new System.Text.StringBuilder(2498);
             viewString.Append("\r\n    SELECT VALUE -- Constructing ProductRates\r\n        [atACCORModel.ProductRa");
@@ -15032,9 +15120,9 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.EmployeeDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView322()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView323()
         {
-            System.Text.StringBuilder viewString = new System.Text.StringBuilder(2359);
+            System.Text.StringBuilder viewString = new System.Text.StringBuilder(2443);
             viewString.Append("\r\n    SELECT VALUE -- Constructing EmployeeDTLs\r\n        [atACCORModel.EmployeeD");
             viewString.Append("TL](T1.EmployeeDTL_id, T1.EmployeeDTL_iVersion, T1.EmployeeDTL_cAction, T1.Emplo");
             viewString.Append("yeeDTL_CreatedDate, T1.EmployeeDTL_ModifiedDate, T1.EmployeeDTL_ContextID, T1.Em");
@@ -15044,34 +15132,35 @@ namespace Edm_EntityMappingGeneratedViews
             viewString.Append("eeDTL_Mobile, T1.EmployeeDTL_Email, T1.EmployeeDTL_State, T1.[EmployeeDTL.FK_Cou");
             viewString.Append("ntryID], T1.EmployeeDTL_EmployeeImage, T1.[EmployeeDTL.FK_Gender], T1.EmployeeDT");
             viewString.Append("L_DateofBirth, T1.EmployeeDTL_Religion, T1.[EmployeeDTL.FK_BloodGroup], T1.[Empl");
-            viewString.Append("oyeeDTL.FK_MaritalStatus], T1.EmployeeDTL_FatherName, T1.EmployeeDTL_SpouseName)");
-            viewString.Append("\r\n    FROM (\r\n        SELECT \r\n            T.id AS EmployeeDTL_id, \r\n           ");
-            viewString.Append(" T.iVersion AS EmployeeDTL_iVersion, \r\n            T.cAction AS EmployeeDTL_cAct");
-            viewString.Append("ion, \r\n            T.CreatedDate AS EmployeeDTL_CreatedDate, \r\n            T.Mod");
-            viewString.Append("ifiedDate AS EmployeeDTL_ModifiedDate, \r\n            T.ContextID AS EmployeeDTL_");
-            viewString.Append("ContextID, \r\n            T.LoginUserID AS EmployeeDTL_LoginUserID, \r\n           ");
-            viewString.Append(" T.LocationID AS EmployeeDTL_LocationID, \r\n            T.FK_EmployeeID AS [Emplo");
-            viewString.Append("yeeDTL.FK_EmployeeID], \r\n            T.Address1 AS EmployeeDTL_Address1, \r\n     ");
-            viewString.Append("       T.Address2 AS EmployeeDTL_Address2, \r\n            T.Address3 AS EmployeeD");
-            viewString.Append("TL_Address3, \r\n            T.City AS EmployeeDTL_City, \r\n            T.PostalCod");
-            viewString.Append("e AS EmployeeDTL_PostalCode, \r\n            T.Telephone AS EmployeeDTL_Telephone,");
-            viewString.Append(" \r\n            T.Mobile AS EmployeeDTL_Mobile, \r\n            T.Email AS Employee");
-            viewString.Append("DTL_Email, \r\n            T.State AS EmployeeDTL_State, \r\n            T.FK_Countr");
-            viewString.Append("yID AS [EmployeeDTL.FK_CountryID], \r\n            T.EmployeeImage AS EmployeeDTL_");
-            viewString.Append("EmployeeImage, \r\n            T.FK_Gender AS [EmployeeDTL.FK_Gender], \r\n         ");
-            viewString.Append("   T.DateofBirth AS EmployeeDTL_DateofBirth, \r\n            T.Religion AS Employe");
-            viewString.Append("eDTL_Religion, \r\n            T.FK_BloodGroup AS [EmployeeDTL.FK_BloodGroup], \r\n ");
-            viewString.Append("           T.FK_MaritalStatus AS [EmployeeDTL.FK_MaritalStatus], \r\n            T");
-            viewString.Append(".FatherName AS EmployeeDTL_FatherName, \r\n            T.SpouseName AS EmployeeDTL");
-            viewString.Append("_SpouseName, \r\n            True AS _from0\r\n        FROM atACCORModelStoreContain");
-            viewString.Append("er.TB_ADM_EmployeeDTL AS T\r\n    ) AS T1");
+            viewString.Append("oyeeDTL.FK_MaritalStatus], T1.EmployeeDTL_FatherName, T1.EmployeeDTL_SpouseName,");
+            viewString.Append(" T1.EmployeeDTL_CreditLimit)\r\n    FROM (\r\n        SELECT \r\n            T.id AS E");
+            viewString.Append("mployeeDTL_id, \r\n            T.iVersion AS EmployeeDTL_iVersion, \r\n            T");
+            viewString.Append(".cAction AS EmployeeDTL_cAction, \r\n            T.CreatedDate AS EmployeeDTL_Crea");
+            viewString.Append("tedDate, \r\n            T.ModifiedDate AS EmployeeDTL_ModifiedDate, \r\n           ");
+            viewString.Append(" T.ContextID AS EmployeeDTL_ContextID, \r\n            T.LoginUserID AS EmployeeDT");
+            viewString.Append("L_LoginUserID, \r\n            T.LocationID AS EmployeeDTL_LocationID, \r\n         ");
+            viewString.Append("   T.FK_EmployeeID AS [EmployeeDTL.FK_EmployeeID], \r\n            T.Address1 AS E");
+            viewString.Append("mployeeDTL_Address1, \r\n            T.Address2 AS EmployeeDTL_Address2, \r\n       ");
+            viewString.Append("     T.Address3 AS EmployeeDTL_Address3, \r\n            T.City AS EmployeeDTL_Cit");
+            viewString.Append("y, \r\n            T.PostalCode AS EmployeeDTL_PostalCode, \r\n            T.Telepho");
+            viewString.Append("ne AS EmployeeDTL_Telephone, \r\n            T.Mobile AS EmployeeDTL_Mobile, \r\n   ");
+            viewString.Append("         T.Email AS EmployeeDTL_Email, \r\n            T.State AS EmployeeDTL_Stat");
+            viewString.Append("e, \r\n            T.FK_CountryID AS [EmployeeDTL.FK_CountryID], \r\n            T.E");
+            viewString.Append("mployeeImage AS EmployeeDTL_EmployeeImage, \r\n            T.FK_Gender AS [Employe");
+            viewString.Append("eDTL.FK_Gender], \r\n            T.DateofBirth AS EmployeeDTL_DateofBirth, \r\n     ");
+            viewString.Append("       T.Religion AS EmployeeDTL_Religion, \r\n            T.FK_BloodGroup AS [Emp");
+            viewString.Append("loyeeDTL.FK_BloodGroup], \r\n            T.FK_MaritalStatus AS [EmployeeDTL.FK_Mar");
+            viewString.Append("italStatus], \r\n            T.FatherName AS EmployeeDTL_FatherName, \r\n           ");
+            viewString.Append(" T.SpouseName AS EmployeeDTL_SpouseName, \r\n            T.CreditLimit AS Employee");
+            viewString.Append("DTL_CreditLimit, \r\n            True AS _from0\r\n        FROM atACCORModelStoreCon");
+            viewString.Append("tainer.TB_ADM_EmployeeDTL AS T\r\n    ) AS T1");
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.EmployeeDTLs", viewString.ToString());
         }
         
         /// <Summary>
         /// return view for atACCContextEntities.Manufacturers
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView323()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView324()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.Manufacturers", "\r\n    SELECT VALUE -- Constructing Manufacturers\r\n        [atACCORModel.Manufactu" +
                     "rer](T1.Manufacturer_id, T1.Manufacturer_iVersion, T1.Manufacturer_cAction, T1.M" +
@@ -15099,7 +15188,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.MultiRates
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView324()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView325()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.MultiRates", @"
     SELECT VALUE -- Constructing MultiRates
@@ -15125,7 +15214,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.PurchaseHDRs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView325()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView326()
         {
             System.Text.StringBuilder viewString = new System.Text.StringBuilder(4341);
             viewString.Append("\r\n    SELECT VALUE -- Constructing PurchaseHDRs\r\n        [atACCORModel.PurchaseH");
@@ -15189,7 +15278,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.PurchaseAdjustments
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView326()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView327()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.PurchaseAdjustments", @"
     SELECT VALUE -- Constructing PurchaseAdjustments
@@ -15216,7 +15305,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.PurchaseAnalysisDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView327()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView328()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.PurchaseAnalysisDTLs", "\r\n    SELECT VALUE -- Constructing PurchaseAnalysisDTLs\r\n        [atACCORModel.Pu" +
                     "rchaseAnalysisDTL](T1.PurchaseAnalysisDTL_id, T1.PurchaseAnalysisDTL_iVersion, T" +
@@ -15243,7 +15332,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.VoucherDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView328()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView329()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.VoucherDTLs", "\r\n    SELECT VALUE -- Constructing VoucherDTLs\r\n        [atACCORModel.VoucherDTL]" +
                     "(T1.VoucherDTL_id, T1.VoucherDTL_iVersion, T1.VoucherDTL_cAction, T1.VoucherDTL_" +
@@ -15276,7 +15365,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.SlabAccountSettings
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView329()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView330()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.SlabAccountSettings", @"
     SELECT VALUE -- Constructing SlabAccountSettings
@@ -15302,7 +15391,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.PurchaseOrderAdjustments
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView330()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView331()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.PurchaseOrderAdjustments", "\r\n    SELECT VALUE -- Constructing PurchaseOrderAdjustments\r\n        [atACCORMode" +
                     "l.PurchaseOrderAdjustment](T1.PurchaseOrderAdjustment_id, T1.PurchaseOrderAdjust" +
@@ -15329,7 +15418,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.PurchaseOrderAnalysisDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView331()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView332()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.PurchaseOrderAnalysisDTLs", "\r\n    SELECT VALUE -- Constructing PurchaseOrderAnalysisDTLs\r\n        [atACCORMod" +
                     "el.PurchaseOrderAnalysisDTL](T1.PurchaseOrderAnalysisDTL_id, T1.PurchaseOrderAna" +
@@ -15358,7 +15447,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.PurchaseOrderDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView332()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView333()
         {
             System.Text.StringBuilder viewString = new System.Text.StringBuilder(5617);
             viewString.Append("\r\n    SELECT VALUE -- Constructing PurchaseOrderDTLs\r\n        [atACCORModel.Purc");
@@ -15438,9 +15527,9 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.PurchaseOrderHDRs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView333()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView334()
         {
-            System.Text.StringBuilder viewString = new System.Text.StringBuilder(4574);
+            System.Text.StringBuilder viewString = new System.Text.StringBuilder(4671);
             viewString.Append("\r\n    SELECT VALUE -- Constructing PurchaseOrderHDRs\r\n        [atACCORModel.Purc");
             viewString.Append("haseOrderHDR](T1.PurchaseOrderHDR_id, T1.PurchaseOrderHDR_iVersion, T1.PurchaseO");
             viewString.Append("rderHDR_cAction, T1.PurchaseOrderHDR_CreatedDate, T1.PurchaseOrderHDR_ModifiedDa");
@@ -15461,51 +15550,52 @@ namespace Edm_EntityMappingGeneratedViews
             viewString.Append("ent1, T1.PurchaseOrderHDR_Attachment2, T1.PurchaseOrderHDR_Attachment3, T1.[Purc");
             viewString.Append("haseOrderHDR.FK_SalesOrderHDRID], T1.PurchaseOrderHDR_FinancialPeriodID, T1.[Pur");
             viewString.Append("chaseOrderHDR.FK_AgentID], T1.PurchaseOrderHDR_SanctioningLevel, T1.PurchaseOrde");
-            viewString.Append("rHDR_SanctioningStatus)\r\n    FROM (\r\n        SELECT \r\n            T.id AS Purcha");
-            viewString.Append("seOrderHDR_id, \r\n            T.iVersion AS PurchaseOrderHDR_iVersion, \r\n        ");
-            viewString.Append("    T.cAction AS PurchaseOrderHDR_cAction, \r\n            T.CreatedDate AS Purcha");
-            viewString.Append("seOrderHDR_CreatedDate, \r\n            T.ModifiedDate AS PurchaseOrderHDR_Modifie");
-            viewString.Append("dDate, \r\n            T.ContextID AS PurchaseOrderHDR_ContextID, \r\n            T.");
-            viewString.Append("LoginUserID AS PurchaseOrderHDR_LoginUserID, \r\n            T.LocationID AS Purch");
-            viewString.Append("aseOrderHDR_LocationID, \r\n            T.VoucherNo AS PurchaseOrderHDR_VoucherNo,");
-            viewString.Append(" \r\n            T.VoucherDate AS PurchaseOrderHDR_VoucherDate, \r\n            T.FK");
-            viewString.Append("_DepoBranchID AS [PurchaseOrderHDR.FK_DepoBranchID], \r\n            T.FK_CashAcco");
-            viewString.Append("untID AS [PurchaseOrderHDR.FK_CashAccountID], \r\n            T.FK_PurchaseAccount");
-            viewString.Append("ID AS [PurchaseOrderHDR.FK_PurchaseAccountID], \r\n            T.FK_CurrencyHdrID ");
-            viewString.Append("AS [PurchaseOrderHDR.FK_CurrencyHdrID], \r\n            T.ExRate AS PurchaseOrderH");
-            viewString.Append("DR_ExRate, \r\n            T.DueDays AS PurchaseOrderHDR_DueDays, \r\n            T.");
-            viewString.Append("PartysName AS PurchaseOrderHDR_PartysName, \r\n            T.PartysVno AS Purchase");
-            viewString.Append("OrderHDR_PartysVno, \r\n            T.Remarks AS PurchaseOrderHDR_Remarks, \r\n     ");
-            viewString.Append("       T.InvoiceDate AS PurchaseOrderHDR_InvoiceDate, \r\n            T.Mode AS Pu");
-            viewString.Append("rchaseOrderHDR_Mode, \r\n            T.Transport AS PurchaseOrderHDR_Transport, \r\n");
-            viewString.Append("            T.RRMRNO AS PurchaseOrderHDR_RRMRNO, \r\n            T.Cases AS Purcha");
-            viewString.Append("seOrderHDR_Cases, \r\n            T.DocThru AS PurchaseOrderHDR_DocThru, \r\n       ");
-            viewString.Append("     T.Note1 AS PurchaseOrderHDR_Note1, \r\n            T.Note2 AS PurchaseOrderHD");
-            viewString.Append("R_Note2, \r\n            T.Note3 AS PurchaseOrderHDR_Note3, \r\n            T.Note4 ");
-            viewString.Append("AS PurchaseOrderHDR_Note4, \r\n            T.Note5 AS PurchaseOrderHDR_Note5, \r\n  ");
-            viewString.Append("          T.Notes AS PurchaseOrderHDR_Notes, \r\n            T.FK_PurchaseType AS ");
-            viewString.Append("[PurchaseOrderHDR.FK_PurchaseType], \r\n            T.Sanctioned AS PurchaseOrderH");
-            viewString.Append("DR_Sanctioned, \r\n            T.AddnlDiscountPerc AS PurchaseOrderHDR_AddnlDiscou");
-            viewString.Append("ntPerc, \r\n            T.AddnlDiscount AS PurchaseOrderHDR_AddnlDiscount, \r\n     ");
-            viewString.Append("       T.GrandTotal AS PurchaseOrderHDR_GrandTotal, \r\n            T.AddnlRoundof");
-            viewString.Append("f AS PurchaseOrderHDR_AddnlRoundoff, \r\n            T.PartyVoucherDate AS Purchas");
-            viewString.Append("eOrderHDR_PartyVoucherDate, \r\n            T.Cancelled AS PurchaseOrderHDR_Cancel");
-            viewString.Append("led, \r\n            T.Attachment1 AS PurchaseOrderHDR_Attachment1, \r\n            ");
-            viewString.Append("T.Attachment2 AS PurchaseOrderHDR_Attachment2, \r\n            T.Attachment3 AS Pu");
-            viewString.Append("rchaseOrderHDR_Attachment3, \r\n            T.FK_SalesOrderHDRID AS [PurchaseOrder");
-            viewString.Append("HDR.FK_SalesOrderHDRID], \r\n            T.FinancialPeriodID AS PurchaseOrderHDR_F");
-            viewString.Append("inancialPeriodID, \r\n            T.FK_AgentID AS [PurchaseOrderHDR.FK_AgentID], \r");
-            viewString.Append("\n            T.SanctioningLevel AS PurchaseOrderHDR_SanctioningLevel, \r\n        ");
-            viewString.Append("    T.SanctioningStatus AS PurchaseOrderHDR_SanctioningStatus, \r\n            Tru");
-            viewString.Append("e AS _from0\r\n        FROM atACCORModelStoreContainer.TB_ANI_PurchaseOrderHDR AS ");
-            viewString.Append("T\r\n    ) AS T1");
+            viewString.Append("rHDR_SanctioningStatus, T1.PurchaseOrderHDR_RecordStatus)\r\n    FROM (\r\n        S");
+            viewString.Append("ELECT \r\n            T.id AS PurchaseOrderHDR_id, \r\n            T.iVersion AS Pur");
+            viewString.Append("chaseOrderHDR_iVersion, \r\n            T.cAction AS PurchaseOrderHDR_cAction, \r\n ");
+            viewString.Append("           T.CreatedDate AS PurchaseOrderHDR_CreatedDate, \r\n            T.Modifi");
+            viewString.Append("edDate AS PurchaseOrderHDR_ModifiedDate, \r\n            T.ContextID AS PurchaseOr");
+            viewString.Append("derHDR_ContextID, \r\n            T.LoginUserID AS PurchaseOrderHDR_LoginUserID, \r");
+            viewString.Append("\n            T.LocationID AS PurchaseOrderHDR_LocationID, \r\n            T.Vouche");
+            viewString.Append("rNo AS PurchaseOrderHDR_VoucherNo, \r\n            T.VoucherDate AS PurchaseOrderH");
+            viewString.Append("DR_VoucherDate, \r\n            T.FK_DepoBranchID AS [PurchaseOrderHDR.FK_DepoBran");
+            viewString.Append("chID], \r\n            T.FK_CashAccountID AS [PurchaseOrderHDR.FK_CashAccountID], ");
+            viewString.Append("\r\n            T.FK_PurchaseAccountID AS [PurchaseOrderHDR.FK_PurchaseAccountID],");
+            viewString.Append(" \r\n            T.FK_CurrencyHdrID AS [PurchaseOrderHDR.FK_CurrencyHdrID], \r\n    ");
+            viewString.Append("        T.ExRate AS PurchaseOrderHDR_ExRate, \r\n            T.DueDays AS Purchase");
+            viewString.Append("OrderHDR_DueDays, \r\n            T.PartysName AS PurchaseOrderHDR_PartysName, \r\n ");
+            viewString.Append("           T.PartysVno AS PurchaseOrderHDR_PartysVno, \r\n            T.Remarks AS");
+            viewString.Append(" PurchaseOrderHDR_Remarks, \r\n            T.InvoiceDate AS PurchaseOrderHDR_Invoi");
+            viewString.Append("ceDate, \r\n            T.Mode AS PurchaseOrderHDR_Mode, \r\n            T.Transport");
+            viewString.Append(" AS PurchaseOrderHDR_Transport, \r\n            T.RRMRNO AS PurchaseOrderHDR_RRMRN");
+            viewString.Append("O, \r\n            T.Cases AS PurchaseOrderHDR_Cases, \r\n            T.DocThru AS P");
+            viewString.Append("urchaseOrderHDR_DocThru, \r\n            T.Note1 AS PurchaseOrderHDR_Note1, \r\n    ");
+            viewString.Append("        T.Note2 AS PurchaseOrderHDR_Note2, \r\n            T.Note3 AS PurchaseOrde");
+            viewString.Append("rHDR_Note3, \r\n            T.Note4 AS PurchaseOrderHDR_Note4, \r\n            T.Not");
+            viewString.Append("e5 AS PurchaseOrderHDR_Note5, \r\n            T.Notes AS PurchaseOrderHDR_Notes, \r");
+            viewString.Append("\n            T.FK_PurchaseType AS [PurchaseOrderHDR.FK_PurchaseType], \r\n        ");
+            viewString.Append("    T.Sanctioned AS PurchaseOrderHDR_Sanctioned, \r\n            T.AddnlDiscountPe");
+            viewString.Append("rc AS PurchaseOrderHDR_AddnlDiscountPerc, \r\n            T.AddnlDiscount AS Purch");
+            viewString.Append("aseOrderHDR_AddnlDiscount, \r\n            T.GrandTotal AS PurchaseOrderHDR_GrandT");
+            viewString.Append("otal, \r\n            T.AddnlRoundoff AS PurchaseOrderHDR_AddnlRoundoff, \r\n       ");
+            viewString.Append("     T.PartyVoucherDate AS PurchaseOrderHDR_PartyVoucherDate, \r\n            T.Ca");
+            viewString.Append("ncelled AS PurchaseOrderHDR_Cancelled, \r\n            T.Attachment1 AS PurchaseOr");
+            viewString.Append("derHDR_Attachment1, \r\n            T.Attachment2 AS PurchaseOrderHDR_Attachment2,");
+            viewString.Append(" \r\n            T.Attachment3 AS PurchaseOrderHDR_Attachment3, \r\n            T.FK");
+            viewString.Append("_SalesOrderHDRID AS [PurchaseOrderHDR.FK_SalesOrderHDRID], \r\n            T.Finan");
+            viewString.Append("cialPeriodID AS PurchaseOrderHDR_FinancialPeriodID, \r\n            T.FK_AgentID A");
+            viewString.Append("S [PurchaseOrderHDR.FK_AgentID], \r\n            T.SanctioningLevel AS PurchaseOrd");
+            viewString.Append("erHDR_SanctioningLevel, \r\n            T.SanctioningStatus AS PurchaseOrderHDR_Sa");
+            viewString.Append("nctioningStatus, \r\n            T.RecordStatus AS PurchaseOrderHDR_RecordStatus, ");
+            viewString.Append("\r\n            True AS _from0\r\n        FROM atACCORModelStoreContainer.TB_ANI_Pur");
+            viewString.Append("chaseOrderHDR AS T\r\n    ) AS T1");
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.PurchaseOrderHDRs", viewString.ToString());
         }
         
         /// <Summary>
         /// return view for atACCContextEntities.PurchaseEstimationAdjustments
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView334()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView335()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.PurchaseEstimationAdjustments", "\r\n    SELECT VALUE -- Constructing PurchaseEstimationAdjustments\r\n        [atACCO" +
                     "RModel.PurchaseEstimationAdjustment](T1.PurchaseEstimationAdjustment_id, T1.Purc" +
@@ -15534,7 +15624,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.PurchaseEstimationAnalysisDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView335()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView336()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.PurchaseEstimationAnalysisDTLs", "\r\n    SELECT VALUE -- Constructing PurchaseEstimationAnalysisDTLs\r\n        [atACC" +
                     "ORModel.PurchaseEstimationAnalysisDTL](T1.PurchaseEstimationAnalysisDTL_id, T1.P" +
@@ -15565,7 +15655,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.PurchaseEstimationDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView336()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView337()
         {
             System.Text.StringBuilder viewString = new System.Text.StringBuilder(6227);
             viewString.Append("\r\n    SELECT VALUE -- Constructing PurchaseEstimationDTLs\r\n        [atACCORModel");
@@ -15652,9 +15742,9 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.PurchaseEstimationHDRs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView337()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView338()
         {
-            System.Text.StringBuilder viewString = new System.Text.StringBuilder(4930);
+            System.Text.StringBuilder viewString = new System.Text.StringBuilder(5037);
             viewString.Append("\r\n    SELECT VALUE -- Constructing PurchaseEstimationHDRs\r\n        [atACCORModel");
             viewString.Append(".PurchaseEstimationHDR](T1.PurchaseEstimationHDR_id, T1.PurchaseEstimationHDR_iV");
             viewString.Append("ersion, T1.PurchaseEstimationHDR_cAction, T1.PurchaseEstimationHDR_CreatedDate, ");
@@ -15677,53 +15767,54 @@ namespace Edm_EntityMappingGeneratedViews
             viewString.Append("ionHDR_Cancelled, T1.PurchaseEstimationHDR_Attachment1, T1.PurchaseEstimationHDR");
             viewString.Append("_Attachment2, T1.PurchaseEstimationHDR_Attachment3, T1.PurchaseEstimationHDR_Fin");
             viewString.Append("ancialPeriodID, T1.[PurchaseEstimationHDR.FK_AgentID], T1.PurchaseEstimationHDR_");
-            viewString.Append("SanctioningLevel, T1.PurchaseEstimationHDR_SanctioningStatus)\r\n    FROM (\r\n     ");
-            viewString.Append("   SELECT \r\n            T.id AS PurchaseEstimationHDR_id, \r\n            T.iVersi");
-            viewString.Append("on AS PurchaseEstimationHDR_iVersion, \r\n            T.cAction AS PurchaseEstimat");
-            viewString.Append("ionHDR_cAction, \r\n            T.CreatedDate AS PurchaseEstimationHDR_CreatedDate");
-            viewString.Append(", \r\n            T.ModifiedDate AS PurchaseEstimationHDR_ModifiedDate, \r\n        ");
-            viewString.Append("    T.ContextID AS PurchaseEstimationHDR_ContextID, \r\n            T.LoginUserID ");
-            viewString.Append("AS PurchaseEstimationHDR_LoginUserID, \r\n            T.LocationID AS PurchaseEsti");
-            viewString.Append("mationHDR_LocationID, \r\n            T.VoucherNo AS PurchaseEstimationHDR_Voucher");
-            viewString.Append("No, \r\n            T.VoucherDate AS PurchaseEstimationHDR_VoucherDate, \r\n        ");
-            viewString.Append("    T.FK_DepoBranchID AS [PurchaseEstimationHDR.FK_DepoBranchID], \r\n            ");
-            viewString.Append("T.FK_CashAccountID AS [PurchaseEstimationHDR.FK_CashAccountID], \r\n            T.");
-            viewString.Append("FK_PurchaseAccountID AS [PurchaseEstimationHDR.FK_PurchaseAccountID], \r\n        ");
-            viewString.Append("    T.FK_CurrencyHdrID AS [PurchaseEstimationHDR.FK_CurrencyHdrID], \r\n          ");
-            viewString.Append("  T.ExRate AS PurchaseEstimationHDR_ExRate, \r\n            T.DueDays AS PurchaseE");
-            viewString.Append("stimationHDR_DueDays, \r\n            T.PartysName AS PurchaseEstimationHDR_Partys");
-            viewString.Append("Name, \r\n            T.PartysVno AS PurchaseEstimationHDR_PartysVno, \r\n          ");
-            viewString.Append("  T.Remarks AS PurchaseEstimationHDR_Remarks, \r\n            T.InvoiceDate AS Pur");
-            viewString.Append("chaseEstimationHDR_InvoiceDate, \r\n            T.Mode AS PurchaseEstimationHDR_Mo");
-            viewString.Append("de, \r\n            T.Transport AS PurchaseEstimationHDR_Transport, \r\n            ");
-            viewString.Append("T.RRMRNO AS PurchaseEstimationHDR_RRMRNO, \r\n            T.Cases AS PurchaseEstim");
-            viewString.Append("ationHDR_Cases, \r\n            T.DocThru AS PurchaseEstimationHDR_DocThru, \r\n    ");
-            viewString.Append("        T.Note1 AS PurchaseEstimationHDR_Note1, \r\n            T.Note2 AS Purchas");
-            viewString.Append("eEstimationHDR_Note2, \r\n            T.Note3 AS PurchaseEstimationHDR_Note3, \r\n  ");
-            viewString.Append("          T.Note4 AS PurchaseEstimationHDR_Note4, \r\n            T.Note5 AS Purch");
-            viewString.Append("aseEstimationHDR_Note5, \r\n            T.Notes AS PurchaseEstimationHDR_Notes, \r\n");
-            viewString.Append("            T.FK_PurchaseType AS [PurchaseEstimationHDR.FK_PurchaseType], \r\n    ");
-            viewString.Append("        T.Sanctioned AS PurchaseEstimationHDR_Sanctioned, \r\n            T.AddnlD");
-            viewString.Append("iscountPerc AS PurchaseEstimationHDR_AddnlDiscountPerc, \r\n            T.AddnlDis");
-            viewString.Append("count AS PurchaseEstimationHDR_AddnlDiscount, \r\n            T.GrandTotal AS Purc");
-            viewString.Append("haseEstimationHDR_GrandTotal, \r\n            T.AddnlRoundoff AS PurchaseEstimatio");
-            viewString.Append("nHDR_AddnlRoundoff, \r\n            T.PartyVoucherDate AS PurchaseEstimationHDR_Pa");
-            viewString.Append("rtyVoucherDate, \r\n            T.Cancelled AS PurchaseEstimationHDR_Cancelled, \r\n");
-            viewString.Append("            T.Attachment1 AS PurchaseEstimationHDR_Attachment1, \r\n            T.");
-            viewString.Append("Attachment2 AS PurchaseEstimationHDR_Attachment2, \r\n            T.Attachment3 AS");
-            viewString.Append(" PurchaseEstimationHDR_Attachment3, \r\n            T.FinancialPeriodID AS Purchas");
-            viewString.Append("eEstimationHDR_FinancialPeriodID, \r\n            T.FK_AgentID AS [PurchaseEstimat");
-            viewString.Append("ionHDR.FK_AgentID], \r\n            T.SanctioningLevel AS PurchaseEstimationHDR_Sa");
-            viewString.Append("nctioningLevel, \r\n            T.SanctioningStatus AS PurchaseEstimationHDR_Sanct");
-            viewString.Append("ioningStatus, \r\n            True AS _from0\r\n        FROM atACCORModelStoreContai");
-            viewString.Append("ner.TB_ANI_PurchaseEstimationHDR AS T\r\n    ) AS T1");
+            viewString.Append("SanctioningLevel, T1.PurchaseEstimationHDR_SanctioningStatus, T1.PurchaseEstimat");
+            viewString.Append("ionHDR_RecordStatus)\r\n    FROM (\r\n        SELECT \r\n            T.id AS PurchaseE");
+            viewString.Append("stimationHDR_id, \r\n            T.iVersion AS PurchaseEstimationHDR_iVersion, \r\n ");
+            viewString.Append("           T.cAction AS PurchaseEstimationHDR_cAction, \r\n            T.CreatedDa");
+            viewString.Append("te AS PurchaseEstimationHDR_CreatedDate, \r\n            T.ModifiedDate AS Purchas");
+            viewString.Append("eEstimationHDR_ModifiedDate, \r\n            T.ContextID AS PurchaseEstimationHDR_");
+            viewString.Append("ContextID, \r\n            T.LoginUserID AS PurchaseEstimationHDR_LoginUserID, \r\n ");
+            viewString.Append("           T.LocationID AS PurchaseEstimationHDR_LocationID, \r\n            T.Vou");
+            viewString.Append("cherNo AS PurchaseEstimationHDR_VoucherNo, \r\n            T.VoucherDate AS Purcha");
+            viewString.Append("seEstimationHDR_VoucherDate, \r\n            T.FK_DepoBranchID AS [PurchaseEstimat");
+            viewString.Append("ionHDR.FK_DepoBranchID], \r\n            T.FK_CashAccountID AS [PurchaseEstimation");
+            viewString.Append("HDR.FK_CashAccountID], \r\n            T.FK_PurchaseAccountID AS [PurchaseEstimati");
+            viewString.Append("onHDR.FK_PurchaseAccountID], \r\n            T.FK_CurrencyHdrID AS [PurchaseEstima");
+            viewString.Append("tionHDR.FK_CurrencyHdrID], \r\n            T.ExRate AS PurchaseEstimationHDR_ExRat");
+            viewString.Append("e, \r\n            T.DueDays AS PurchaseEstimationHDR_DueDays, \r\n            T.Par");
+            viewString.Append("tysName AS PurchaseEstimationHDR_PartysName, \r\n            T.PartysVno AS Purcha");
+            viewString.Append("seEstimationHDR_PartysVno, \r\n            T.Remarks AS PurchaseEstimationHDR_Rema");
+            viewString.Append("rks, \r\n            T.InvoiceDate AS PurchaseEstimationHDR_InvoiceDate, \r\n       ");
+            viewString.Append("     T.Mode AS PurchaseEstimationHDR_Mode, \r\n            T.Transport AS Purchase");
+            viewString.Append("EstimationHDR_Transport, \r\n            T.RRMRNO AS PurchaseEstimationHDR_RRMRNO,");
+            viewString.Append(" \r\n            T.Cases AS PurchaseEstimationHDR_Cases, \r\n            T.DocThru A");
+            viewString.Append("S PurchaseEstimationHDR_DocThru, \r\n            T.Note1 AS PurchaseEstimationHDR_");
+            viewString.Append("Note1, \r\n            T.Note2 AS PurchaseEstimationHDR_Note2, \r\n            T.Not");
+            viewString.Append("e3 AS PurchaseEstimationHDR_Note3, \r\n            T.Note4 AS PurchaseEstimationHD");
+            viewString.Append("R_Note4, \r\n            T.Note5 AS PurchaseEstimationHDR_Note5, \r\n            T.N");
+            viewString.Append("otes AS PurchaseEstimationHDR_Notes, \r\n            T.FK_PurchaseType AS [Purchas");
+            viewString.Append("eEstimationHDR.FK_PurchaseType], \r\n            T.Sanctioned AS PurchaseEstimatio");
+            viewString.Append("nHDR_Sanctioned, \r\n            T.AddnlDiscountPerc AS PurchaseEstimationHDR_Addn");
+            viewString.Append("lDiscountPerc, \r\n            T.AddnlDiscount AS PurchaseEstimationHDR_AddnlDisco");
+            viewString.Append("unt, \r\n            T.GrandTotal AS PurchaseEstimationHDR_GrandTotal, \r\n         ");
+            viewString.Append("   T.AddnlRoundoff AS PurchaseEstimationHDR_AddnlRoundoff, \r\n            T.Party");
+            viewString.Append("VoucherDate AS PurchaseEstimationHDR_PartyVoucherDate, \r\n            T.Cancelled");
+            viewString.Append(" AS PurchaseEstimationHDR_Cancelled, \r\n            T.Attachment1 AS PurchaseEsti");
+            viewString.Append("mationHDR_Attachment1, \r\n            T.Attachment2 AS PurchaseEstimationHDR_Atta");
+            viewString.Append("chment2, \r\n            T.Attachment3 AS PurchaseEstimationHDR_Attachment3, \r\n   ");
+            viewString.Append("         T.FinancialPeriodID AS PurchaseEstimationHDR_FinancialPeriodID, \r\n     ");
+            viewString.Append("       T.FK_AgentID AS [PurchaseEstimationHDR.FK_AgentID], \r\n            T.Sanct");
+            viewString.Append("ioningLevel AS PurchaseEstimationHDR_SanctioningLevel, \r\n            T.Sanctioni");
+            viewString.Append("ngStatus AS PurchaseEstimationHDR_SanctioningStatus, \r\n            T.RecordStatu");
+            viewString.Append("s AS PurchaseEstimationHDR_RecordStatus, \r\n            True AS _from0\r\n        F");
+            viewString.Append("ROM atACCORModelStoreContainer.TB_ANI_PurchaseEstimationHDR AS T\r\n    ) AS T1");
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.PurchaseEstimationHDRs", viewString.ToString());
         }
         
         /// <Summary>
         /// return view for atACCContextEntities.MaterialReceiptAdjustments
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView338()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView339()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.MaterialReceiptAdjustments", "\r\n    SELECT VALUE -- Constructing MaterialReceiptAdjustments\r\n        [atACCORMo" +
                     "del.MaterialReceiptAdjustment](T1.MaterialReceiptAdjustment_id, T1.MaterialRecei" +
@@ -15750,7 +15841,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.MaterialReceiptAnalysisDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView339()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView340()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.MaterialReceiptAnalysisDTLs", "\r\n    SELECT VALUE -- Constructing MaterialReceiptAnalysisDTLs\r\n        [atACCORM" +
                     "odel.MaterialReceiptAnalysisDTL](T1.MaterialReceiptAnalysisDTL_id, T1.MaterialRe" +
@@ -15779,7 +15870,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.MaterialReceiptDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView340()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView341()
         {
             System.Text.StringBuilder viewString = new System.Text.StringBuilder(5956);
             viewString.Append("\r\n    SELECT VALUE -- Constructing MaterialReceiptDTLs\r\n        [atACCORModel.Ma");
@@ -15863,9 +15954,9 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.MaterialReceiptHDRs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView341()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView342()
         {
-            System.Text.StringBuilder viewString = new System.Text.StringBuilder(4416);
+            System.Text.StringBuilder viewString = new System.Text.StringBuilder(4517);
             viewString.Append("\r\n    SELECT VALUE -- Constructing MaterialReceiptHDRs\r\n        [atACCORModel.Ma");
             viewString.Append("terialReceiptHDR](T1.MaterialReceiptHDR_id, T1.MaterialReceiptHDR_iVersion, T1.M");
             viewString.Append("aterialReceiptHDR_cAction, T1.MaterialReceiptHDR_CreatedDate, T1.MaterialReceipt");
@@ -15885,50 +15976,51 @@ namespace Edm_EntityMappingGeneratedViews
             viewString.Append("alReceiptHDR_GrandTotal, T1.MaterialReceiptHDR_AddnlRoundoff, T1.MaterialReceipt");
             viewString.Append("HDR_PartyVoucherDate, T1.MaterialReceiptHDR_Cancelled, T1.MaterialReceiptHDR_Att");
             viewString.Append("achment1, T1.MaterialReceiptHDR_Attachment2, T1.MaterialReceiptHDR_Attachment3, ");
-            viewString.Append("T1.MaterialReceiptHDR_FinancialPeriodID, T1.[MaterialReceiptHDR.FK_AgentID])\r\n  ");
-            viewString.Append("  FROM (\r\n        SELECT \r\n            T.id AS MaterialReceiptHDR_id, \r\n        ");
-            viewString.Append("    T.iVersion AS MaterialReceiptHDR_iVersion, \r\n            T.cAction AS Materi");
-            viewString.Append("alReceiptHDR_cAction, \r\n            T.CreatedDate AS MaterialReceiptHDR_CreatedD");
-            viewString.Append("ate, \r\n            T.ModifiedDate AS MaterialReceiptHDR_ModifiedDate, \r\n        ");
-            viewString.Append("    T.ContextID AS MaterialReceiptHDR_ContextID, \r\n            T.LoginUserID AS ");
-            viewString.Append("MaterialReceiptHDR_LoginUserID, \r\n            T.LocationID AS MaterialReceiptHDR");
-            viewString.Append("_LocationID, \r\n            T.VoucherNo AS MaterialReceiptHDR_VoucherNo, \r\n      ");
-            viewString.Append("      T.VoucherDate AS MaterialReceiptHDR_VoucherDate, \r\n            T.FK_DepoBr");
-            viewString.Append("anchID AS [MaterialReceiptHDR.FK_DepoBranchID], \r\n            T.FK_CashAccountID");
-            viewString.Append(" AS [MaterialReceiptHDR.FK_CashAccountID], \r\n            T.FK_PurchaseAccountID ");
-            viewString.Append("AS [MaterialReceiptHDR.FK_PurchaseAccountID], \r\n            T.FK_CurrencyHdrID A");
-            viewString.Append("S [MaterialReceiptHDR.FK_CurrencyHdrID], \r\n            T.ExRate AS MaterialRecei");
-            viewString.Append("ptHDR_ExRate, \r\n            T.DueDays AS MaterialReceiptHDR_DueDays, \r\n         ");
-            viewString.Append("   T.PartysName AS MaterialReceiptHDR_PartysName, \r\n            T.PartysVno AS M");
-            viewString.Append("aterialReceiptHDR_PartysVno, \r\n            T.Remarks AS MaterialReceiptHDR_Remar");
-            viewString.Append("ks, \r\n            T.InvoiceDate AS MaterialReceiptHDR_InvoiceDate, \r\n           ");
-            viewString.Append(" T.Mode AS MaterialReceiptHDR_Mode, \r\n            T.Transport AS MaterialReceipt");
-            viewString.Append("HDR_Transport, \r\n            T.RRMRNO AS MaterialReceiptHDR_RRMRNO, \r\n          ");
-            viewString.Append("  T.Cases AS MaterialReceiptHDR_Cases, \r\n            T.DocThru AS MaterialReceip");
-            viewString.Append("tHDR_DocThru, \r\n            T.Note1 AS MaterialReceiptHDR_Note1, \r\n            T");
-            viewString.Append(".Note2 AS MaterialReceiptHDR_Note2, \r\n            T.Note3 AS MaterialReceiptHDR_");
-            viewString.Append("Note3, \r\n            T.Note4 AS MaterialReceiptHDR_Note4, \r\n            T.Note5 ");
-            viewString.Append("AS MaterialReceiptHDR_Note5, \r\n            T.Notes AS MaterialReceiptHDR_Notes, ");
-            viewString.Append("\r\n            T.FK_PurchaseType AS [MaterialReceiptHDR.FK_PurchaseType], \r\n     ");
-            viewString.Append("       T.Sanctioned AS MaterialReceiptHDR_Sanctioned, \r\n            T.AddnlDisco");
-            viewString.Append("untPerc AS MaterialReceiptHDR_AddnlDiscountPerc, \r\n            T.AddnlDiscount A");
-            viewString.Append("S MaterialReceiptHDR_AddnlDiscount, \r\n            T.GrandTotal AS MaterialReceip");
-            viewString.Append("tHDR_GrandTotal, \r\n            T.AddnlRoundoff AS MaterialReceiptHDR_AddnlRoundo");
-            viewString.Append("ff, \r\n            T.PartyVoucherDate AS MaterialReceiptHDR_PartyVoucherDate, \r\n ");
-            viewString.Append("           T.Cancelled AS MaterialReceiptHDR_Cancelled, \r\n            T.Attachme");
-            viewString.Append("nt1 AS MaterialReceiptHDR_Attachment1, \r\n            T.Attachment2 AS MaterialRe");
-            viewString.Append("ceiptHDR_Attachment2, \r\n            T.Attachment3 AS MaterialReceiptHDR_Attachme");
-            viewString.Append("nt3, \r\n            T.FinancialPeriodID AS MaterialReceiptHDR_FinancialPeriodID, ");
-            viewString.Append("\r\n            T.FK_AgentID AS [MaterialReceiptHDR.FK_AgentID], \r\n            Tru");
-            viewString.Append("e AS _from0\r\n        FROM atACCORModelStoreContainer.TB_ANI_MaterialReceiptHDR A");
-            viewString.Append("S T\r\n    ) AS T1");
+            viewString.Append("T1.MaterialReceiptHDR_FinancialPeriodID, T1.[MaterialReceiptHDR.FK_AgentID], T1.");
+            viewString.Append("MaterialReceiptHDR_RecordStatus)\r\n    FROM (\r\n        SELECT \r\n            T.id ");
+            viewString.Append("AS MaterialReceiptHDR_id, \r\n            T.iVersion AS MaterialReceiptHDR_iVersio");
+            viewString.Append("n, \r\n            T.cAction AS MaterialReceiptHDR_cAction, \r\n            T.Create");
+            viewString.Append("dDate AS MaterialReceiptHDR_CreatedDate, \r\n            T.ModifiedDate AS Materia");
+            viewString.Append("lReceiptHDR_ModifiedDate, \r\n            T.ContextID AS MaterialReceiptHDR_Contex");
+            viewString.Append("tID, \r\n            T.LoginUserID AS MaterialReceiptHDR_LoginUserID, \r\n          ");
+            viewString.Append("  T.LocationID AS MaterialReceiptHDR_LocationID, \r\n            T.VoucherNo AS Ma");
+            viewString.Append("terialReceiptHDR_VoucherNo, \r\n            T.VoucherDate AS MaterialReceiptHDR_Vo");
+            viewString.Append("ucherDate, \r\n            T.FK_DepoBranchID AS [MaterialReceiptHDR.FK_DepoBranchI");
+            viewString.Append("D], \r\n            T.FK_CashAccountID AS [MaterialReceiptHDR.FK_CashAccountID], \r");
+            viewString.Append("\n            T.FK_PurchaseAccountID AS [MaterialReceiptHDR.FK_PurchaseAccountID]");
+            viewString.Append(", \r\n            T.FK_CurrencyHdrID AS [MaterialReceiptHDR.FK_CurrencyHdrID], \r\n ");
+            viewString.Append("           T.ExRate AS MaterialReceiptHDR_ExRate, \r\n            T.DueDays AS Mat");
+            viewString.Append("erialReceiptHDR_DueDays, \r\n            T.PartysName AS MaterialReceiptHDR_Partys");
+            viewString.Append("Name, \r\n            T.PartysVno AS MaterialReceiptHDR_PartysVno, \r\n            T");
+            viewString.Append(".Remarks AS MaterialReceiptHDR_Remarks, \r\n            T.InvoiceDate AS MaterialR");
+            viewString.Append("eceiptHDR_InvoiceDate, \r\n            T.Mode AS MaterialReceiptHDR_Mode, \r\n      ");
+            viewString.Append("      T.Transport AS MaterialReceiptHDR_Transport, \r\n            T.RRMRNO AS Mat");
+            viewString.Append("erialReceiptHDR_RRMRNO, \r\n            T.Cases AS MaterialReceiptHDR_Cases, \r\n   ");
+            viewString.Append("         T.DocThru AS MaterialReceiptHDR_DocThru, \r\n            T.Note1 AS Mater");
+            viewString.Append("ialReceiptHDR_Note1, \r\n            T.Note2 AS MaterialReceiptHDR_Note2, \r\n      ");
+            viewString.Append("      T.Note3 AS MaterialReceiptHDR_Note3, \r\n            T.Note4 AS MaterialRece");
+            viewString.Append("iptHDR_Note4, \r\n            T.Note5 AS MaterialReceiptHDR_Note5, \r\n            T");
+            viewString.Append(".Notes AS MaterialReceiptHDR_Notes, \r\n            T.FK_PurchaseType AS [Material");
+            viewString.Append("ReceiptHDR.FK_PurchaseType], \r\n            T.Sanctioned AS MaterialReceiptHDR_Sa");
+            viewString.Append("nctioned, \r\n            T.AddnlDiscountPerc AS MaterialReceiptHDR_AddnlDiscountP");
+            viewString.Append("erc, \r\n            T.AddnlDiscount AS MaterialReceiptHDR_AddnlDiscount, \r\n      ");
+            viewString.Append("      T.GrandTotal AS MaterialReceiptHDR_GrandTotal, \r\n            T.AddnlRoundo");
+            viewString.Append("ff AS MaterialReceiptHDR_AddnlRoundoff, \r\n            T.PartyVoucherDate AS Mate");
+            viewString.Append("rialReceiptHDR_PartyVoucherDate, \r\n            T.Cancelled AS MaterialReceiptHDR");
+            viewString.Append("_Cancelled, \r\n            T.Attachment1 AS MaterialReceiptHDR_Attachment1, \r\n   ");
+            viewString.Append("         T.Attachment2 AS MaterialReceiptHDR_Attachment2, \r\n            T.Attach");
+            viewString.Append("ment3 AS MaterialReceiptHDR_Attachment3, \r\n            T.FinancialPeriodID AS Ma");
+            viewString.Append("terialReceiptHDR_FinancialPeriodID, \r\n            T.FK_AgentID AS [MaterialRecei");
+            viewString.Append("ptHDR.FK_AgentID], \r\n            T.RecordStatus AS MaterialReceiptHDR_RecordStat");
+            viewString.Append("us, \r\n            True AS _from0\r\n        FROM atACCORModelStoreContainer.TB_ANI");
+            viewString.Append("_MaterialReceiptHDR AS T\r\n    ) AS T1");
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.MaterialReceiptHDRs", viewString.ToString());
         }
         
         /// <Summary>
         /// return view for atACCContextEntities.PurchaseReturnAdjustments
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView342()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView343()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.PurchaseReturnAdjustments", "\r\n    SELECT VALUE -- Constructing PurchaseReturnAdjustments\r\n        [atACCORMod" +
                     "el.PurchaseReturnAdjustment](T1.PurchaseReturnAdjustment_id, T1.PurchaseReturnAd" +
@@ -15955,7 +16047,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.PurchaseReturnAnalysisDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView343()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView344()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.PurchaseReturnAnalysisDTLs", "\r\n    SELECT VALUE -- Constructing PurchaseReturnAnalysisDTLs\r\n        [atACCORMo" +
                     "del.PurchaseReturnAnalysisDTL](T1.PurchaseReturnAnalysisDTL_id, T1.PurchaseRetur" +
@@ -15984,7 +16076,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.PurchaseReturnDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView344()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView345()
         {
             System.Text.StringBuilder viewString = new System.Text.StringBuilder(6018);
             viewString.Append("\r\n    SELECT VALUE -- Constructing PurchaseReturnDTLs\r\n        [atACCORModel.Pur");
@@ -16069,7 +16161,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.PurchaseReturnHDRs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView345()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView346()
         {
             System.Text.StringBuilder viewString = new System.Text.StringBuilder(4826);
             viewString.Append("\r\n    SELECT VALUE -- Constructing PurchaseReturnHDRs\r\n        [atACCORModel.Pur");
@@ -16139,7 +16231,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.OpeningStockDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView346()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView347()
         {
             System.Text.StringBuilder viewString = new System.Text.StringBuilder(2290);
             viewString.Append("\r\n    SELECT VALUE -- Constructing OpeningStockDTLs\r\n        [atACCORModel.Openi");
@@ -16177,7 +16269,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.OpeningStockHDRs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView347()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView348()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.OpeningStockHDRs", "\r\n    SELECT VALUE -- Constructing OpeningStockHDRs\r\n        [atACCORModel.Openin" +
                     "gStockHDR](T1.OpeningStockHDR_id, T1.OpeningStockHDR_iVersion, T1.OpeningStockHD" +
@@ -16187,28 +16279,29 @@ namespace Edm_EntityMappingGeneratedViews
                     "ngStockHDR.FK_DepoBranchID], T1.OpeningStockHDR_Remarks, T1.OpeningStockHDR_Invo" +
                     "iceDate, T1.[OpeningStockHDR.FK_VoucherHdrID], T1.OpeningStockHDR_Sanctioned, T1" +
                     ".OpeningStockHDR_GrandTotal, T1.OpeningStockHDR_Cancelled, T1.OpeningStockHDR_Fi" +
-                    "nancialPeriodID)\r\n    FROM (\r\n        SELECT \r\n            T.id AS OpeningStockH" +
-                    "DR_id, \r\n            T.iVersion AS OpeningStockHDR_iVersion, \r\n            T.cAc" +
-                    "tion AS OpeningStockHDR_cAction, \r\n            T.CreatedDate AS OpeningStockHDR_" +
-                    "CreatedDate, \r\n            T.ModifiedDate AS OpeningStockHDR_ModifiedDate, \r\n   " +
-                    "         T.ContextID AS OpeningStockHDR_ContextID, \r\n            T.LoginUserID A" +
-                    "S OpeningStockHDR_LoginUserID, \r\n            T.LocationID AS OpeningStockHDR_Loc" +
-                    "ationID, \r\n            T.VoucherNo AS OpeningStockHDR_VoucherNo, \r\n            T" +
-                    ".VoucherDate AS OpeningStockHDR_VoucherDate, \r\n            T.FK_DepoBranchID AS " +
-                    "[OpeningStockHDR.FK_DepoBranchID], \r\n            T.Remarks AS OpeningStockHDR_Re" +
-                    "marks, \r\n            T.InvoiceDate AS OpeningStockHDR_InvoiceDate, \r\n           " +
-                    " T.FK_VoucherHdrID AS [OpeningStockHDR.FK_VoucherHdrID], \r\n            T.Sanctio" +
-                    "ned AS OpeningStockHDR_Sanctioned, \r\n            T.GrandTotal AS OpeningStockHDR" +
-                    "_GrandTotal, \r\n            T.Cancelled AS OpeningStockHDR_Cancelled, \r\n         " +
-                    "   T.FinancialPeriodID AS OpeningStockHDR_FinancialPeriodID, \r\n            True " +
-                    "AS _from0\r\n        FROM atACCORModelStoreContainer.TB_ANI_OpeningStockHDR AS T\r\n" +
-                    "    ) AS T1");
+                    "nancialPeriodID, T1.OpeningStockHDR_RecordStatus)\r\n    FROM (\r\n        SELECT \r\n" +
+                    "            T.id AS OpeningStockHDR_id, \r\n            T.iVersion AS OpeningStock" +
+                    "HDR_iVersion, \r\n            T.cAction AS OpeningStockHDR_cAction, \r\n            " +
+                    "T.CreatedDate AS OpeningStockHDR_CreatedDate, \r\n            T.ModifiedDate AS Op" +
+                    "eningStockHDR_ModifiedDate, \r\n            T.ContextID AS OpeningStockHDR_Context" +
+                    "ID, \r\n            T.LoginUserID AS OpeningStockHDR_LoginUserID, \r\n            T." +
+                    "LocationID AS OpeningStockHDR_LocationID, \r\n            T.VoucherNo AS OpeningSt" +
+                    "ockHDR_VoucherNo, \r\n            T.VoucherDate AS OpeningStockHDR_VoucherDate, \r\n" +
+                    "            T.FK_DepoBranchID AS [OpeningStockHDR.FK_DepoBranchID], \r\n          " +
+                    "  T.Remarks AS OpeningStockHDR_Remarks, \r\n            T.InvoiceDate AS OpeningSt" +
+                    "ockHDR_InvoiceDate, \r\n            T.FK_VoucherHdrID AS [OpeningStockHDR.FK_Vouch" +
+                    "erHdrID], \r\n            T.Sanctioned AS OpeningStockHDR_Sanctioned, \r\n          " +
+                    "  T.GrandTotal AS OpeningStockHDR_GrandTotal, \r\n            T.Cancelled AS Openi" +
+                    "ngStockHDR_Cancelled, \r\n            T.FinancialPeriodID AS OpeningStockHDR_Finan" +
+                    "cialPeriodID, \r\n            T.RecordStatus AS OpeningStockHDR_RecordStatus, \r\n  " +
+                    "          True AS _from0\r\n        FROM atACCORModelStoreContainer.TB_ANI_Opening" +
+                    "StockHDR AS T\r\n    ) AS T1");
         }
         
         /// <Summary>
         /// return view for atACCContextEntities.OpeningStockAnalysisDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView348()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView349()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.OpeningStockAnalysisDTLs", "\r\n    SELECT VALUE -- Constructing OpeningStockAnalysisDTLs\r\n        [atACCORMode" +
                     "l.OpeningStockAnalysisDTL](T1.OpeningStockAnalysisDTL_id, T1.OpeningStockAnalysi" +
@@ -16236,7 +16329,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.ExcessAnalysisDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView349()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView350()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.ExcessAnalysisDTLs", @"
     SELECT VALUE -- Constructing ExcessAnalysisDTLs
@@ -16264,7 +16357,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.ExcessDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView350()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView351()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.ExcessDTLs", "\r\n    SELECT VALUE -- Constructing ExcessDTLs\r\n        [atACCORModel.ExcessDTL](T" +
                     "1.ExcessDTL_id, T1.ExcessDTL_iVersion, T1.ExcessDTL_cAction, T1.ExcessDTL_Create" +
@@ -16295,7 +16388,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.ExcessHDRs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView351()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView352()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.ExcessHDRs", "\r\n    SELECT VALUE -- Constructing ExcessHDRs\r\n        [atACCORModel.ExcessHDR](T" +
                     "1.ExcessHDR_id, T1.ExcessHDR_iVersion, T1.ExcessHDR_cAction, T1.ExcessHDR_Create" +
@@ -16303,27 +16396,28 @@ namespace Edm_EntityMappingGeneratedViews
                     "ID, T1.ExcessHDR_LocationID, T1.ExcessHDR_VoucherNo, T1.ExcessHDR_VoucherDate, T" +
                     "1.[ExcessHDR.FK_DepoBranchID], T1.ExcessHDR_Remarks, T1.ExcessHDR_InvoiceDate, T" +
                     "1.[ExcessHDR.FK_VoucherHdrID], T1.ExcessHDR_Sanctioned, T1.ExcessHDR_GrandTotal," +
-                    " T1.ExcessHDR_Cancelled, T1.ExcessHDR_FinancialPeriodID)\r\n    FROM (\r\n        SE" +
-                    "LECT \r\n            T.id AS ExcessHDR_id, \r\n            T.iVersion AS ExcessHDR_i" +
-                    "Version, \r\n            T.cAction AS ExcessHDR_cAction, \r\n            T.CreatedDa" +
-                    "te AS ExcessHDR_CreatedDate, \r\n            T.ModifiedDate AS ExcessHDR_ModifiedD" +
-                    "ate, \r\n            T.ContextID AS ExcessHDR_ContextID, \r\n            T.LoginUser" +
-                    "ID AS ExcessHDR_LoginUserID, \r\n            T.LocationID AS ExcessHDR_LocationID," +
-                    " \r\n            T.VoucherNo AS ExcessHDR_VoucherNo, \r\n            T.VoucherDate A" +
-                    "S ExcessHDR_VoucherDate, \r\n            T.FK_DepoBranchID AS [ExcessHDR.FK_DepoBr" +
-                    "anchID], \r\n            T.Remarks AS ExcessHDR_Remarks, \r\n            T.InvoiceDa" +
-                    "te AS ExcessHDR_InvoiceDate, \r\n            T.FK_VoucherHdrID AS [ExcessHDR.FK_Vo" +
-                    "ucherHdrID], \r\n            T.Sanctioned AS ExcessHDR_Sanctioned, \r\n            T" +
-                    ".GrandTotal AS ExcessHDR_GrandTotal, \r\n            T.Cancelled AS ExcessHDR_Canc" +
-                    "elled, \r\n            T.FinancialPeriodID AS ExcessHDR_FinancialPeriodID, \r\n     " +
-                    "       True AS _from0\r\n        FROM atACCORModelStoreContainer.TB_ANI_ExcessHDR " +
-                    "AS T\r\n    ) AS T1");
+                    " T1.ExcessHDR_Cancelled, T1.ExcessHDR_FinancialPeriodID, T1.ExcessHDR_RecordStat" +
+                    "us)\r\n    FROM (\r\n        SELECT \r\n            T.id AS ExcessHDR_id, \r\n          " +
+                    "  T.iVersion AS ExcessHDR_iVersion, \r\n            T.cAction AS ExcessHDR_cAction" +
+                    ", \r\n            T.CreatedDate AS ExcessHDR_CreatedDate, \r\n            T.Modified" +
+                    "Date AS ExcessHDR_ModifiedDate, \r\n            T.ContextID AS ExcessHDR_ContextID" +
+                    ", \r\n            T.LoginUserID AS ExcessHDR_LoginUserID, \r\n            T.Location" +
+                    "ID AS ExcessHDR_LocationID, \r\n            T.VoucherNo AS ExcessHDR_VoucherNo, \r\n" +
+                    "            T.VoucherDate AS ExcessHDR_VoucherDate, \r\n            T.FK_DepoBranc" +
+                    "hID AS [ExcessHDR.FK_DepoBranchID], \r\n            T.Remarks AS ExcessHDR_Remarks" +
+                    ", \r\n            T.InvoiceDate AS ExcessHDR_InvoiceDate, \r\n            T.FK_Vouch" +
+                    "erHdrID AS [ExcessHDR.FK_VoucherHdrID], \r\n            T.Sanctioned AS ExcessHDR_" +
+                    "Sanctioned, \r\n            T.GrandTotal AS ExcessHDR_GrandTotal, \r\n            T." +
+                    "Cancelled AS ExcessHDR_Cancelled, \r\n            T.FinancialPeriodID AS ExcessHDR" +
+                    "_FinancialPeriodID, \r\n            T.RecordStatus AS ExcessHDR_RecordStatus, \r\n  " +
+                    "          True AS _from0\r\n        FROM atACCORModelStoreContainer.TB_ANI_ExcessH" +
+                    "DR AS T\r\n    ) AS T1");
         }
         
         /// <Summary>
         /// return view for atACCContextEntities.DamageAnalysisDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView352()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView353()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.DamageAnalysisDTLs", @"
     SELECT VALUE -- Constructing DamageAnalysisDTLs
@@ -16351,7 +16445,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.DamageDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView353()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView354()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.DamageDTLs", "\r\n    SELECT VALUE -- Constructing DamageDTLs\r\n        [atACCORModel.DamageDTL](T" +
                     "1.DamageDTL_id, T1.DamageDTL_iVersion, T1.DamageDTL_cAction, T1.DamageDTL_Create" +
@@ -16382,7 +16476,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.DamageHDRs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView354()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView355()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.DamageHDRs", "\r\n    SELECT VALUE -- Constructing DamageHDRs\r\n        [atACCORModel.DamageHDR](T" +
                     "1.DamageHDR_id, T1.DamageHDR_iVersion, T1.DamageHDR_cAction, T1.DamageHDR_Create" +
@@ -16390,27 +16484,28 @@ namespace Edm_EntityMappingGeneratedViews
                     "ID, T1.DamageHDR_LocationID, T1.DamageHDR_VoucherNo, T1.DamageHDR_VoucherDate, T" +
                     "1.[DamageHDR.FK_DepoBranchID], T1.DamageHDR_Remarks, T1.DamageHDR_InvoiceDate, T" +
                     "1.[DamageHDR.FK_VoucherHdrID], T1.DamageHDR_Sanctioned, T1.DamageHDR_GrandTotal," +
-                    " T1.DamageHDR_Cancelled, T1.DamageHDR_FinancialPeriodID)\r\n    FROM (\r\n        SE" +
-                    "LECT \r\n            T.id AS DamageHDR_id, \r\n            T.iVersion AS DamageHDR_i" +
-                    "Version, \r\n            T.cAction AS DamageHDR_cAction, \r\n            T.CreatedDa" +
-                    "te AS DamageHDR_CreatedDate, \r\n            T.ModifiedDate AS DamageHDR_ModifiedD" +
-                    "ate, \r\n            T.ContextID AS DamageHDR_ContextID, \r\n            T.LoginUser" +
-                    "ID AS DamageHDR_LoginUserID, \r\n            T.LocationID AS DamageHDR_LocationID," +
-                    " \r\n            T.VoucherNo AS DamageHDR_VoucherNo, \r\n            T.VoucherDate A" +
-                    "S DamageHDR_VoucherDate, \r\n            T.FK_DepoBranchID AS [DamageHDR.FK_DepoBr" +
-                    "anchID], \r\n            T.Remarks AS DamageHDR_Remarks, \r\n            T.InvoiceDa" +
-                    "te AS DamageHDR_InvoiceDate, \r\n            T.FK_VoucherHdrID AS [DamageHDR.FK_Vo" +
-                    "ucherHdrID], \r\n            T.Sanctioned AS DamageHDR_Sanctioned, \r\n            T" +
-                    ".GrandTotal AS DamageHDR_GrandTotal, \r\n            T.Cancelled AS DamageHDR_Canc" +
-                    "elled, \r\n            T.FinancialPeriodID AS DamageHDR_FinancialPeriodID, \r\n     " +
-                    "       True AS _from0\r\n        FROM atACCORModelStoreContainer.TB_ANI_DamageHDR " +
-                    "AS T\r\n    ) AS T1");
+                    " T1.DamageHDR_Cancelled, T1.DamageHDR_FinancialPeriodID, T1.DamageHDR_RecordStat" +
+                    "us)\r\n    FROM (\r\n        SELECT \r\n            T.id AS DamageHDR_id, \r\n          " +
+                    "  T.iVersion AS DamageHDR_iVersion, \r\n            T.cAction AS DamageHDR_cAction" +
+                    ", \r\n            T.CreatedDate AS DamageHDR_CreatedDate, \r\n            T.Modified" +
+                    "Date AS DamageHDR_ModifiedDate, \r\n            T.ContextID AS DamageHDR_ContextID" +
+                    ", \r\n            T.LoginUserID AS DamageHDR_LoginUserID, \r\n            T.Location" +
+                    "ID AS DamageHDR_LocationID, \r\n            T.VoucherNo AS DamageHDR_VoucherNo, \r\n" +
+                    "            T.VoucherDate AS DamageHDR_VoucherDate, \r\n            T.FK_DepoBranc" +
+                    "hID AS [DamageHDR.FK_DepoBranchID], \r\n            T.Remarks AS DamageHDR_Remarks" +
+                    ", \r\n            T.InvoiceDate AS DamageHDR_InvoiceDate, \r\n            T.FK_Vouch" +
+                    "erHdrID AS [DamageHDR.FK_VoucherHdrID], \r\n            T.Sanctioned AS DamageHDR_" +
+                    "Sanctioned, \r\n            T.GrandTotal AS DamageHDR_GrandTotal, \r\n            T." +
+                    "Cancelled AS DamageHDR_Cancelled, \r\n            T.FinancialPeriodID AS DamageHDR" +
+                    "_FinancialPeriodID, \r\n            T.RecordStatus AS DamageHDR_RecordStatus, \r\n  " +
+                    "          True AS _from0\r\n        FROM atACCORModelStoreContainer.TB_ANI_DamageH" +
+                    "DR AS T\r\n    ) AS T1");
         }
         
         /// <Summary>
         /// return view for atACCContextEntities.ShortageAnalysisDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView355()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView356()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.ShortageAnalysisDTLs", "\r\n    SELECT VALUE -- Constructing ShortageAnalysisDTLs\r\n        [atACCORModel.Sh" +
                     "ortageAnalysisDTL](T1.ShortageAnalysisDTL_id, T1.ShortageAnalysisDTL_iVersion, T" +
@@ -16437,7 +16532,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.ShortageDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView356()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView357()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.ShortageDTLs", "\r\n    SELECT VALUE -- Constructing ShortageDTLs\r\n        [atACCORModel.ShortageDT" +
                     "L](T1.ShortageDTL_id, T1.ShortageDTL_iVersion, T1.ShortageDTL_cAction, T1.Shorta" +
@@ -16469,7 +16564,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.ShortageHDRs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView357()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView358()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.ShortageHDRs", "\r\n    SELECT VALUE -- Constructing ShortageHDRs\r\n        [atACCORModel.ShortageHD" +
                     "R](T1.ShortageHDR_id, T1.ShortageHDR_iVersion, T1.ShortageHDR_cAction, T1.Shorta" +
@@ -16478,27 +16573,28 @@ namespace Edm_EntityMappingGeneratedViews
                     "ortageHDR_VoucherDate, T1.[ShortageHDR.FK_DepoBranchID], T1.ShortageHDR_Remarks," +
                     " T1.ShortageHDR_InvoiceDate, T1.[ShortageHDR.FK_VoucherHdrID], T1.ShortageHDR_Sa" +
                     "nctioned, T1.ShortageHDR_GrandTotal, T1.ShortageHDR_Cancelled, T1.ShortageHDR_Fi" +
-                    "nancialPeriodID)\r\n    FROM (\r\n        SELECT \r\n            T.id AS ShortageHDR_i" +
-                    "d, \r\n            T.iVersion AS ShortageHDR_iVersion, \r\n            T.cAction AS " +
-                    "ShortageHDR_cAction, \r\n            T.CreatedDate AS ShortageHDR_CreatedDate, \r\n " +
-                    "           T.ModifiedDate AS ShortageHDR_ModifiedDate, \r\n            T.ContextID" +
-                    " AS ShortageHDR_ContextID, \r\n            T.LoginUserID AS ShortageHDR_LoginUserI" +
-                    "D, \r\n            T.LocationID AS ShortageHDR_LocationID, \r\n            T.Voucher" +
-                    "No AS ShortageHDR_VoucherNo, \r\n            T.VoucherDate AS ShortageHDR_VoucherD" +
-                    "ate, \r\n            T.FK_DepoBranchID AS [ShortageHDR.FK_DepoBranchID], \r\n       " +
-                    "     T.Remarks AS ShortageHDR_Remarks, \r\n            T.InvoiceDate AS ShortageHD" +
-                    "R_InvoiceDate, \r\n            T.FK_VoucherHdrID AS [ShortageHDR.FK_VoucherHdrID]," +
-                    " \r\n            T.Sanctioned AS ShortageHDR_Sanctioned, \r\n            T.GrandTota" +
-                    "l AS ShortageHDR_GrandTotal, \r\n            T.Cancelled AS ShortageHDR_Cancelled," +
-                    " \r\n            T.FinancialPeriodID AS ShortageHDR_FinancialPeriodID, \r\n         " +
-                    "   True AS _from0\r\n        FROM atACCORModelStoreContainer.TB_ANI_ShortageHDR AS" +
-                    " T\r\n    ) AS T1");
+                    "nancialPeriodID, T1.ShortageHDR_RecordStatus)\r\n    FROM (\r\n        SELECT \r\n    " +
+                    "        T.id AS ShortageHDR_id, \r\n            T.iVersion AS ShortageHDR_iVersion" +
+                    ", \r\n            T.cAction AS ShortageHDR_cAction, \r\n            T.CreatedDate AS" +
+                    " ShortageHDR_CreatedDate, \r\n            T.ModifiedDate AS ShortageHDR_ModifiedDa" +
+                    "te, \r\n            T.ContextID AS ShortageHDR_ContextID, \r\n            T.LoginUse" +
+                    "rID AS ShortageHDR_LoginUserID, \r\n            T.LocationID AS ShortageHDR_Locati" +
+                    "onID, \r\n            T.VoucherNo AS ShortageHDR_VoucherNo, \r\n            T.Vouche" +
+                    "rDate AS ShortageHDR_VoucherDate, \r\n            T.FK_DepoBranchID AS [ShortageHD" +
+                    "R.FK_DepoBranchID], \r\n            T.Remarks AS ShortageHDR_Remarks, \r\n          " +
+                    "  T.InvoiceDate AS ShortageHDR_InvoiceDate, \r\n            T.FK_VoucherHdrID AS [" +
+                    "ShortageHDR.FK_VoucherHdrID], \r\n            T.Sanctioned AS ShortageHDR_Sanction" +
+                    "ed, \r\n            T.GrandTotal AS ShortageHDR_GrandTotal, \r\n            T.Cancel" +
+                    "led AS ShortageHDR_Cancelled, \r\n            T.FinancialPeriodID AS ShortageHDR_F" +
+                    "inancialPeriodID, \r\n            T.RecordStatus AS ShortageHDR_RecordStatus, \r\n  " +
+                    "          True AS _from0\r\n        FROM atACCORModelStoreContainer.TB_ANI_Shortag" +
+                    "eHDR AS T\r\n    ) AS T1");
         }
         
         /// <Summary>
         /// return view for atACCContextEntities.SalesAdjustments
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView358()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView359()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.SalesAdjustments", @"
     SELECT VALUE -- Constructing SalesAdjustments
@@ -16525,7 +16621,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.SalesAnalysisDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView359()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView360()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.SalesAnalysisDTLs", @"
     SELECT VALUE -- Constructing SalesAnalysisDTLs
@@ -16553,7 +16649,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.Agents
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView360()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView361()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.Agents", @"
     SELECT VALUE -- Constructing Agents
@@ -16583,7 +16679,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.AgentDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView361()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView362()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.AgentDTLs", "\r\n    SELECT VALUE -- Constructing AgentDTLs\r\n        [atACCORModel.AgentDTL](T1." +
                     "AgentDTL_id, T1.AgentDTL_iVersion, T1.AgentDTL_cAction, T1.AgentDTL_CreatedDate," +
@@ -16613,7 +16709,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.SalesOrderAdjustments
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView362()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView363()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.SalesOrderAdjustments", @"
     SELECT VALUE -- Constructing SalesOrderAdjustments
@@ -16640,7 +16736,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.SalesOrderAnalysisDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView363()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView364()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.SalesOrderAnalysisDTLs", "\r\n    SELECT VALUE -- Constructing SalesOrderAnalysisDTLs\r\n        [atACCORModel." +
                     "SalesOrderAnalysisDTL](T1.SalesOrderAnalysisDTL_id, T1.SalesOrderAnalysisDTL_iVe" +
@@ -16667,7 +16763,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.SalesOrderDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView364()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView365()
         {
             System.Text.StringBuilder viewString = new System.Text.StringBuilder(6296);
             viewString.Append("\r\n    SELECT VALUE -- Constructing SalesOrderDTLs\r\n        [atACCORModel.SalesOr");
@@ -16755,9 +16851,9 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.SalesOrderHDRs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView365()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView366()
         {
-            System.Text.StringBuilder viewString = new System.Text.StringBuilder(5460);
+            System.Text.StringBuilder viewString = new System.Text.StringBuilder(5551);
             viewString.Append("\r\n    SELECT VALUE -- Constructing SalesOrderHDRs\r\n        [atACCORModel.SalesOr");
             viewString.Append("derHDR](T1.SalesOrderHDR_id, T1.SalesOrderHDR_iVersion, T1.SalesOrderHDR_cAction");
             viewString.Append(", T1.SalesOrderHDR_CreatedDate, T1.SalesOrderHDR_ModifiedDate, T1.SalesOrderHDR_");
@@ -16781,59 +16877,60 @@ namespace Edm_EntityMappingGeneratedViews
             viewString.Append("gAddress3, T1.[SalesOrderHDR.FK_MVCountryID], T1.SalesOrderHDR_ShippingRemarks, ");
             viewString.Append("T1.SalesOrderHDR_ShippingPhoneNumber, T1.SalesOrderHDR_Attachment1, T1.SalesOrde");
             viewString.Append("rHDR_Attachment2, T1.SalesOrderHDR_Attachment3, T1.SalesOrderHDR_FinancialPeriod");
-            viewString.Append("ID, T1.SalesOrderHDR_VANSalesVoucherNo)\r\n    FROM (\r\n        SELECT \r\n          ");
-            viewString.Append("  T.id AS SalesOrderHDR_id, \r\n            T.iVersion AS SalesOrderHDR_iVersion, ");
-            viewString.Append("\r\n            T.cAction AS SalesOrderHDR_cAction, \r\n            T.CreatedDate AS");
-            viewString.Append(" SalesOrderHDR_CreatedDate, \r\n            T.ModifiedDate AS SalesOrderHDR_Modifi");
-            viewString.Append("edDate, \r\n            T.ContextID AS SalesOrderHDR_ContextID, \r\n            T.Lo");
-            viewString.Append("ginUserID AS SalesOrderHDR_LoginUserID, \r\n            T.LocationID AS SalesOrder");
-            viewString.Append("HDR_LocationID, \r\n            T.VoucherNo AS SalesOrderHDR_VoucherNo, \r\n        ");
-            viewString.Append("    T.VoucherDate AS SalesOrderHDR_VoucherDate, \r\n            T.FK_DepoBranchID ");
-            viewString.Append("AS [SalesOrderHDR.FK_DepoBranchID], \r\n            T.FK_CashAccountID AS [SalesOr");
-            viewString.Append("derHDR.FK_CashAccountID], \r\n            T.FK_SalesAccountID AS [SalesOrderHDR.FK");
-            viewString.Append("_SalesAccountID], \r\n            T.FK_CurrencyHdrID AS [SalesOrderHDR.FK_Currency");
-            viewString.Append("HdrID], \r\n            T.ExRate AS SalesOrderHDR_ExRate, \r\n            T.DueDays ");
-            viewString.Append("AS SalesOrderHDR_DueDays, \r\n            T.PartysName AS SalesOrderHDR_PartysName");
-            viewString.Append(", \r\n            T.Remarks AS SalesOrderHDR_Remarks, \r\n            T.InvoiceDate ");
-            viewString.Append("AS SalesOrderHDR_InvoiceDate, \r\n            T.FK_SalesType AS [SalesOrderHDR.FK_");
-            viewString.Append("SalesType], \r\n            T.FK_VoucherHdrID AS [SalesOrderHDR.FK_VoucherHdrID], ");
-            viewString.Append("\r\n            T.Sanctioned AS SalesOrderHDR_Sanctioned, \r\n            T.AddnlDis");
-            viewString.Append("countPerc AS SalesOrderHDR_AddnlDiscountPerc, \r\n            T.AddnlDiscount AS S");
-            viewString.Append("alesOrderHDR_AddnlDiscount, \r\n            T.GrandTotal AS SalesOrderHDR_GrandTot");
-            viewString.Append("al, \r\n            T.AddnlRoundoff AS SalesOrderHDR_AddnlRoundoff, \r\n            ");
-            viewString.Append("T.Cancelled AS SalesOrderHDR_Cancelled, \r\n            T.FK_SalesmanID AS [SalesO");
-            viewString.Append("rderHDR.FK_SalesmanID], \r\n            T.FK_AgentID AS [SalesOrderHDR.FK_AgentID]");
-            viewString.Append(", \r\n            T.FK_DoctorID AS [SalesOrderHDR.FK_DoctorID], \r\n            T.Mo");
-            viewString.Append("bileNumber AS SalesOrderHDR_MobileNumber, \r\n            T.CardNumber AS SalesOrd");
-            viewString.Append("erHDR_CardNumber, \r\n            T.CashReceivedAmount AS SalesOrderHDR_CashReceiv");
-            viewString.Append("edAmount, \r\n            T.PartyBalance AS SalesOrderHDR_PartyBalance, \r\n        ");
-            viewString.Append("    T.DeliveryDate AS SalesOrderHDR_DeliveryDate, \r\n            T.FK_StateCode A");
-            viewString.Append("S [SalesOrderHDR.FK_StateCode], \r\n            T.Mode AS SalesOrderHDR_Mode, \r\n  ");
-            viewString.Append("          T.Transport AS SalesOrderHDR_Transport, \r\n            T.RRMRNO AS Sale");
-            viewString.Append("sOrderHDR_RRMRNO, \r\n            T.Cases AS SalesOrderHDR_Cases, \r\n            T.");
-            viewString.Append("DocThru AS SalesOrderHDR_DocThru, \r\n            T.Note1 AS SalesOrderHDR_Note1, ");
-            viewString.Append("\r\n            T.Note2 AS SalesOrderHDR_Note2, \r\n            T.Note3 AS SalesOrde");
-            viewString.Append("rHDR_Note3, \r\n            T.Note4 AS SalesOrderHDR_Note4, \r\n            T.Note5 ");
-            viewString.Append("AS SalesOrderHDR_Note5, \r\n            T.Notes AS SalesOrderHDR_Notes, \r\n        ");
-            viewString.Append("    T.ShippingContactPerson AS SalesOrderHDR_ShippingContactPerson, \r\n          ");
-            viewString.Append("  T.ShippingAddress1 AS SalesOrderHDR_ShippingAddress1, \r\n            T.Shipping");
-            viewString.Append("Address2 AS SalesOrderHDR_ShippingAddress2, \r\n            T.ShippingAddress3 AS ");
-            viewString.Append("SalesOrderHDR_ShippingAddress3, \r\n            T.FK_MVCountryID AS [SalesOrderHDR");
-            viewString.Append(".FK_MVCountryID], \r\n            T.ShippingRemarks AS SalesOrderHDR_ShippingRemar");
-            viewString.Append("ks, \r\n            T.ShippingPhoneNumber AS SalesOrderHDR_ShippingPhoneNumber, \r\n");
-            viewString.Append("            T.Attachment1 AS SalesOrderHDR_Attachment1, \r\n            T.Attachme");
-            viewString.Append("nt2 AS SalesOrderHDR_Attachment2, \r\n            T.Attachment3 AS SalesOrderHDR_A");
-            viewString.Append("ttachment3, \r\n            T.FinancialPeriodID AS SalesOrderHDR_FinancialPeriodID");
-            viewString.Append(", \r\n            T.VANSalesVoucherNo AS SalesOrderHDR_VANSalesVoucherNo, \r\n      ");
-            viewString.Append("      True AS _from0\r\n        FROM atACCORModelStoreContainer.TB_ANI_SalesOrderH");
-            viewString.Append("DR AS T\r\n    ) AS T1");
+            viewString.Append("ID, T1.SalesOrderHDR_VANSalesVoucherNo, T1.SalesOrderHDR_RecordStatus)\r\n    FROM");
+            viewString.Append(" (\r\n        SELECT \r\n            T.id AS SalesOrderHDR_id, \r\n            T.iVers");
+            viewString.Append("ion AS SalesOrderHDR_iVersion, \r\n            T.cAction AS SalesOrderHDR_cAction,");
+            viewString.Append(" \r\n            T.CreatedDate AS SalesOrderHDR_CreatedDate, \r\n            T.Modif");
+            viewString.Append("iedDate AS SalesOrderHDR_ModifiedDate, \r\n            T.ContextID AS SalesOrderHD");
+            viewString.Append("R_ContextID, \r\n            T.LoginUserID AS SalesOrderHDR_LoginUserID, \r\n       ");
+            viewString.Append("     T.LocationID AS SalesOrderHDR_LocationID, \r\n            T.VoucherNo AS Sale");
+            viewString.Append("sOrderHDR_VoucherNo, \r\n            T.VoucherDate AS SalesOrderHDR_VoucherDate, \r");
+            viewString.Append("\n            T.FK_DepoBranchID AS [SalesOrderHDR.FK_DepoBranchID], \r\n           ");
+            viewString.Append(" T.FK_CashAccountID AS [SalesOrderHDR.FK_CashAccountID], \r\n            T.FK_Sale");
+            viewString.Append("sAccountID AS [SalesOrderHDR.FK_SalesAccountID], \r\n            T.FK_CurrencyHdrI");
+            viewString.Append("D AS [SalesOrderHDR.FK_CurrencyHdrID], \r\n            T.ExRate AS SalesOrderHDR_E");
+            viewString.Append("xRate, \r\n            T.DueDays AS SalesOrderHDR_DueDays, \r\n            T.PartysN");
+            viewString.Append("ame AS SalesOrderHDR_PartysName, \r\n            T.Remarks AS SalesOrderHDR_Remark");
+            viewString.Append("s, \r\n            T.InvoiceDate AS SalesOrderHDR_InvoiceDate, \r\n            T.FK_");
+            viewString.Append("SalesType AS [SalesOrderHDR.FK_SalesType], \r\n            T.FK_VoucherHdrID AS [S");
+            viewString.Append("alesOrderHDR.FK_VoucherHdrID], \r\n            T.Sanctioned AS SalesOrderHDR_Sanct");
+            viewString.Append("ioned, \r\n            T.AddnlDiscountPerc AS SalesOrderHDR_AddnlDiscountPerc, \r\n ");
+            viewString.Append("           T.AddnlDiscount AS SalesOrderHDR_AddnlDiscount, \r\n            T.Grand");
+            viewString.Append("Total AS SalesOrderHDR_GrandTotal, \r\n            T.AddnlRoundoff AS SalesOrderHD");
+            viewString.Append("R_AddnlRoundoff, \r\n            T.Cancelled AS SalesOrderHDR_Cancelled, \r\n       ");
+            viewString.Append("     T.FK_SalesmanID AS [SalesOrderHDR.FK_SalesmanID], \r\n            T.FK_AgentI");
+            viewString.Append("D AS [SalesOrderHDR.FK_AgentID], \r\n            T.FK_DoctorID AS [SalesOrderHDR.F");
+            viewString.Append("K_DoctorID], \r\n            T.MobileNumber AS SalesOrderHDR_MobileNumber, \r\n     ");
+            viewString.Append("       T.CardNumber AS SalesOrderHDR_CardNumber, \r\n            T.CashReceivedAmo");
+            viewString.Append("unt AS SalesOrderHDR_CashReceivedAmount, \r\n            T.PartyBalance AS SalesOr");
+            viewString.Append("derHDR_PartyBalance, \r\n            T.DeliveryDate AS SalesOrderHDR_DeliveryDate,");
+            viewString.Append(" \r\n            T.FK_StateCode AS [SalesOrderHDR.FK_StateCode], \r\n            T.M");
+            viewString.Append("ode AS SalesOrderHDR_Mode, \r\n            T.Transport AS SalesOrderHDR_Transport,");
+            viewString.Append(" \r\n            T.RRMRNO AS SalesOrderHDR_RRMRNO, \r\n            T.Cases AS SalesO");
+            viewString.Append("rderHDR_Cases, \r\n            T.DocThru AS SalesOrderHDR_DocThru, \r\n            T");
+            viewString.Append(".Note1 AS SalesOrderHDR_Note1, \r\n            T.Note2 AS SalesOrderHDR_Note2, \r\n ");
+            viewString.Append("           T.Note3 AS SalesOrderHDR_Note3, \r\n            T.Note4 AS SalesOrderHD");
+            viewString.Append("R_Note4, \r\n            T.Note5 AS SalesOrderHDR_Note5, \r\n            T.Notes AS ");
+            viewString.Append("SalesOrderHDR_Notes, \r\n            T.ShippingContactPerson AS SalesOrderHDR_Ship");
+            viewString.Append("pingContactPerson, \r\n            T.ShippingAddress1 AS SalesOrderHDR_ShippingAdd");
+            viewString.Append("ress1, \r\n            T.ShippingAddress2 AS SalesOrderHDR_ShippingAddress2, \r\n   ");
+            viewString.Append("         T.ShippingAddress3 AS SalesOrderHDR_ShippingAddress3, \r\n            T.F");
+            viewString.Append("K_MVCountryID AS [SalesOrderHDR.FK_MVCountryID], \r\n            T.ShippingRemarks");
+            viewString.Append(" AS SalesOrderHDR_ShippingRemarks, \r\n            T.ShippingPhoneNumber AS SalesO");
+            viewString.Append("rderHDR_ShippingPhoneNumber, \r\n            T.Attachment1 AS SalesOrderHDR_Attach");
+            viewString.Append("ment1, \r\n            T.Attachment2 AS SalesOrderHDR_Attachment2, \r\n            T");
+            viewString.Append(".Attachment3 AS SalesOrderHDR_Attachment3, \r\n            T.FinancialPeriodID AS ");
+            viewString.Append("SalesOrderHDR_FinancialPeriodID, \r\n            T.VANSalesVoucherNo AS SalesOrder");
+            viewString.Append("HDR_VANSalesVoucherNo, \r\n            T.RecordStatus AS SalesOrderHDR_RecordStatu");
+            viewString.Append("s, \r\n            True AS _from0\r\n        FROM atACCORModelStoreContainer.TB_ANI_");
+            viewString.Append("SalesOrderHDR AS T\r\n    ) AS T1");
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.SalesOrderHDRs", viewString.ToString());
         }
         
         /// <Summary>
         /// return view for atACCContextEntities.SalesEstimationAdjustments
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView366()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView367()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.SalesEstimationAdjustments", "\r\n    SELECT VALUE -- Constructing SalesEstimationAdjustments\r\n        [atACCORMo" +
                     "del.SalesEstimationAdjustment](T1.SalesEstimationAdjustment_id, T1.SalesEstimati" +
@@ -16860,7 +16957,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.SalesEstimationAnalysisDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView367()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView368()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.SalesEstimationAnalysisDTLs", "\r\n    SELECT VALUE -- Constructing SalesEstimationAnalysisDTLs\r\n        [atACCORM" +
                     "odel.SalesEstimationAnalysisDTL](T1.SalesEstimationAnalysisDTL_id, T1.SalesEstim" +
@@ -16889,7 +16986,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.SalesEstimationDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView368()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView369()
         {
             System.Text.StringBuilder viewString = new System.Text.StringBuilder(6281);
             viewString.Append("\r\n    SELECT VALUE -- Constructing SalesEstimationDTLs\r\n        [atACCORModel.Sa");
@@ -16977,9 +17074,9 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.SalesEstimationHDRs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView369()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView370()
         {
-            System.Text.StringBuilder viewString = new System.Text.StringBuilder(6178);
+            System.Text.StringBuilder viewString = new System.Text.StringBuilder(6279);
             viewString.Append("\r\n    SELECT VALUE -- Constructing SalesEstimationHDRs\r\n        [atACCORModel.Sa");
             viewString.Append("lesEstimationHDR](T1.SalesEstimationHDR_id, T1.SalesEstimationHDR_iVersion, T1.S");
             viewString.Append("alesEstimationHDR_cAction, T1.SalesEstimationHDR_CreatedDate, T1.SalesEstimation");
@@ -17007,64 +17104,65 @@ namespace Edm_EntityMappingGeneratedViews
             viewString.Append("alesEstimationHDR_ShippingRemarks, T1.SalesEstimationHDR_ShippingPhoneNumber, T1");
             viewString.Append(".SalesEstimationHDR_Attachment1, T1.SalesEstimationHDR_Attachment2, T1.SalesEsti");
             viewString.Append("mationHDR_Attachment3, T1.SalesEstimationHDR_FinancialPeriodID, T1.SalesEstimati");
-            viewString.Append("onHDR_SanctioningLevel, T1.SalesEstimationHDR_SanctioningStatus)\r\n    FROM (\r\n  ");
-            viewString.Append("      SELECT \r\n            T.id AS SalesEstimationHDR_id, \r\n            T.iVersi");
-            viewString.Append("on AS SalesEstimationHDR_iVersion, \r\n            T.cAction AS SalesEstimationHDR");
-            viewString.Append("_cAction, \r\n            T.CreatedDate AS SalesEstimationHDR_CreatedDate, \r\n     ");
-            viewString.Append("       T.ModifiedDate AS SalesEstimationHDR_ModifiedDate, \r\n            T.Contex");
-            viewString.Append("tID AS SalesEstimationHDR_ContextID, \r\n            T.LoginUserID AS SalesEstimat");
-            viewString.Append("ionHDR_LoginUserID, \r\n            T.LocationID AS SalesEstimationHDR_LocationID,");
-            viewString.Append(" \r\n            T.VoucherNo AS SalesEstimationHDR_VoucherNo, \r\n            T.Vouc");
-            viewString.Append("herDate AS SalesEstimationHDR_VoucherDate, \r\n            T.FK_DepoBranchID AS [S");
-            viewString.Append("alesEstimationHDR.FK_DepoBranchID], \r\n            T.FK_CashAccountID AS [SalesEs");
-            viewString.Append("timationHDR.FK_CashAccountID], \r\n            T.FK_SalesAccountID AS [SalesEstima");
-            viewString.Append("tionHDR.FK_SalesAccountID], \r\n            T.FK_CurrencyHdrID AS [SalesEstimation");
-            viewString.Append("HDR.FK_CurrencyHdrID], \r\n            T.ExRate AS SalesEstimationHDR_ExRate, \r\n  ");
-            viewString.Append("          T.DueDays AS SalesEstimationHDR_DueDays, \r\n            T.PartysName AS");
-            viewString.Append(" SalesEstimationHDR_PartysName, \r\n            T.Remarks AS SalesEstimationHDR_Re");
-            viewString.Append("marks, \r\n            T.InvoiceDate AS SalesEstimationHDR_InvoiceDate, \r\n        ");
-            viewString.Append("    T.FK_SalesType AS [SalesEstimationHDR.FK_SalesType], \r\n            T.FK_Vouc");
-            viewString.Append("herHdrID AS [SalesEstimationHDR.FK_VoucherHdrID], \r\n            T.Sanctioned AS ");
-            viewString.Append("SalesEstimationHDR_Sanctioned, \r\n            T.AddnlDiscountPerc AS SalesEstimat");
-            viewString.Append("ionHDR_AddnlDiscountPerc, \r\n            T.AddnlDiscount AS SalesEstimationHDR_Ad");
-            viewString.Append("dnlDiscount, \r\n            T.GrandTotal AS SalesEstimationHDR_GrandTotal, \r\n    ");
-            viewString.Append("        T.AddnlRoundoff AS SalesEstimationHDR_AddnlRoundoff, \r\n            T.Can");
-            viewString.Append("celled AS SalesEstimationHDR_Cancelled, \r\n            T.FK_SalesmanID AS [SalesE");
-            viewString.Append("stimationHDR.FK_SalesmanID], \r\n            T.FK_AgentID AS [SalesEstimationHDR.F");
-            viewString.Append("K_AgentID], \r\n            T.FK_DoctorID AS [SalesEstimationHDR.FK_DoctorID], \r\n ");
-            viewString.Append("           T.MobileNumber AS SalesEstimationHDR_MobileNumber, \r\n            T.Ca");
-            viewString.Append("rdNumber AS SalesEstimationHDR_CardNumber, \r\n            T.CashReceivedAmount AS");
-            viewString.Append(" SalesEstimationHDR_CashReceivedAmount, \r\n            T.PartyBalance AS SalesEst");
-            viewString.Append("imationHDR_PartyBalance, \r\n            T.DeliveryDate AS SalesEstimationHDR_Deli");
-            viewString.Append("veryDate, \r\n            T.FK_StateCode AS [SalesEstimationHDR.FK_StateCode], \r\n ");
-            viewString.Append("           T.Mode AS SalesEstimationHDR_Mode, \r\n            T.Transport AS Sales");
-            viewString.Append("EstimationHDR_Transport, \r\n            T.RRMRNO AS SalesEstimationHDR_RRMRNO, \r\n");
-            viewString.Append("            T.Cases AS SalesEstimationHDR_Cases, \r\n            T.DocThru AS Sale");
-            viewString.Append("sEstimationHDR_DocThru, \r\n            T.Note1 AS SalesEstimationHDR_Note1, \r\n   ");
-            viewString.Append("         T.Note2 AS SalesEstimationHDR_Note2, \r\n            T.Note3 AS SalesEsti");
-            viewString.Append("mationHDR_Note3, \r\n            T.Note4 AS SalesEstimationHDR_Note4, \r\n          ");
-            viewString.Append("  T.Note5 AS SalesEstimationHDR_Note5, \r\n            T.Notes AS SalesEstimationH");
-            viewString.Append("DR_Notes, \r\n            T.ShippingContactPerson AS SalesEstimationHDR_ShippingCo");
-            viewString.Append("ntactPerson, \r\n            T.ShippingAddress1 AS SalesEstimationHDR_ShippingAddr");
-            viewString.Append("ess1, \r\n            T.ShippingAddress2 AS SalesEstimationHDR_ShippingAddress2, \r");
-            viewString.Append("\n            T.ShippingAddress3 AS SalesEstimationHDR_ShippingAddress3, \r\n      ");
-            viewString.Append("      T.FK_MVCountryID AS [SalesEstimationHDR.FK_MVCountryID], \r\n            T.S");
-            viewString.Append("hippingRemarks AS SalesEstimationHDR_ShippingRemarks, \r\n            T.ShippingPh");
-            viewString.Append("oneNumber AS SalesEstimationHDR_ShippingPhoneNumber, \r\n            T.Attachment1");
-            viewString.Append(" AS SalesEstimationHDR_Attachment1, \r\n            T.Attachment2 AS SalesEstimati");
-            viewString.Append("onHDR_Attachment2, \r\n            T.Attachment3 AS SalesEstimationHDR_Attachment3");
-            viewString.Append(", \r\n            T.FinancialPeriodID AS SalesEstimationHDR_FinancialPeriodID, \r\n ");
-            viewString.Append("           T.SanctioningLevel AS SalesEstimationHDR_SanctioningLevel, \r\n        ");
-            viewString.Append("    T.SanctioningStatus AS SalesEstimationHDR_SanctioningStatus, \r\n            T");
-            viewString.Append("rue AS _from0\r\n        FROM atACCORModelStoreContainer.TB_ANI_SalesEstimationHDR");
-            viewString.Append(" AS T\r\n    ) AS T1");
+            viewString.Append("onHDR_SanctioningLevel, T1.SalesEstimationHDR_SanctioningStatus, T1.SalesEstimat");
+            viewString.Append("ionHDR_RecordStatus)\r\n    FROM (\r\n        SELECT \r\n            T.id AS SalesEsti");
+            viewString.Append("mationHDR_id, \r\n            T.iVersion AS SalesEstimationHDR_iVersion, \r\n       ");
+            viewString.Append("     T.cAction AS SalesEstimationHDR_cAction, \r\n            T.CreatedDate AS Sal");
+            viewString.Append("esEstimationHDR_CreatedDate, \r\n            T.ModifiedDate AS SalesEstimationHDR_");
+            viewString.Append("ModifiedDate, \r\n            T.ContextID AS SalesEstimationHDR_ContextID, \r\n     ");
+            viewString.Append("       T.LoginUserID AS SalesEstimationHDR_LoginUserID, \r\n            T.Location");
+            viewString.Append("ID AS SalesEstimationHDR_LocationID, \r\n            T.VoucherNo AS SalesEstimatio");
+            viewString.Append("nHDR_VoucherNo, \r\n            T.VoucherDate AS SalesEstimationHDR_VoucherDate, \r");
+            viewString.Append("\n            T.FK_DepoBranchID AS [SalesEstimationHDR.FK_DepoBranchID], \r\n      ");
+            viewString.Append("      T.FK_CashAccountID AS [SalesEstimationHDR.FK_CashAccountID], \r\n           ");
+            viewString.Append(" T.FK_SalesAccountID AS [SalesEstimationHDR.FK_SalesAccountID], \r\n            T.");
+            viewString.Append("FK_CurrencyHdrID AS [SalesEstimationHDR.FK_CurrencyHdrID], \r\n            T.ExRat");
+            viewString.Append("e AS SalesEstimationHDR_ExRate, \r\n            T.DueDays AS SalesEstimationHDR_Du");
+            viewString.Append("eDays, \r\n            T.PartysName AS SalesEstimationHDR_PartysName, \r\n          ");
+            viewString.Append("  T.Remarks AS SalesEstimationHDR_Remarks, \r\n            T.InvoiceDate AS SalesE");
+            viewString.Append("stimationHDR_InvoiceDate, \r\n            T.FK_SalesType AS [SalesEstimationHDR.FK");
+            viewString.Append("_SalesType], \r\n            T.FK_VoucherHdrID AS [SalesEstimationHDR.FK_VoucherHd");
+            viewString.Append("rID], \r\n            T.Sanctioned AS SalesEstimationHDR_Sanctioned, \r\n           ");
+            viewString.Append(" T.AddnlDiscountPerc AS SalesEstimationHDR_AddnlDiscountPerc, \r\n            T.Ad");
+            viewString.Append("dnlDiscount AS SalesEstimationHDR_AddnlDiscount, \r\n            T.GrandTotal AS S");
+            viewString.Append("alesEstimationHDR_GrandTotal, \r\n            T.AddnlRoundoff AS SalesEstimationHD");
+            viewString.Append("R_AddnlRoundoff, \r\n            T.Cancelled AS SalesEstimationHDR_Cancelled, \r\n  ");
+            viewString.Append("          T.FK_SalesmanID AS [SalesEstimationHDR.FK_SalesmanID], \r\n            T");
+            viewString.Append(".FK_AgentID AS [SalesEstimationHDR.FK_AgentID], \r\n            T.FK_DoctorID AS [");
+            viewString.Append("SalesEstimationHDR.FK_DoctorID], \r\n            T.MobileNumber AS SalesEstimation");
+            viewString.Append("HDR_MobileNumber, \r\n            T.CardNumber AS SalesEstimationHDR_CardNumber, \r");
+            viewString.Append("\n            T.CashReceivedAmount AS SalesEstimationHDR_CashReceivedAmount, \r\n  ");
+            viewString.Append("          T.PartyBalance AS SalesEstimationHDR_PartyBalance, \r\n            T.Del");
+            viewString.Append("iveryDate AS SalesEstimationHDR_DeliveryDate, \r\n            T.FK_StateCode AS [S");
+            viewString.Append("alesEstimationHDR.FK_StateCode], \r\n            T.Mode AS SalesEstimationHDR_Mode");
+            viewString.Append(", \r\n            T.Transport AS SalesEstimationHDR_Transport, \r\n            T.RRM");
+            viewString.Append("RNO AS SalesEstimationHDR_RRMRNO, \r\n            T.Cases AS SalesEstimationHDR_Ca");
+            viewString.Append("ses, \r\n            T.DocThru AS SalesEstimationHDR_DocThru, \r\n            T.Note");
+            viewString.Append("1 AS SalesEstimationHDR_Note1, \r\n            T.Note2 AS SalesEstimationHDR_Note2");
+            viewString.Append(", \r\n            T.Note3 AS SalesEstimationHDR_Note3, \r\n            T.Note4 AS Sa");
+            viewString.Append("lesEstimationHDR_Note4, \r\n            T.Note5 AS SalesEstimationHDR_Note5, \r\n   ");
+            viewString.Append("         T.Notes AS SalesEstimationHDR_Notes, \r\n            T.ShippingContactPer");
+            viewString.Append("son AS SalesEstimationHDR_ShippingContactPerson, \r\n            T.ShippingAddress");
+            viewString.Append("1 AS SalesEstimationHDR_ShippingAddress1, \r\n            T.ShippingAddress2 AS Sa");
+            viewString.Append("lesEstimationHDR_ShippingAddress2, \r\n            T.ShippingAddress3 AS SalesEsti");
+            viewString.Append("mationHDR_ShippingAddress3, \r\n            T.FK_MVCountryID AS [SalesEstimationHD");
+            viewString.Append("R.FK_MVCountryID], \r\n            T.ShippingRemarks AS SalesEstimationHDR_Shippin");
+            viewString.Append("gRemarks, \r\n            T.ShippingPhoneNumber AS SalesEstimationHDR_ShippingPhon");
+            viewString.Append("eNumber, \r\n            T.Attachment1 AS SalesEstimationHDR_Attachment1, \r\n      ");
+            viewString.Append("      T.Attachment2 AS SalesEstimationHDR_Attachment2, \r\n            T.Attachmen");
+            viewString.Append("t3 AS SalesEstimationHDR_Attachment3, \r\n            T.FinancialPeriodID AS Sales");
+            viewString.Append("EstimationHDR_FinancialPeriodID, \r\n            T.SanctioningLevel AS SalesEstima");
+            viewString.Append("tionHDR_SanctioningLevel, \r\n            T.SanctioningStatus AS SalesEstimationHD");
+            viewString.Append("R_SanctioningStatus, \r\n            T.RecordStatus AS SalesEstimationHDR_RecordSt");
+            viewString.Append("atus, \r\n            True AS _from0\r\n        FROM atACCORModelStoreContainer.TB_A");
+            viewString.Append("NI_SalesEstimationHDR AS T\r\n    ) AS T1");
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.SalesEstimationHDRs", viewString.ToString());
         }
         
         /// <Summary>
         /// return view for atACCContextEntities.DeliveryNoteAdjustments
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView370()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView371()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.DeliveryNoteAdjustments", "\r\n    SELECT VALUE -- Constructing DeliveryNoteAdjustments\r\n        [atACCORModel" +
                     ".DeliveryNoteAdjustment](T1.DeliveryNoteAdjustment_id, T1.DeliveryNoteAdjustment" +
@@ -17090,7 +17188,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.DeliveryNoteAnalysisDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView371()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView372()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.DeliveryNoteAnalysisDTLs", "\r\n    SELECT VALUE -- Constructing DeliveryNoteAnalysisDTLs\r\n        [atACCORMode" +
                     "l.DeliveryNoteAnalysisDTL](T1.DeliveryNoteAnalysisDTL_id, T1.DeliveryNoteAnalysi" +
@@ -17118,7 +17216,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.DeliveryNoteDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView372()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView373()
         {
             System.Text.StringBuilder viewString = new System.Text.StringBuilder(5999);
             viewString.Append("\r\n    SELECT VALUE -- Constructing DeliveryNoteDTLs\r\n        [atACCORModel.Deliv");
@@ -17202,7 +17300,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.DeliveryNoteHDRs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView373()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView374()
         {
             System.Text.StringBuilder viewString = new System.Text.StringBuilder(5804);
             viewString.Append("\r\n    SELECT VALUE -- Constructing DeliveryNoteHDRs\r\n        [atACCORModel.Deliv");
@@ -17284,7 +17382,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.SalesReturnAdjustments
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView374()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView375()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.SalesReturnAdjustments", @"
     SELECT VALUE -- Constructing SalesReturnAdjustments
@@ -17311,7 +17409,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.SalesReturnAnalysisDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView375()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView376()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.SalesReturnAnalysisDTLs", "\r\n    SELECT VALUE -- Constructing SalesReturnAnalysisDTLs\r\n        [atACCORModel" +
                     ".SalesReturnAnalysisDTL](T1.SalesReturnAnalysisDTL_id, T1.SalesReturnAnalysisDTL" +
@@ -17339,7 +17437,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.SalesReturnDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView376()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView377()
         {
             System.Text.StringBuilder viewString = new System.Text.StringBuilder(6128);
             viewString.Append("\r\n    SELECT VALUE -- Constructing SalesReturnDTLs\r\n        [atACCORModel.SalesR");
@@ -17425,7 +17523,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.SalesReturnHDRs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView377()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView378()
         {
             System.Text.StringBuilder viewString = new System.Text.StringBuilder(6198);
             viewString.Append("\r\n    SELECT VALUE -- Constructing SalesReturnHDRs\r\n        [atACCORModel.SalesR");
@@ -17512,7 +17610,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.FloorSalesAdjustments
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView378()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView379()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.FloorSalesAdjustments", @"
     SELECT VALUE -- Constructing FloorSalesAdjustments
@@ -17539,7 +17637,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.FloorSalesAnalysisDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView379()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView380()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.FloorSalesAnalysisDTLs", "\r\n    SELECT VALUE -- Constructing FloorSalesAnalysisDTLs\r\n        [atACCORModel." +
                     "FloorSalesAnalysisDTL](T1.FloorSalesAnalysisDTL_id, T1.FloorSalesAnalysisDTL_iVe" +
@@ -17566,7 +17664,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.FloorSalesDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView380()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView381()
         {
             System.Text.StringBuilder viewString = new System.Text.StringBuilder(5349);
             viewString.Append("\r\n    SELECT VALUE -- Constructing FloorSalesDTLs\r\n        [atACCORModel.FloorSa");
@@ -17642,7 +17740,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.FloorSalesHDRs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView381()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView382()
         {
             System.Text.StringBuilder viewString = new System.Text.StringBuilder(5090);
             viewString.Append("\r\n    SELECT VALUE -- Constructing FloorSalesHDRs\r\n        [atACCORModel.FloorSa");
@@ -17715,7 +17813,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.CounterSalesAdjustments
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView382()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView383()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.CounterSalesAdjustments", "\r\n    SELECT VALUE -- Constructing CounterSalesAdjustments\r\n        [atACCORModel" +
                     ".CounterSalesAdjustment](T1.CounterSalesAdjustment_id, T1.CounterSalesAdjustment" +
@@ -17741,7 +17839,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.CounterSalesAnalysisDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView383()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView384()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.CounterSalesAnalysisDTLs", "\r\n    SELECT VALUE -- Constructing CounterSalesAnalysisDTLs\r\n        [atACCORMode" +
                     "l.CounterSalesAnalysisDTL](T1.CounterSalesAnalysisDTL_id, T1.CounterSalesAnalysi" +
@@ -17769,7 +17867,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.CounterSalesDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView384()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView385()
         {
             System.Text.StringBuilder viewString = new System.Text.StringBuilder(5597);
             viewString.Append("\r\n    SELECT VALUE -- Constructing CounterSalesDTLs\r\n        [atACCORModel.Count");
@@ -17848,7 +17946,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.CounterSalesHDRs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView385()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView386()
         {
             System.Text.StringBuilder viewString = new System.Text.StringBuilder(5316);
             viewString.Append("\r\n    SELECT VALUE -- Constructing CounterSalesHDRs\r\n        [atACCORModel.Count");
@@ -17924,7 +18022,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.Services
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView386()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView387()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.Services", @"
     SELECT VALUE -- Constructing Services
@@ -17955,7 +18053,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.ServiceGroups
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView387()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView388()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.ServiceGroups", @"
     SELECT VALUE -- Constructing ServiceGroups
@@ -17981,7 +18079,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.ServiceSlabs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView388()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView389()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.ServiceSlabs", @"
     SELECT VALUE -- Constructing ServiceSlabs
@@ -18008,7 +18106,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.ServicePurchaseAdjustments
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView389()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView390()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.ServicePurchaseAdjustments", "\r\n    SELECT VALUE -- Constructing ServicePurchaseAdjustments\r\n        [atACCORMo" +
                     "del.ServicePurchaseAdjustment](T1.ServicePurchaseAdjustment_id, T1.ServicePurcha" +
@@ -18035,7 +18133,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.ServicePurchaseAnalysisDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView390()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView391()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.ServicePurchaseAnalysisDTLs", "\r\n    SELECT VALUE -- Constructing ServicePurchaseAnalysisDTLs\r\n        [atACCORM" +
                     "odel.ServicePurchaseAnalysisDTL](T1.ServicePurchaseAnalysisDTL_id, T1.ServicePur" +
@@ -18064,7 +18162,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.ServicePurchaseDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView391()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView392()
         {
             System.Text.StringBuilder viewString = new System.Text.StringBuilder(4228);
             viewString.Append("\r\n    SELECT VALUE -- Constructing ServicePurchaseDTLs\r\n        [atACCORModel.Se");
@@ -18126,7 +18224,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.ServicePurchaseHDRs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView392()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView393()
         {
             System.Text.StringBuilder viewString = new System.Text.StringBuilder(4581);
             viewString.Append("\r\n    SELECT VALUE -- Constructing ServicePurchaseHDRs\r\n        [atACCORModel.Se");
@@ -18193,7 +18291,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.ServiceSalesAdjustments
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView393()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView394()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.ServiceSalesAdjustments", "\r\n    SELECT VALUE -- Constructing ServiceSalesAdjustments\r\n        [atACCORModel" +
                     ".ServiceSalesAdjustment](T1.ServiceSalesAdjustment_id, T1.ServiceSalesAdjustment" +
@@ -18219,7 +18317,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.ServiceSalesAnalysisDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView394()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView395()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.ServiceSalesAnalysisDTLs", "\r\n    SELECT VALUE -- Constructing ServiceSalesAnalysisDTLs\r\n        [atACCORMode" +
                     "l.ServiceSalesAnalysisDTL](T1.ServiceSalesAnalysisDTL_id, T1.ServiceSalesAnalysi" +
@@ -18247,7 +18345,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.ServiceSalesDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView395()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView396()
         {
             System.Text.StringBuilder viewString = new System.Text.StringBuilder(3958);
             viewString.Append("\r\n    SELECT VALUE -- Constructing ServiceSalesDTLs\r\n        [atACCORModel.Servi");
@@ -18306,7 +18404,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.ServiceSalesHDRs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView396()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView397()
         {
             System.Text.StringBuilder viewString = new System.Text.StringBuilder(4586);
             viewString.Append("\r\n    SELECT VALUE -- Constructing ServiceSalesHDRs\r\n        [atACCORModel.Servi");
@@ -18373,7 +18471,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.ServicePurchaseOrderAdjustments
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView397()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView398()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.ServicePurchaseOrderAdjustments", "\r\n    SELECT VALUE -- Constructing ServicePurchaseOrderAdjustments\r\n        [atAC" +
                     "CORModel.ServicePurchaseOrderAdjustment](T1.ServicePurchaseOrderAdjustment_id, T" +
@@ -18402,7 +18500,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.ServicePurchaseOrderAnalysisDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView398()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView399()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.ServicePurchaseOrderAnalysisDTLs", "\r\n    SELECT VALUE -- Constructing ServicePurchaseOrderAnalysisDTLs\r\n        [atA" +
                     "CCORModel.ServicePurchaseOrderAnalysisDTL](T1.ServicePurchaseOrderAnalysisDTL_id" +
@@ -18433,7 +18531,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.ServicePurchaseOrderDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView399()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView400()
         {
             System.Text.StringBuilder viewString = new System.Text.StringBuilder(4678);
             viewString.Append("\r\n    SELECT VALUE -- Constructing ServicePurchaseOrderDTLs\r\n        [atACCORMod");
@@ -18501,7 +18599,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.ServicePurchaseOrderHDRs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView400()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView401()
         {
             System.Text.StringBuilder viewString = new System.Text.StringBuilder(5046);
             viewString.Append("\r\n    SELECT VALUE -- Constructing ServicePurchaseOrderHDRs\r\n        [atACCORMod");
@@ -18574,7 +18672,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.ServiceSalesOrderAdjustments
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView401()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView402()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.ServiceSalesOrderAdjustments", "\r\n    SELECT VALUE -- Constructing ServiceSalesOrderAdjustments\r\n        [atACCOR" +
                     "Model.ServiceSalesOrderAdjustment](T1.ServiceSalesOrderAdjustment_id, T1.Service" +
@@ -18602,7 +18700,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.ServiceSalesOrderAnalysisDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView402()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView403()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.ServiceSalesOrderAnalysisDTLs", "\r\n    SELECT VALUE -- Constructing ServiceSalesOrderAnalysisDTLs\r\n        [atACCO" +
                     "RModel.ServiceSalesOrderAnalysisDTL](T1.ServiceSalesOrderAnalysisDTL_id, T1.Serv" +
@@ -18632,7 +18730,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.ServiceSalesOrderHDRs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView403()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView404()
         {
             System.Text.StringBuilder viewString = new System.Text.StringBuilder(5081);
             viewString.Append("\r\n    SELECT VALUE -- Constructing ServiceSalesOrderHDRs\r\n        [atACCORModel.");
@@ -18705,7 +18803,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.CashDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView404()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView405()
         {
             System.Text.StringBuilder viewString = new System.Text.StringBuilder(2943);
             viewString.Append("\r\n    SELECT VALUE -- Constructing CashDTLs\r\n        [atACCORModel.CashDTL](T1.C");
@@ -18751,7 +18849,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.CashHDRs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView405()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView406()
         {
             System.Text.StringBuilder viewString = new System.Text.StringBuilder(2378);
             viewString.Append("\r\n    SELECT VALUE -- Constructing CashHDRs\r\n        [atACCORModel.CashHDR](T1.C");
@@ -18790,7 +18888,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.CashAnalysisDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView406()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView407()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.CashAnalysisDTLs", @"
     SELECT VALUE -- Constructing CashAnalysisDTLs
@@ -18818,7 +18916,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.BankVoucherAnalysisDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView407()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView408()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.BankVoucherAnalysisDTLs", "\r\n    SELECT VALUE -- Constructing BankVoucherAnalysisDTLs\r\n        [atACCORModel" +
                     ".BankVoucherAnalysisDTL](T1.BankVoucherAnalysisDTL_id, T1.BankVoucherAnalysisDTL" +
@@ -18846,7 +18944,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.BankVoucherDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView408()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView409()
         {
             System.Text.StringBuilder viewString = new System.Text.StringBuilder(4516);
             viewString.Append("\r\n    SELECT VALUE -- Constructing BankVoucherDTLs\r\n        [atACCORModel.BankVo");
@@ -18912,7 +19010,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.PurchaseReturnMappings
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView409()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView410()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.PurchaseReturnMappings", "\r\n    SELECT VALUE -- Constructing PurchaseReturnMappings\r\n        [atACCORModel." +
                     "PurchaseReturnMapping](T1.PurchaseReturnMapping_id, T1.PurchaseReturnMapping_iVe" +
@@ -18939,7 +19037,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.SalesReturnMappings
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView410()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView411()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.SalesReturnMappings", "\r\n    SELECT VALUE -- Constructing SalesReturnMappings\r\n        [atACCORModel.Sal" +
                     "esReturnMapping](T1.SalesReturnMapping_id, T1.SalesReturnMapping_iVersion, T1.Sa" +
@@ -18967,7 +19065,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.OrderPurchaseMappings
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView411()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView412()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.OrderPurchaseMappings", "\r\n    SELECT VALUE -- Constructing OrderPurchaseMappings\r\n        [atACCORModel.O" +
                     "rderPurchaseMapping](T1.OrderPurchaseMapping_id, T1.OrderPurchaseMapping_iVersio" +
@@ -18994,7 +19092,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.OrderSalesMappings
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView412()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView413()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.OrderSalesMappings", @"
     SELECT VALUE -- Constructing OrderSalesMappings
@@ -19021,7 +19119,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.EstimationPurchaseMappings
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView413()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView414()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.EstimationPurchaseMappings", "\r\n    SELECT VALUE -- Constructing EstimationPurchaseMappings\r\n        [atACCORMo" +
                     "del.EstimationPurchaseMapping](T1.EstimationPurchaseMapping_id, T1.EstimationPur" +
@@ -19050,7 +19148,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.EstimationSalesMappings
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView414()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView415()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.EstimationSalesMappings", "\r\n    SELECT VALUE -- Constructing EstimationSalesMappings\r\n        [atACCORModel" +
                     ".EstimationSalesMapping](T1.EstimationSalesMapping_id, T1.EstimationSalesMapping" +
@@ -19078,7 +19176,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.EstimationPurchaseOrderMappings
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView415()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView416()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.EstimationPurchaseOrderMappings", "\r\n    SELECT VALUE -- Constructing EstimationPurchaseOrderMappings\r\n        [atAC" +
                     "CORModel.EstimationPurchaseOrderMapping](T1.EstimationPurchaseOrderMapping_id, T" +
@@ -19109,7 +19207,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.EstimationSalesOrderMappings
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView416()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView417()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.EstimationSalesOrderMappings", "\r\n    SELECT VALUE -- Constructing EstimationSalesOrderMappings\r\n        [atACCOR" +
                     "Model.EstimationSalesOrderMapping](T1.EstimationSalesOrderMapping_id, T1.Estimat" +
@@ -19138,7 +19236,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.EstimationDeliveryNoteMappings
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView417()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView418()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.EstimationDeliveryNoteMappings", "\r\n    SELECT VALUE -- Constructing EstimationDeliveryNoteMappings\r\n        [atACC" +
                     "ORModel.EstimationDeliveryNoteMapping](T1.EstimationDeliveryNoteMapping_id, T1.E" +
@@ -19168,7 +19266,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.EstimationMaterialReceiptMappings
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView418()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView419()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.EstimationMaterialReceiptMappings", "\r\n    SELECT VALUE -- Constructing EstimationMaterialReceiptMappings\r\n        [at" +
                     "ACCORModel.EstimationMaterialReceiptMapping](T1.EstimationMaterialReceiptMapping" +
@@ -19199,7 +19297,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.OrderDeliveryNoteMappings
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView419()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView420()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.OrderDeliveryNoteMappings", "\r\n    SELECT VALUE -- Constructing OrderDeliveryNoteMappings\r\n        [atACCORMod" +
                     "el.OrderDeliveryNoteMapping](T1.OrderDeliveryNoteMapping_id, T1.OrderDeliveryNot" +
@@ -19227,7 +19325,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.OrderMaterialReceiptMappings
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView420()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView421()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.OrderMaterialReceiptMappings", "\r\n    SELECT VALUE -- Constructing OrderMaterialReceiptMappings\r\n        [atACCOR" +
                     "Model.OrderMaterialReceiptMapping](T1.OrderMaterialReceiptMapping_id, T1.OrderMa" +
@@ -19256,7 +19354,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.DeliveryNoteSalesMappings
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView421()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView422()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.DeliveryNoteSalesMappings", "\r\n    SELECT VALUE -- Constructing DeliveryNoteSalesMappings\r\n        [atACCORMod" +
                     "el.DeliveryNoteSalesMapping](T1.DeliveryNoteSalesMapping_id, T1.DeliveryNoteSale" +
@@ -19284,7 +19382,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.MaterialReceiptPurchaseMappings
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView422()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView423()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.MaterialReceiptPurchaseMappings", "\r\n    SELECT VALUE -- Constructing MaterialReceiptPurchaseMappings\r\n        [atAC" +
                     "CORModel.MaterialReceiptPurchaseMapping](T1.MaterialReceiptPurchaseMapping_id, T" +
@@ -19314,7 +19412,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.PurchaseMaterialReceiptMappings
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView423()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView424()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.PurchaseMaterialReceiptMappings", "\r\n    SELECT VALUE -- Constructing PurchaseMaterialReceiptMappings\r\n        [atAC" +
                     "CORModel.PurchaseMaterialReceiptMapping](T1.PurchaseMaterialReceiptMapping_id, T" +
@@ -19344,7 +19442,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.SalesDeliveryNoteMappings
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView424()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView425()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.SalesDeliveryNoteMappings", "\r\n    SELECT VALUE -- Constructing SalesDeliveryNoteMappings\r\n        [atACCORMod" +
                     "el.SalesDeliveryNoteMapping](T1.SalesDeliveryNoteMapping_id, T1.SalesDeliveryNot" +
@@ -19372,7 +19470,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.DepoPrefixes
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView425()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView426()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.DepoPrefixes", @"
     SELECT VALUE -- Constructing DepoPrefixes
@@ -19400,7 +19498,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.SequenceConfigurationDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView426()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView427()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.SequenceConfigurationDTLs", "\r\n    SELECT VALUE -- Constructing SequenceConfigurationDTLs\r\n        [atACCORMod" +
                     "el.SequenceConfigurationDTL](T1.SequenceConfigurationDTL_id, T1.SequenceConfigur" +
@@ -19427,7 +19525,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.SequenceConfigurationHDRs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView427()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView428()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.SequenceConfigurationHDRs", "\r\n    SELECT VALUE -- Constructing SequenceConfigurationHDRs\r\n        [atACCORMod" +
                     "el.SequenceConfigurationHDR](T1.SequenceConfigurationHDR_id, T1.SequenceConfigur" +
@@ -19456,7 +19554,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.LoginSettings
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView428()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView429()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.LoginSettings", @"
     SELECT VALUE -- Constructing LoginSettings
@@ -19482,7 +19580,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.LoginSettingsMappings
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView429()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView430()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.LoginSettingsMappings", @"
     SELECT VALUE -- Constructing LoginSettingsMappings
@@ -19508,7 +19606,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.TransactionTypeTableMapps
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView430()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView431()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.TransactionTypeTableMapps", @"
     SELECT VALUE -- Constructing TransactionTypeTableMapps
@@ -19528,7 +19626,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.POSDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView431()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView432()
         {
             System.Text.StringBuilder viewString = new System.Text.StringBuilder(4577);
             viewString.Append("\r\n    SELECT VALUE -- Constructing POSDTLs\r\n        [atACCORModel.POSDTL](T1.POS");
@@ -19595,7 +19693,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.POSPayments
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView432()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView433()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.POSPayments", "\r\n    SELECT VALUE -- Constructing POSPayments\r\n        [atACCORModel.POSPayment]" +
                     "(T1.POSPayment_id, T1.POSPayment_iVersion, T1.POSPayment_cAction, T1.POSPayment_" +
@@ -19628,7 +19726,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.BarcodeTransactions
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView433()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView434()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.BarcodeTransactions", "\r\n    SELECT VALUE -- Constructing BarcodeTransactions\r\n        [atACCORModel.Bar" +
                     "codeTransaction](T1.BarcodeTransaction_id, T1.BarcodeTransaction_iVersion, T1.Ba" +
@@ -19657,7 +19755,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.CreditNoteDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView434()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView435()
         {
             System.Text.StringBuilder viewString = new System.Text.StringBuilder(3716);
             viewString.Append("\r\n    SELECT VALUE -- Constructing CreditNoteDTLs\r\n        [atACCORModel.CreditN");
@@ -19713,9 +19811,9 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.CreditNoteHDRs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView435()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView436()
         {
-            System.Text.StringBuilder viewString = new System.Text.StringBuilder(2346);
+            System.Text.StringBuilder viewString = new System.Text.StringBuilder(2437);
             viewString.Append("\r\n    SELECT VALUE -- Constructing CreditNoteHDRs\r\n        [atACCORModel.CreditN");
             viewString.Append("oteHDR](T1.CreditNoteHDR_id, T1.CreditNoteHDR_iVersion, T1.CreditNoteHDR_cAction");
             viewString.Append(", T1.CreditNoteHDR_CreatedDate, T1.CreditNoteHDR_ModifiedDate, T1.CreditNoteHDR_");
@@ -19726,33 +19824,34 @@ namespace Edm_EntityMappingGeneratedViews
             viewString.Append("rDate, T1.CreditNoteHDR_Note1, T1.CreditNoteHDR_Note2, T1.CreditNoteHDR_GrandTot");
             viewString.Append("al, T1.CreditNoteHDR_Sanctioned, T1.CreditNoteHDR_Cancelled, T1.[CreditNoteHDR.F");
             viewString.Append("K_VoucherHdrID], T1.[CreditNoteHDR.FK_ForexVoucherHdrID], T1.CreditNoteHDR_Finan");
-            viewString.Append("cialPeriodID)\r\n    FROM (\r\n        SELECT \r\n            T.id AS CreditNoteHDR_id");
-            viewString.Append(", \r\n            T.iVersion AS CreditNoteHDR_iVersion, \r\n            T.cAction AS");
-            viewString.Append(" CreditNoteHDR_cAction, \r\n            T.CreatedDate AS CreditNoteHDR_CreatedDate");
-            viewString.Append(", \r\n            T.ModifiedDate AS CreditNoteHDR_ModifiedDate, \r\n            T.Co");
-            viewString.Append("ntextID AS CreditNoteHDR_ContextID, \r\n            T.LoginUserID AS CreditNoteHDR");
-            viewString.Append("_LoginUserID, \r\n            T.LocationID AS CreditNoteHDR_LocationID, \r\n        ");
-            viewString.Append("    T.VoucherNo AS CreditNoteHDR_VoucherNo, \r\n            T.VoucherDate AS Credi");
-            viewString.Append("tNoteHDR_VoucherDate, \r\n            T.FK_PartyorSupplierID AS [CreditNoteHDR.FK_");
-            viewString.Append("PartyorSupplierID], \r\n            T.Remarks AS CreditNoteHDR_Remarks, \r\n        ");
-            viewString.Append("    T.FK_CurrencyHdrID AS [CreditNoteHDR.FK_CurrencyHdrID], \r\n            T.ExRa");
-            viewString.Append("te AS CreditNoteHDR_ExRate, \r\n            T.PartysVoucherNo AS CreditNoteHDR_Par");
-            viewString.Append("tysVoucherNo, \r\n            T.PartysVoucherDate AS CreditNoteHDR_PartysVoucherDa");
-            viewString.Append("te, \r\n            T.Note1 AS CreditNoteHDR_Note1, \r\n            T.Note2 AS Credi");
-            viewString.Append("tNoteHDR_Note2, \r\n            T.GrandTotal AS CreditNoteHDR_GrandTotal, \r\n      ");
-            viewString.Append("      T.Sanctioned AS CreditNoteHDR_Sanctioned, \r\n            T.Cancelled AS Cre");
-            viewString.Append("ditNoteHDR_Cancelled, \r\n            T.FK_VoucherHdrID AS [CreditNoteHDR.FK_Vouch");
-            viewString.Append("erHdrID], \r\n            T.FK_ForexVoucherHdrID AS [CreditNoteHDR.FK_ForexVoucher");
-            viewString.Append("HdrID], \r\n            T.FinancialPeriodID AS CreditNoteHDR_FinancialPeriodID, \r\n");
-            viewString.Append("            True AS _from0\r\n        FROM atACCORModelStoreContainer.TB_ANI_Credi");
-            viewString.Append("tNoteHDR AS T\r\n    ) AS T1");
+            viewString.Append("cialPeriodID, T1.CreditNoteHDR_RecordStatus)\r\n    FROM (\r\n        SELECT \r\n     ");
+            viewString.Append("       T.id AS CreditNoteHDR_id, \r\n            T.iVersion AS CreditNoteHDR_iVers");
+            viewString.Append("ion, \r\n            T.cAction AS CreditNoteHDR_cAction, \r\n            T.CreatedDa");
+            viewString.Append("te AS CreditNoteHDR_CreatedDate, \r\n            T.ModifiedDate AS CreditNoteHDR_M");
+            viewString.Append("odifiedDate, \r\n            T.ContextID AS CreditNoteHDR_ContextID, \r\n           ");
+            viewString.Append(" T.LoginUserID AS CreditNoteHDR_LoginUserID, \r\n            T.LocationID AS Credi");
+            viewString.Append("tNoteHDR_LocationID, \r\n            T.VoucherNo AS CreditNoteHDR_VoucherNo, \r\n   ");
+            viewString.Append("         T.VoucherDate AS CreditNoteHDR_VoucherDate, \r\n            T.FK_PartyorS");
+            viewString.Append("upplierID AS [CreditNoteHDR.FK_PartyorSupplierID], \r\n            T.Remarks AS Cr");
+            viewString.Append("editNoteHDR_Remarks, \r\n            T.FK_CurrencyHdrID AS [CreditNoteHDR.FK_Curre");
+            viewString.Append("ncyHdrID], \r\n            T.ExRate AS CreditNoteHDR_ExRate, \r\n            T.Party");
+            viewString.Append("sVoucherNo AS CreditNoteHDR_PartysVoucherNo, \r\n            T.PartysVoucherDate A");
+            viewString.Append("S CreditNoteHDR_PartysVoucherDate, \r\n            T.Note1 AS CreditNoteHDR_Note1,");
+            viewString.Append(" \r\n            T.Note2 AS CreditNoteHDR_Note2, \r\n            T.GrandTotal AS Cre");
+            viewString.Append("ditNoteHDR_GrandTotal, \r\n            T.Sanctioned AS CreditNoteHDR_Sanctioned, \r");
+            viewString.Append("\n            T.Cancelled AS CreditNoteHDR_Cancelled, \r\n            T.FK_VoucherH");
+            viewString.Append("drID AS [CreditNoteHDR.FK_VoucherHdrID], \r\n            T.FK_ForexVoucherHdrID AS");
+            viewString.Append(" [CreditNoteHDR.FK_ForexVoucherHdrID], \r\n            T.FinancialPeriodID AS Cred");
+            viewString.Append("itNoteHDR_FinancialPeriodID, \r\n            T.RecordStatus AS CreditNoteHDR_Recor");
+            viewString.Append("dStatus, \r\n            True AS _from0\r\n        FROM atACCORModelStoreContainer.T");
+            viewString.Append("B_ANI_CreditNoteHDR AS T\r\n    ) AS T1");
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.CreditNoteHDRs", viewString.ToString());
         }
         
         /// <Summary>
         /// return view for atACCContextEntities.BudgetDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView436()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView437()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.BudgetDTLs", @"
     SELECT VALUE -- Constructing BudgetDTLs
@@ -19783,7 +19882,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.BudgetHDRs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView437()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView438()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.BudgetHDRs", @"
     SELECT VALUE -- Constructing BudgetHDRs
@@ -19809,9 +19908,9 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.DebitNoteHDRs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView438()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView439()
         {
-            System.Text.StringBuilder viewString = new System.Text.StringBuilder(2295);
+            System.Text.StringBuilder viewString = new System.Text.StringBuilder(2384);
             viewString.Append("\r\n    SELECT VALUE -- Constructing DebitNoteHDRs\r\n        [atACCORModel.DebitNot");
             viewString.Append("eHDR](T1.DebitNoteHDR_id, T1.DebitNoteHDR_iVersion, T1.DebitNoteHDR_cAction, T1.");
             viewString.Append("DebitNoteHDR_CreatedDate, T1.DebitNoteHDR_ModifiedDate, T1.DebitNoteHDR_ContextI");
@@ -19821,33 +19920,34 @@ namespace Edm_EntityMappingGeneratedViews
             viewString.Append(" T1.DebitNoteHDR_PartysVoucherNo, T1.DebitNoteHDR_PartysVoucherDate, T1.DebitNot");
             viewString.Append("eHDR_Note1, T1.DebitNoteHDR_Note2, T1.DebitNoteHDR_GrandTotal, T1.DebitNoteHDR_S");
             viewString.Append("anctioned, T1.DebitNoteHDR_Cancelled, T1.[DebitNoteHDR.FK_VoucherHdrID], T1.[Deb");
-            viewString.Append("itNoteHDR.FK_ForexVoucherHdrID], T1.DebitNoteHDR_FinancialPeriodID)\r\n    FROM (\r");
-            viewString.Append("\n        SELECT \r\n            T.id AS DebitNoteHDR_id, \r\n            T.iVersion ");
-            viewString.Append("AS DebitNoteHDR_iVersion, \r\n            T.cAction AS DebitNoteHDR_cAction, \r\n   ");
-            viewString.Append("         T.CreatedDate AS DebitNoteHDR_CreatedDate, \r\n            T.ModifiedDate");
-            viewString.Append(" AS DebitNoteHDR_ModifiedDate, \r\n            T.ContextID AS DebitNoteHDR_Context");
-            viewString.Append("ID, \r\n            T.LoginUserID AS DebitNoteHDR_LoginUserID, \r\n            T.Loc");
-            viewString.Append("ationID AS DebitNoteHDR_LocationID, \r\n            T.VoucherNo AS DebitNoteHDR_Vo");
-            viewString.Append("ucherNo, \r\n            T.VoucherDate AS DebitNoteHDR_VoucherDate, \r\n            ");
-            viewString.Append("T.FK_PartyorSupplierID AS [DebitNoteHDR.FK_PartyorSupplierID], \r\n            T.R");
-            viewString.Append("emarks AS DebitNoteHDR_Remarks, \r\n            T.FK_CurrencyHdrID AS [DebitNoteHD");
-            viewString.Append("R.FK_CurrencyHdrID], \r\n            T.ExRate AS DebitNoteHDR_ExRate, \r\n          ");
-            viewString.Append("  T.PartysVoucherNo AS DebitNoteHDR_PartysVoucherNo, \r\n            T.PartysVouch");
-            viewString.Append("erDate AS DebitNoteHDR_PartysVoucherDate, \r\n            T.Note1 AS DebitNoteHDR_");
-            viewString.Append("Note1, \r\n            T.Note2 AS DebitNoteHDR_Note2, \r\n            T.GrandTotal A");
-            viewString.Append("S DebitNoteHDR_GrandTotal, \r\n            T.Sanctioned AS DebitNoteHDR_Sanctioned");
-            viewString.Append(", \r\n            T.Cancelled AS DebitNoteHDR_Cancelled, \r\n            T.FK_Vouche");
-            viewString.Append("rHdrID AS [DebitNoteHDR.FK_VoucherHdrID], \r\n            T.FK_ForexVoucherHdrID A");
-            viewString.Append("S [DebitNoteHDR.FK_ForexVoucherHdrID], \r\n            T.FinancialPeriodID AS Debi");
-            viewString.Append("tNoteHDR_FinancialPeriodID, \r\n            True AS _from0\r\n        FROM atACCORMo");
-            viewString.Append("delStoreContainer.TB_ANI_DebitNoteHDR AS T\r\n    ) AS T1");
+            viewString.Append("itNoteHDR.FK_ForexVoucherHdrID], T1.DebitNoteHDR_FinancialPeriodID, T1.DebitNote");
+            viewString.Append("HDR_RecordStatus)\r\n    FROM (\r\n        SELECT \r\n            T.id AS DebitNoteHDR");
+            viewString.Append("_id, \r\n            T.iVersion AS DebitNoteHDR_iVersion, \r\n            T.cAction ");
+            viewString.Append("AS DebitNoteHDR_cAction, \r\n            T.CreatedDate AS DebitNoteHDR_CreatedDate");
+            viewString.Append(", \r\n            T.ModifiedDate AS DebitNoteHDR_ModifiedDate, \r\n            T.Con");
+            viewString.Append("textID AS DebitNoteHDR_ContextID, \r\n            T.LoginUserID AS DebitNoteHDR_Lo");
+            viewString.Append("ginUserID, \r\n            T.LocationID AS DebitNoteHDR_LocationID, \r\n            ");
+            viewString.Append("T.VoucherNo AS DebitNoteHDR_VoucherNo, \r\n            T.VoucherDate AS DebitNoteH");
+            viewString.Append("DR_VoucherDate, \r\n            T.FK_PartyorSupplierID AS [DebitNoteHDR.FK_Partyor");
+            viewString.Append("SupplierID], \r\n            T.Remarks AS DebitNoteHDR_Remarks, \r\n            T.FK");
+            viewString.Append("_CurrencyHdrID AS [DebitNoteHDR.FK_CurrencyHdrID], \r\n            T.ExRate AS Deb");
+            viewString.Append("itNoteHDR_ExRate, \r\n            T.PartysVoucherNo AS DebitNoteHDR_PartysVoucherN");
+            viewString.Append("o, \r\n            T.PartysVoucherDate AS DebitNoteHDR_PartysVoucherDate, \r\n      ");
+            viewString.Append("      T.Note1 AS DebitNoteHDR_Note1, \r\n            T.Note2 AS DebitNoteHDR_Note2");
+            viewString.Append(", \r\n            T.GrandTotal AS DebitNoteHDR_GrandTotal, \r\n            T.Sanctio");
+            viewString.Append("ned AS DebitNoteHDR_Sanctioned, \r\n            T.Cancelled AS DebitNoteHDR_Cancel");
+            viewString.Append("led, \r\n            T.FK_VoucherHdrID AS [DebitNoteHDR.FK_VoucherHdrID], \r\n      ");
+            viewString.Append("      T.FK_ForexVoucherHdrID AS [DebitNoteHDR.FK_ForexVoucherHdrID], \r\n         ");
+            viewString.Append("   T.FinancialPeriodID AS DebitNoteHDR_FinancialPeriodID, \r\n            T.Record");
+            viewString.Append("Status AS DebitNoteHDR_RecordStatus, \r\n            True AS _from0\r\n        FROM ");
+            viewString.Append("atACCORModelStoreContainer.TB_ANI_DebitNoteHDR AS T\r\n    ) AS T1");
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.DebitNoteHDRs", viewString.ToString());
         }
         
         /// <Summary>
         /// return view for atACCContextEntities.DebitNoteDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView439()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView440()
         {
             System.Text.StringBuilder viewString = new System.Text.StringBuilder(3630);
             viewString.Append("\r\n    SELECT VALUE -- Constructing DebitNoteDTLs\r\n        [atACCORModel.DebitNot");
@@ -19902,7 +20002,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.BankVoucherHDRs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView440()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView441()
         {
             System.Text.StringBuilder viewString = new System.Text.StringBuilder(2791);
             viewString.Append("\r\n    SELECT VALUE -- Constructing BankVoucherHDRs\r\n        [atACCORModel.BankVo");
@@ -19946,7 +20046,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.CreditNoteAnalysisDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView441()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView442()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.CreditNoteAnalysisDTLs", "\r\n    SELECT VALUE -- Constructing CreditNoteAnalysisDTLs\r\n        [atACCORModel." +
                     "CreditNoteAnalysisDTL](T1.CreditNoteAnalysisDTL_id, T1.CreditNoteAnalysisDTL_iVe" +
@@ -19973,7 +20073,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.DebitNoteAnalysisDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView442()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView443()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.DebitNoteAnalysisDTLs", "\r\n    SELECT VALUE -- Constructing DebitNoteAnalysisDTLs\r\n        [atACCORModel.D" +
                     "ebitNoteAnalysisDTL](T1.DebitNoteAnalysisDTL_id, T1.DebitNoteAnalysisDTL_iVersio" +
@@ -20000,7 +20100,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.OrderServicePurchaseMappings
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView443()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView444()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.OrderServicePurchaseMappings", "\r\n    SELECT VALUE -- Constructing OrderServicePurchaseMappings\r\n        [atACCOR" +
                     "Model.OrderServicePurchaseMapping](T1.OrderServicePurchaseMapping_id, T1.OrderSe" +
@@ -20030,7 +20130,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.OrderServiceSalesMappings
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView444()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView445()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.OrderServiceSalesMappings", "\r\n    SELECT VALUE -- Constructing OrderServiceSalesMappings\r\n        [atACCORMod" +
                     "el.OrderServiceSalesMapping](T1.OrderServiceSalesMapping_id, T1.OrderServiceSale" +
@@ -20059,7 +20159,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.EditLocks
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView445()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView446()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.EditLocks", @"
     SELECT VALUE -- Constructing EditLocks
@@ -20087,7 +20187,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.JournalEntryAnalysisDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView446()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView447()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.JournalEntryAnalysisDTLs", "\r\n    SELECT VALUE -- Constructing JournalEntryAnalysisDTLs\r\n        [atACCORMode" +
                     "l.JournalEntryAnalysisDTL](T1.JournalEntryAnalysisDTL_id, T1.JournalEntryAnalysi" +
@@ -20115,7 +20215,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.OpeningBalanceAnalysisDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView447()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView448()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.OpeningBalanceAnalysisDTLs", "\r\n    SELECT VALUE -- Constructing OpeningBalanceAnalysisDTLs\r\n        [atACCORMo" +
                     "del.OpeningBalanceAnalysisDTL](T1.OpeningBalanceAnalysisDTL_id, T1.OpeningBalanc" +
@@ -20144,7 +20244,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.LoyaltyCards
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView448()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView449()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.LoyaltyCards", @"
     SELECT VALUE -- Constructing LoyaltyCards
@@ -20169,7 +20269,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.LoyaltyCustomers
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView449()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView450()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.LoyaltyCustomers", @"
     SELECT VALUE -- Constructing LoyaltyCustomers
@@ -20196,7 +20296,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.LoyaltyPointSettings
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView450()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView451()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.LoyaltyPointSettings", @"
     SELECT VALUE -- Constructing LoyaltyPointSettings
@@ -20221,7 +20321,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.LoyaltyProgramHDRs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView451()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView452()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.LoyaltyProgramHDRs", @"
     SELECT VALUE -- Constructing LoyaltyProgramHDRs
@@ -20241,7 +20341,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.PeriodRanges
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView452()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView453()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.PeriodRanges", @"
     SELECT VALUE -- Constructing PeriodRanges
@@ -20260,7 +20360,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.LoyaltyProductMappings
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView453()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView454()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.LoyaltyProductMappings", @"
     SELECT VALUE -- Constructing LoyaltyProductMappings
@@ -20278,7 +20378,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.LoyaltyProgramDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView454()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView455()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.LoyaltyProgramDTLs", @"
     SELECT VALUE -- Constructing LoyaltyProgramDTLs
@@ -20299,7 +20399,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.LoyaltyTransactions
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView455()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView456()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.LoyaltyTransactions", "\r\n    SELECT VALUE -- Constructing LoyaltyTransactions\r\n        [atACCORModel.Loy" +
                     "altyTransaction](T1.LoyaltyTransaction_id, T1.LoyaltyTransaction_ContextID, T1.L" +
@@ -20328,7 +20428,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.Denominations
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView456()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView457()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.Denominations", @"
     SELECT VALUE -- Constructing Denominations
@@ -20346,7 +20446,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.Sessions
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView457()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView458()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.Sessions", "\r\n    SELECT VALUE -- Constructing Sessions\r\n        [atACCORModel.Session](T1.Se" +
                     "ssion_id, T1.[Session.FK_LoginUserID], T1.Session_LocationID, T1.Session_DateFro" +
@@ -20375,7 +20475,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.SessionDenominations
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView458()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView459()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.SessionDenominations", @"
     SELECT VALUE -- Constructing SessionDenominations
@@ -20399,7 +20499,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.StockReceiveDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView459()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView460()
         {
             System.Text.StringBuilder viewString = new System.Text.StringBuilder(2121);
             viewString.Append("\r\n    SELECT VALUE -- Constructing StockReceiveDTLs\r\n        [atACCORModel.Stock");
@@ -20435,7 +20535,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.StockReceiveHDRs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView460()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView461()
         {
             System.Text.StringBuilder viewString = new System.Text.StringBuilder(2346);
             viewString.Append("\r\n    SELECT VALUE -- Constructing StockReceiveHDRs\r\n        [atACCORModel.Stock");
@@ -20474,7 +20574,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.StockTransferDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView461()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView462()
         {
             System.Text.StringBuilder viewString = new System.Text.StringBuilder(2171);
             viewString.Append("\r\n    SELECT VALUE -- Constructing StockTransferDTLs\r\n        [atACCORModel.Stoc");
@@ -20511,7 +20611,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.StockTransferHDRs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView462()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView463()
         {
             System.Text.StringBuilder viewString = new System.Text.StringBuilder(2275);
             viewString.Append("\r\n    SELECT VALUE -- Constructing StockTransferHDRs\r\n        [atACCORModel.Stoc");
@@ -20549,7 +20649,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.StockReceiveAnalysisDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView463()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView464()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.StockReceiveAnalysisDTLs", "\r\n    SELECT VALUE -- Constructing StockReceiveAnalysisDTLs\r\n        [atACCORMode" +
                     "l.StockReceiveAnalysisDTL](T1.StockReceiveAnalysisDTL_id, T1.StockReceiveAnalysi" +
@@ -20577,7 +20677,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.StockTransferAnalysisDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView464()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView465()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.StockTransferAnalysisDTLs", "\r\n    SELECT VALUE -- Constructing StockTransferAnalysisDTLs\r\n        [atACCORMod" +
                     "el.StockTransferAnalysisDTL](T1.StockTransferAnalysisDTL_id, T1.StockTransferAna" +
@@ -20606,7 +20706,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.PurchasePayments
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView465()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView466()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.PurchasePayments", "\r\n    SELECT VALUE -- Constructing PurchasePayments\r\n        [atACCORModel.Purcha" +
                     "sePayment](T1.PurchasePayment_id, T1.PurchasePayment_iVersion, T1.PurchasePaymen" +
@@ -20636,7 +20736,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.SalesPayments
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView466()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView467()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.SalesPayments", "\r\n    SELECT VALUE -- Constructing SalesPayments\r\n        [atACCORModel.SalesPaym" +
                     "ent](T1.SalesPayment_id, T1.SalesPayment_iVersion, T1.SalesPayment_cAction, T1.S" +
@@ -20666,7 +20766,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.BundlingDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView467()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView468()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.BundlingDTLs", "\r\n    SELECT VALUE -- Constructing BundlingDTLs\r\n        [atACCORModel.BundlingDT" +
                     "L](T1.BundlingDTL_id, T1.BundlingDTL_iVersion, T1.BundlingDTL_cAction, T1.Bundli" +
@@ -20697,9 +20797,9 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.BundlingHDRs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView468()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView469()
         {
-            System.Text.StringBuilder viewString = new System.Text.StringBuilder(2703);
+            System.Text.StringBuilder viewString = new System.Text.StringBuilder(2790);
             viewString.Append("\r\n    SELECT VALUE -- Constructing BundlingHDRs\r\n        [atACCORModel.BundlingH");
             viewString.Append("DR](T1.BundlingHDR_id, T1.BundlingHDR_iVersion, T1.BundlingHDR_cAction, T1.Bundl");
             viewString.Append("ingHDR_CreatedDate, T1.BundlingHDR_ModifiedDate, T1.BundlingHDR_ContextID, T1.Bu");
@@ -20711,36 +20811,37 @@ namespace Edm_EntityMappingGeneratedViews
             viewString.Append("erType4, T1.BundlingHDR_Rate, T1.BundlingHDR_Qty, T1.BundlingHDR_Amount, T1.Bund");
             viewString.Append("lingHDR_Cost, T1.[BundlingHDR.FK_BundlingHdrID], T1.[BundlingHDR.FK_VoucherHdrID");
             viewString.Append("], T1.BundlingHDR_Sanctioned, T1.BundlingHDR_GrandTotal, T1.BundlingHDR_Cancelle");
-            viewString.Append("d, T1.BundlingHDR_FinancialPeriodID)\r\n    FROM (\r\n        SELECT \r\n            T");
-            viewString.Append(".id AS BundlingHDR_id, \r\n            T.iVersion AS BundlingHDR_iVersion, \r\n     ");
-            viewString.Append("       T.cAction AS BundlingHDR_cAction, \r\n            T.CreatedDate AS Bundling");
-            viewString.Append("HDR_CreatedDate, \r\n            T.ModifiedDate AS BundlingHDR_ModifiedDate, \r\n   ");
-            viewString.Append("         T.ContextID AS BundlingHDR_ContextID, \r\n            T.LoginUserID AS Bu");
-            viewString.Append("ndlingHDR_LoginUserID, \r\n            T.LocationID AS BundlingHDR_LocationID, \r\n ");
-            viewString.Append("           T.VoucherNo AS BundlingHDR_VoucherNo, \r\n            T.VoucherDate AS ");
-            viewString.Append("BundlingHDR_VoucherDate, \r\n            T.FK_DepoBranchID AS [BundlingHDR.FK_Depo");
-            viewString.Append("BranchID], \r\n            T.Remarks AS BundlingHDR_Remarks, \r\n            T.UnBun");
-            viewString.Append("dling AS BundlingHDR_UnBundling, \r\n            T.FK_ProductID AS [BundlingHDR.FK");
-            viewString.Append("_ProductID], \r\n            T.FK_BatchID AS [BundlingHDR.FK_BatchID], \r\n         ");
-            viewString.Append("   T.FK_UnitID AS [BundlingHDR.FK_UnitID], \r\n            T.FK_RateID AS [Bundlin");
-            viewString.Append("gHDR.FK_RateID], \r\n            T.UserType1 AS BundlingHDR_UserType1, \r\n         ");
-            viewString.Append("   T.UserType2 AS BundlingHDR_UserType2, \r\n            T.UserType3 AS BundlingHD");
-            viewString.Append("R_UserType3, \r\n            T.UserType4 AS BundlingHDR_UserType4, \r\n            T");
-            viewString.Append(".Rate AS BundlingHDR_Rate, \r\n            T.Qty AS BundlingHDR_Qty, \r\n           ");
-            viewString.Append(" T.Amount AS BundlingHDR_Amount, \r\n            T.Cost AS BundlingHDR_Cost, \r\n   ");
-            viewString.Append("         T.FK_BundlingHdrID AS [BundlingHDR.FK_BundlingHdrID], \r\n            T.F");
-            viewString.Append("K_VoucherHdrID AS [BundlingHDR.FK_VoucherHdrID], \r\n            T.Sanctioned AS B");
-            viewString.Append("undlingHDR_Sanctioned, \r\n            T.GrandTotal AS BundlingHDR_GrandTotal, \r\n ");
-            viewString.Append("           T.Cancelled AS BundlingHDR_Cancelled, \r\n            T.FinancialPeriod");
-            viewString.Append("ID AS BundlingHDR_FinancialPeriodID, \r\n            True AS _from0\r\n        FROM ");
-            viewString.Append("atACCORModelStoreContainer.TB_ANI_BundlingHDR AS T\r\n    ) AS T1");
+            viewString.Append("d, T1.BundlingHDR_FinancialPeriodID, T1.BundlingHDR_RecordStatus)\r\n    FROM (\r\n ");
+            viewString.Append("       SELECT \r\n            T.id AS BundlingHDR_id, \r\n            T.iVersion AS ");
+            viewString.Append("BundlingHDR_iVersion, \r\n            T.cAction AS BundlingHDR_cAction, \r\n        ");
+            viewString.Append("    T.CreatedDate AS BundlingHDR_CreatedDate, \r\n            T.ModifiedDate AS Bu");
+            viewString.Append("ndlingHDR_ModifiedDate, \r\n            T.ContextID AS BundlingHDR_ContextID, \r\n  ");
+            viewString.Append("          T.LoginUserID AS BundlingHDR_LoginUserID, \r\n            T.LocationID A");
+            viewString.Append("S BundlingHDR_LocationID, \r\n            T.VoucherNo AS BundlingHDR_VoucherNo, \r\n");
+            viewString.Append("            T.VoucherDate AS BundlingHDR_VoucherDate, \r\n            T.FK_DepoBra");
+            viewString.Append("nchID AS [BundlingHDR.FK_DepoBranchID], \r\n            T.Remarks AS BundlingHDR_R");
+            viewString.Append("emarks, \r\n            T.UnBundling AS BundlingHDR_UnBundling, \r\n            T.FK");
+            viewString.Append("_ProductID AS [BundlingHDR.FK_ProductID], \r\n            T.FK_BatchID AS [Bundlin");
+            viewString.Append("gHDR.FK_BatchID], \r\n            T.FK_UnitID AS [BundlingHDR.FK_UnitID], \r\n      ");
+            viewString.Append("      T.FK_RateID AS [BundlingHDR.FK_RateID], \r\n            T.UserType1 AS Bundl");
+            viewString.Append("ingHDR_UserType1, \r\n            T.UserType2 AS BundlingHDR_UserType2, \r\n        ");
+            viewString.Append("    T.UserType3 AS BundlingHDR_UserType3, \r\n            T.UserType4 AS BundlingH");
+            viewString.Append("DR_UserType4, \r\n            T.Rate AS BundlingHDR_Rate, \r\n            T.Qty AS B");
+            viewString.Append("undlingHDR_Qty, \r\n            T.Amount AS BundlingHDR_Amount, \r\n            T.Co");
+            viewString.Append("st AS BundlingHDR_Cost, \r\n            T.FK_BundlingHdrID AS [BundlingHDR.FK_Bund");
+            viewString.Append("lingHdrID], \r\n            T.FK_VoucherHdrID AS [BundlingHDR.FK_VoucherHdrID], \r\n");
+            viewString.Append("            T.Sanctioned AS BundlingHDR_Sanctioned, \r\n            T.GrandTotal A");
+            viewString.Append("S BundlingHDR_GrandTotal, \r\n            T.Cancelled AS BundlingHDR_Cancelled, \r\n");
+            viewString.Append("            T.FinancialPeriodID AS BundlingHDR_FinancialPeriodID, \r\n            ");
+            viewString.Append("T.RecordStatus AS BundlingHDR_RecordStatus, \r\n            True AS _from0\r\n      ");
+            viewString.Append("  FROM atACCORModelStoreContainer.TB_ANI_BundlingHDR AS T\r\n    ) AS T1");
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.BundlingHDRs", viewString.ToString());
         }
         
         /// <Summary>
         /// return view for atACCContextEntities.BillWiseOpenings
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView469()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView470()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.BillWiseOpenings", @"
     SELECT VALUE -- Constructing BillWiseOpenings
@@ -20765,7 +20866,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.BankVoucherAllocationDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView470()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView471()
         {
             System.Text.StringBuilder viewString = new System.Text.StringBuilder(2733);
             viewString.Append("\r\n    SELECT VALUE -- Constructing BankVoucherAllocationDTLs\r\n        [atACCORMo");
@@ -20809,7 +20910,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.CashAllocationDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView471()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView472()
         {
             System.Text.StringBuilder viewString = new System.Text.StringBuilder(2369);
             viewString.Append("\r\n    SELECT VALUE -- Constructing CashAllocationDTLs\r\n        [atACCORModel.Cas");
@@ -20848,7 +20949,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.StockUpdationDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView472()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView473()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.StockUpdationDTLs", "\r\n    SELECT VALUE -- Constructing StockUpdationDTLs\r\n        [atACCORModel.Stock" +
                     "UpdationDTL](T1.StockUpdationDTL_id, T1.StockUpdationDTL_ContextID, T1.StockUpda" +
@@ -20876,7 +20977,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.StockUpdationHDRs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView473()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView474()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.StockUpdationHDRs", @"
     SELECT VALUE -- Constructing StockUpdationHDRs
@@ -20903,7 +21004,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.ServiceSalesOrderDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView474()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView475()
         {
             System.Text.StringBuilder viewString = new System.Text.StringBuilder(4408);
             viewString.Append("\r\n    SELECT VALUE -- Constructing ServiceSalesOrderDTLs\r\n        [atACCORModel.");
@@ -20968,7 +21069,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.Banks
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView475()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView476()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.Banks", @"
     SELECT VALUE -- Constructing Banks
@@ -20998,7 +21099,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.BankDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView476()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView477()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.BankDTLs", "\r\n    SELECT VALUE -- Constructing BankDTLs\r\n        [atACCORModel.BankDTL](T1.Ba" +
                     "nkDTL_id, T1.BankDTL_iVersion, T1.BankDTL_cAction, T1.BankDTL_CreatedDate, T1.Ba" +
@@ -21029,7 +21130,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.AdvanceorLoanHDRs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView477()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView478()
         {
             System.Text.StringBuilder viewString = new System.Text.StringBuilder(2619);
             viewString.Append("\r\n    SELECT VALUE -- Constructing AdvanceorLoanHDRs\r\n        [atACCORModel.Adva");
@@ -21071,7 +21172,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.Categorys
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView478()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView479()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.Categorys", @"
     SELECT VALUE -- Constructing Categorys
@@ -21096,7 +21197,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.CategorySalaryDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView479()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView480()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.CategorySalaryDTLs", @"
     SELECT VALUE -- Constructing CategorySalaryDTLs
@@ -21123,7 +21224,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.CategorySalaryHDRs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView480()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView481()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.CategorySalaryHDRs", @"
     SELECT VALUE -- Constructing CategorySalaryHDRs
@@ -21149,7 +21250,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.Departments
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView481()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView482()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.Departments", @"
     SELECT VALUE -- Constructing Departments
@@ -21174,7 +21275,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.Designations
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView482()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView483()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.Designations", @"
     SELECT VALUE -- Constructing Designations
@@ -21199,7 +21300,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.EmployeeAttendanceDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView483()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView484()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.EmployeeAttendanceDTLs", "\r\n    SELECT VALUE -- Constructing EmployeeAttendanceDTLs\r\n        [atACCORModel." +
                     "EmployeeAttendanceDTL](T1.EmployeeAttendanceDTL_id, T1.EmployeeAttendanceDTL_iVe" +
@@ -21225,7 +21326,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.EmployeeDocumentDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView484()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView485()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.EmployeeDocumentDTLs", "\r\n    SELECT VALUE -- Constructing EmployeeDocumentDTLs\r\n        [atACCORModel.Em" +
                     "ployeeDocumentDTL](T1.EmployeeDocumentDTL_id, T1.EmployeeDocumentDTL_iVersion, T" +
@@ -21255,7 +21356,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.EmployeeEducationDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView485()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView486()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.EmployeeEducationDTLs", "\r\n    SELECT VALUE -- Constructing EmployeeEducationDTLs\r\n        [atACCORModel.E" +
                     "mployeeEducationDTL](T1.EmployeeEducationDTL_id, T1.EmployeeEducationDTL_iVersio" +
@@ -21284,7 +21385,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.EmployeeExperienceDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView486()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView487()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.EmployeeExperienceDTLs", "\r\n    SELECT VALUE -- Constructing EmployeeExperienceDTLs\r\n        [atACCORModel." +
                     "EmployeeExperienceDTL](T1.EmployeeExperienceDTL_id, T1.EmployeeExperienceDTL_iVe" +
@@ -21312,7 +21413,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.EmployeeLeaveHDRs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView487()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView488()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.EmployeeLeaveHDRs", "\r\n    SELECT VALUE -- Constructing EmployeeLeaveHDRs\r\n        [atACCORModel.Emplo" +
                     "yeeLeaveHDR](T1.EmployeeLeaveHDR_id, T1.EmployeeLeaveHDR_iVersion, T1.EmployeeLe" +
@@ -21344,7 +21445,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.EmployeeOfficialVRLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView488()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView489()
         {
             System.Text.StringBuilder viewString = new System.Text.StringBuilder(6083);
             viewString.Append("\r\n    SELECT VALUE -- Constructing EmployeeOfficialVRLs\r\n        [atACCORModel.E");
@@ -21430,7 +21531,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.EmployeeSalaryDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView489()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView490()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.EmployeeSalaryDTLs", @"
     SELECT VALUE -- Constructing EmployeeSalaryDTLs
@@ -21457,7 +21558,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.EmployeeSalaryHDRs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView490()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView491()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.EmployeeSalaryHDRs", @"
     SELECT VALUE -- Constructing EmployeeSalaryHDRs
@@ -21483,7 +21584,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.HoliDays
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView491()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView492()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.HoliDays", @"
     SELECT VALUE -- Constructing HoliDays
@@ -21512,7 +21613,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.HoliDayBranchDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView492()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView493()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.HoliDayBranchDTLs", @"
     SELECT VALUE -- Constructing HoliDayBranchDTLs
@@ -21537,7 +21638,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.HoliDayDepartmentDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView493()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView494()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.HoliDayDepartmentDTLs", @"
     SELECT VALUE -- Constructing HoliDayDepartmentDTLs
@@ -21562,7 +21663,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.ReleaveRequestHDRs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView494()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView495()
         {
             System.Text.StringBuilder viewString = new System.Text.StringBuilder(2308);
             viewString.Append("\r\n    SELECT VALUE -- Constructing ReleaveRequestHDRs\r\n        [atACCORModel.Rel");
@@ -21600,7 +21701,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.SalaryAdvanceLoanRecoverys
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView495()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView496()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.SalaryAdvanceLoanRecoverys", "\r\n    SELECT VALUE -- Constructing SalaryAdvanceLoanRecoverys\r\n        [atACCORMo" +
                     "del.SalaryAdvanceLoanRecovery](T1.SalaryAdvanceLoanRecovery_id, T1.SalaryAdvance" +
@@ -21629,7 +21730,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.SalaryPaymentHDRs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView496()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView497()
         {
             System.Text.StringBuilder viewString = new System.Text.StringBuilder(2290);
             viewString.Append("\r\n    SELECT VALUE -- Constructing SalaryPaymentHDRs\r\n        [atACCORModel.Sala");
@@ -21667,7 +21768,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.SalaryPeriods
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView497()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView498()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.SalaryPeriods", @"
     SELECT VALUE -- Constructing SalaryPeriods
@@ -21696,7 +21797,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.SalaryProcessingHDRs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView498()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView499()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.SalaryProcessingHDRs", "\r\n    SELECT VALUE -- Constructing SalaryProcessingHDRs\r\n        [atACCORModel.Sa" +
                     "laryProcessingHDR](T1.SalaryProcessingHDR_id, T1.SalaryProcessingHDR_iVersion, T" +
@@ -21728,7 +21829,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.WorkShiftDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView499()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView500()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.WorkShiftDTLs", @"
     SELECT VALUE -- Constructing WorkShiftDTLs
@@ -21755,7 +21856,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.WorkShiftHDRs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView500()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView501()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.WorkShiftHDRs", @"
     SELECT VALUE -- Constructing WorkShiftHDRs
@@ -21780,7 +21881,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.DepotStockLevels
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView501()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView502()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.DepotStockLevels", @"
     SELECT VALUE -- Constructing DepotStockLevels
@@ -21801,7 +21902,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.WacAdjustments
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView502()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView503()
         {
             System.Text.StringBuilder viewString = new System.Text.StringBuilder(3703);
             viewString.Append("\r\n    SELECT VALUE -- Constructing WacAdjustments\r\n        [atACCORModel.WacAdju");
@@ -21857,7 +21958,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.WacDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView503()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView504()
         {
             System.Text.StringBuilder viewString = new System.Text.StringBuilder(2765);
             viewString.Append("\r\n    SELECT VALUE -- Constructing WacDTLs\r\n        [atACCORModel.WacDTL](T1.Wac");
@@ -21901,7 +22002,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.WacHDRs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView504()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView505()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.WacHDRs", @"
     SELECT VALUE -- Constructing WacHDRs
@@ -21933,7 +22034,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.ProductRatesDepoBalances
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView505()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView506()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.ProductRatesDepoBalances", @"
     SELECT VALUE -- Constructing ProductRatesDepoBalances
@@ -21953,7 +22054,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.ProductOpeningStocks
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView506()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView507()
         {
             System.Text.StringBuilder viewString = new System.Text.StringBuilder(2428);
             viewString.Append("\r\n    SELECT VALUE -- Constructing ProductOpeningStocks\r\n        [atACCORModel.P");
@@ -21993,7 +22094,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.ProjectStatus
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView507()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView508()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.ProjectStatus", @"
     SELECT VALUE -- Constructing ProjectStatus
@@ -22017,7 +22118,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.VoucherAnalysisDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView508()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView509()
         {
             System.Text.StringBuilder viewString = new System.Text.StringBuilder(2443);
             viewString.Append("\r\n    SELECT VALUE -- Constructing VoucherAnalysisDTLs\r\n        [atACCORModel.Vo");
@@ -22057,7 +22158,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.Branches
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView509()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView510()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.Branches", @"
     SELECT VALUE -- Constructing Branches
@@ -22089,7 +22190,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.BranchDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView510()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView511()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.BranchDTLs", @"
     SELECT VALUE -- Constructing BranchDTLs
@@ -22121,7 +22222,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.ProductGroups
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView511()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView512()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.ProductGroups", @"
     SELECT VALUE -- Constructing ProductGroups
@@ -22150,7 +22251,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.POSReturnMappings
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView512()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView513()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.POSReturnMappings", @"
     SELECT VALUE -- Constructing POSReturnMappings
@@ -22178,7 +22279,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.ChequeReminderSettings
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView513()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView514()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.ChequeReminderSettings", @"
     SELECT VALUE -- Constructing ChequeReminderSettings
@@ -22202,7 +22303,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.SerialTrackings
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView514()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView515()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.SerialTrackings", @"
     SELECT VALUE -- Constructing SerialTrackings
@@ -22229,7 +22330,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.LeaveRequestHDRs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView515()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView516()
         {
             System.Text.StringBuilder viewString = new System.Text.StringBuilder(2274);
             viewString.Append("\r\n    SELECT VALUE -- Constructing LeaveRequestHDRs\r\n        [atACCORModel.Leave");
@@ -22267,7 +22368,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.SalaryComponents
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView516()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView517()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.SalaryComponents", "\r\n    SELECT VALUE -- Constructing SalaryComponents\r\n        [atACCORModel.Salary" +
                     "Component](T1.SalaryComponent_id, T1.SalaryComponent_iVersion, T1.SalaryComponen" +
@@ -22298,7 +22399,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.ServiceDepartments
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView517()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView518()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.ServiceDepartments", @"
     SELECT VALUE -- Constructing ServiceDepartments
@@ -22318,7 +22419,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.ServiceEntryVRLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView518()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView519()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.ServiceEntryVRLs", "\r\n    SELECT VALUE -- Constructing ServiceEntryVRLs\r\n        [atACCORModel.Servic" +
                     "eEntryVRL](T1.ServiceEntryVRL_id, T1.ServiceEntryVRL_LoginUserID, T1.ServiceEntr" +
@@ -22348,7 +22449,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.ServiceInsurances
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView519()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView520()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.ServiceInsurances", @"
     SELECT VALUE -- Constructing ServiceInsurances
@@ -22370,7 +22471,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.ServiceDepartmentDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView520()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView521()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.ServiceDepartmentDTLs", @"
     SELECT VALUE -- Constructing ServiceDepartmentDTLs
@@ -22395,7 +22496,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.ServiceDepartmentHDRs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView521()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView522()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.ServiceDepartmentHDRs", @"
     SELECT VALUE -- Constructing ServiceDepartmentHDRs
@@ -22418,7 +22519,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.ServiceDepartmentSalesInvoiceDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView522()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView523()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.ServiceDepartmentSalesInvoiceDTLs", @"
     SELECT VALUE -- Constructing ServiceDepartmentSalesInvoiceDTLs
@@ -22438,7 +22539,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.ServiceDepartmentServiceInvoiceDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView523()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView524()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.ServiceDepartmentServiceInvoiceDTLs", @"
     SELECT VALUE -- Constructing ServiceDepartmentServiceInvoiceDTLs
@@ -22458,7 +22559,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.AdvanceorLoanPayments
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView524()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView525()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.AdvanceorLoanPayments", "\r\n    SELECT VALUE -- Constructing AdvanceorLoanPayments\r\n        [atACCORModel.A" +
                     "dvanceorLoanPayment](T1.AdvanceorLoanPayment_id, T1.AdvanceorLoanPayment_iVersio" +
@@ -22487,7 +22588,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.SalaryProcessingComponentDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView525()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView526()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.SalaryProcessingComponentDTLs", "\r\n    SELECT VALUE -- Constructing SalaryProcessingComponentDTLs\r\n        [atACCO" +
                     "RModel.SalaryProcessingComponentDTL](T1.SalaryProcessingComponentDTL_id, T1.Sala" +
@@ -22515,7 +22616,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.SalaryProcessingEmployeeDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView526()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView527()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.SalaryProcessingEmployeeDTLs", "\r\n    SELECT VALUE -- Constructing SalaryProcessingEmployeeDTLs\r\n        [atACCOR" +
                     "Model.SalaryProcessingEmployeeDTL](T1.SalaryProcessingEmployeeDTL_id, T1.SalaryP" +
@@ -22542,7 +22643,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.SalaryPaymentEmployeeDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView527()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView528()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.SalaryPaymentEmployeeDTLs", "\r\n    SELECT VALUE -- Constructing SalaryPaymentEmployeeDTLs\r\n        [atACCORMod" +
                     "el.SalaryPaymentEmployeeDTL](T1.SalaryPaymentEmployeeDTL_id, T1.SalaryPaymentEmp" +
@@ -22568,7 +22669,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.ItemwiseInsurances
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView528()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView529()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.ItemwiseInsurances", @"
     SELECT VALUE -- Constructing ItemwiseInsurances
@@ -22591,7 +22692,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.ServiceDispatches
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView529()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView530()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.ServiceDispatches", "\r\n    SELECT VALUE -- Constructing ServiceDispatches\r\n        [atACCORModel.Servi" +
                     "ceDispatch](T1.ServiceDispatch_id, T1.ServiceDispatch_VoucherNo, T1.ServiceDispa" +
@@ -22624,7 +22725,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.ServiceDispatchPayments
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView530()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView531()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.ServiceDispatchPayments", @"
     SELECT VALUE -- Constructing ServiceDispatchPayments
@@ -22650,7 +22751,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.PaymentTerminals
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView531()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView532()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.PaymentTerminals", @"
     SELECT VALUE -- Constructing PaymentTerminals
@@ -22671,9 +22772,9 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.POSHDRs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView532()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView533()
         {
-            System.Text.StringBuilder viewString = new System.Text.StringBuilder(5087);
+            System.Text.StringBuilder viewString = new System.Text.StringBuilder(5219);
             viewString.Append("\r\n    SELECT VALUE -- Constructing POSHDRs\r\n        [atACCORModel.POSHDR](T1.POS");
             viewString.Append("HDR_id, T1.POSHDR_iVersion, T1.POSHDR_cAction, T1.POSHDR_CreatedDate, T1.POSHDR_");
             viewString.Append("ModifiedDate, T1.POSHDR_ContextID, T1.POSHDR_LoginUserID, T1.POSHDR_LocationID, ");
@@ -22694,59 +22795,61 @@ namespace Edm_EntityMappingGeneratedViews
             viewString.Append("K_PaymentHDRID], T1.POSHDR_CashPaid, T1.POSHDR_FinancialPeriodID, T1.POSHDR_Data");
             viewString.Append("SyncVNo, T1.[POSHDR.FK_SalesmanCommissionVoucherHDRID], T1.POSHDR_RecordStatus, ");
             viewString.Append("T1.POSHDR_PrintCount, T1.[POSHDR.FK_Table], T1.POSHDR_Roundoff, T1.POSHDR_RoundN");
-            viewString.Append("o)\r\n    FROM (\r\n        SELECT \r\n            T.id AS POSHDR_id, \r\n            T.");
-            viewString.Append("iVersion AS POSHDR_iVersion, \r\n            T.cAction AS POSHDR_cAction, \r\n      ");
-            viewString.Append("      T.CreatedDate AS POSHDR_CreatedDate, \r\n            T.ModifiedDate AS POSHD");
-            viewString.Append("R_ModifiedDate, \r\n            T.ContextID AS POSHDR_ContextID, \r\n            T.L");
-            viewString.Append("oginUserID AS POSHDR_LoginUserID, \r\n            T.LocationID AS POSHDR_LocationI");
-            viewString.Append("D, \r\n            T.VoucherNo AS POSHDR_VoucherNo, \r\n            T.VoucherDate AS");
-            viewString.Append(" POSHDR_VoucherDate, \r\n            T.FK_DepoBranchID AS [POSHDR.FK_DepoBranchID]");
-            viewString.Append(", \r\n            T.FK_CashAccountID AS [POSHDR.FK_CashAccountID], \r\n            T");
-            viewString.Append(".FK_SalesAccountID AS [POSHDR.FK_SalesAccountID], \r\n            T.FK_CurrencyHdr");
-            viewString.Append("ID AS [POSHDR.FK_CurrencyHdrID], \r\n            T.ExRate AS POSHDR_ExRate, \r\n    ");
-            viewString.Append("        T.DueDays AS POSHDR_DueDays, \r\n            T.PartysName AS POSHDR_Partys");
-            viewString.Append("Name, \r\n            T.Remarks AS POSHDR_Remarks, \r\n            T.InvoiceDate AS ");
-            viewString.Append("POSHDR_InvoiceDate, \r\n            T.FK_SalesType AS [POSHDR.FK_SalesType], \r\n   ");
-            viewString.Append("         T.FK_VoucherHdrID AS [POSHDR.FK_VoucherHdrID], \r\n            T.Sanction");
-            viewString.Append("ed AS POSHDR_Sanctioned, \r\n            T.AddnlDiscountPerc AS POSHDR_AddnlDiscou");
-            viewString.Append("ntPerc, \r\n            T.AddnlDiscount AS POSHDR_AddnlDiscount, \r\n            T.G");
-            viewString.Append("randTotal AS POSHDR_GrandTotal, \r\n            T.AddnlRoundoff AS POSHDR_AddnlRou");
-            viewString.Append("ndoff, \r\n            T.Cancelled AS POSHDR_Cancelled, \r\n            T.FK_Salesma");
-            viewString.Append("nID AS [POSHDR.FK_SalesmanID], \r\n            T.FK_AgentID AS [POSHDR.FK_AgentID]");
-            viewString.Append(", \r\n            T.FK_DoctorID AS [POSHDR.FK_DoctorID], \r\n            T.MobileNum");
-            viewString.Append("ber AS POSHDR_MobileNumber, \r\n            T.CardNumber AS POSHDR_CardNumber, \r\n ");
-            viewString.Append("           T.CashReceivedAmount AS POSHDR_CashReceivedAmount, \r\n            T.Pa");
-            viewString.Append("rtyBalance AS POSHDR_PartyBalance, \r\n            T.DeliveryDate AS POSHDR_Delive");
-            viewString.Append("ryDate, \r\n            T.FK_StateCode AS [POSHDR.FK_StateCode], \r\n            T.M");
-            viewString.Append("ode AS POSHDR_Mode, \r\n            T.Transport AS POSHDR_Transport, \r\n           ");
-            viewString.Append(" T.RRMRNO AS POSHDR_RRMRNO, \r\n            T.Cases AS POSHDR_Cases, \r\n           ");
-            viewString.Append(" T.DocThru AS POSHDR_DocThru, \r\n            T.Note1 AS POSHDR_Note1, \r\n         ");
-            viewString.Append("   T.Note2 AS POSHDR_Note2, \r\n            T.Note3 AS POSHDR_Note3, \r\n           ");
-            viewString.Append(" T.Note4 AS POSHDR_Note4, \r\n            T.Note5 AS POSHDR_Note5, \r\n            T");
-            viewString.Append(".Notes AS POSHDR_Notes, \r\n            T.ShippingContactPerson AS POSHDR_Shipping");
-            viewString.Append("ContactPerson, \r\n            T.ShippingAddress1 AS POSHDR_ShippingAddress1, \r\n  ");
-            viewString.Append("          T.ShippingAddress2 AS POSHDR_ShippingAddress2, \r\n            T.Shippin");
-            viewString.Append("gAddress3 AS POSHDR_ShippingAddress3, \r\n            T.FK_MVCountryID AS [POSHDR.");
-            viewString.Append("FK_MVCountryID], \r\n            T.ShippingRemarks AS POSHDR_ShippingRemarks, \r\n  ");
-            viewString.Append("          T.ShippingPhoneNumber AS POSHDR_ShippingPhoneNumber, \r\n            T.H");
-            viewString.Append("oldStatus AS POSHDR_HoldStatus, \r\n            T.FK_PaymentHDRID AS [POSHDR.FK_Pa");
-            viewString.Append("ymentHDRID], \r\n            T.CashPaid AS POSHDR_CashPaid, \r\n            T.Financ");
-            viewString.Append("ialPeriodID AS POSHDR_FinancialPeriodID, \r\n            T.DataSyncVNo AS POSHDR_D");
-            viewString.Append("ataSyncVNo, \r\n            T.FK_SalesmanCommissionVoucherHDRID AS [POSHDR.FK_Sale");
-            viewString.Append("smanCommissionVoucherHDRID], \r\n            T.RecordStatus AS POSHDR_RecordStatus");
-            viewString.Append(", \r\n            T.PrintCount AS POSHDR_PrintCount, \r\n            T.FK_Table AS [");
-            viewString.Append("POSHDR.FK_Table], \r\n            T.Roundoff AS POSHDR_Roundoff, \r\n            T.R");
-            viewString.Append("oundNo AS POSHDR_RoundNo, \r\n            True AS _from0\r\n        FROM atACCORMode");
-            viewString.Append("lStoreContainer.TB_ANI_POSHDR AS T\r\n    ) AS T1");
+            viewString.Append("o, T1.[POSHDR.FK_CardCommissionVoucherHDRID])\r\n    FROM (\r\n        SELECT \r\n    ");
+            viewString.Append("        T.id AS POSHDR_id, \r\n            T.iVersion AS POSHDR_iVersion, \r\n      ");
+            viewString.Append("      T.cAction AS POSHDR_cAction, \r\n            T.CreatedDate AS POSHDR_Created");
+            viewString.Append("Date, \r\n            T.ModifiedDate AS POSHDR_ModifiedDate, \r\n            T.Conte");
+            viewString.Append("xtID AS POSHDR_ContextID, \r\n            T.LoginUserID AS POSHDR_LoginUserID, \r\n ");
+            viewString.Append("           T.LocationID AS POSHDR_LocationID, \r\n            T.VoucherNo AS POSHD");
+            viewString.Append("R_VoucherNo, \r\n            T.VoucherDate AS POSHDR_VoucherDate, \r\n            T.");
+            viewString.Append("FK_DepoBranchID AS [POSHDR.FK_DepoBranchID], \r\n            T.FK_CashAccountID AS");
+            viewString.Append(" [POSHDR.FK_CashAccountID], \r\n            T.FK_SalesAccountID AS [POSHDR.FK_Sale");
+            viewString.Append("sAccountID], \r\n            T.FK_CurrencyHdrID AS [POSHDR.FK_CurrencyHdrID], \r\n  ");
+            viewString.Append("          T.ExRate AS POSHDR_ExRate, \r\n            T.DueDays AS POSHDR_DueDays, ");
+            viewString.Append("\r\n            T.PartysName AS POSHDR_PartysName, \r\n            T.Remarks AS POSH");
+            viewString.Append("DR_Remarks, \r\n            T.InvoiceDate AS POSHDR_InvoiceDate, \r\n            T.F");
+            viewString.Append("K_SalesType AS [POSHDR.FK_SalesType], \r\n            T.FK_VoucherHdrID AS [POSHDR");
+            viewString.Append(".FK_VoucherHdrID], \r\n            T.Sanctioned AS POSHDR_Sanctioned, \r\n          ");
+            viewString.Append("  T.AddnlDiscountPerc AS POSHDR_AddnlDiscountPerc, \r\n            T.AddnlDiscount");
+            viewString.Append(" AS POSHDR_AddnlDiscount, \r\n            T.GrandTotal AS POSHDR_GrandTotal, \r\n   ");
+            viewString.Append("         T.AddnlRoundoff AS POSHDR_AddnlRoundoff, \r\n            T.Cancelled AS P");
+            viewString.Append("OSHDR_Cancelled, \r\n            T.FK_SalesmanID AS [POSHDR.FK_SalesmanID], \r\n    ");
+            viewString.Append("        T.FK_AgentID AS [POSHDR.FK_AgentID], \r\n            T.FK_DoctorID AS [POS");
+            viewString.Append("HDR.FK_DoctorID], \r\n            T.MobileNumber AS POSHDR_MobileNumber, \r\n       ");
+            viewString.Append("     T.CardNumber AS POSHDR_CardNumber, \r\n            T.CashReceivedAmount AS PO");
+            viewString.Append("SHDR_CashReceivedAmount, \r\n            T.PartyBalance AS POSHDR_PartyBalance, \r\n");
+            viewString.Append("            T.DeliveryDate AS POSHDR_DeliveryDate, \r\n            T.FK_StateCode ");
+            viewString.Append("AS [POSHDR.FK_StateCode], \r\n            T.Mode AS POSHDR_Mode, \r\n            T.T");
+            viewString.Append("ransport AS POSHDR_Transport, \r\n            T.RRMRNO AS POSHDR_RRMRNO, \r\n       ");
+            viewString.Append("     T.Cases AS POSHDR_Cases, \r\n            T.DocThru AS POSHDR_DocThru, \r\n     ");
+            viewString.Append("       T.Note1 AS POSHDR_Note1, \r\n            T.Note2 AS POSHDR_Note2, \r\n       ");
+            viewString.Append("     T.Note3 AS POSHDR_Note3, \r\n            T.Note4 AS POSHDR_Note4, \r\n         ");
+            viewString.Append("   T.Note5 AS POSHDR_Note5, \r\n            T.Notes AS POSHDR_Notes, \r\n           ");
+            viewString.Append(" T.ShippingContactPerson AS POSHDR_ShippingContactPerson, \r\n            T.Shippi");
+            viewString.Append("ngAddress1 AS POSHDR_ShippingAddress1, \r\n            T.ShippingAddress2 AS POSHD");
+            viewString.Append("R_ShippingAddress2, \r\n            T.ShippingAddress3 AS POSHDR_ShippingAddress3,");
+            viewString.Append(" \r\n            T.FK_MVCountryID AS [POSHDR.FK_MVCountryID], \r\n            T.Ship");
+            viewString.Append("pingRemarks AS POSHDR_ShippingRemarks, \r\n            T.ShippingPhoneNumber AS PO");
+            viewString.Append("SHDR_ShippingPhoneNumber, \r\n            T.HoldStatus AS POSHDR_HoldStatus, \r\n   ");
+            viewString.Append("         T.FK_PaymentHDRID AS [POSHDR.FK_PaymentHDRID], \r\n            T.CashPaid");
+            viewString.Append(" AS POSHDR_CashPaid, \r\n            T.FinancialPeriodID AS POSHDR_FinancialPeriod");
+            viewString.Append("ID, \r\n            T.DataSyncVNo AS POSHDR_DataSyncVNo, \r\n            T.FK_Salesm");
+            viewString.Append("anCommissionVoucherHDRID AS [POSHDR.FK_SalesmanCommissionVoucherHDRID], \r\n      ");
+            viewString.Append("      T.RecordStatus AS POSHDR_RecordStatus, \r\n            T.PrintCount AS POSHD");
+            viewString.Append("R_PrintCount, \r\n            T.FK_Table AS [POSHDR.FK_Table], \r\n            T.Rou");
+            viewString.Append("ndoff AS POSHDR_Roundoff, \r\n            T.RoundNo AS POSHDR_RoundNo, \r\n         ");
+            viewString.Append("   T.FK_CardCommissionVoucherHDRID AS [POSHDR.FK_CardCommissionVoucherHDRID], \r\n");
+            viewString.Append("            True AS _from0\r\n        FROM atACCORModelStoreContainer.TB_ANI_POSHD");
+            viewString.Append("R AS T\r\n    ) AS T1");
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.POSHDRs", viewString.ToString());
         }
         
         /// <Summary>
         /// return view for atACCContextEntities.SalesHDRs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView533()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView534()
         {
-            System.Text.StringBuilder viewString = new System.Text.StringBuilder(5990);
+            System.Text.StringBuilder viewString = new System.Text.StringBuilder(6126);
             viewString.Append("\r\n    SELECT VALUE -- Constructing SalesHDRs\r\n        [atACCORModel.SalesHDR](T1");
             viewString.Append(".SalesHDR_id, T1.SalesHDR_iVersion, T1.SalesHDR_cAction, T1.SalesHDR_CreatedDate");
             viewString.Append(", T1.SalesHDR_ModifiedDate, T1.SalesHDR_ContextID, T1.SalesHDR_LoginUserID, T1.S");
@@ -22771,64 +22874,66 @@ namespace Edm_EntityMappingGeneratedViews
             viewString.Append("tCommissionVoucherHDRID], T1.[SalesHDR.FK_SalesmanCommissionVoucherHDRID], T1.Sa");
             viewString.Append("lesHDR_RecordStatus, T1.[SalesHDR.FK_AgentCommissionPaymentHDRID], T1.SalesHDR_C");
             viewString.Append("ashOrCredit, T1.SalesHDR_PrintCount, T1.SalesHDR_Adjustment, T1.SalesHDR_Roundof");
-            viewString.Append("f, T1.SalesHDR_RoundNo)\r\n    FROM (\r\n        SELECT \r\n            T.id AS SalesH");
-            viewString.Append("DR_id, \r\n            T.iVersion AS SalesHDR_iVersion, \r\n            T.cAction AS");
-            viewString.Append(" SalesHDR_cAction, \r\n            T.CreatedDate AS SalesHDR_CreatedDate, \r\n      ");
-            viewString.Append("      T.ModifiedDate AS SalesHDR_ModifiedDate, \r\n            T.ContextID AS Sale");
-            viewString.Append("sHDR_ContextID, \r\n            T.LoginUserID AS SalesHDR_LoginUserID, \r\n         ");
-            viewString.Append("   T.LocationID AS SalesHDR_LocationID, \r\n            T.VoucherNo AS SalesHDR_Vo");
-            viewString.Append("ucherNo, \r\n            T.VoucherDate AS SalesHDR_VoucherDate, \r\n            T.FK");
-            viewString.Append("_DepoBranchID AS [SalesHDR.FK_DepoBranchID], \r\n            T.FK_CashAccountID AS");
-            viewString.Append(" [SalesHDR.FK_CashAccountID], \r\n            T.FK_SalesAccountID AS [SalesHDR.FK_");
-            viewString.Append("SalesAccountID], \r\n            T.FK_CurrencyHdrID AS [SalesHDR.FK_CurrencyHdrID]");
-            viewString.Append(", \r\n            T.ExRate AS SalesHDR_ExRate, \r\n            T.DueDays AS SalesHDR");
-            viewString.Append("_DueDays, \r\n            T.PartysName AS SalesHDR_PartysName, \r\n            T.Rem");
-            viewString.Append("arks AS SalesHDR_Remarks, \r\n            T.InvoiceDate AS SalesHDR_InvoiceDate, \r");
-            viewString.Append("\n            T.FK_SalesType AS [SalesHDR.FK_SalesType], \r\n            T.FK_Vouch");
-            viewString.Append("erHdrID AS [SalesHDR.FK_VoucherHdrID], \r\n            T.Sanctioned AS SalesHDR_Sa");
-            viewString.Append("nctioned, \r\n            T.AddnlDiscountPerc AS SalesHDR_AddnlDiscountPerc, \r\n   ");
-            viewString.Append("         T.AddnlDiscount AS SalesHDR_AddnlDiscount, \r\n            T.GrandTotal A");
-            viewString.Append("S SalesHDR_GrandTotal, \r\n            T.AddnlRoundoff AS SalesHDR_AddnlRoundoff, ");
-            viewString.Append("\r\n            T.Cancelled AS SalesHDR_Cancelled, \r\n            T.FK_SalesmanID A");
-            viewString.Append("S [SalesHDR.FK_SalesmanID], \r\n            T.FK_AgentID AS [SalesHDR.FK_AgentID],");
-            viewString.Append(" \r\n            T.FK_DoctorID AS [SalesHDR.FK_DoctorID], \r\n            T.MobileNu");
-            viewString.Append("mber AS SalesHDR_MobileNumber, \r\n            T.CardNumber AS SalesHDR_CardNumber");
-            viewString.Append(", \r\n            T.CashReceivedAmount AS SalesHDR_CashReceivedAmount, \r\n         ");
-            viewString.Append("   T.PartyBalance AS SalesHDR_PartyBalance, \r\n            T.DeliveryDate AS Sale");
-            viewString.Append("sHDR_DeliveryDate, \r\n            T.FK_StateCode AS [SalesHDR.FK_StateCode], \r\n  ");
-            viewString.Append("          T.Mode AS SalesHDR_Mode, \r\n            T.Transport AS SalesHDR_Transpo");
-            viewString.Append("rt, \r\n            T.RRMRNO AS SalesHDR_RRMRNO, \r\n            T.Cases AS SalesHDR");
-            viewString.Append("_Cases, \r\n            T.DocThru AS SalesHDR_DocThru, \r\n            T.Note1 AS Sa");
-            viewString.Append("lesHDR_Note1, \r\n            T.Note2 AS SalesHDR_Note2, \r\n            T.Note3 AS ");
-            viewString.Append("SalesHDR_Note3, \r\n            T.Note4 AS SalesHDR_Note4, \r\n            T.Note5 A");
-            viewString.Append("S SalesHDR_Note5, \r\n            T.Notes AS SalesHDR_Notes, \r\n            T.Shipp");
-            viewString.Append("ingContactPerson AS SalesHDR_ShippingContactPerson, \r\n            T.ShippingAddr");
-            viewString.Append("ess1 AS SalesHDR_ShippingAddress1, \r\n            T.ShippingAddress2 AS SalesHDR_");
-            viewString.Append("ShippingAddress2, \r\n            T.ShippingAddress3 AS SalesHDR_ShippingAddress3,");
-            viewString.Append(" \r\n            T.FK_MVCountryID AS [SalesHDR.FK_MVCountryID], \r\n            T.Sh");
-            viewString.Append("ippingRemarks AS SalesHDR_ShippingRemarks, \r\n            T.ShippingPhoneNumber A");
-            viewString.Append("S SalesHDR_ShippingPhoneNumber, \r\n            T.FK_PaymentVoucherHDRID AS [Sales");
-            viewString.Append("HDR.FK_PaymentVoucherHDRID], \r\n            T.Attachment1 AS SalesHDR_Attachment1");
-            viewString.Append(", \r\n            T.Attachment2 AS SalesHDR_Attachment2, \r\n            T.Attachmen");
-            viewString.Append("t3 AS SalesHDR_Attachment3, \r\n            T.FinancialPeriodID AS SalesHDR_Financ");
-            viewString.Append("ialPeriodID, \r\n            T.CashPaid AS SalesHDR_CashPaid, \r\n            T.VANS");
-            viewString.Append("alesVoucherNo AS SalesHDR_VANSalesVoucherNo, \r\n            T.DataSyncVNo AS Sale");
-            viewString.Append("sHDR_DataSyncVNo, \r\n            T.FK_AgentCommissionVoucherHDRID AS [SalesHDR.FK");
-            viewString.Append("_AgentCommissionVoucherHDRID], \r\n            T.FK_SalesmanCommissionVoucherHDRID");
-            viewString.Append(" AS [SalesHDR.FK_SalesmanCommissionVoucherHDRID], \r\n            T.RecordStatus A");
-            viewString.Append("S SalesHDR_RecordStatus, \r\n            T.FK_AgentCommissionPaymentHDRID AS [Sale");
-            viewString.Append("sHDR.FK_AgentCommissionPaymentHDRID], \r\n            T.CashOrCredit AS SalesHDR_C");
-            viewString.Append("ashOrCredit, \r\n            T.PrintCount AS SalesHDR_PrintCount, \r\n            T.");
-            viewString.Append("Adjustment AS SalesHDR_Adjustment, \r\n            T.Roundoff AS SalesHDR_Roundoff");
-            viewString.Append(", \r\n            T.RoundNo AS SalesHDR_RoundNo, \r\n            True AS _from0\r\n   ");
-            viewString.Append("     FROM atACCORModelStoreContainer.TB_ANI_SalesHDR AS T\r\n    ) AS T1");
+            viewString.Append("f, T1.SalesHDR_RoundNo, T1.[SalesHDR.FK_CardCommissionVoucherHDRID])\r\n    FROM (");
+            viewString.Append("\r\n        SELECT \r\n            T.id AS SalesHDR_id, \r\n            T.iVersion AS ");
+            viewString.Append("SalesHDR_iVersion, \r\n            T.cAction AS SalesHDR_cAction, \r\n            T.");
+            viewString.Append("CreatedDate AS SalesHDR_CreatedDate, \r\n            T.ModifiedDate AS SalesHDR_Mo");
+            viewString.Append("difiedDate, \r\n            T.ContextID AS SalesHDR_ContextID, \r\n            T.Log");
+            viewString.Append("inUserID AS SalesHDR_LoginUserID, \r\n            T.LocationID AS SalesHDR_Locatio");
+            viewString.Append("nID, \r\n            T.VoucherNo AS SalesHDR_VoucherNo, \r\n            T.VoucherDat");
+            viewString.Append("e AS SalesHDR_VoucherDate, \r\n            T.FK_DepoBranchID AS [SalesHDR.FK_DepoB");
+            viewString.Append("ranchID], \r\n            T.FK_CashAccountID AS [SalesHDR.FK_CashAccountID], \r\n   ");
+            viewString.Append("         T.FK_SalesAccountID AS [SalesHDR.FK_SalesAccountID], \r\n            T.FK");
+            viewString.Append("_CurrencyHdrID AS [SalesHDR.FK_CurrencyHdrID], \r\n            T.ExRate AS SalesHD");
+            viewString.Append("R_ExRate, \r\n            T.DueDays AS SalesHDR_DueDays, \r\n            T.PartysNam");
+            viewString.Append("e AS SalesHDR_PartysName, \r\n            T.Remarks AS SalesHDR_Remarks, \r\n       ");
+            viewString.Append("     T.InvoiceDate AS SalesHDR_InvoiceDate, \r\n            T.FK_SalesType AS [Sal");
+            viewString.Append("esHDR.FK_SalesType], \r\n            T.FK_VoucherHdrID AS [SalesHDR.FK_VoucherHdrI");
+            viewString.Append("D], \r\n            T.Sanctioned AS SalesHDR_Sanctioned, \r\n            T.AddnlDisc");
+            viewString.Append("ountPerc AS SalesHDR_AddnlDiscountPerc, \r\n            T.AddnlDiscount AS SalesHD");
+            viewString.Append("R_AddnlDiscount, \r\n            T.GrandTotal AS SalesHDR_GrandTotal, \r\n          ");
+            viewString.Append("  T.AddnlRoundoff AS SalesHDR_AddnlRoundoff, \r\n            T.Cancelled AS SalesH");
+            viewString.Append("DR_Cancelled, \r\n            T.FK_SalesmanID AS [SalesHDR.FK_SalesmanID], \r\n     ");
+            viewString.Append("       T.FK_AgentID AS [SalesHDR.FK_AgentID], \r\n            T.FK_DoctorID AS [Sa");
+            viewString.Append("lesHDR.FK_DoctorID], \r\n            T.MobileNumber AS SalesHDR_MobileNumber, \r\n  ");
+            viewString.Append("          T.CardNumber AS SalesHDR_CardNumber, \r\n            T.CashReceivedAmoun");
+            viewString.Append("t AS SalesHDR_CashReceivedAmount, \r\n            T.PartyBalance AS SalesHDR_Party");
+            viewString.Append("Balance, \r\n            T.DeliveryDate AS SalesHDR_DeliveryDate, \r\n            T.");
+            viewString.Append("FK_StateCode AS [SalesHDR.FK_StateCode], \r\n            T.Mode AS SalesHDR_Mode, ");
+            viewString.Append("\r\n            T.Transport AS SalesHDR_Transport, \r\n            T.RRMRNO AS Sales");
+            viewString.Append("HDR_RRMRNO, \r\n            T.Cases AS SalesHDR_Cases, \r\n            T.DocThru AS ");
+            viewString.Append("SalesHDR_DocThru, \r\n            T.Note1 AS SalesHDR_Note1, \r\n            T.Note2");
+            viewString.Append(" AS SalesHDR_Note2, \r\n            T.Note3 AS SalesHDR_Note3, \r\n            T.Not");
+            viewString.Append("e4 AS SalesHDR_Note4, \r\n            T.Note5 AS SalesHDR_Note5, \r\n            T.N");
+            viewString.Append("otes AS SalesHDR_Notes, \r\n            T.ShippingContactPerson AS SalesHDR_Shippi");
+            viewString.Append("ngContactPerson, \r\n            T.ShippingAddress1 AS SalesHDR_ShippingAddress1, ");
+            viewString.Append("\r\n            T.ShippingAddress2 AS SalesHDR_ShippingAddress2, \r\n            T.S");
+            viewString.Append("hippingAddress3 AS SalesHDR_ShippingAddress3, \r\n            T.FK_MVCountryID AS ");
+            viewString.Append("[SalesHDR.FK_MVCountryID], \r\n            T.ShippingRemarks AS SalesHDR_ShippingR");
+            viewString.Append("emarks, \r\n            T.ShippingPhoneNumber AS SalesHDR_ShippingPhoneNumber, \r\n ");
+            viewString.Append("           T.FK_PaymentVoucherHDRID AS [SalesHDR.FK_PaymentVoucherHDRID], \r\n    ");
+            viewString.Append("        T.Attachment1 AS SalesHDR_Attachment1, \r\n            T.Attachment2 AS Sa");
+            viewString.Append("lesHDR_Attachment2, \r\n            T.Attachment3 AS SalesHDR_Attachment3, \r\n     ");
+            viewString.Append("       T.FinancialPeriodID AS SalesHDR_FinancialPeriodID, \r\n            T.CashPa");
+            viewString.Append("id AS SalesHDR_CashPaid, \r\n            T.VANSalesVoucherNo AS SalesHDR_VANSalesV");
+            viewString.Append("oucherNo, \r\n            T.DataSyncVNo AS SalesHDR_DataSyncVNo, \r\n            T.F");
+            viewString.Append("K_AgentCommissionVoucherHDRID AS [SalesHDR.FK_AgentCommissionVoucherHDRID], \r\n  ");
+            viewString.Append("          T.FK_SalesmanCommissionVoucherHDRID AS [SalesHDR.FK_SalesmanCommission");
+            viewString.Append("VoucherHDRID], \r\n            T.RecordStatus AS SalesHDR_RecordStatus, \r\n        ");
+            viewString.Append("    T.FK_AgentCommissionPaymentHDRID AS [SalesHDR.FK_AgentCommissionPaymentHDRID");
+            viewString.Append("], \r\n            T.CashOrCredit AS SalesHDR_CashOrCredit, \r\n            T.PrintC");
+            viewString.Append("ount AS SalesHDR_PrintCount, \r\n            T.Adjustment AS SalesHDR_Adjustment, ");
+            viewString.Append("\r\n            T.Roundoff AS SalesHDR_Roundoff, \r\n            T.RoundNo AS SalesH");
+            viewString.Append("DR_RoundNo, \r\n            T.FK_CardCommissionVoucherHDRID AS [SalesHDR.FK_CardCo");
+            viewString.Append("mmissionVoucherHDRID], \r\n            True AS _from0\r\n        FROM atACCORModelSt");
+            viewString.Append("oreContainer.TB_ANI_SalesHDR AS T\r\n    ) AS T1");
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.SalesHDRs", viewString.ToString());
         }
         
         /// <Summary>
         /// return view for atACCContextEntities.ContraVoucherAnalysisDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView534()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView535()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.ContraVoucherAnalysisDTLs", "\r\n    SELECT VALUE -- Constructing ContraVoucherAnalysisDTLs\r\n        [atACCORMod" +
                     "el.ContraVoucherAnalysisDTL](T1.ContraVoucherAnalysisDTL_id, T1.ContraVoucherAna" +
@@ -22858,9 +22963,9 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.ContraVouchers
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView535()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView536()
         {
-            System.Text.StringBuilder viewString = new System.Text.StringBuilder(2366);
+            System.Text.StringBuilder viewString = new System.Text.StringBuilder(2457);
             viewString.Append("\r\n    SELECT VALUE -- Constructing ContraVouchers\r\n        [atACCORModel.ContraV");
             viewString.Append("oucher](T1.ContraVoucher_id, T1.ContraVoucher_iVersion, T1.ContraVoucher_cAction");
             viewString.Append(", T1.ContraVoucher_CreatedDate, T1.ContraVoucher_ModifiedDate, T1.ContraVoucher_");
@@ -22871,33 +22976,34 @@ namespace Edm_EntityMappingGeneratedViews
             viewString.Append("herID], T1.[ContraVoucher.FK_ToVoucherID], T1.[ContraVoucher.FK_FromAccountID], ");
             viewString.Append("T1.[ContraVoucher.FK_ToAccountID], T1.ContraVoucher_Amount, T1.[ContraVoucher.FK");
             viewString.Append("_CashierID], T1.ContraVoucher_ExRate, T1.ContraVoucher_InstrumentNo, T1.ContraVo");
-            viewString.Append("ucher_InstrumentDate)\r\n    FROM (\r\n        SELECT \r\n            T.id AS ContraVo");
-            viewString.Append("ucher_id, \r\n            T.iVersion AS ContraVoucher_iVersion, \r\n            T.cA");
-            viewString.Append("ction AS ContraVoucher_cAction, \r\n            T.CreatedDate AS ContraVoucher_Cre");
-            viewString.Append("atedDate, \r\n            T.ModifiedDate AS ContraVoucher_ModifiedDate, \r\n        ");
-            viewString.Append("    T.ContextID AS ContraVoucher_ContextID, \r\n            T.LoginUserID AS Contr");
-            viewString.Append("aVoucher_LoginUserID, \r\n            T.LocationID AS ContraVoucher_LocationID, \r\n");
-            viewString.Append("            T.VoucherNo AS ContraVoucher_VoucherNo, \r\n            T.VoucherDate ");
-            viewString.Append("AS ContraVoucher_VoucherDate, \r\n            T.FK_CurrencyHDRID AS [ContraVoucher");
-            viewString.Append(".FK_CurrencyHDRID], \r\n            T.Remarks AS ContraVoucher_Remarks, \r\n        ");
-            viewString.Append("    T.FinancialPeriodID AS ContraVoucher_FinancialPeriodID, \r\n            T.From");
-            viewString.Append("LocationID AS ContraVoucher_FromLocationID, \r\n            T.ToLocationID AS Cont");
-            viewString.Append("raVoucher_ToLocationID, \r\n            T.FK_FromVoucherID AS [ContraVoucher.FK_Fr");
-            viewString.Append("omVoucherID], \r\n            T.FK_ToVoucherID AS [ContraVoucher.FK_ToVoucherID], ");
-            viewString.Append("\r\n            T.FK_FromAccountID AS [ContraVoucher.FK_FromAccountID], \r\n        ");
-            viewString.Append("    T.FK_ToAccountID AS [ContraVoucher.FK_ToAccountID], \r\n            T.Amount A");
-            viewString.Append("S ContraVoucher_Amount, \r\n            T.FK_CashierID AS [ContraVoucher.FK_Cashie");
-            viewString.Append("rID], \r\n            T.ExRate AS ContraVoucher_ExRate, \r\n            T.Instrument");
-            viewString.Append("No AS ContraVoucher_InstrumentNo, \r\n            T.InstrumentDate AS ContraVouche");
-            viewString.Append("r_InstrumentDate, \r\n            True AS _from0\r\n        FROM atACCORModelStoreCo");
-            viewString.Append("ntainer.TB_ANI_ContraVoucher AS T\r\n    ) AS T1");
+            viewString.Append("ucher_InstrumentDate, T1.ContraVoucher_RecordStatus)\r\n    FROM (\r\n        SELECT");
+            viewString.Append(" \r\n            T.id AS ContraVoucher_id, \r\n            T.iVersion AS ContraVouch");
+            viewString.Append("er_iVersion, \r\n            T.cAction AS ContraVoucher_cAction, \r\n            T.C");
+            viewString.Append("reatedDate AS ContraVoucher_CreatedDate, \r\n            T.ModifiedDate AS ContraV");
+            viewString.Append("oucher_ModifiedDate, \r\n            T.ContextID AS ContraVoucher_ContextID, \r\n   ");
+            viewString.Append("         T.LoginUserID AS ContraVoucher_LoginUserID, \r\n            T.LocationID ");
+            viewString.Append("AS ContraVoucher_LocationID, \r\n            T.VoucherNo AS ContraVoucher_VoucherN");
+            viewString.Append("o, \r\n            T.VoucherDate AS ContraVoucher_VoucherDate, \r\n            T.FK_");
+            viewString.Append("CurrencyHDRID AS [ContraVoucher.FK_CurrencyHDRID], \r\n            T.Remarks AS Co");
+            viewString.Append("ntraVoucher_Remarks, \r\n            T.FinancialPeriodID AS ContraVoucher_Financia");
+            viewString.Append("lPeriodID, \r\n            T.FromLocationID AS ContraVoucher_FromLocationID, \r\n   ");
+            viewString.Append("         T.ToLocationID AS ContraVoucher_ToLocationID, \r\n            T.FK_FromVo");
+            viewString.Append("ucherID AS [ContraVoucher.FK_FromVoucherID], \r\n            T.FK_ToVoucherID AS [");
+            viewString.Append("ContraVoucher.FK_ToVoucherID], \r\n            T.FK_FromAccountID AS [ContraVouche");
+            viewString.Append("r.FK_FromAccountID], \r\n            T.FK_ToAccountID AS [ContraVoucher.FK_ToAccou");
+            viewString.Append("ntID], \r\n            T.Amount AS ContraVoucher_Amount, \r\n            T.FK_Cashie");
+            viewString.Append("rID AS [ContraVoucher.FK_CashierID], \r\n            T.ExRate AS ContraVoucher_ExR");
+            viewString.Append("ate, \r\n            T.InstrumentNo AS ContraVoucher_InstrumentNo, \r\n            T");
+            viewString.Append(".InstrumentDate AS ContraVoucher_InstrumentDate, \r\n            T.RecordStatus AS");
+            viewString.Append(" ContraVoucher_RecordStatus, \r\n            True AS _from0\r\n        FROM atACCORM");
+            viewString.Append("odelStoreContainer.TB_ANI_ContraVoucher AS T\r\n    ) AS T1");
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.ContraVouchers", viewString.ToString());
         }
         
         /// <Summary>
         /// return view for atACCContextEntities.DocumentReminderSettings
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView536()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView537()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.DocumentReminderSettings", "\r\n    SELECT VALUE -- Constructing DocumentReminderSettings\r\n        [atACCORMode" +
                     "l.DocumentReminderSettings](T1.DocumentReminderSettings_id, T1.DocumentReminderS" +
@@ -22926,7 +23032,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.UserBranchMappings
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView537()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView538()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.UserBranchMappings", @"
     SELECT VALUE -- Constructing UserBranchMappings
@@ -22944,7 +23050,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.ServiceEntryPayments
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView538()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView539()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.ServiceEntryPayments", @"
     SELECT VALUE -- Constructing ServiceEntryPayments
@@ -22970,7 +23076,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.ServiceEntries
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView539()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView540()
         {
             System.Text.StringBuilder viewString = new System.Text.StringBuilder(3403);
             viewString.Append("\r\n    SELECT VALUE -- Constructing ServiceEntries\r\n        [atACCORModel.Service");
@@ -23022,7 +23128,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.EmployeeAttendanceHDRs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView540()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView541()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.EmployeeAttendanceHDRs", "\r\n    SELECT VALUE -- Constructing EmployeeAttendanceHDRs\r\n        [atACCORModel." +
                     "EmployeeAttendanceHDR](T1.EmployeeAttendanceHDR_id, T1.EmployeeAttendanceHDR_iVe" +
@@ -23055,7 +23161,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.PurchaseDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView541()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView542()
         {
             System.Text.StringBuilder viewString = new System.Text.StringBuilder(5331);
             viewString.Append("\r\n    SELECT VALUE -- Constructing PurchaseDTLs\r\n        [atACCORModel.PurchaseD");
@@ -23131,7 +23237,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.SalesDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView542()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView543()
         {
             System.Text.StringBuilder viewString = new System.Text.StringBuilder(6054);
             viewString.Append("\r\n    SELECT VALUE -- Constructing SalesDTLs\r\n        [atACCORModel.SalesDTL](T1");
@@ -23216,7 +23322,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.BundleComponentHDRs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView543()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView544()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.BundleComponentHDRs", @"
     SELECT VALUE -- Constructing BundleComponentHDRs
@@ -23243,7 +23349,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.EditUnLocks
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView544()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView545()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.EditUnLocks", @"
     SELECT VALUE -- Constructing EditUnLocks
@@ -23270,7 +23376,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.SalesBundlingMappings
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView545()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView546()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.SalesBundlingMappings", @"
     SELECT VALUE -- Constructing SalesBundlingMappings
@@ -23296,7 +23402,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.DiscountVouchers
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView546()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView547()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.DiscountVouchers", @"
     SELECT VALUE -- Constructing DiscountVouchers
@@ -23322,7 +23428,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.DiscountVoucherTransactions
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView547()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView548()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.DiscountVoucherTransactions", @"
     SELECT VALUE -- Constructing DiscountVoucherTransactions
@@ -23345,7 +23451,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.POSBundlingMappings
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView548()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView549()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.POSBundlingMappings", @"
     SELECT VALUE -- Constructing POSBundlingMappings
@@ -23371,7 +23477,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.Employees
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView549()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView550()
         {
             System.Text.StringBuilder viewString = new System.Text.StringBuilder(3527);
             viewString.Append("\r\n    SELECT VALUE -- Constructing Employees\r\n        [atACCORModel.Employee](T1");
@@ -23425,7 +23531,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.LoginUserProductGroupMapps
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView550()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView551()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.LoginUserProductGroupMapps", @"
     SELECT VALUE -- Constructing LoginUserProductGroupMapps
@@ -23443,7 +23549,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.PurchaseSalesDataMappings
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView551()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView552()
         {
             System.Text.StringBuilder viewString = new System.Text.StringBuilder(2265);
             viewString.Append("\r\n    SELECT VALUE -- Constructing PurchaseSalesDataMappings\r\n        [atACCORMo");
@@ -23481,7 +23587,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.PurchaseSalesProjectMappings
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView552()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView553()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.PurchaseSalesProjectMappings", "\r\n    SELECT VALUE -- Constructing PurchaseSalesProjectMappings\r\n        [atACCOR" +
                     "Model.PurchaseSalesProjectMapping](T1.PurchaseSalesProjectMapping_id, T1.Purchas" +
@@ -23511,7 +23617,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.POSAnalysisDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView553()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView554()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.POSAnalysisDTLs", @"
     SELECT VALUE -- Constructing POSAnalysisDTLs
@@ -23539,7 +23645,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.MaterialIssueAnalysisDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView554()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView555()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.MaterialIssueAnalysisDTLs", "\r\n    SELECT VALUE -- Constructing MaterialIssueAnalysisDTLs\r\n        [atACCORMod" +
                     "el.MaterialIssueAnalysisDTL](T1.MaterialIssueAnalysisDTL_id, T1.MaterialIssueAna" +
@@ -23568,7 +23674,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.MaterialIssueDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView555()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView556()
         {
             System.Text.StringBuilder viewString = new System.Text.StringBuilder(2253);
             viewString.Append("\r\n    SELECT VALUE -- Constructing MaterialIssueDTLs\r\n        [atACCORModel.Mate");
@@ -23606,7 +23712,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.MaterialIssueHDRs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView556()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView557()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.MaterialIssueHDRs", "\r\n    SELECT VALUE -- Constructing MaterialIssueHDRs\r\n        [atACCORModel.Mater" +
                     "ialIssueHDR](T1.MaterialIssueHDR_id, T1.MaterialIssueHDR_iVersion, T1.MaterialIs" +
@@ -23637,7 +23743,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.LoginUserAccountGroupMapps
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView557()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView558()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.LoginUserAccountGroupMapps", @"
     SELECT VALUE -- Constructing LoginUserAccountGroupMapps
@@ -23655,7 +23761,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.PromotionHDRs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView558()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView559()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.PromotionHDRs", @"
     SELECT VALUE -- Constructing PromotionHDRs
@@ -23674,7 +23780,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.PromotionProductDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView559()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView560()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.PromotionProductDTLs", @"
     SELECT VALUE -- Constructing PromotionProductDTLs
@@ -23697,7 +23803,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.ServiceContracts
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView560()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView561()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.ServiceContracts", @"
     SELECT VALUE -- Constructing ServiceContracts
@@ -23725,7 +23831,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.Projects
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView561()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView562()
         {
             System.Text.StringBuilder viewString = new System.Text.StringBuilder(2688);
             viewString.Append("\r\n    SELECT VALUE -- Constructing Projects\r\n        [atACCORModel.Project](T1.P");
@@ -23768,7 +23874,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.SalesCostingAdjustments
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView562()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView563()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.SalesCostingAdjustments", "\r\n    SELECT VALUE -- Constructing SalesCostingAdjustments\r\n        [atACCORModel" +
                     ".SalesCostingAdjustment](T1.SalesCostingAdjustment_id, T1.SalesCostingAdjustment" +
@@ -23794,7 +23900,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.SalesCostingDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView563()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView564()
         {
             System.Text.StringBuilder viewString = new System.Text.StringBuilder(5793);
             viewString.Append("\r\n    SELECT VALUE -- Constructing SalesCostingDTLs\r\n        [atACCORModel.Sales");
@@ -23876,7 +23982,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.SalesCostingHDRs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView564()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView565()
         {
             System.Text.StringBuilder viewString = new System.Text.StringBuilder(5809);
             viewString.Append("\r\n    SELECT VALUE -- Constructing SalesCostingHDRs\r\n        [atACCORModel.Sales");
@@ -23958,7 +24064,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.CostingSalesEstimationMappings
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView565()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView566()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.CostingSalesEstimationMappings", "\r\n    SELECT VALUE -- Constructing CostingSalesEstimationMappings\r\n        [atACC" +
                     "ORModel.CostingSalesEstimationMapping](T1.CostingSalesEstimationMapping_id, T1.C" +
@@ -23988,7 +24094,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.SalesPackingHDRs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView566()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView567()
         {
             System.Text.StringBuilder viewString = new System.Text.StringBuilder(2710);
             viewString.Append("\r\n    SELECT VALUE -- Constructing SalesPackingHDRs\r\n        [atACCORModel.Sales");
@@ -24031,7 +24137,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.SalesPackingProductDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView567()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView568()
         {
             System.Text.StringBuilder viewString = new System.Text.StringBuilder(2547);
             viewString.Append("\r\n    SELECT VALUE -- Constructing SalesPackingProductDTLs\r\n        [atACCORMode");
@@ -24072,7 +24178,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.SalesPackingBoxDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView568()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView569()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.SalesPackingBoxDTLs", "\r\n    SELECT VALUE -- Constructing SalesPackingBoxDTLs\r\n        [atACCORModel.Sal" +
                     "esPackingBoxDTL](T1.SalesPackingBoxDTL_id, T1.SalesPackingBoxDTL_iVersion, T1.Sa" +
@@ -24098,7 +24204,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.BundleComponentDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView569()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView570()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.BundleComponentDTLs", "\r\n    SELECT VALUE -- Constructing BundleComponentDTLs\r\n        [atACCORModel.Bun" +
                     "dleComponentDTL](T1.BundleComponentDTL_id, T1.BundleComponentDTL_iVersion, T1.Bu" +
@@ -24125,7 +24231,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.SalesReturnBundlingMappings
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView570()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView571()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.SalesReturnBundlingMappings", "\r\n    SELECT VALUE -- Constructing SalesReturnBundlingMappings\r\n        [atACCORM" +
                     "odel.SalesReturnBundlingMapping](T1.SalesReturnBundlingMapping_id, T1.SalesRetur" +
@@ -24152,7 +24258,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.ExpressionDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView571()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView572()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.ExpressionDTLs", @"
     SELECT VALUE -- Constructing ExpressionDTLs
@@ -24171,7 +24277,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.ExpressionHDRs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView572()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView573()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.ExpressionHDRs", @"
     SELECT VALUE -- Constructing ExpressionHDRs
@@ -24190,7 +24296,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.ExpressionValueDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView573()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView574()
         {
             System.Text.StringBuilder viewString = new System.Text.StringBuilder(2194);
             viewString.Append("\r\n    SELECT VALUE -- Constructing ExpressionValueDTLs\r\n        [atACCORModel.Ex");
@@ -24227,7 +24333,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.ProductCategories
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView574()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView575()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.ProductCategories", @"
     SELECT VALUE -- Constructing ProductCategories
@@ -24254,7 +24360,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.ProductSubGroups
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView575()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView576()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.ProductSubGroups", @"
     SELECT VALUE -- Constructing ProductSubGroups
@@ -24280,7 +24386,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.VoucherHDRs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView576()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView577()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.VoucherHDRs", "\r\n    SELECT VALUE -- Constructing VoucherHDRs\r\n        [atACCORModel.VoucherHDR]" +
                     "(T1.VoucherHDR_id, T1.VoucherHDR_iVersion, T1.VoucherHDR_cAction, T1.VoucherHDR_" +
@@ -24307,7 +24413,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.ProfileSkillDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView577()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView578()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.ProfileSkillDTLs", @"
     SELECT VALUE -- Constructing ProfileSkillDTLs
@@ -24326,7 +24432,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.ProductVRLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView578()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView579()
         {
             System.Text.StringBuilder viewString = new System.Text.StringBuilder(6212);
             viewString.Append("\r\n    SELECT VALUE -- Constructing ProductVRLs\r\n        [atACCORModel.ProductVRL");
@@ -24413,7 +24519,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.ProductMultiCodes
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView579()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView580()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.ProductMultiCodes", @"
     SELECT VALUE -- Constructing ProductMultiCodes
@@ -24430,9 +24536,37 @@ namespace Edm_EntityMappingGeneratedViews
         }
         
         /// <Summary>
+        /// return view for atACCContextEntities.PartyDocumentDTLs
+        /// </Summary>
+        private System.Collections.Generic.KeyValuePair<string, string> GetView581()
+        {
+            return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.PartyDocumentDTLs", "\r\n    SELECT VALUE -- Constructing PartyDocumentDTLs\r\n        [atACCORModel.Party" +
+                    "DocumentDTL](T1.PartyDocumentDTL_id, T1.PartyDocumentDTL_iVersion, T1.PartyDocum" +
+                    "entDTL_cAction, T1.PartyDocumentDTL_CreatedDate, T1.PartyDocumentDTL_ModifiedDat" +
+                    "e, T1.PartyDocumentDTL_ContextID, T1.PartyDocumentDTL_LoginUserID, T1.PartyDocum" +
+                    "entDTL_LocationID, T1.[PartyDocumentDTL.FK_PartyID], T1.PartyDocumentDTL_Documen" +
+                    "tName, T1.PartyDocumentDTL_DocumentNo, T1.PartyDocumentDTL_Description, T1.Party" +
+                    "DocumentDTL_IssueDate, T1.PartyDocumentDTL_ExpiryDate, T1.PartyDocumentDTL_Attac" +
+                    "hment, T1.PartyDocumentDTL_Remarks)\r\n    FROM (\r\n        SELECT \r\n            T." +
+                    "id AS PartyDocumentDTL_id, \r\n            T.iVersion AS PartyDocumentDTL_iVersion" +
+                    ", \r\n            T.cAction AS PartyDocumentDTL_cAction, \r\n            T.CreatedDa" +
+                    "te AS PartyDocumentDTL_CreatedDate, \r\n            T.ModifiedDate AS PartyDocumen" +
+                    "tDTL_ModifiedDate, \r\n            T.ContextID AS PartyDocumentDTL_ContextID, \r\n  " +
+                    "          T.LoginUserID AS PartyDocumentDTL_LoginUserID, \r\n            T.Locatio" +
+                    "nID AS PartyDocumentDTL_LocationID, \r\n            T.FK_PartyID AS [PartyDocument" +
+                    "DTL.FK_PartyID], \r\n            T.DocumentName AS PartyDocumentDTL_DocumentName, " +
+                    "\r\n            T.DocumentNo AS PartyDocumentDTL_DocumentNo, \r\n            T.Descr" +
+                    "iption AS PartyDocumentDTL_Description, \r\n            T.IssueDate AS PartyDocume" +
+                    "ntDTL_IssueDate, \r\n            T.ExpiryDate AS PartyDocumentDTL_ExpiryDate, \r\n  " +
+                    "          T.Attachment AS PartyDocumentDTL_Attachment, \r\n            T.Remarks A" +
+                    "S PartyDocumentDTL_Remarks, \r\n            True AS _from0\r\n        FROM atACCORMo" +
+                    "delStoreContainer.TB_ADM_PartyDocumentDTL AS T\r\n    ) AS T1");
+        }
+        
+        /// <Summary>
         /// return view for atACCORModelStoreContainer.TB_ADM_AnalysisType
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView580()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView582()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCORModelStoreContainer.TB_ADM_AnalysisType", @"
     SELECT VALUE -- Constructing TB_ADM_AnalysisType
@@ -24458,7 +24592,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCORModelStoreContainer.TB_ADM_AnalysisCode
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView581()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView583()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCORModelStoreContainer.TB_ADM_AnalysisCode", @"
     SELECT VALUE -- Constructing TB_ADM_AnalysisCode
@@ -24485,7 +24619,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.AnalysisTypes
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView582()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView584()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.AnalysisTypes", @"
     SELECT VALUE -- Constructing AnalysisTypes
@@ -24507,7 +24641,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.AnalysisCodes
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView583()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView585()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.AnalysisCodes", @"
     SELECT VALUE -- Constructing AnalysisCodes
@@ -24530,7 +24664,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCORModelStoreContainer.TB_HMS_Doctor
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView584()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView586()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCORModelStoreContainer.TB_HMS_Doctor", @"
     SELECT VALUE -- Constructing TB_HMS_Doctor
@@ -24558,7 +24692,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.Doctors
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView585()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView587()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.Doctors", @"
     SELECT VALUE -- Constructing Doctors
@@ -24582,7 +24716,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCORModelStoreContainer.TB_ANI_ANISetings
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView586()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView588()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCORModelStoreContainer.TB_ANI_ANISetings", @"
     SELECT VALUE -- Constructing TB_ANI_ANISetings
@@ -24604,7 +24738,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.ANISetings
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView587()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView589()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.ANISetings", @"
     SELECT VALUE -- Constructing ANISetings
@@ -24626,7 +24760,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCORModelStoreContainer.TB_ANI_ANIVariables
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView588()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView590()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCORModelStoreContainer.TB_ANI_ANIVariables", @"
     SELECT VALUE -- Constructing TB_ANI_ANIVariables
@@ -24647,7 +24781,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.ANIVariables
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView589()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView591()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.ANIVariables", @"
     SELECT VALUE -- Constructing ANIVariables
@@ -24668,7 +24802,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCORModelStoreContainer.TB_ADM_MenuAccessRights
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView590()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView592()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCORModelStoreContainer.TB_ADM_MenuAccessRights", "\r\n    SELECT VALUE -- Constructing TB_ADM_MenuAccessRights\r\n        [atACCORModel" +
                     ".Store.TB_ADM_MenuAccessRights](T1.[TB_ADM_MenuAccessRights.id], T1.[TB_ADM_Menu" +
@@ -24699,7 +24833,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.MenuAccessRights
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView591()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView593()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.MenuAccessRights", "\r\n    SELECT VALUE -- Constructing MenuAccessRights\r\n        [atACCORModel.MenuAc" +
                     "cessRights](T1.MenuAccessRights_id, T1.MenuAccessRights_iVersion, T1.MenuAccessR" +
@@ -24727,7 +24861,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCORModelStoreContainer.TB_ADM_InvoiceDesignForm
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView592()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView594()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCORModelStoreContainer.TB_ADM_InvoiceDesignForm", @"
     SELECT VALUE -- Constructing TB_ADM_InvoiceDesignForm
@@ -24748,7 +24882,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.InvoiceDesignForms
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView593()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView595()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.InvoiceDesignForms", @"
     SELECT VALUE -- Constructing InvoiceDesignForms
@@ -24769,7 +24903,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCORModelStoreContainer.TB_ANI_Inventory
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView594()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView596()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCORModelStoreContainer.TB_ANI_Inventory", "\r\n    SELECT VALUE -- Constructing TB_ANI_Inventory\r\n        [atACCORModel.Store." +
                     "TB_ANI_Inventory](T1.[TB_ANI_Inventory.id], T1.[TB_ANI_Inventory.iVersion], T1.[" +
@@ -24802,7 +24936,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.Inventories
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView595()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView597()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.Inventories", "\r\n    SELECT VALUE -- Constructing Inventories\r\n        [atACCORModel.Inventory](" +
                     "T1.Inventory_id, T1.Inventory_iVersion, T1.Inventory_cAction, T1.Inventory_Creat" +
@@ -24831,7 +24965,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCORModelStoreContainer.TB_ADM_OtherSetting
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView596()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView598()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCORModelStoreContainer.TB_ADM_OtherSetting", @"
     SELECT VALUE -- Constructing TB_ADM_OtherSetting
@@ -24850,7 +24984,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.OtherSettings
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView597()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView599()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.OtherSettings", @"
     SELECT VALUE -- Constructing OtherSettings
@@ -24869,7 +25003,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCORModelStoreContainer.TB_ADM_FormatSetting
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView598()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView600()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCORModelStoreContainer.TB_ADM_FormatSetting", "\r\n    SELECT VALUE -- Constructing TB_ADM_FormatSetting\r\n        [atACCORModel.St" +
                     "ore.TB_ADM_FormatSetting](T1.[TB_ADM_FormatSetting.id], T1.[TB_ADM_FormatSetting" +
@@ -24896,7 +25030,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.FormatSettings
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView599()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView601()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.FormatSettings", @"
     SELECT VALUE -- Constructing FormatSettings
@@ -24923,7 +25057,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCORModelStoreContainer.TB_ADM_LoyaltyGeneralSetting
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView600()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView602()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCORModelStoreContainer.TB_ADM_LoyaltyGeneralSetting", @"
     SELECT VALUE -- Constructing TB_ADM_LoyaltyGeneralSetting
@@ -24941,7 +25075,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.LoyaltyGeneralSettings
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView601()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView603()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.LoyaltyGeneralSettings", @"
     SELECT VALUE -- Constructing LoyaltyGeneralSettings
@@ -24959,7 +25093,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCORModelStoreContainer.TB_ADM_PriceCode
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView602()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView604()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCORModelStoreContainer.TB_ADM_PriceCode", @"
     SELECT VALUE -- Constructing TB_ADM_PriceCode
@@ -24977,7 +25111,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.PriceCodes
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView603()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView605()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.PriceCodes", @"
     SELECT VALUE -- Constructing PriceCodes
@@ -24995,7 +25129,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCORModelStoreContainer.TB_ADM_RoleAccessRights
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView604()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView606()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCORModelStoreContainer.TB_ADM_RoleAccessRights", "\r\n    SELECT VALUE -- Constructing TB_ADM_RoleAccessRights\r\n        [atACCORModel" +
                     ".Store.TB_ADM_RoleAccessRights](T1.[TB_ADM_RoleAccessRights.id], T1.[TB_ADM_Role" +
@@ -25026,7 +25160,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.RoleAccessRights
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView605()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView607()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.RoleAccessRights", "\r\n    SELECT VALUE -- Constructing RoleAccessRights\r\n        [atACCORModel.RoleAc" +
                     "cessRights](T1.RoleAccessRights_id, T1.RoleAccessRights_iVersion, T1.RoleAccessR" +
@@ -25054,7 +25188,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCORModelStoreContainer.TB_ADM_CommissionSlabDTL
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView606()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView608()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCORModelStoreContainer.TB_ADM_CommissionSlabDTL", "\r\n    SELECT VALUE -- Constructing TB_ADM_CommissionSlabDTL\r\n        [atACCORMode" +
                     "l.Store.TB_ADM_CommissionSlabDTL](T1.[TB_ADM_CommissionSlabDTL.id], T1.[TB_ADM_C" +
@@ -25084,7 +25218,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCORModelStoreContainer.TB_ADM_CommissionSlabHDR
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView607()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView609()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCORModelStoreContainer.TB_ADM_CommissionSlabHDR", @"
     SELECT VALUE -- Constructing TB_ADM_CommissionSlabHDR
@@ -25110,7 +25244,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.CommissionSlabDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView608()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView610()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.CommissionSlabDTLs", "\r\n    SELECT VALUE -- Constructing CommissionSlabDTLs\r\n        [atACCORModel.Comm" +
                     "issionSlabDTL](T1.CommissionSlabDTL_id, T1.CommissionSlabDTL_iVersion, T1.Commis" +
@@ -25136,7 +25270,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.CommissionSlabHDRs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView609()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView611()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.CommissionSlabHDRs", @"
     SELECT VALUE -- Constructing CommissionSlabHDRs
@@ -25162,7 +25296,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCORModelStoreContainer.TB_ANI_PDTOpeningStock
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView610()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView612()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCORModelStoreContainer.TB_ANI_PDTOpeningStock", @"
     SELECT VALUE -- Constructing TB_ANI_PDTOpeningStock
@@ -25188,7 +25322,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.PDTOpeningStocks
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView611()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView613()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.PDTOpeningStocks", @"
     SELECT VALUE -- Constructing PDTOpeningStocks
@@ -25214,7 +25348,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCORModelStoreContainer.TB_ANI_PDTStockUpdation
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView612()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView614()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCORModelStoreContainer.TB_ANI_PDTStockUpdation", @"
     SELECT VALUE -- Constructing TB_ANI_PDTStockUpdation
@@ -25240,7 +25374,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.PDTStockUpdations
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView613()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView615()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.PDTStockUpdations", @"
     SELECT VALUE -- Constructing PDTStockUpdations
@@ -25266,7 +25400,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCORModelStoreContainer.TB_ANI_EInvoiceDTL
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView614()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView616()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCORModelStoreContainer.TB_ANI_EInvoiceDTL", @"
     SELECT VALUE -- Constructing TB_ANI_EInvoiceDTL
@@ -25290,7 +25424,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.EInvoiceDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView615()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView617()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.EInvoiceDTLs", @"
     SELECT VALUE -- Constructing EInvoiceDTLs
@@ -25314,7 +25448,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCORModelStoreContainer.TB_ANI_EInvoiceHDR
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView616()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView618()
         {
             System.Text.StringBuilder viewString = new System.Text.StringBuilder(4578);
             viewString.Append("\r\n    SELECT VALUE -- Constructing TB_ANI_EInvoiceHDR\r\n        [atACCORModel.Sto");
@@ -25381,7 +25515,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.EInvoiceHDRs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView617()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView619()
         {
             System.Text.StringBuilder viewString = new System.Text.StringBuilder(3851);
             viewString.Append("\r\n    SELECT VALUE -- Constructing EInvoiceHDRs\r\n        [atACCORModel.EInvoiceH");
@@ -25439,7 +25573,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCORModelStoreContainer.TB_ADM_ProfileWorkDTL
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView618()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView620()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCORModelStoreContainer.TB_ADM_ProfileWorkDTL", @"
     SELECT VALUE -- Constructing TB_ADM_ProfileWorkDTL
@@ -25461,7 +25595,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.ProfileWorkDTLs
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView619()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView621()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.ProfileWorkDTLs", @"
     SELECT VALUE -- Constructing ProfileWorkDTLs
@@ -25483,7 +25617,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCORModelStoreContainer.TB_ADM_ClientSystem
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView620()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView622()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCORModelStoreContainer.TB_ADM_ClientSystem", @"
     SELECT VALUE -- Constructing TB_ADM_ClientSystem
@@ -25504,7 +25638,7 @@ namespace Edm_EntityMappingGeneratedViews
         /// <Summary>
         /// return view for atACCContextEntities.ClientSystems
         /// </Summary>
-        private System.Collections.Generic.KeyValuePair<string, string> GetView621()
+        private System.Collections.Generic.KeyValuePair<string, string> GetView623()
         {
             return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.ClientSystems", @"
     SELECT VALUE -- Constructing ClientSystems
@@ -25519,6 +25653,112 @@ namespace Edm_EntityMappingGeneratedViews
             T.ClientSign AS ClientSystem_ClientSign, 
             True AS _from0
         FROM atACCORModelStoreContainer.TB_ADM_ClientSystem AS T
+    ) AS T1");
+        }
+        
+        /// <Summary>
+        /// return view for atACCORModelStoreContainer.TB_ADM_CompanyDocument
+        /// </Summary>
+        private System.Collections.Generic.KeyValuePair<string, string> GetView624()
+        {
+            return new System.Collections.Generic.KeyValuePair<string, string>("atACCORModelStoreContainer.TB_ADM_CompanyDocument", "\r\n    SELECT VALUE -- Constructing TB_ADM_CompanyDocument\r\n        [atACCORModel." +
+                    "Store.TB_ADM_CompanyDocument](T1.[TB_ADM_CompanyDocument.id], T1.[TB_ADM_Company" +
+                    "Document.iVersion], T1.[TB_ADM_CompanyDocument.cAction], T1.[TB_ADM_CompanyDocum" +
+                    "ent.CreatedDate], T1.[TB_ADM_CompanyDocument.ModifiedDate], T1.[TB_ADM_CompanyDo" +
+                    "cument.ContextID], T1.[TB_ADM_CompanyDocument.LoginUserID], T1.[TB_ADM_CompanyDo" +
+                    "cument.LocationID], T1.[TB_ADM_CompanyDocument.DocumentType], T1.[TB_ADM_Company" +
+                    "Document.DocumentName], T1.[TB_ADM_CompanyDocument.DocumentNo], T1.[TB_ADM_Compa" +
+                    "nyDocument.Description], T1.[TB_ADM_CompanyDocument.IssueDate], T1.[TB_ADM_Compa" +
+                    "nyDocument.ExpiryDate], T1.[TB_ADM_CompanyDocument.Attachment], T1.[TB_ADM_Compa" +
+                    "nyDocument.Remarks])\r\n    FROM (\r\n        SELECT \r\n            T.id AS [TB_ADM_C" +
+                    "ompanyDocument.id], \r\n            T.iVersion AS [TB_ADM_CompanyDocument.iVersion" +
+                    "], \r\n            T.cAction AS [TB_ADM_CompanyDocument.cAction], \r\n            T." +
+                    "CreatedDate AS [TB_ADM_CompanyDocument.CreatedDate], \r\n            T.ModifiedDat" +
+                    "e AS [TB_ADM_CompanyDocument.ModifiedDate], \r\n            T.ContextID AS [TB_ADM" +
+                    "_CompanyDocument.ContextID], \r\n            T.LoginUserID AS [TB_ADM_CompanyDocum" +
+                    "ent.LoginUserID], \r\n            T.LocationID AS [TB_ADM_CompanyDocument.Location" +
+                    "ID], \r\n            T.DocumentType AS [TB_ADM_CompanyDocument.DocumentType], \r\n  " +
+                    "          T.DocumentName AS [TB_ADM_CompanyDocument.DocumentName], \r\n           " +
+                    " T.DocumentNo AS [TB_ADM_CompanyDocument.DocumentNo], \r\n            T.Descriptio" +
+                    "n AS [TB_ADM_CompanyDocument.Description], \r\n            T.IssueDate AS [TB_ADM_" +
+                    "CompanyDocument.IssueDate], \r\n            T.ExpiryDate AS [TB_ADM_CompanyDocumen" +
+                    "t.ExpiryDate], \r\n            T.Attachment AS [TB_ADM_CompanyDocument.Attachment]" +
+                    ", \r\n            T.Remarks AS [TB_ADM_CompanyDocument.Remarks], \r\n            Tru" +
+                    "e AS _from0\r\n        FROM atACCContextEntities.CompanyDocuments AS T\r\n    ) AS T" +
+                    "1");
+        }
+        
+        /// <Summary>
+        /// return view for atACCContextEntities.CompanyDocuments
+        /// </Summary>
+        private System.Collections.Generic.KeyValuePair<string, string> GetView625()
+        {
+            return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.CompanyDocuments", "\r\n    SELECT VALUE -- Constructing CompanyDocuments\r\n        [atACCORModel.Compan" +
+                    "yDocument](T1.CompanyDocument_id, T1.CompanyDocument_iVersion, T1.CompanyDocumen" +
+                    "t_cAction, T1.CompanyDocument_CreatedDate, T1.CompanyDocument_ModifiedDate, T1.C" +
+                    "ompanyDocument_ContextID, T1.CompanyDocument_LoginUserID, T1.CompanyDocument_Loc" +
+                    "ationID, T1.CompanyDocument_DocumentType, T1.CompanyDocument_DocumentName, T1.Co" +
+                    "mpanyDocument_DocumentNo, T1.CompanyDocument_Description, T1.CompanyDocument_Iss" +
+                    "ueDate, T1.CompanyDocument_ExpiryDate, T1.CompanyDocument_Attachment, T1.Company" +
+                    "Document_Remarks)\r\n    FROM (\r\n        SELECT \r\n            T.id AS CompanyDocum" +
+                    "ent_id, \r\n            T.iVersion AS CompanyDocument_iVersion, \r\n            T.cA" +
+                    "ction AS CompanyDocument_cAction, \r\n            T.CreatedDate AS CompanyDocument" +
+                    "_CreatedDate, \r\n            T.ModifiedDate AS CompanyDocument_ModifiedDate, \r\n  " +
+                    "          T.ContextID AS CompanyDocument_ContextID, \r\n            T.LoginUserID " +
+                    "AS CompanyDocument_LoginUserID, \r\n            T.LocationID AS CompanyDocument_Lo" +
+                    "cationID, \r\n            T.DocumentType AS CompanyDocument_DocumentType, \r\n      " +
+                    "      T.DocumentName AS CompanyDocument_DocumentName, \r\n            T.DocumentNo" +
+                    " AS CompanyDocument_DocumentNo, \r\n            T.Description AS CompanyDocument_D" +
+                    "escription, \r\n            T.IssueDate AS CompanyDocument_IssueDate, \r\n          " +
+                    "  T.ExpiryDate AS CompanyDocument_ExpiryDate, \r\n            T.Attachment AS Comp" +
+                    "anyDocument_Attachment, \r\n            T.Remarks AS CompanyDocument_Remarks, \r\n  " +
+                    "          True AS _from0\r\n        FROM atACCORModelStoreContainer.TB_ADM_Company" +
+                    "Document AS T\r\n    ) AS T1");
+        }
+        
+        /// <Summary>
+        /// return view for atACCORModelStoreContainer.TB_ADM_DataTransferMapping
+        /// </Summary>
+        private System.Collections.Generic.KeyValuePair<string, string> GetView626()
+        {
+            return new System.Collections.Generic.KeyValuePair<string, string>("atACCORModelStoreContainer.TB_ADM_DataTransferMapping", @"
+    SELECT VALUE -- Constructing TB_ADM_DataTransferMapping
+        [atACCORModel.Store.TB_ADM_DataTransferMapping](T1.[TB_ADM_DataTransferMapping.id], T1.[TB_ADM_DataTransferMapping.CreatedDate], T1.[TB_ADM_DataTransferMapping.TransactionTypeID], T1.[TB_ADM_DataTransferMapping.ClientHostName], T1.[TB_ADM_DataTransferMapping.FK_ClientTransactionID], T1.[TB_ADM_DataTransferMapping.FK_ClientTransactionDTLID], T1.[TB_ADM_DataTransferMapping.FK_ServerTransactionID], T1.[TB_ADM_DataTransferMapping.FK_ServerTransactionDTLID])
+    FROM (
+        SELECT 
+            T.id AS [TB_ADM_DataTransferMapping.id], 
+            T.CreatedDate AS [TB_ADM_DataTransferMapping.CreatedDate], 
+            T.TransactionTypeID AS [TB_ADM_DataTransferMapping.TransactionTypeID], 
+            T.ClientHostName AS [TB_ADM_DataTransferMapping.ClientHostName], 
+            T.FK_ClientTransactionID AS [TB_ADM_DataTransferMapping.FK_ClientTransactionID], 
+            T.FK_ClientTransactionDTLID AS [TB_ADM_DataTransferMapping.FK_ClientTransactionDTLID], 
+            T.FK_ServerTransactionID AS [TB_ADM_DataTransferMapping.FK_ServerTransactionID], 
+            T.FK_ServerTransactionDTLID AS [TB_ADM_DataTransferMapping.FK_ServerTransactionDTLID], 
+            True AS _from0
+        FROM atACCContextEntities.DataTransferMappings AS T
+    ) AS T1");
+        }
+        
+        /// <Summary>
+        /// return view for atACCContextEntities.DataTransferMappings
+        /// </Summary>
+        private System.Collections.Generic.KeyValuePair<string, string> GetView627()
+        {
+            return new System.Collections.Generic.KeyValuePair<string, string>("atACCContextEntities.DataTransferMappings", @"
+    SELECT VALUE -- Constructing DataTransferMappings
+        [atACCORModel.DataTransferMapping](T1.DataTransferMapping_id, T1.DataTransferMapping_CreatedDate, T1.DataTransferMapping_TransactionTypeID, T1.DataTransferMapping_ClientHostName, T1.[DataTransferMapping.FK_ClientTransactionID], T1.[DataTransferMapping.FK_ClientTransactionDTLID], T1.[DataTransferMapping.FK_ServerTransactionID], T1.[DataTransferMapping.FK_ServerTransactionDTLID])
+    FROM (
+        SELECT 
+            T.id AS DataTransferMapping_id, 
+            T.CreatedDate AS DataTransferMapping_CreatedDate, 
+            T.TransactionTypeID AS DataTransferMapping_TransactionTypeID, 
+            T.ClientHostName AS DataTransferMapping_ClientHostName, 
+            T.FK_ClientTransactionID AS [DataTransferMapping.FK_ClientTransactionID], 
+            T.FK_ClientTransactionDTLID AS [DataTransferMapping.FK_ClientTransactionDTLID], 
+            T.FK_ServerTransactionID AS [DataTransferMapping.FK_ServerTransactionID], 
+            T.FK_ServerTransactionDTLID AS [DataTransferMapping.FK_ServerTransactionDTLID], 
+            True AS _from0
+        FROM atACCORModelStoreContainer.TB_ADM_DataTransferMapping AS T
     ) AS T1");
         }
     }

@@ -12,7 +12,7 @@ namespace atACC.ADM.Tools.Graphs {
     
     
     [global::System.Runtime.CompilerServices.CompilerGeneratedAttribute()]
-    [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.VisualStudio.Editors.SettingsDesigner.SettingsSingleFileGenerator", "18.10.0.0")]
+    [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.VisualStudio.Editors.SettingsDesigner.SettingsSingleFileGenerator", "17.12.0.0")]
     internal sealed partial class Graph : global::System.Configuration.ApplicationSettingsBase {
         
         private static Graph defaultInstance = ((Graph)(global::System.Configuration.ApplicationSettingsBase.Synchronized(new Graph())));

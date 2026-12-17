@@ -294,7 +294,7 @@ namespace atACC.UI
                 {
                     GlobalFunctions.iCurrentRegistrationMode = (int)_registrations.First().FK_RegistrationMode;
                     GlobalFunctions.iCurrentEdition = (int)_registrations.First().FK_Edition;
-                    //GlobalFunctions.boolIsClientSystem = _registrations.First().isClient ?? false;
+                    GlobalFunctions.boolIsClientSystem = _registrations.First().isClient ?? false;
                 }
                 return true;
             }

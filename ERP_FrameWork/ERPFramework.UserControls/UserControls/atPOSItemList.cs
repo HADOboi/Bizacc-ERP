@@ -13,7 +13,7 @@ using atACCORM;
 using System.Data.Entity;
 using atACC.CommonExtensions;
 using System.Text.RegularExpressions;
-using System.Data.Entity.Core.Objects;
+using System.Data.Objects;
 using System.Data.Entity.Validation;
 using System.Data.Entity.Infrastructure;
 using atACCFramework;

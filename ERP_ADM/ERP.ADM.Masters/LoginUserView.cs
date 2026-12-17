@@ -11,6 +11,7 @@ using atACC.ADM.Masters.SubForms;
 using atACC.Common;
 using atACC.CommonExtensions;
 using atACC.CommonMessages;
+using atACCFramework;
 using atACCFramework.BaseClasses;
 using atACCFramework.Common;
 using atACCFramework.ReportBases;
@@ -365,7 +366,7 @@ namespace atACC.ADM.Masters
                 m_Loginuser.LocationID = GlobalFunctions.LoginLocationID;
                 m_Loginuser.LoginUserID = GlobalFunctions.LoginUserID;
                 m_Loginuser.UserName = txtUserName.Text;
-                m_Loginuser.Password = txtPassword.Text;
+                m_Loginuser.Password = PasswordEncryption.Encrypt(txtPassword.Text);
                 m_Loginuser.PINNumber = txtPinNumber.Text.ToInt32();
                 m_Loginuser.issupervisor = chksupervisor.Checked;
                 if (cmbEmployee.SelectedValue != null)
@@ -603,7 +604,7 @@ namespace atACC.ADM.Masters
                     }
 
                     txtUserName.Text = m_Loginuser.UserName;
-                    txtPassword.Text = m_Loginuser.Password;
+                    txtPassword.Text = PasswordEncryption.Decrypt(m_Loginuser.Password);
                     txtPinNumber.Value = m_Loginuser.PINNumber==null?0: m_Loginuser.PINNumber.Value;
                     cmbUserRole.SelectedValue = m_Loginuser.FK_RoleID;
                     chksupervisor.Checked = m_Loginuser.issupervisor.toBool();

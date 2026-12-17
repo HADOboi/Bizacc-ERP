@@ -224,7 +224,7 @@ namespace atACC.Production.Masters
                 }
                 else if (!NewRecord)
                 {
-                    db.ObjectStateManager.ChangeObjectState(entResource, System.Data.EntityState.Modified);
+                    db.ObjectStateManager.ChangeObjectState(entResource, EntityState.Modified);
                 }
                 db.SaveChanges();
                 return true;

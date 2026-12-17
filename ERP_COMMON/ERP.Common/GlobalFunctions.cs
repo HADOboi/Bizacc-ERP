@@ -20,7 +20,7 @@ using System.Drawing.Imaging;
 using System.Diagnostics;
 using atACCFramework.BaseClasses;
 using System.Data.SqlServerCe;
-//using atACC.UI.UIClasses;
+using atACC.UI.UIClasses;
 
 namespace atACC.Common
 {
@@ -264,6 +264,9 @@ namespace atACC.Common
         public static bool blnEInvoicingPhase2 = false;
         public static bool blnEInvoicingPhase2ManualB2CSubmit = false;
         public static bool blnRoundAmountToCompDecl = false;
+        public static bool blnCompanyDocumentManagement = false;
+        public static bool blnCardCommision = false;
+
         #region AccountIDs
         public static int accOpeningStock = 36;
         #endregion
@@ -425,8 +428,10 @@ namespace atACC.Common
         public static bool blnEnablePOS = false;
         public static string strBudgetExceeded = "";
 		public static string strCreditLimitExceeded = "";
+        public static string strSalesmanCreditLimitExceeded = "";
+        public static decimal dcQtyRateLimit = 0;
 
-		public static bool blnUsingBarcodePurchase = false;
+        public static bool blnUsingBarcodePurchase = false;
 		public static bool blnPrintWhileSavingPurchase = false;
 		public static bool blnPrintBarcodeLabelsPurchase = false;
 		public static bool blnShowWacAfterPurchase = false;
@@ -440,6 +445,7 @@ namespace atACC.Common
         public static bool blnPrintWhileSavingBankPayment = false;
         public static bool blnFormatSelectionInPrint = false;
         public static bool blnInclusiveRateInWAC = false;
+        public static bool blnMergeItemWhileUsingBarcode = false;
 
         public static bool blnSetFocusToGridSales = false;
 		public static bool blnSalesHistory = false;
@@ -947,6 +953,7 @@ namespace atACC.Common
             blnPurchaseHistory = GetLoginSetting(ENLogInSettings.PurchaseHistory);
             blnSalesHistory = GetLoginSetting(ENLogInSettings.SalesHistory);
             blnAdminVerificationForRemoveProductFromPOSInvoice = GetLoginSetting(ENLogInSettings.AdminverificationforremoveproductfromPOSinvoice);
+            
         }
         public static bool GetLoginSetting(ENLogInSettings _variable)
         {
@@ -1298,6 +1305,7 @@ namespace atACC.Common
             blnRefreshDatabaseConnection = GetLocalSettings((int)ENLocalSettings.RefreshDatabaseConnection);
             blnShowProfitinSales = GetLocalSettings((int)ENLocalSettings.ShowProfitInSales);
             blnSubmitPendingEInvoice= GetLocalSettings((int)ENLocalSettings.SubmitPendingEInvoices);
+            blnMergeItemWhileUsingBarcode = GetLocalSettings((int)ENLocalSettings.MergeItemWhileUsingBarcode);
 
 
 
@@ -1603,6 +1611,7 @@ namespace atACC.Common
             strBudgetExceeded = GlobalFunctions.getANIVariable((int)ENAniVariables.BudgetExceeded).Trim();
             strDefaultCaption = GlobalFunctions.getANIVariable((int)ENAniVariables.DefaultCaption).Trim();
 			strCreditLimitExceeded = GlobalFunctions.getANIVariable((int)ENAniVariables.CreditLimit).Trim();
+            strSalesmanCreditLimitExceeded = GlobalFunctions.getANIVariable((int)ENAniVariables.SalesmanWiseCreditLimit).Trim();
             strSalesRateLessthanMinimumSalesRate = GlobalFunctions.getANIVariable((int)ENAniVariables.SalesRateLessThanMinimumSalesRate).Trim();
             strSalesRateLessthanPurchaseRate = GlobalFunctions.getANIVariable((int)ENAniVariables.SalesRateLessThanPurchaseRate).Trim();
             strNegetiveStock = GlobalFunctions.getANIVariable((int)ENAniVariables.NegetiveStock).Trim();
@@ -1620,6 +1629,7 @@ namespace atACC.Common
             iRefreshDBInterval = GlobalFunctions.getANIVariable((int)ENAniVariables.RefreshDatabaseConnectionInterval).ToInt32();
             strSanctioningLevelLimit = GlobalFunctions.getANIVariable((int)ENAniVariables.MultiSanctioningLevelLimit);
             strProductUserFieldCount = GlobalFunctions.getANIVariable((int)ENAniVariables.ProductUserFieldCount);
+            dcQtyRateLimit = GlobalFunctions.getANIVariable((int)ENAniVariables.QtyAndRateLimit).Trim().ToDecimal();
 
             blnTAX1inReceiptAndPayment = GetANISettings((int)ENANISettings.TAX1inReceiptAndPayment);
             blnTAX2inReceiptAndPayment = GetANISettings((int)ENANISettings.TAX2inReceiptAndPayment);
@@ -1836,6 +1846,9 @@ namespace atACC.Common
             blnSubGroupandCategoryinProduct = GetANISettings((int)ENANISettings.SubGroupandCategoryinProduct);
             blnBrandinProduct = GetANISettings((int)ENANISettings.BrandinProduct);
             blnStockLevelsinProduct = GetANISettings((int)ENANISettings.StockLevelsinProduct);
+            blnCompanyDocumentManagement = GetANISettings((int)ENANISettings.CompanyDocumentsManagement);
+            blnCardCommision = GetANISettings((int)ENANISettings.CardCommissionInSales);
+
 
             //Always call at last
             fnLoadMasterEntities(db);                      
@@ -2867,6 +2880,12 @@ namespace atACC.Common
             {
                 entMenuDetails.Where(x => x.id == (int)EnContextID.ANI_SerialTrackerView).SingleOrDefault().MenuVisible = false;
             }
+
+            if (!blnCompanyDocumentManagement)
+            {
+                entMenuDetails.Where(x => x.id == (int)EnContextID.ADM_CompanyDocumentsView).SingleOrDefault().MenuVisible = false;
+                entMenuDetails.Where(x => x.id == (int)EnContextID.ADM_frmCheckListCompanyDocuments).SingleOrDefault().MenuVisible = false;
+            }
         }
         public static bool isAnyActiveChild(int menuID)
         {
@@ -3148,7 +3167,7 @@ namespace atACC.Common
                 }
                 Type type = assembly.GetType(ClassName);
                 Form form = (Form)Activator.CreateInstance(type);
-                //form.Icon = UICommon._currentICon;
+                form.Icon = UICommon._currentICon;
                 if (form is ISearchFormBase)
                 {
                     ((ISearchFormBase)form).iContextID = md.id;
@@ -3185,7 +3204,7 @@ namespace atACC.Common
 
                 if (GlobalFunctions.AutoLogOut == true)
                 {
-                    //atACC.UI.UIClasses.UICommon.frmNewDashboard.LogOut();  // for logout from close session
+                    atACC.UI.UIClasses.UICommon.frmNewDashboard.LogOut();  // for logout from close session
                     GlobalFunctions.AutoLogOut = false;
                 }
             }
@@ -3195,9 +3214,100 @@ namespace atACC.Common
                 MessageBox.Show("On Development");
             }
         }
+        public static string GetExtensionFromByteArray(byte[] fileBytes)
+        {
+            if (fileBytes == null || fileBytes.Length < 4)
+                return ".bin";
 
-        /*  
-         *  Old code setup
+            // JPEG
+            if (fileBytes[0] == 0xFF && fileBytes[1] == 0xD8)
+                return ".jpg";
+
+            // PNG
+            if (fileBytes[0] == 0x89 && fileBytes[1] == 0x50 &&
+                fileBytes[2] == 0x4E && fileBytes[3] == 0x47)
+                return ".png";
+
+            // GIF87a / GIF89a
+            if (fileBytes[0] == 0x47 && fileBytes[1] == 0x49 &&
+                fileBytes[2] == 0x46 && fileBytes[3] == 0x38)
+                return ".gif";
+
+            // PDF
+            if (fileBytes[0] == 0x25 && fileBytes[1] == 0x50 &&
+                fileBytes[2] == 0x44 && fileBytes[3] == 0x46)
+                return ".pdf";
+
+            // ZIP / DOCX / XLSX / PPTX (OOXML files)
+            if (fileBytes[0] == 0x50 && fileBytes[1] == 0x4B &&
+                fileBytes[2] == 0x03 && fileBytes[3] == 0x04)
+                return ".zip";
+
+            // RAR
+            if (fileBytes[0] == 0x52 && fileBytes[1] == 0x61 &&
+                fileBytes[2] == 0x72 && fileBytes[3] == 0x21)
+                return ".rar";
+
+            // 7-Zip
+            if (fileBytes[0] == 0x37 && fileBytes[1] == 0x7A &&
+                fileBytes[2] == 0xBC && fileBytes[3] == 0xAF)
+                return ".7z";
+
+            // MP3
+            if (fileBytes[0] == 0x49 && fileBytes[1] == 0x44 &&
+                fileBytes[2] == 0x33)
+                return ".mp3";
+
+            // MP4
+            if (fileBytes.Length > 11 &&
+                fileBytes[4] == 0x66 && fileBytes[5] == 0x74 &&
+                fileBytes[6] == 0x79 && fileBytes[7] == 0x70)
+                return ".mp4";
+
+            // WAV
+            if (fileBytes[0] == 0x52 && fileBytes[1] == 0x49 &&
+                fileBytes[2] == 0x46 && fileBytes[3] == 0x46 &&
+                fileBytes[8] == 0x57 && fileBytes[9] == 0x41 &&
+                fileBytes[10] == 0x56 && fileBytes[11] == 0x45)
+                return ".wav";
+
+            // AVI
+            if (fileBytes[0] == 0x52 && fileBytes[1] == 0x49 &&
+                fileBytes[2] == 0x46 && fileBytes[3] == 0x46 &&
+                fileBytes[8] == 0x41 && fileBytes[9] == 0x56 &&
+                fileBytes[10] == 0x49)
+                return ".avi";
+
+            // BMP
+            if (fileBytes[0] == 0x42 && fileBytes[1] == 0x4D)
+                return ".bmp";
+
+            // TIFF (little endian)
+            if (fileBytes[0] == 0x49 && fileBytes[1] == 0x49 &&
+                fileBytes[2] == 0x2A && fileBytes[3] == 0x00)
+                return ".tif";
+
+            // TIFF (big endian)
+            if (fileBytes[0] == 0x4D && fileBytes[1] == 0x4D &&
+                fileBytes[2] == 0x00 && fileBytes[3] == 0x2A)
+                return ".tif";
+
+            // ICO
+            if (fileBytes[0] == 0x00 && fileBytes[1] == 0x00 &&
+                fileBytes[2] == 0x01 && fileBytes[3] == 0x00)
+                return ".ico";
+
+            // EXE / DLL
+            if (fileBytes[0] == 0x4D && fileBytes[1] == 0x5A)
+                return ".exe";
+
+            // XML (very basic check)
+            if (fileBytes[0] == 0x3C && fileBytes[1] == 0x3F &&
+                fileBytes[2] == 0x78 && fileBytes[3] == 0x6D)
+                return ".xml";
+
+            return ".bin"; // Unknown default
+        }
         public static void UpdateSettingsDBColumn()
         {
             try
@@ -3238,91 +3348,12 @@ namespace atACC.Common
                     con.Close();
                 }
             }
-            catch 
+            catch (Exception ex)
             {
-              
+                ExceptionManager.Process(ex);
             }
 
         }
-        */
-        public static void UpdateSettingsDBColumn()
-        {
-            try
-            {
-                string sLocalConnection = @"Data Source=" + Application.StartupPath + "\\SettingsDb.sdf; Password = atl@123";
-
-                // --- Start of Upgrade Logic ---
-                try
-                {
-                    // Test if the database can be opened with the current version
-                    using (SqlCeConnection conTest = new SqlCeConnection(sLocalConnection))
-                    {
-                        conTest.Open();
-                    }
-                }
-                catch (SqlCeException ex)
-                {
-                    // Native error 25035 indicates the database was created by an earlier SQL Server Compact version
-                    if (ex.NativeError == 25035 || ex.Message.Contains("earlier version"))
-                    {
-                        using (SqlCeEngine engine = new SqlCeEngine(sLocalConnection))
-                        {
-                            engine.Upgrade();
-                        }
-                    }
-                    else
-                    {
-                        throw; // Rethrow if it's a password or file corruption issue instead
-                    }
-                }
-                // --- End of Upgrade Logic ---
-
-                using (SqlCeConnection con = new SqlCeConnection(sLocalConnection))
-                {
-                    con.Open();
-
-                    // 1. Check and add 'islocaldb' to tblServerDetails
-                    string Query = "select islocaldb from tblServerDetails ";
-                    try
-                    {
-                        // We use ExecuteScalar or ExecuteReader for queries that return data
-                        using (SqlCeCommand cmd = new SqlCeCommand(Query, con))
-                        {
-                            cmd.ExecuteScalar();
-                        }
-                    }
-                    catch
-                    {
-                        Query = "alter table tblServerDetails add islocaldb bit ";
-                        using (SqlCeCommand cmd = new SqlCeCommand(Query, con))
-                        {
-                            cmd.ExecuteNonQuery();
-                        }
-                    }
-
-                    // 2. Add 'isClient' to tblRegistration
-                    Query = "alter table tblRegistration add isClient bit ";
-                    try
-                    {
-                        using (SqlCeCommand cmd = new SqlCeCommand(Query, con))
-                        {
-                            cmd.ExecuteNonQuery();
-                        }
-                    }
-                    catch
-                    {
-                        // Column likely already exists, ignore exception safely
-                    }
-
-                    con.Close();
-                }
-            }
-            catch
-            {
-                // Root level catch blocks swallow unhandled exceptions
-            }
-        }
-
         public static int GetBranchIdFromDepoId(atACCContextEntities db, int iDepoID)
         {
             Branch parentBr = (from br in db.Branches

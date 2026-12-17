@@ -181,7 +181,10 @@ namespace atACC.UI
                     return false;
                 }
                 GlobalFunctions.GenerateEntityConnection();
-                
+
+                if (UICommon.IsUpgradeForCompany)
+                    UICommon.EncryptAllUserPasswords();
+
                 using (SettingsDbEntities sdb = new SettingsDbEntities())
                 {
                     ServerDetail serverDetail = sdb.ServerDetails.SingleOrDefault();

@@ -35,6 +35,7 @@
             this.label1 = new System.Windows.Forms.Label();
             this.btnDegrade = new System.Windows.Forms.Button();
             this.btnLocalDegrade = new System.Windows.Forms.Button();
+            this.btnUpdateFY = new System.Windows.Forms.Button();
             this.SuspendLayout();
             // 
             // txtSql
@@ -56,7 +57,7 @@
             this.btnRun.ForeColor = System.Drawing.SystemColors.Window;
             this.btnRun.Location = new System.Drawing.Point(9, 205);
             this.btnRun.Name = "btnRun";
-            this.btnRun.Size = new System.Drawing.Size(213, 33);
+            this.btnRun.Size = new System.Drawing.Size(200, 33);
             this.btnRun.TabIndex = 1;
             this.btnRun.Text = "Run";
             this.btnRun.UseVisualStyleBackColor = false;
@@ -68,9 +69,9 @@
             this.btnDeleteTrans.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnDeleteTrans.Font = new System.Drawing.Font("Open Sans", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnDeleteTrans.ForeColor = System.Drawing.SystemColors.Window;
-            this.btnDeleteTrans.Location = new System.Drawing.Point(9, 239);
+            this.btnDeleteTrans.Location = new System.Drawing.Point(246, 305);
             this.btnDeleteTrans.Name = "btnDeleteTrans";
-            this.btnDeleteTrans.Size = new System.Drawing.Size(213, 33);
+            this.btnDeleteTrans.Size = new System.Drawing.Size(200, 33);
             this.btnDeleteTrans.TabIndex = 2;
             this.btnDeleteTrans.Text = "Delete All Transactions";
             this.btnDeleteTrans.UseVisualStyleBackColor = false;
@@ -102,9 +103,9 @@
             this.btnDegrade.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnDegrade.Font = new System.Drawing.Font("Open Sans", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnDegrade.ForeColor = System.Drawing.SystemColors.Window;
-            this.btnDegrade.Location = new System.Drawing.Point(312, 205);
+            this.btnDegrade.Location = new System.Drawing.Point(246, 205);
             this.btnDegrade.Name = "btnDegrade";
-            this.btnDegrade.Size = new System.Drawing.Size(134, 33);
+            this.btnDegrade.Size = new System.Drawing.Size(200, 33);
             this.btnDegrade.TabIndex = 5;
             this.btnDegrade.Text = "Degrade Server";
             this.btnDegrade.UseVisualStyleBackColor = false;
@@ -116,20 +117,35 @@
             this.btnLocalDegrade.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnLocalDegrade.Font = new System.Drawing.Font("Open Sans", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnLocalDegrade.ForeColor = System.Drawing.SystemColors.Window;
-            this.btnLocalDegrade.Location = new System.Drawing.Point(312, 239);
+            this.btnLocalDegrade.Location = new System.Drawing.Point(246, 239);
             this.btnLocalDegrade.Name = "btnLocalDegrade";
-            this.btnLocalDegrade.Size = new System.Drawing.Size(134, 33);
+            this.btnLocalDegrade.Size = new System.Drawing.Size(200, 33);
             this.btnLocalDegrade.TabIndex = 6;
             this.btnLocalDegrade.Text = "Degrade Client";
             this.btnLocalDegrade.UseVisualStyleBackColor = false;
             this.btnLocalDegrade.Click += new System.EventHandler(this.btnLocalDegrade_Click);
+            // 
+            // btnUpdateFY
+            // 
+            this.btnUpdateFY.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(61)))), ((int)(((byte)(77)))), ((int)(((byte)(125)))));
+            this.btnUpdateFY.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnUpdateFY.Font = new System.Drawing.Font("Open Sans", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnUpdateFY.ForeColor = System.Drawing.SystemColors.Window;
+            this.btnUpdateFY.Location = new System.Drawing.Point(9, 239);
+            this.btnUpdateFY.Name = "btnUpdateFY";
+            this.btnUpdateFY.Size = new System.Drawing.Size(200, 33);
+            this.btnUpdateFY.TabIndex = 7;
+            this.btnUpdateFY.Text = "Update FY";
+            this.btnUpdateFY.UseVisualStyleBackColor = false;
+            this.btnUpdateFY.Click += new System.EventHandler(this.btnUpdateFY_Click);
             // 
             // DatabaseManagerView
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.SystemColors.Window;
-            this.ClientSize = new System.Drawing.Size(459, 277);
+            this.ClientSize = new System.Drawing.Size(459, 350);
+            this.Controls.Add(this.btnUpdateFY);
             this.Controls.Add(this.btnLocalDegrade);
             this.Controls.Add(this.btnDegrade);
             this.Controls.Add(this.label1);
@@ -155,5 +171,6 @@
         private System.Windows.Forms.Label label1;
         private System.Windows.Forms.Button btnDegrade;
         private System.Windows.Forms.Button btnLocalDegrade;
+        private System.Windows.Forms.Button btnUpdateFY;
     }
 }

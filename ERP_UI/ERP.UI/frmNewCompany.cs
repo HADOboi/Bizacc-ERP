@@ -760,6 +760,7 @@ namespace atACC.UI
                 });
                 GlobalFunctions.DatabaseName = sDatabaseName;
                 GlobalFunctions.GenerateEntityConnection();
+                UICommon.EncryptAllUserPasswords();
                 MessageBox.Show("New Company Created...", MessageKeys.MsgApplicationName);
                 this.DialogResult = DialogResult.OK;
             }
@@ -826,6 +827,7 @@ namespace atACC.UI
                     CopyFromTemplateDb();
                 }                
                 GlobalFunctions.GenerateEntityConnection();
+                UICommon.EncryptAllUserPasswords();
                 //using (atACCContextEntities db = atContext.CreateContext())
                 //{
                 //    RegionInfo regionInfo = RegionInfo.CurrentRegion;
@@ -840,7 +842,7 @@ namespace atACC.UI
                 //        db.ObjectStateManager.ChangeObjectState(company, EntityState.Modified);
                 //        db.SaveChanges();
                 //    }
-                        
+
                 //}
                 UpdateCompanyDetails();
                 UICommon.IsNewCompany = true;

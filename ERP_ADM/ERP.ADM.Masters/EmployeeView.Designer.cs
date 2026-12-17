@@ -94,6 +94,7 @@
             this.lblMobilePrivilege = new atACCFramework.UserControls.atLabel();
             this.tabsettings2 = new System.Windows.Forms.TabPage();
             this.grpAdditionalPrivillages = new atACCFramework.UserControls.atGroupBox();
+            this.chkHideTotalStock = new atACCFramework.UserControls.atCheckBox();
             this.chkhideroundoff = new atACCFramework.UserControls.atCheckBox();
             this.chkhidecardreceived = new atACCFramework.UserControls.atCheckBox();
             this.chkhidecashreceived = new atACCFramework.UserControls.atCheckBox();
@@ -110,7 +111,8 @@
             this.chkRateEdit = new atACCFramework.UserControls.atCheckBox();
             this.chkDateEdit = new atACCFramework.UserControls.atCheckBox();
             this.pnlTabContain = new atACCFramework.UserControls.atPanel();
-            this.chkHideTotalStock = new atACCFramework.UserControls.atCheckBox();
+            this.atLabel1 = new atACCFramework.UserControls.atLabel();
+            this.txtCreditLimit = new atACCFramework.UserControls.TextBoxExt();
             ((System.ComponentModel.ISupportInitialize)(this.errProvider)).BeginInit();
             this.pnlMain.SuspendLayout();
             this.pnlContactDetails.SuspendLayout();
@@ -142,9 +144,15 @@
             this.txtCode.isAllowSpecialChar = false;
             this.txtCode.isNumbersOnly = false;
             this.txtCode.isNumeric = false;
+            this.txtCode.isReverseSign = false;
             this.txtCode.isTouchable = false;
             this.txtCode.Name = "txtCode";
             this.txtCode.Value = new decimal(new int[] {
+            0,
+            0,
+            0,
+            0});
+            this.txtCode.Value2 = new decimal(new int[] {
             0,
             0,
             0,
@@ -161,9 +169,15 @@
             this.txtName.isAllowSpecialChar = false;
             this.txtName.isNumbersOnly = false;
             this.txtName.isNumeric = false;
+            this.txtName.isReverseSign = false;
             this.txtName.isTouchable = false;
             this.txtName.Name = "txtName";
             this.txtName.Value = new decimal(new int[] {
+            0,
+            0,
+            0,
+            0});
+            this.txtName.Value2 = new decimal(new int[] {
             0,
             0,
             0,
@@ -180,9 +194,15 @@
             this.txtDescription.isAllowSpecialChar = false;
             this.txtDescription.isNumbersOnly = false;
             this.txtDescription.isNumeric = false;
+            this.txtDescription.isReverseSign = false;
             this.txtDescription.isTouchable = false;
             this.txtDescription.Name = "txtDescription";
             this.txtDescription.Value = new decimal(new int[] {
+            0,
+            0,
+            0,
+            0});
+            this.txtDescription.Value2 = new decimal(new int[] {
             0,
             0,
             0,
@@ -208,9 +228,15 @@
             this.txtEmail.isAllowSpecialChar = false;
             this.txtEmail.isNumbersOnly = false;
             this.txtEmail.isNumeric = false;
+            this.txtEmail.isReverseSign = false;
             this.txtEmail.isTouchable = false;
             this.txtEmail.Name = "txtEmail";
             this.txtEmail.Value = new decimal(new int[] {
+            0,
+            0,
+            0,
+            0});
+            this.txtEmail.Value2 = new decimal(new int[] {
             0,
             0,
             0,
@@ -227,9 +253,15 @@
             this.txtMobile.isAllowSpecialChar = true;
             this.txtMobile.isNumbersOnly = false;
             this.txtMobile.isNumeric = true;
+            this.txtMobile.isReverseSign = false;
             this.txtMobile.isTouchable = false;
             this.txtMobile.Name = "txtMobile";
             this.txtMobile.Value = new decimal(new int[] {
+            0,
+            0,
+            0,
+            0});
+            this.txtMobile.Value2 = new decimal(new int[] {
             0,
             0,
             0,
@@ -245,9 +277,15 @@
             this.txtTelephone.isAllowSpecialChar = true;
             this.txtTelephone.isNumbersOnly = false;
             this.txtTelephone.isNumeric = true;
+            this.txtTelephone.isReverseSign = false;
             this.txtTelephone.isTouchable = false;
             this.txtTelephone.Name = "txtTelephone";
             this.txtTelephone.Value = new decimal(new int[] {
+            0,
+            0,
+            0,
+            0});
+            this.txtTelephone.Value2 = new decimal(new int[] {
             0,
             0,
             0,
@@ -263,9 +301,15 @@
             this.txtPostalCode.isAllowSpecialChar = true;
             this.txtPostalCode.isNumbersOnly = false;
             this.txtPostalCode.isNumeric = true;
+            this.txtPostalCode.isReverseSign = false;
             this.txtPostalCode.isTouchable = false;
             this.txtPostalCode.Name = "txtPostalCode";
             this.txtPostalCode.Value = new decimal(new int[] {
+            0,
+            0,
+            0,
+            0});
+            this.txtPostalCode.Value2 = new decimal(new int[] {
             0,
             0,
             0,
@@ -281,9 +325,15 @@
             this.txtAddress1.isAllowSpecialChar = false;
             this.txtAddress1.isNumbersOnly = false;
             this.txtAddress1.isNumeric = false;
+            this.txtAddress1.isReverseSign = false;
             this.txtAddress1.isTouchable = false;
             this.txtAddress1.Name = "txtAddress1";
             this.txtAddress1.Value = new decimal(new int[] {
+            0,
+            0,
+            0,
+            0});
+            this.txtAddress1.Value2 = new decimal(new int[] {
             0,
             0,
             0,
@@ -299,9 +349,15 @@
             this.txtState.isAllowSpecialChar = false;
             this.txtState.isNumbersOnly = false;
             this.txtState.isNumeric = false;
+            this.txtState.isReverseSign = false;
             this.txtState.isTouchable = false;
             this.txtState.Name = "txtState";
             this.txtState.Value = new decimal(new int[] {
+            0,
+            0,
+            0,
+            0});
+            this.txtState.Value2 = new decimal(new int[] {
             0,
             0,
             0,
@@ -317,9 +373,15 @@
             this.txtCity.isAllowSpecialChar = false;
             this.txtCity.isNumbersOnly = false;
             this.txtCity.isNumeric = false;
+            this.txtCity.isReverseSign = false;
             this.txtCity.isTouchable = false;
             this.txtCity.Name = "txtCity";
             this.txtCity.Value = new decimal(new int[] {
+            0,
+            0,
+            0,
+            0});
+            this.txtCity.Value2 = new decimal(new int[] {
             0,
             0,
             0,
@@ -335,9 +397,15 @@
             this.txtAddress3.isAllowSpecialChar = false;
             this.txtAddress3.isNumbersOnly = false;
             this.txtAddress3.isNumeric = false;
+            this.txtAddress3.isReverseSign = false;
             this.txtAddress3.isTouchable = false;
             this.txtAddress3.Name = "txtAddress3";
             this.txtAddress3.Value = new decimal(new int[] {
+            0,
+            0,
+            0,
+            0});
+            this.txtAddress3.Value2 = new decimal(new int[] {
             0,
             0,
             0,
@@ -353,9 +421,15 @@
             this.txtAddress2.isAllowSpecialChar = false;
             this.txtAddress2.isNumbersOnly = false;
             this.txtAddress2.isNumeric = false;
+            this.txtAddress2.isReverseSign = false;
             this.txtAddress2.isTouchable = false;
             this.txtAddress2.Name = "txtAddress2";
             this.txtAddress2.Value = new decimal(new int[] {
+            0,
+            0,
+            0,
+            0});
+            this.txtAddress2.Value2 = new decimal(new int[] {
             0,
             0,
             0,
@@ -392,6 +466,7 @@
             this.txtAccount.isAllowSpecialChar = false;
             this.txtAccount.isNumbersOnly = false;
             this.txtAccount.isNumeric = false;
+            this.txtAccount.isReverseSign = false;
             this.txtAccount.isTouchable = false;
             this.txtAccount.Name = "txtAccount";
             this.txtAccount.ReadOnly = true;
@@ -401,10 +476,17 @@
             0,
             0,
             0});
+            this.txtAccount.Value2 = new decimal(new int[] {
+            0,
+            0,
+            0,
+            0});
             // 
             // lblStatus
             // 
             resources.ApplyResources(this.lblStatus, "lblStatus");
+            this.lblStatus.Editable = false;
+            this.lblStatus.Edited = false;
             this.lblStatus.Name = "lblStatus";
             this.lblStatus.RequiredField = false;
             // 
@@ -444,96 +526,128 @@
             // 
             // lblEmployeeType
             // 
+            this.lblEmployeeType.Editable = false;
+            this.lblEmployeeType.Edited = false;
             resources.ApplyResources(this.lblEmployeeType, "lblEmployeeType");
             this.lblEmployeeType.Name = "lblEmployeeType";
             this.lblEmployeeType.RequiredField = false;
             // 
             // lblName
             // 
+            this.lblName.Editable = false;
+            this.lblName.Edited = false;
             resources.ApplyResources(this.lblName, "lblName");
             this.lblName.Name = "lblName";
             this.lblName.RequiredField = false;
             // 
             // lblCode
             // 
+            this.lblCode.Editable = false;
+            this.lblCode.Edited = false;
             resources.ApplyResources(this.lblCode, "lblCode");
             this.lblCode.Name = "lblCode";
             this.lblCode.RequiredField = false;
             // 
             // lblUserRole
             // 
+            this.lblUserRole.Editable = false;
+            this.lblUserRole.Edited = false;
             resources.ApplyResources(this.lblUserRole, "lblUserRole");
             this.lblUserRole.Name = "lblUserRole";
             this.lblUserRole.RequiredField = false;
             // 
             // lblDescription
             // 
+            this.lblDescription.Editable = false;
+            this.lblDescription.Edited = false;
             resources.ApplyResources(this.lblDescription, "lblDescription");
             this.lblDescription.Name = "lblDescription";
             this.lblDescription.RequiredField = false;
             // 
             // lblAccount
             // 
+            this.lblAccount.Editable = false;
+            this.lblAccount.Edited = false;
             resources.ApplyResources(this.lblAccount, "lblAccount");
             this.lblAccount.Name = "lblAccount";
             this.lblAccount.RequiredField = false;
             // 
             // lblEmail
             // 
+            this.lblEmail.Editable = false;
+            this.lblEmail.Edited = false;
             resources.ApplyResources(this.lblEmail, "lblEmail");
             this.lblEmail.Name = "lblEmail";
             this.lblEmail.RequiredField = false;
             // 
             // lblMobileNumber
             // 
+            this.lblMobileNumber.Editable = false;
+            this.lblMobileNumber.Edited = false;
             resources.ApplyResources(this.lblMobileNumber, "lblMobileNumber");
             this.lblMobileNumber.Name = "lblMobileNumber";
             this.lblMobileNumber.RequiredField = false;
             // 
             // lblTelephone
             // 
+            this.lblTelephone.Editable = false;
+            this.lblTelephone.Edited = false;
             resources.ApplyResources(this.lblTelephone, "lblTelephone");
             this.lblTelephone.Name = "lblTelephone";
             this.lblTelephone.RequiredField = false;
             // 
             // lblPostalCode
             // 
+            this.lblPostalCode.Editable = false;
+            this.lblPostalCode.Edited = false;
             resources.ApplyResources(this.lblPostalCode, "lblPostalCode");
             this.lblPostalCode.Name = "lblPostalCode";
             this.lblPostalCode.RequiredField = false;
             // 
             // txtCountry
             // 
+            this.txtCountry.Editable = false;
+            this.txtCountry.Edited = false;
             resources.ApplyResources(this.txtCountry, "txtCountry");
             this.txtCountry.Name = "txtCountry";
             this.txtCountry.RequiredField = false;
             // 
             // lblState
             // 
+            this.lblState.Editable = false;
+            this.lblState.Edited = false;
             resources.ApplyResources(this.lblState, "lblState");
             this.lblState.Name = "lblState";
             this.lblState.RequiredField = false;
             // 
             // lblCity
             // 
+            this.lblCity.Editable = false;
+            this.lblCity.Edited = false;
             resources.ApplyResources(this.lblCity, "lblCity");
             this.lblCity.Name = "lblCity";
             this.lblCity.RequiredField = false;
             // 
             // lblAddress3
             // 
+            this.lblAddress3.Editable = false;
+            this.lblAddress3.Edited = false;
             resources.ApplyResources(this.lblAddress3, "lblAddress3");
             this.lblAddress3.Name = "lblAddress3";
             this.lblAddress3.RequiredField = false;
             // 
             // lblAddress2
             // 
+            this.lblAddress2.Editable = false;
+            this.lblAddress2.Edited = false;
             resources.ApplyResources(this.lblAddress2, "lblAddress2");
             this.lblAddress2.Name = "lblAddress2";
             this.lblAddress2.RequiredField = false;
             // 
             // lblAddress1
             // 
+            this.lblAddress1.Editable = false;
+            this.lblAddress1.Edited = false;
             resources.ApplyResources(this.lblAddress1, "lblAddress1");
             this.lblAddress1.Name = "lblAddress1";
             this.lblAddress1.RequiredField = false;
@@ -541,6 +655,8 @@
             // pnlMain
             // 
             this.pnlMain.BackColor = System.Drawing.SystemColors.Window;
+            this.pnlMain.Controls.Add(this.txtCreditLimit);
+            this.pnlMain.Controls.Add(this.atLabel1);
             this.pnlMain.Controls.Add(this.lblAccountDescription);
             this.pnlMain.Controls.Add(this.txtAccountDescription);
             this.pnlMain.Controls.Add(this.cmbCommissionSlab);
@@ -570,6 +686,8 @@
             // lblAccountDescription
             // 
             resources.ApplyResources(this.lblAccountDescription, "lblAccountDescription");
+            this.lblAccountDescription.Editable = false;
+            this.lblAccountDescription.Edited = false;
             this.lblAccountDescription.Name = "lblAccountDescription";
             this.lblAccountDescription.RequiredField = false;
             // 
@@ -583,9 +701,15 @@
             this.txtAccountDescription.isAllowSpecialChar = false;
             this.txtAccountDescription.isNumbersOnly = false;
             this.txtAccountDescription.isNumeric = false;
+            this.txtAccountDescription.isReverseSign = false;
             this.txtAccountDescription.isTouchable = false;
             this.txtAccountDescription.Name = "txtAccountDescription";
             this.txtAccountDescription.Value = new decimal(new int[] {
+            0,
+            0,
+            0,
+            0});
+            this.txtAccountDescription.Value2 = new decimal(new int[] {
             0,
             0,
             0,
@@ -603,6 +727,8 @@
             // 
             // lblCommission
             // 
+            this.lblCommission.Editable = false;
+            this.lblCommission.Edited = false;
             resources.ApplyResources(this.lblCommission, "lblCommission");
             this.lblCommission.Name = "lblCommission";
             this.lblCommission.RequiredField = false;
@@ -771,6 +897,8 @@
             // lblBankAccount
             // 
             resources.ApplyResources(this.lblBankAccount, "lblBankAccount");
+            this.lblBankAccount.Editable = false;
+            this.lblBankAccount.Edited = false;
             this.lblBankAccount.Name = "lblBankAccount";
             this.lblBankAccount.RequiredField = false;
             // 
@@ -787,6 +915,8 @@
             // lblCashAccount
             // 
             resources.ApplyResources(this.lblCashAccount, "lblCashAccount");
+            this.lblCashAccount.Editable = false;
+            this.lblCashAccount.Edited = false;
             this.lblCashAccount.Name = "lblCashAccount";
             this.lblCashAccount.RequiredField = false;
             // 
@@ -803,6 +933,8 @@
             // lblDepot
             // 
             resources.ApplyResources(this.lblDepot, "lblDepot");
+            this.lblDepot.Editable = false;
+            this.lblDepot.Edited = false;
             this.lblDepot.Name = "lblDepot";
             this.lblDepot.RequiredField = false;
             // 
@@ -820,6 +952,8 @@
             // lblMobilePrivilege
             // 
             resources.ApplyResources(this.lblMobilePrivilege, "lblMobilePrivilege");
+            this.lblMobilePrivilege.Editable = false;
+            this.lblMobilePrivilege.Edited = false;
             this.lblMobilePrivilege.Name = "lblMobilePrivilege";
             this.lblMobilePrivilege.RequiredField = false;
             // 
@@ -852,6 +986,12 @@
             resources.ApplyResources(this.grpAdditionalPrivillages, "grpAdditionalPrivillages");
             this.grpAdditionalPrivillages.Name = "grpAdditionalPrivillages";
             this.grpAdditionalPrivillages.TabStop = false;
+            // 
+            // chkHideTotalStock
+            // 
+            resources.ApplyResources(this.chkHideTotalStock, "chkHideTotalStock");
+            this.chkHideTotalStock.Name = "chkHideTotalStock";
+            this.chkHideTotalStock.UseVisualStyleBackColor = true;
             // 
             // chkhideroundoff
             // 
@@ -950,11 +1090,37 @@
             resources.ApplyResources(this.pnlTabContain, "pnlTabContain");
             this.pnlTabContain.Name = "pnlTabContain";
             // 
-            // chkHideTotalStock
+            // atLabel1
             // 
-            resources.ApplyResources(this.chkHideTotalStock, "chkHideTotalStock");
-            this.chkHideTotalStock.Name = "chkHideTotalStock";
-            this.chkHideTotalStock.UseVisualStyleBackColor = true;
+            this.atLabel1.Editable = false;
+            this.atLabel1.Edited = false;
+            resources.ApplyResources(this.atLabel1, "atLabel1");
+            this.atLabel1.Name = "atLabel1";
+            this.atLabel1.RequiredField = false;
+            // 
+            // txtCreditLimit
+            // 
+            resources.ApplyResources(this.txtCreditLimit, "txtCreditLimit");
+            this.txtCreditLimit.BackColor = System.Drawing.SystemColors.Window;
+            this.txtCreditLimit.BorderStyle = System.Windows.Forms.BorderStyle.None;
+            this.txtCreditLimit.Format = null;
+            this.txtCreditLimit.isAllowNegative = false;
+            this.txtCreditLimit.isAllowSpecialChar = true;
+            this.txtCreditLimit.isNumbersOnly = false;
+            this.txtCreditLimit.isNumeric = true;
+            this.txtCreditLimit.isReverseSign = false;
+            this.txtCreditLimit.isTouchable = false;
+            this.txtCreditLimit.Name = "txtCreditLimit";
+            this.txtCreditLimit.Value = new decimal(new int[] {
+            0,
+            0,
+            0,
+            0});
+            this.txtCreditLimit.Value2 = new decimal(new int[] {
+            0,
+            0,
+            0,
+            0});
             // 
             // EmployeeView
             // 
@@ -1084,5 +1250,7 @@
         private atACCFramework.UserControls.atCheckBox chkhidecardreceived;
         private atACCFramework.UserControls.atCheckBox chkhidecashreceived;
         private atACCFramework.UserControls.atCheckBox chkHideTotalStock;
+        private atACCFramework.UserControls.TextBoxExt txtCreditLimit;
+        private atACCFramework.UserControls.atLabel atLabel1;
     }
 }

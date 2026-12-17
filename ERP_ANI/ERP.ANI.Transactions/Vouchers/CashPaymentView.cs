@@ -474,7 +474,7 @@ namespace atACC.ANI.Transactions
             if (VATSlab != null)
             {
                 cashDTL.VATPercentage = VATSlab.Value;
-                cashDTL.VATAmount = dcTaxableAmount * cashDTL.VATPercentage / 100;
+                cashDTL.VATAmount = (dcTaxableAmount * cashDTL.VATPercentage / 100).ToRoundNo();
                 cashDTL.NetAmount = cashDTL.NetAmount + cashDTL.VATAmount;
             }
             if (GSTSlab != null)

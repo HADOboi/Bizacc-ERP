@@ -47,8 +47,7 @@ namespace atACC.UI
                     SubscriptionDays= x.SubscriptionDays,
                     SubscriptionEndDate= x.SubscriptionEndDate,
                     EditionID= x.FK_Edition,
-                    //IsClient = (x.isClient ?? false) ? "Yes" : "No" Original Line updated to below line
-                    IsClient = (false) ? "Yes" : "No"
+                    IsClient = (x.isClient ?? false) ? "Yes" : "No"
                 }).ToList();
             entRegistrations.ForEach(x =>
             {

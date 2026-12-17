@@ -57,6 +57,7 @@ namespace atACC.ANI.Settings
         List<Module> entModules;
         List<Slab> entVATSlabs;
         List<MultiRate> entMultirates;
+        List<int> entPowerSettings;
         Module entAccountingAndInventory;
         Module entAdministration;
         Module entPayrollSystem;
@@ -110,6 +111,10 @@ namespace atACC.ANI.Settings
                     btnDown.Visible = true;
                     col_SlNo.Visible = true;
                     blnIsPowerUser = true;
+                }
+                else
+                {
+                    entANISettings.RemoveAll(x => entPowerSettings.Contains(x.id));
                 }
                 if (loginUser.id != (int)ENLoginUser.Admin && loginUser.id != (int)ENLoginUser.PowerUser)
                 {
@@ -1055,6 +1060,11 @@ namespace atACC.ANI.Settings
 
             entMultirates = new List<MultiRate>(GlobalFunctions.entMultirates);
             entMultirates.Add(new MultiRate { id = -1, RateName = "Not Set" });
+
+            entPowerSettings = new List<int>
+            {
+                (int)ENANISettings.CompanyDocumentsManagement
+            };
         }
         private void BindAniSettings()
         {
@@ -1125,6 +1135,8 @@ namespace atACC.ANI.Settings
             }
             if (GlobalFunctions.POSMode)
                 ApplyPOSModeANISettings();
+            if(!blnIsPowerUser)
+                entANISettings.RemoveAll(x => entPowerSettings.Contains(x.id));
             BindAniSettings();
         }
         public void SelectButtonModuleGlobal()

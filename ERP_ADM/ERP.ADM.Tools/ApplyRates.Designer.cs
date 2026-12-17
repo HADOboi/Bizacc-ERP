@@ -30,12 +30,12 @@
         {
             this.components = new System.ComponentModel.Container();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(ApplyRates));
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle7 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle8 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle12 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle9 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle10 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle11 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle2 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle6 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle3 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle4 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle5 = new System.Windows.Forms.DataGridViewCellStyle();
             this.pnlHeading = new System.Windows.Forms.Panel();
             this.atPanel1 = new atACCFramework.UserControls.atPanel();
             this.gbSalesRatePercs = new atACCFramework.UserControls.atGroupBox();
@@ -81,6 +81,7 @@
             this.txtPurRatePerc = new atACCFramework.UserControls.TextBoxExt();
             this.dgMain = new atACCFramework.UserControls.atGridView();
             this.atGroupBox1 = new atACCFramework.UserControls.atGroupBox();
+            this.lblLoading = new System.Windows.Forms.Label();
             this.CmbProductGroup = new atACCFramework.UserControls.ComboBoxExt();
             this.txtProductName = new atACCFramework.UserControls.TextBoxExt();
             this.chkAllProducts = new atACCFramework.UserControls.atCheckBox();
@@ -88,7 +89,6 @@
             this.lblProductName = new atACCFramework.UserControls.atLabel();
             this.bndSearch = new System.Windows.Forms.BindingSource(this.components);
             this.bindApplyRate = new System.Windows.Forms.BindingSource(this.components);
-            this.lblLoading = new System.Windows.Forms.Label();
             this.col_Id = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.Col_Slno = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.col_ProductID = new System.Windows.Forms.DataGridViewTextBoxColumn();
@@ -911,19 +911,19 @@
             // dgMain
             // 
             this.dgMain.AllowUserToResizeRows = false;
-            dataGridViewCellStyle7.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
-            this.dgMain.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle7;
+            dataGridViewCellStyle1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
+            this.dgMain.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle1;
             resources.ApplyResources(this.dgMain, "dgMain");
             this.dgMain.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
             this.dgMain.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            dataGridViewCellStyle8.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle8.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(61)))), ((int)(((byte)(77)))), ((int)(((byte)(125)))));
-            dataGridViewCellStyle8.Font = new System.Drawing.Font("Open Sans", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle8.ForeColor = System.Drawing.Color.White;
-            dataGridViewCellStyle8.SelectionBackColor = System.Drawing.SystemColors.Highlight;
-            dataGridViewCellStyle8.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle8.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
-            this.dgMain.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle8;
+            dataGridViewCellStyle2.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(61)))), ((int)(((byte)(77)))), ((int)(((byte)(125)))));
+            dataGridViewCellStyle2.Font = new System.Drawing.Font("Open Sans", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle2.ForeColor = System.Drawing.Color.White;
+            dataGridViewCellStyle2.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle2.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle2.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.dgMain.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle2;
             this.dgMain.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.dgMain.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
             this.col_Id,
@@ -946,14 +946,14 @@
             this.Col_NewMRPRate,
             this.Col_MinimumSalesRate,
             this.Col_NewMinimumSalesRate});
-            dataGridViewCellStyle12.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle12.BackColor = System.Drawing.SystemColors.Window;
-            dataGridViewCellStyle12.Font = new System.Drawing.Font("Open Sans", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle12.ForeColor = System.Drawing.SystemColors.ControlText;
-            dataGridViewCellStyle12.SelectionBackColor = System.Drawing.SystemColors.Highlight;
-            dataGridViewCellStyle12.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle12.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
-            this.dgMain.DefaultCellStyle = dataGridViewCellStyle12;
+            dataGridViewCellStyle6.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle6.BackColor = System.Drawing.SystemColors.Window;
+            dataGridViewCellStyle6.Font = new System.Drawing.Font("Open Sans", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle6.ForeColor = System.Drawing.SystemColors.ControlText;
+            dataGridViewCellStyle6.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle6.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle6.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
+            this.dgMain.DefaultCellStyle = dataGridViewCellStyle6;
             this.dgMain.EnableHeadersVisualStyles = false;
             this.dgMain.EnterKeyNavigation = false;
             this.dgMain.LastKey = System.Windows.Forms.Keys.None;
@@ -975,6 +975,12 @@
             resources.ApplyResources(this.atGroupBox1, "atGroupBox1");
             this.atGroupBox1.Name = "atGroupBox1";
             this.atGroupBox1.TabStop = false;
+            // 
+            // lblLoading
+            // 
+            resources.ApplyResources(this.lblLoading, "lblLoading");
+            this.lblLoading.ForeColor = System.Drawing.Color.Red;
+            this.lblLoading.Name = "lblLoading";
             // 
             // CmbProductGroup
             // 
@@ -1035,12 +1041,6 @@
             this.lblProductName.Name = "lblProductName";
             this.lblProductName.RequiredField = false;
             // 
-            // lblLoading
-            // 
-            resources.ApplyResources(this.lblLoading, "lblLoading");
-            this.lblLoading.ForeColor = System.Drawing.Color.Red;
-            this.lblLoading.Name = "lblLoading";
-            // 
             // col_Id
             // 
             this.col_Id.DataPropertyName = "id";
@@ -1087,8 +1087,8 @@
             // Col_Unit
             // 
             this.Col_Unit.DataPropertyName = "FK_UnitID";
-            dataGridViewCellStyle9.BackColor = System.Drawing.SystemColors.Control;
-            this.Col_Unit.DefaultCellStyle = dataGridViewCellStyle9;
+            dataGridViewCellStyle3.BackColor = System.Drawing.SystemColors.Control;
+            this.Col_Unit.DefaultCellStyle = dataGridViewCellStyle3;
             this.Col_Unit.FillWeight = 50F;
             this.Col_Unit.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             resources.ApplyResources(this.Col_Unit, "Col_Unit");
@@ -1150,8 +1150,8 @@
             // Col_PurchaseRate
             // 
             this.Col_PurchaseRate.DataPropertyName = "PurchaseRate";
-            dataGridViewCellStyle10.BackColor = System.Drawing.SystemColors.Control;
-            this.Col_PurchaseRate.DefaultCellStyle = dataGridViewCellStyle10;
+            dataGridViewCellStyle4.BackColor = System.Drawing.SystemColors.Control;
+            this.Col_PurchaseRate.DefaultCellStyle = dataGridViewCellStyle4;
             resources.ApplyResources(this.Col_PurchaseRate, "Col_PurchaseRate");
             this.Col_PurchaseRate.Name = "Col_PurchaseRate";
             this.Col_PurchaseRate.ReadOnly = true;
@@ -1165,8 +1165,8 @@
             // Col_SalesRate
             // 
             this.Col_SalesRate.DataPropertyName = "SalesRate";
-            dataGridViewCellStyle11.BackColor = System.Drawing.SystemColors.Control;
-            this.Col_SalesRate.DefaultCellStyle = dataGridViewCellStyle11;
+            dataGridViewCellStyle5.BackColor = System.Drawing.SystemColors.Control;
+            this.Col_SalesRate.DefaultCellStyle = dataGridViewCellStyle5;
             resources.ApplyResources(this.Col_SalesRate, "Col_SalesRate");
             this.Col_SalesRate.Name = "Col_SalesRate";
             this.Col_SalesRate.ReadOnly = true;

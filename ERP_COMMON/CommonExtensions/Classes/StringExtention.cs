@@ -113,6 +113,11 @@ namespace atACC.CommonExtensions
             if (obj == null) { return 0; }
             return Math.Round(obj.Value, GlobalFunctions2.iRoundDecimals, MidpointRounding.AwayFromZero);
         }
+        public static decimal ToRoundNo(this decimal? obj)
+        {
+            if (obj == null) { return 0; }
+            return Math.Round(obj.Value, GlobalFunctions2.CompanyNoofDecimals, MidpointRounding.AwayFromZero);
+        }
         public static Double ToDouble(this String obj)
       {
           try
@@ -314,7 +319,13 @@ namespace atACC.CommonExtensions
 		  else
               GlobalFunctions2.CopyData(source, target, CopyID);
 	  }
-
+        public static void CopyValues(this object target, object source,  bool CopyID = false)
+        {
+            if (source == null || target == null)
+                target = null;
+            else
+                GlobalFunctions2.CopyData(source, target, CopyID);
+        }
         public static bool IsNotValidSearchChar(this char c)
         {            
             if (c == (char)System.Windows.Forms.Keys.Escape) { return true; }
